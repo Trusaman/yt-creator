@@ -1,0 +1,137 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - link "Threads" [ref=e7] [cursor=pointer]:
+      - /url: /
+      - img "Threads" [ref=e9]
+    - generic [ref=e11]:
+      - link "Home" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img "Home" [ref=e17]
+      - link "Search" [ref=e20] [cursor=pointer]:
+        - /url: /search
+        - img "Search" [ref=e24]
+      - button "Create" [ref=e27] [cursor=pointer]:
+        - img "Create" [ref=e31]
+      - button "Notifications" [ref=e34] [cursor=pointer]:
+        - img "Notifications" [ref=e38]
+      - button "Profile" [ref=e41] [cursor=pointer]:
+        - img "Profile" [ref=e45]
+    - generic [ref=e48]:
+      - button "Pin" [ref=e50] [cursor=pointer]:
+        - img "Pin" [ref=e54]
+      - button "More More" [ref=e56] [cursor=pointer]:
+        - generic [ref=e57]:
+          - img "More" [ref=e59]
+          - img "More" [ref=e63]
+  - generic [ref=e72]:
+    - generic [ref=e74]:
+      - generic [ref=e82]:
+        - button "Back" [ref=e85] [cursor=pointer]:
+          - img "Back" [ref=e89]
+        - link "Column title" [ref=e92] [cursor=pointer]:
+          - /url: /@satyanadella/post/DaA9DoICoB5/video-today-were-bringing-skills-to-copilot-for-excel-giving-teams-a-new-way-to-scale/
+          - heading "Thread" [level=1] [ref=e93]:
+            - generic [ref=e94]: Thread
+          - generic [ref=e97]: 2K views
+      - region "Column body" [ref=e100]:
+        - generic [ref=e102]:
+          - generic [ref=e105] [cursor=pointer]:
+            - link "satyanadella's profile picture" [ref=e108]:
+              - /url: /@satyanadella
+              - img "satyanadella's profile picture" [ref=e110]
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]:
+                  - link "satyanadella" [ref=e118]:
+                    - /url: /@satyanadella
+                    - generic [ref=e120]: satyanadella
+                  - img "Verified" [ref=e122]
+                - link "9 hours ago" [ref=e127]:
+                  - /url: /@satyanadella/post/DaA9DoICoB5
+                  - time [ref=e128]:
+                    - generic "9 hours ago" [ref=e130]: 9h
+              - button "More" [ref=e133]:
+                - img "More" [ref=e135]
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - generic [ref=e143]: Today we’re bringing skills to Copilot for Excel, giving teams a new way to scale their expertise across every workbook.
+                - generic [ref=e145]:
+                  - text: "Read more:"
+                  - link "microsoft.com/en-us…" [ref=e146]:
+                    - /url: https://l.threads.com/?u=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fmicrosoft-365%2Fblog%2F2026%2F06%2F25%2Fcopilot-in-excel-built-for-the-era-of-frontier-finance%2F&e=AUASkbzkRxEppPXhQCMV7bu_oh6RHTECnHj35Q_kqz0kqHzkx3WMaCg0wjXo1oJj6yCt8QZd-PyICH6DXRzjcSt2m2gn5gIfRsosWR10ISgWoZ4GwHOgF3UsY8Y
+              - generic [ref=e155]:
+                - button "Like 51" [ref=e157]:
+                  - generic [ref=e159]:
+                    - img "Like" [ref=e160]
+                    - generic [ref=e164]: "51"
+                - button "Comment 6" [ref=e166]:
+                  - generic [ref=e168]:
+                    - img "Comment" [ref=e169]
+                    - generic [ref=e173]: "6"
+                - button "Repost 10" [ref=e175]:
+                  - generic [ref=e177]:
+                    - img "Repost" [ref=e178]
+                    - generic [ref=e183]: "10"
+                - button "Share 4" [ref=e185]:
+                  - generic [ref=e187]:
+                    - img "Share" [ref=e188]
+                    - generic [ref=e193]: "4"
+          - generic [ref=e195]:
+            - generic [ref=e196]:
+              - status "Loading..." [ref=e198]
+              - generic [ref=e199]:
+                - status "Loading..." [ref=e201]
+                - status "Loading..." [ref=e203]
+                - status "Loading..." [ref=e205]
+            - generic [ref=e206]:
+              - status "Loading..." [ref=e208]
+              - generic [ref=e209]:
+                - status "Loading..." [ref=e211]
+                - status "Loading..." [ref=e213]
+                - status "Loading..." [ref=e215]
+            - generic [ref=e216]:
+              - status "Loading..." [ref=e218]
+              - generic [ref=e219]:
+                - status "Loading..." [ref=e221]
+                - status "Loading..." [ref=e223]
+                - status "Loading..." [ref=e225]
+            - generic [ref=e226]:
+              - status "Loading..." [ref=e228]
+              - generic [ref=e229]:
+                - status "Loading..." [ref=e231]
+                - status "Loading..." [ref=e233]
+                - status "Loading..." [ref=e235]
+            - generic [ref=e236]:
+              - status "Loading..." [ref=e238]
+              - generic [ref=e239]:
+                - status "Loading..." [ref=e241]
+                - status "Loading..." [ref=e243]
+                - status "Loading..." [ref=e245]
+    - generic [ref=e246]:
+      - generic [ref=e247]:
+        - generic [ref=e248]: Log in or sign up for Threads
+        - generic [ref=e249]: See what people are talking about and join the conversation.
+        - button "Instagram Loading... Loading..." [ref=e250] [cursor=pointer]:
+          - generic [ref=e251]:
+            - img "Instagram" [ref=e252]
+            - generic [ref=e254]:
+              - status "Loading..." [ref=e255]
+              - status "Loading..." [ref=e256]
+        - link "Log in with username instead" [ref=e258] [cursor=pointer]:
+          - /url: /login?show_choice_screen=false
+      - contentinfo [ref=e259]:
+        - list [ref=e260]:
+          - listitem [ref=e261]:
+            - generic [ref=e262]: © 2026
+          - listitem [ref=e263]:
+            - link "Threads Terms" [ref=e265] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F769983657850450&e=AUASkbzkRxEppPXhQCMV7bu_oh6RHTECnHj35Q_kqz0kqHzkx3WMaCg0wjXo1oJj6yCt8QZd-PyICH6DXRzjcSt2m2gn5gIfRsosWR10ISgWoZ4GwHOgF3UsY8Y
+          - listitem [ref=e266]:
+            - link "Privacy Policy" [ref=e268] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F515230437301944&e=AUASkbzkRxEppPXhQCMV7bu_oh6RHTECnHj35Q_kqz0kqHzkx3WMaCg0wjXo1oJj6yCt8QZd-PyICH6DXRzjcSt2m2gn5gIfRsosWR10ISgWoZ4GwHOgF3UsY8Y
+          - listitem [ref=e269]:
+            - link "Cookies Policy" [ref=e271] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F1896641480634370%2F&e=AUASkbzkRxEppPXhQCMV7bu_oh6RHTECnHj35Q_kqz0kqHzkx3WMaCg0wjXo1oJj6yCt8QZd-PyICH6DXRzjcSt2m2gn5gIfRsosWR10ISgWoZ4GwHOgF3UsY8Y
+          - listitem [ref=e272]:
+            - button "Report a problem" [ref=e273] [cursor=pointer]:
+              - generic [ref=e274]: Report a problem

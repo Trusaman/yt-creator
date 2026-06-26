@@ -1,0 +1,121 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - combobox [expanded] [ref=e18]
+          - button "Search" [ref=e19] [cursor=pointer]
+  - navigation [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e35]:
+      - generic [ref=e51]:
+        - heading "Excel Champs" [level=1] [ref=e53]
+        - generic [ref=e54]:
+          - group [ref=e55]:
+            - generic [ref=e56]: "@excelchamps"
+          - generic [ref=e57]: •
+          - group [ref=e58]:
+            - generic "22.7 thousand subscribers" [ref=e59]: 22.7K subscribers
+            - generic [ref=e60]: •
+            - generic [ref=e61]: 322 videos
+        - generic [ref=e63] [cursor=pointer]:
+          - generic [ref=e64]: Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. This YouTube Channel is my Excel home with all the Excel, Data Analysis, and Automation tutorials.
+          - button "Description. Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. Th...tap for more." [ref=e65]:
+            - generic [ref=e66]: ...more
+        - generic [ref=e68]:
+          - link "excelchamps.com/free" [ref=e71] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbUpHVF9kMm40ZG1FZGpnQlFIOUQ4c3VfbkFSd3xBQ3Jtc0tsR0xuVlU2X3FRX2lHeFFKSmxVV19HejUzZ1BtdDc1cHZNN3VleGJnUkNVQW5QanZVUVJIMU9jWV9pLWFZVGJUM2VGZG9ON0tvM0JJdnVoaktreE9QazZ2U2FzNExteUttZ1djakc4WE82X3BfNkYzSQ&q=https%3A%2F%2Fexcelchamps.com%2Ffree%2F
+            - img [ref=e73]
+            - text: excelchamps.com/free
+          - button "and 4 more links" [ref=e76] [cursor=pointer]
+        - generic [ref=e77]:
+          - button "Subscribe" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: Subscribe
+          - link "Community" [ref=e87] [cursor=pointer]:
+            - /url: /@excelchamps/community
+            - generic [ref=e90]: Community
+      - tablist [ref=e97]:
+        - button [ref=e98] [cursor=pointer]:
+          - generic [ref=e99]:
+            - img
+        - tablist [ref=e103]:
+          - tab "Home" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: Home
+          - tab "Videos" [selected] [ref=e106] [cursor=pointer]:
+            - generic [ref=e107]: Videos
+          - tab "Shorts" [ref=e108] [cursor=pointer]:
+            - generic [ref=e109]: Shorts
+          - tab "Live" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]: Live
+          - tab "Courses" [ref=e112] [cursor=pointer]:
+            - generic [ref=e113]: Courses
+          - tab "Playlists" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: Playlists
+          - tab "Posts" [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]: Posts
+          - button "Search" [ref=e121] [cursor=pointer]
+        - button [ref=e125] [cursor=pointer]:
+          - generic [ref=e126]:
+            - img
+    - generic [ref=e129]:
+      - tablist [ref=e132]:
+        - tab "Latest" [selected] [ref=e135] [cursor=pointer]:
+          - generic [ref=e137]: Latest
+        - tab "Popular" [ref=e143] [cursor=pointer]:
+          - generic [ref=e145]: Popular
+        - tab "Oldest" [ref=e151] [cursor=pointer]:
+          - generic [ref=e153]: Oldest
+      - generic [ref=e157]:
+        - generic [ref=e161] [cursor=pointer]:
+          - link [ref=e162]:
+            - /url: /watch?v=9JpgW3GRc_Q
+            - generic [ref=e169]: 12:39
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - heading "10 Mind Blowing Excel Tricks I Wish I Knew Earlier" [level=3] [ref=e173]:
+                - link "10 Mind Blowing Excel Tricks I Wish I Knew Earlier 12 minutes, 39 seconds" [ref=e174]:
+                  - /url: /watch?v=9JpgW3GRc_Q
+                  - text: 10 Mind Blowing Excel Tricks I Wish I Knew Earlier
+              - group [ref=e177]:
+                - generic [ref=e178]: 21K views
+                - generic [ref=e179]: •
+                - generic "4 days ago" [ref=e180]
+            - button "More actions" [ref=e183]
+        - generic [ref=e192] [cursor=pointer]:
+          - link [ref=e193]:
+            - /url: /watch?v=nPKy7u6G14s&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e200]: 4:57
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - heading "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel" [level=3] [ref=e204]:
+                - link "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel 4 minutes, 57 seconds" [ref=e205]:
+                  - /url: /watch?v=nPKy7u6G14s&pp=0gcJCUELAYcqIYzv
+                  - text: I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel
+              - group [ref=e208]:
+                - generic [ref=e209]: 22K views
+                - generic [ref=e210]: •
+                - generic "11 days ago" [ref=e211]
+            - button "More actions" [ref=e214]
+        - generic [ref=e223] [cursor=pointer]:
+          - link [ref=e224]:
+            - /url: /watch?v=bNi8YjKyn4k
+            - generic [ref=e231]: 3:30
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - heading "This AI Excel Dashboard Blows my Mind (My Job Might Be Over)" [level=3] [ref=e235]:
+                - link "This AI Excel Dashboard Blows my Mind (My Job Might Be Over) 3 minutes, 30 seconds" [ref=e236]:
+                  - /url: /watch?v=bNi8YjKyn4k
+                  - text: This AI Excel Dashboard Blows my Mind (My Job Might Be Over)
+              - group [ref=e239]:
+                - generic [ref=e240]: 331 views
+                - generic [ref=e241]: •
+                - generic "2 weeks ago" [ref=e242]
+            - button "More actions" [ref=e245]

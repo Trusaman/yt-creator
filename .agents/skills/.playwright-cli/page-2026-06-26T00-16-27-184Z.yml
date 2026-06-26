@@ -1,0 +1,548 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540TeachExcel%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "TeachExcel, Verified" [level=1] [ref=e87]:
+          - generic [ref=e88]:
+            - text: TeachExcel
+            - img [ref=e91]
+        - generic [ref=e92]:
+          - group [ref=e93]:
+            - generic [ref=e94]: "@TeachExcel"
+          - generic [ref=e95]: •
+          - group [ref=e96]:
+            - generic "265 thousand subscribers" [ref=e97]: 265K subscribers
+            - generic [ref=e98]: •
+            - generic [ref=e99]: 747 videos
+        - generic [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: "Excel Automation Courses: https://courses.teachexcel.com"
+          - 'button "Description. Excel Automation Courses: https://courses.teachexcel.com...tap for more." [ref=e103]':
+            - generic [ref=e104]: ...more
+        - link "teachexcel.com" [ref=e109] [cursor=pointer]:
+          - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbEVTRFRTMk95MDlVSzJZYXJIYkZyYmVoODVRd3xBQ3Jtc0tudW9sNmljR2RYVUNQTWJncGxqYXdtV0FxUGRtcmlYcWtuUkxkNU9GbmdiMHo1LXNjZXlNOXJvTnJITHdCVFRWX0lENDl1UWdwcXhsdWtPZnRLUldna19VU2I1RXVHV1M0MzVvNk1TV2J6cC1QNVJESQ&q=https%3A%2F%2Fwww.teachexcel.com%2F%3Fyt
+          - img [ref=e111]
+          - text: teachexcel.com
+        - generic [ref=e112]:
+          - button "Subscribe" [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]: Subscribe
+          - link "Community" [ref=e122] [cursor=pointer]:
+            - /url: /@TeachExcel/community
+            - generic [ref=e125]: Community
+      - tablist [ref=e132]:
+        - tablist [ref=e136]:
+          - tab "Home" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Home
+          - tab "Videos" [selected] [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Videos
+          - tab "Shorts" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Shorts
+          - tab "Podcasts" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Podcasts
+          - tab "Courses" [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]: Courses
+          - tab "Playlists" [ref=e147] [cursor=pointer]:
+            - generic [ref=e148]: Playlists
+          - tab "Posts" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: Posts
+          - button "Search" [ref=e154] [cursor=pointer]
+    - generic [ref=e161]:
+      - tablist [ref=e164]:
+        - tab "Latest" [selected] [ref=e167] [cursor=pointer]:
+          - generic [ref=e169]: Latest
+        - tab "Popular" [ref=e175] [cursor=pointer]:
+          - generic [ref=e177]: Popular
+        - tab "Oldest" [ref=e183] [cursor=pointer]:
+          - generic [ref=e185]: Oldest
+      - generic [ref=e189]:
+        - generic [ref=e193] [cursor=pointer]:
+          - link [ref=e194]:
+            - /url: /watch?v=DBtMD2TfADY
+            - generic [ref=e201]: 16:41
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead" [level=3] [ref=e205]:
+                - link "I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead 16 minutes" [ref=e206]:
+                  - /url: /watch?v=DBtMD2TfADY
+                  - text: I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead
+              - generic [ref=e208]:
+                - group [ref=e209]:
+                  - generic [ref=e211]:
+                    - text: TeachExcel
+                    - img [ref=e214]
+                    - text: and AI Today (by TeachExcel)
+                - group [ref=e215]:
+                  - generic [ref=e216]: 5.8K views
+                  - generic [ref=e217]: •
+                  - generic "2 days ago" [ref=e218]
+            - button "More actions" [ref=e221]
+        - generic [ref=e230] [cursor=pointer]:
+          - link [ref=e231]:
+            - /url: /watch?v=70fHPccfXEk
+            - generic [ref=e238]: 21:11
+          - generic [ref=e240]:
+            - generic [ref=e241]:
+              - heading "I don't use Pivot Tables in Excel anymore, I do this instead" [level=3] [ref=e242]:
+                - link "I don't use Pivot Tables in Excel anymore, I do this instead 21 minutes" [ref=e243]:
+                  - /url: /watch?v=70fHPccfXEk
+                  - text: I don't use Pivot Tables in Excel anymore, I do this instead
+              - generic [ref=e245]:
+                - group [ref=e246]:
+                  - generic [ref=e248]:
+                    - text: TeachExcel
+                    - img [ref=e251]
+                    - text: and AI Today (by TeachExcel)
+                - group [ref=e252]:
+                  - generic [ref=e253]: 13K views
+                  - generic [ref=e254]: •
+                  - generic "9 days ago" [ref=e255]
+            - button "More actions" [ref=e258]
+        - generic [ref=e267] [cursor=pointer]:
+          - link [ref=e268]:
+            - /url: /watch?v=tqCybdSrW-g
+            - generic [ref=e275]: 14:16
+          - generic [ref=e277]:
+            - generic [ref=e278]:
+              - heading "I don’t write formulas in Excel anymore, I do this instead" [level=3] [ref=e279]:
+                - link "I don’t write formulas in Excel anymore, I do this instead 14 minutes, 16 seconds" [ref=e280]:
+                  - /url: /watch?v=tqCybdSrW-g
+                  - text: I don’t write formulas in Excel anymore, I do this instead
+              - generic [ref=e282]:
+                - group [ref=e283]:
+                  - generic [ref=e285]:
+                    - text: TeachExcel
+                    - img [ref=e288]
+                    - text: and AI Today (by TeachExcel)
+                - group [ref=e289]:
+                  - generic [ref=e290]: 50K views
+                  - generic [ref=e291]: •
+                  - generic "2 weeks ago" [ref=e292]
+            - button "More actions" [ref=e295]
+        - generic [ref=e304] [cursor=pointer]:
+          - link [ref=e305]:
+            - /url: /watch?v=KAgQGigFLbs
+            - generic [ref=e312]: 15:52
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - heading "I don't create dashboards by hand anymore in Excel, I do this instead" [level=3] [ref=e316]:
+                - link "I don't create dashboards by hand anymore in Excel, I do this instead 15 minutes" [ref=e317]:
+                  - /url: /watch?v=KAgQGigFLbs
+                  - text: I don't create dashboards by hand anymore in Excel, I do this instead
+              - group [ref=e320]:
+                - generic [ref=e321]: 1.4K views
+                - generic [ref=e322]: •
+                - generic "3 weeks ago" [ref=e323]
+            - button "More actions" [ref=e326]
+        - generic [ref=e335] [cursor=pointer]:
+          - link [ref=e336]:
+            - /url: /watch?v=3Ru_kZms5O8
+            - generic [ref=e343]: 14:15
+          - generic [ref=e345]:
+            - generic [ref=e346]:
+              - heading "You should NOT trust AI with this" [level=3] [ref=e347]:
+                - link "You should NOT trust AI with this 14 minutes, 15 seconds" [ref=e348]:
+                  - /url: /watch?v=3Ru_kZms5O8
+                  - text: You should NOT trust AI with this
+              - group [ref=e351]:
+                - generic [ref=e352]: 260 views
+                - generic [ref=e353]: •
+                - generic "1 month ago" [ref=e354]
+            - button "More actions" [ref=e357]
+        - generic [ref=e366] [cursor=pointer]:
+          - link [ref=e367]:
+            - /url: /watch?v=ThIlgeCQj8Y&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e374]: 20:09
+          - generic [ref=e376]:
+            - generic [ref=e377]:
+              - heading "How I built a tracker in Excel to manage everything, and automated it" [level=3] [ref=e378]:
+                - link "How I built a tracker in Excel to manage everything, and automated it 20 minutes" [ref=e379]:
+                  - /url: /watch?v=ThIlgeCQj8Y&pp=0gcJCUELAYcqIYzv
+                  - text: How I built a tracker in Excel to manage everything, and automated it
+              - group [ref=e382]:
+                - generic [ref=e383]: 1.6K views
+                - generic [ref=e384]: •
+                - generic "1 month ago" [ref=e385]
+            - button "More actions" [ref=e388]
+        - generic [ref=e397] [cursor=pointer]:
+          - link [ref=e398]:
+            - /url: /watch?v=Tz4Axoy91C0
+            - generic [ref=e405]: 23:07
+          - generic [ref=e407]:
+            - generic [ref=e408]:
+              - heading "After This, You’ll Never Clean Excel Data Manually Again" [level=3] [ref=e409]:
+                - link "After This, You’ll Never Clean Excel Data Manually Again 23 minutes" [ref=e410]:
+                  - /url: /watch?v=Tz4Axoy91C0
+                  - text: After This, You’ll Never Clean Excel Data Manually Again
+              - group [ref=e413]:
+                - generic [ref=e414]: 2.7K views
+                - generic [ref=e415]: •
+                - generic "1 month ago" [ref=e416]
+            - button "More actions" [ref=e419]
+        - generic [ref=e428] [cursor=pointer]:
+          - link [ref=e429]:
+            - /url: /watch?v=Xy9bme6LYoE
+            - generic [ref=e436]: 18:55
+          - generic [ref=e438]:
+            - generic [ref=e439]:
+              - heading "Just Drop a File... Excel Does the Rest" [level=3] [ref=e440]:
+                - link "Just Drop a File... Excel Does the Rest 18 minutes" [ref=e441]:
+                  - /url: /watch?v=Xy9bme6LYoE
+                  - text: Just Drop a File... Excel Does the Rest
+              - group [ref=e444]:
+                - generic [ref=e445]: 3.3K views
+                - generic [ref=e446]: •
+                - generic "1 month ago" [ref=e447]
+            - button "More actions" [ref=e450]
+        - generic [ref=e459] [cursor=pointer]:
+          - link [ref=e460]:
+            - /url: /watch?v=-czLqJXilRc
+            - generic [ref=e467]: 10:49
+          - generic [ref=e469]:
+            - generic [ref=e470]:
+              - heading "Excel's Hidden Input Form (Almost Nobody Knows About This)" [level=3] [ref=e471]:
+                - link "Excel's Hidden Input Form (Almost Nobody Knows About This) 10 minutes, 49 seconds" [ref=e472]:
+                  - /url: /watch?v=-czLqJXilRc
+                  - text: Excel's Hidden Input Form (Almost Nobody Knows About This)
+              - group [ref=e475]:
+                - generic [ref=e476]: 1.9K views
+                - generic [ref=e477]: •
+                - generic "1 month ago" [ref=e478]
+            - button "More actions" [ref=e481]
+        - generic [ref=e490] [cursor=pointer]:
+          - link [ref=e491]:
+            - /url: /watch?v=F3D10yWd_H8
+            - generic [ref=e498]: 11:41
+          - generic [ref=e500]:
+            - generic [ref=e501]:
+              - heading "Excel’s Secret Search Feature (Almost Nobody Knows This)" [level=3] [ref=e502]:
+                - link "Excel’s Secret Search Feature (Almost Nobody Knows This) 11 minutes, 41 seconds" [ref=e503]:
+                  - /url: /watch?v=F3D10yWd_H8
+                  - text: Excel’s Secret Search Feature (Almost Nobody Knows This)
+              - group [ref=e506]:
+                - generic [ref=e507]: 6K views
+                - generic [ref=e508]: •
+                - generic "2 months ago" [ref=e509]
+            - button "More actions" [ref=e512]
+        - generic [ref=e521] [cursor=pointer]:
+          - link [ref=e522]:
+            - /url: /watch?v=ziLJdqjJ5Es
+            - generic [ref=e529]: 16:37
+          - generic [ref=e531]:
+            - generic [ref=e532]:
+              - heading "How Pros Use AI to Make Videos (The Full System)" [level=3] [ref=e533]:
+                - link "How Pros Use AI to Make Videos (The Full System) 16 minutes" [ref=e534]:
+                  - /url: /watch?v=ziLJdqjJ5Es
+                  - text: How Pros Use AI to Make Videos (The Full System)
+              - group [ref=e537]:
+                - generic [ref=e538]: 599 views
+                - generic [ref=e539]: •
+                - generic "2 months ago" [ref=e540]
+            - button "More actions" [ref=e543]
+        - generic [ref=e552] [cursor=pointer]:
+          - link [ref=e553]:
+            - /url: /watch?v=9TTIYIyIAns
+            - generic [ref=e560]: 10:22
+          - generic [ref=e562]:
+            - generic [ref=e563]:
+              - heading "Is VBA Dead… or More Important Than Ever (Because of AI)?" [level=3] [ref=e564]:
+                - link "Is VBA Dead… or More Important Than Ever (Because of AI)? 10 minutes, 22 seconds" [ref=e565]:
+                  - /url: /watch?v=9TTIYIyIAns
+                  - text: Is VBA Dead… or More Important Than Ever (Because of AI)?
+              - group [ref=e568]:
+                - generic [ref=e569]: 2K views
+                - generic [ref=e570]: •
+                - generic "2 months ago" [ref=e571]
+            - button "More actions" [ref=e574]
+        - generic [ref=e583] [cursor=pointer]:
+          - link [ref=e584]:
+            - /url: /watch?v=Jkq6kezRjAk
+            - generic [ref=e591]: 14:39
+          - generic [ref=e593]:
+            - generic [ref=e594]:
+              - heading "Excel’s Secret Worksheets (Almost Nobody Knows This)" [level=3] [ref=e595]:
+                - link "Excel’s Secret Worksheets (Almost Nobody Knows This) 14 minutes, 39 seconds" [ref=e596]:
+                  - /url: /watch?v=Jkq6kezRjAk
+                  - text: Excel’s Secret Worksheets (Almost Nobody Knows This)
+              - group [ref=e599]:
+                - generic [ref=e600]: 11K views
+                - generic [ref=e601]: •
+                - generic "2 months ago" [ref=e602]
+            - button "More actions" [ref=e605]
+        - generic [ref=e614] [cursor=pointer]:
+          - link [ref=e615]:
+            - /url: /watch?v=drpO_3oJBT8
+            - generic [ref=e622]: 12:23
+          - generic [ref=e624]:
+            - generic [ref=e625]:
+              - heading "Excel Macro Fixer (Only the Pros Know This)" [level=3] [ref=e626]:
+                - link "Excel Macro Fixer (Only the Pros Know This) 12 minutes, 23 seconds" [ref=e627]:
+                  - /url: /watch?v=drpO_3oJBT8
+                  - text: Excel Macro Fixer (Only the Pros Know This)
+              - group [ref=e630]:
+                - generic [ref=e631]: 1.8K views
+                - generic [ref=e632]: •
+                - generic "3 months ago" [ref=e633]
+            - button "More actions" [ref=e636]
+        - generic [ref=e645] [cursor=pointer]:
+          - link [ref=e646]:
+            - /url: /watch?v=X-y5-9DWfvk
+            - generic [ref=e653]: 26:12
+          - generic [ref=e655]:
+            - generic [ref=e656]:
+              - heading "Excel Can Send Emails?! (Here’s How It Actually Works)" [level=3] [ref=e657]:
+                - link "Excel Can Send Emails?! (Here’s How It Actually Works) 26 minutes" [ref=e658]:
+                  - /url: /watch?v=X-y5-9DWfvk
+                  - text: Excel Can Send Emails?! (Here’s How It Actually Works)
+              - group [ref=e661]:
+                - generic [ref=e662]: 1.7K views
+                - generic [ref=e663]: •
+                - generic "3 months ago" [ref=e664]
+            - button "More actions" [ref=e667]
+        - generic [ref=e676] [cursor=pointer]:
+          - link [ref=e677]:
+            - /url: /watch?v=1nsENz0A-ak
+            - generic [ref=e684]: 13:04
+          - generic [ref=e686]:
+            - generic [ref=e687]:
+              - heading "Excel’s Secret Watch Window (Most Users Don’t Know This)" [level=3] [ref=e688]:
+                - link "Excel’s Secret Watch Window (Most Users Don’t Know This) 13 minutes, 4 seconds" [ref=e689]:
+                  - /url: /watch?v=1nsENz0A-ak
+                  - text: Excel’s Secret Watch Window (Most Users Don’t Know This)
+              - group [ref=e692]:
+                - generic [ref=e693]: 6.4K views
+                - generic [ref=e694]: •
+                - generic "3 months ago" [ref=e695]
+            - button "More actions" [ref=e698]
+        - generic [ref=e707] [cursor=pointer]:
+          - link [ref=e708]:
+            - /url: /watch?v=AEZtbss-gDY
+            - generic [ref=e715]: 14:39
+          - generic [ref=e717]:
+            - generic [ref=e718]:
+              - heading "Excel’s Hidden Ctrl + J Trick (Almost Nobody Knows This)" [level=3] [ref=e719]:
+                - link "Excel’s Hidden Ctrl + J Trick (Almost Nobody Knows This) 14 minutes, 39 seconds" [ref=e720]:
+                  - /url: /watch?v=AEZtbss-gDY
+                  - text: Excel’s Hidden Ctrl + J Trick (Almost Nobody Knows This)
+              - group [ref=e723]:
+                - generic [ref=e724]: 19K views
+                - generic [ref=e725]: •
+                - generic "3 months ago" [ref=e726]
+            - button "More actions" [ref=e729]
+        - generic [ref=e738] [cursor=pointer]:
+          - link [ref=e739]:
+            - /url: /watch?v=N4m0lsU1MzQ
+            - generic [ref=e746]: 9:28
+          - generic [ref=e748]:
+            - generic [ref=e749]:
+              - heading "Work FASTER in Excel (5 Simple Tricks)" [level=3] [ref=e750]:
+                - link "Work FASTER in Excel (5 Simple Tricks) 9 minutes, 28 seconds" [ref=e751]:
+                  - /url: /watch?v=N4m0lsU1MzQ
+                  - text: Work FASTER in Excel (5 Simple Tricks)
+              - group [ref=e754]:
+                - generic [ref=e755]: 2.3K views
+                - generic [ref=e756]: •
+                - generic "4 months ago" [ref=e757]
+            - button "More actions" [ref=e760]
+        - generic [ref=e769] [cursor=pointer]:
+          - link [ref=e770]:
+            - /url: /watch?v=1RLaw2Lvvyw
+            - generic [ref=e777]: 11:00
+          - generic [ref=e779]:
+            - generic [ref=e780]:
+              - heading "The First MUST-DO Steps for Automating Excel" [level=3] [ref=e781]:
+                - link "The First MUST-DO Steps for Automating Excel 11 minutes" [ref=e782]:
+                  - /url: /watch?v=1RLaw2Lvvyw
+                  - text: The First MUST-DO Steps for Automating Excel
+              - group [ref=e785]:
+                - generic [ref=e786]: 3.2K views
+                - generic [ref=e787]: •
+                - generic "4 months ago" [ref=e788]
+            - button "More actions" [ref=e791]
+        - generic [ref=e800] [cursor=pointer]:
+          - link [ref=e801]:
+            - /url: /watch?v=WEjEv9IhI-o
+            - generic [ref=e808]: 6:04
+          - generic [ref=e810]:
+            - generic [ref=e811]:
+              - heading "Excel's Hidden CALC Trick" [level=3] [ref=e812]:
+                - link "Excel's Hidden CALC Trick 6 minutes, 4 seconds" [ref=e813]:
+                  - /url: /watch?v=WEjEv9IhI-o
+                  - text: Excel's Hidden CALC Trick
+              - group [ref=e816]:
+                - generic [ref=e817]: 1.3K views
+                - generic [ref=e818]: •
+                - generic "4 months ago" [ref=e819]
+            - button "More actions" [ref=e822]
+        - generic [ref=e831] [cursor=pointer]:
+          - link [ref=e832]:
+            - /url: /watch?v=wN8JSQ-tPFw
+            - generic [ref=e839]: 4:55
+          - generic [ref=e841]:
+            - generic [ref=e842]:
+              - heading "Nice to meet you" [level=3] [ref=e843]:
+                - link "Nice to meet you 4 minutes, 55 seconds" [ref=e844]:
+                  - /url: /watch?v=wN8JSQ-tPFw
+                  - text: Nice to meet you
+              - group [ref=e847]:
+                - generic [ref=e848]: 736 views
+                - generic [ref=e849]: •
+                - generic "4 months ago" [ref=e850]
+            - button "More actions" [ref=e853]
+        - generic [ref=e862] [cursor=pointer]:
+          - link [ref=e863]:
+            - /url: /watch?v=NYowLNQbzIg
+            - generic [ref=e870]: 5:25
+          - generic [ref=e872]:
+            - generic [ref=e873]:
+              - heading "AI Report Generation - Excel to PDF Pro" [level=3] [ref=e874]:
+                - link "AI Report Generation - Excel to PDF Pro 5 minutes, 25 seconds" [ref=e875]:
+                  - /url: /watch?v=NYowLNQbzIg
+                  - text: AI Report Generation - Excel to PDF Pro
+              - group [ref=e878]:
+                - generic [ref=e879]: 2.1K views
+                - generic [ref=e880]: •
+                - generic "9 months ago" [ref=e881]
+            - button "More actions" [ref=e884]
+        - generic [ref=e893] [cursor=pointer]:
+          - link [ref=e894]:
+            - /url: /watch?v=Y1aEEXpUNYU
+            - generic [ref=e901]: 7:02
+          - generic [ref=e903]:
+            - generic [ref=e904]:
+              - heading "Make Custom Excel Functions Using AI (Everyone can do it now)" [level=3] [ref=e905]:
+                - link "Make Custom Excel Functions Using AI (Everyone can do it now) 7 minutes, 2 seconds" [ref=e906]:
+                  - /url: /watch?v=Y1aEEXpUNYU
+                  - text: Make Custom Excel Functions Using AI (Everyone can do it now)
+              - group [ref=e909]:
+                - generic [ref=e910]: 1.3K views
+                - generic [ref=e911]: •
+                - generic "9 months ago" [ref=e912]
+            - button "More actions" [ref=e915]
+        - generic [ref=e924] [cursor=pointer]:
+          - link [ref=e925]:
+            - /url: /watch?v=NG1aR7otvNY
+            - generic [ref=e932]: 8:02
+          - generic [ref=e934]:
+            - generic [ref=e935]:
+              - heading "3 Practical Uses for AI" [level=3] [ref=e936]:
+                - link "3 Practical Uses for AI 8 minutes, 2 seconds" [ref=e937]:
+                  - /url: /watch?v=NG1aR7otvNY
+                  - text: 3 Practical Uses for AI
+              - group [ref=e940]:
+                - generic [ref=e941]: 921 views
+                - generic [ref=e942]: •
+                - generic "10 months ago" [ref=e943]
+            - button "More actions" [ref=e946]
+        - generic [ref=e955] [cursor=pointer]:
+          - link [ref=e956]:
+            - /url: /watch?v=kZAm4m-GSUU
+            - generic [ref=e963]: 7:03
+          - generic [ref=e965]:
+            - generic [ref=e966]:
+              - heading "Your Simple AI Prompt for Data Analysis and Chart Creation in Excel" [level=3] [ref=e967]:
+                - link "Your Simple AI Prompt for Data Analysis and Chart Creation in Excel 7 minutes, 3 seconds" [ref=e968]:
+                  - /url: /watch?v=kZAm4m-GSUU
+                  - text: Your Simple AI Prompt for Data Analysis and Chart Creation in Excel
+              - group [ref=e971]:
+                - generic [ref=e972]: 3.5K views
+                - generic [ref=e973]: •
+                - generic "10 months ago" [ref=e974]
+            - button "More actions" [ref=e977]
+        - generic [ref=e986] [cursor=pointer]:
+          - link [ref=e987]:
+            - /url: /watch?v=5t0dnkBXdQs
+            - generic [ref=e994]: 8:03
+          - generic [ref=e996]:
+            - generic [ref=e997]:
+              - heading "Advanced ChatGPT Function for Excel (NEW & IMPROVED)" [level=3] [ref=e998]:
+                - link "Advanced ChatGPT Function for Excel (NEW & IMPROVED) 8 minutes, 3 seconds" [ref=e999]:
+                  - /url: /watch?v=5t0dnkBXdQs
+                  - text: Advanced ChatGPT Function for Excel (NEW & IMPROVED)
+              - group [ref=e1002]:
+                - generic [ref=e1003]: 1.5K views
+                - generic [ref=e1004]: •
+                - generic "10 months ago" [ref=e1005]
+            - button "More actions" [ref=e1008]
+        - generic [ref=e1017] [cursor=pointer]:
+          - link [ref=e1018]:
+            - /url: /watch?v=5B0Pc_pXgp8
+            - generic [ref=e1025]: 10:02
+          - generic [ref=e1027]:
+            - generic [ref=e1028]:
+              - heading "ChatGPT Function for Excel" [level=3] [ref=e1029]:
+                - link "ChatGPT Function for Excel 10 minutes, 2 seconds" [ref=e1030]:
+                  - /url: /watch?v=5B0Pc_pXgp8
+                  - text: ChatGPT Function for Excel
+              - group [ref=e1033]:
+                - generic [ref=e1034]: 2K views
+                - generic [ref=e1035]: •
+                - generic "10 months ago" [ref=e1036]
+            - button "More actions" [ref=e1039]
+        - generic [ref=e1048] [cursor=pointer]:
+          - link [ref=e1049]:
+            - /url: /watch?v=cknN9U59ZQQ
+            - generic [ref=e1056]: 17:01
+          - generic [ref=e1058]:
+            - generic [ref=e1059]:
+              - heading "5 AI Prompts to Better Analyze Sales Data" [level=3] [ref=e1060]:
+                - link "5 AI Prompts to Better Analyze Sales Data 17 minutes" [ref=e1061]:
+                  - /url: /watch?v=cknN9U59ZQQ
+                  - text: 5 AI Prompts to Better Analyze Sales Data
+              - group [ref=e1064]:
+                - generic [ref=e1065]: 1.4K views
+                - generic [ref=e1066]: •
+                - generic "11 months ago" [ref=e1067]
+            - button "More actions" [ref=e1070]
+        - generic [ref=e1079] [cursor=pointer]:
+          - link [ref=e1080]:
+            - /url: /watch?v=2xS7mdftpjc
+            - generic [ref=e1087]: 5:30
+          - generic [ref=e1089]:
+            - generic [ref=e1090]:
+              - heading "3 Steps to Use AI to Make Any MySQL Query" [level=3] [ref=e1091]:
+                - link "3 Steps to Use AI to Make Any MySQL Query 5 minutes, 30 seconds" [ref=e1092]:
+                  - /url: /watch?v=2xS7mdftpjc
+                  - text: 3 Steps to Use AI to Make Any MySQL Query
+              - group [ref=e1095]:
+                - generic [ref=e1096]: 2.6K views
+                - generic [ref=e1097]: •
+                - generic "11 months ago" [ref=e1098]
+            - button "More actions" [ref=e1101]
+        - generic [ref=e1110] [cursor=pointer]:
+          - link [ref=e1111]:
+            - /url: /watch?v=izZ9tIwf3KM
+            - generic [ref=e1118]: 13:23
+          - generic [ref=e1120]:
+            - generic [ref=e1121]:
+              - heading "3 AI Prompts to Understand ANY Macro in Excel" [level=3] [ref=e1122]:
+                - link "3 AI Prompts to Understand ANY Macro in Excel 13 minutes, 23 seconds" [ref=e1123]:
+                  - /url: /watch?v=izZ9tIwf3KM
+                  - text: 3 AI Prompts to Understand ANY Macro in Excel
+              - group [ref=e1126]:
+                - generic [ref=e1127]: 2.4K views
+                - generic [ref=e1128]: •
+                - generic "11 months ago" [ref=e1129]
+            - button "More actions" [ref=e1132]

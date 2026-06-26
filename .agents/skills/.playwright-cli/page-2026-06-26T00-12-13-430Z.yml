@@ -1,0 +1,223 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: Excel Champs
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@excelchamps
+          - generic [ref=e150]:
+            - link "Excel Champs @excelchamps•22.7K subscribers Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. This YouTube Channel is my Excel home with all the Excel, Data ..." [ref=e151] [cursor=pointer]:
+              - /url: /@excelchamps
+              - generic [ref=e152]:
+                - generic [ref=e156]: Excel Champs
+                - generic [ref=e157]: "@excelchamps•22.7K subscribers"
+                - generic [ref=e158]: Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. This YouTube Channel is my Excel home with all the Excel, Data ...
+            - link "Subscribe" [ref=e163] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DExcel%252BChamps%26continue_action%3DQUFFLUhqbVZhS0kxTEFKa1BHTEFOYWo1Zl9fQ3U2ZjFIQXxBQ3Jtc0ttRnEtVlVGeW5yaXkzRDhlX3lWcmNyb2lIRVRmczBiOG0yTGktYUgwOVRyZVZtMEJ6bjRYNUQwalF0Skc4cXN3MFp3MGVnalJuTXdLUlFGbFNTcDByd0ZGSDgtekMzN3JvajRqbzJUQkdnZ0lVSklDTEJBXzFQaEpqekpYLVRCVzhsUG13WlRVaWJtdXRXdU5memF2NU1KX3BPYVI3ckZZWXhYWUM4eVNOMVM1NjZ6d2M1bHFJTXJPTnBwT25QVDRxOXZOMUE&hl=en
+              - generic [ref=e164]: Subscribe
+        - generic [ref=e169]:
+          - heading "Recent from Excel Champs" [level=2] [ref=e172]:
+            - generic [ref=e174]: Recent from Excel Champs
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e179]:
+                - link [ref=e181] [cursor=pointer]:
+                  - /url: /watch?v=9JpgW3GRc_Q&pp=ygUMRXhjZWwgQ2hhbXBz
+                - generic [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]:
+                    - heading "10 Mind Blowing Excel Tricks I Wish I Knew Earlier 12 minutes, 39 seconds" [level=3] [ref=e186]:
+                      - link "10 Mind Blowing Excel Tricks I Wish I Knew Earlier 12 minutes, 39 seconds" [ref=e187]:
+                        - /url: /watch?v=9JpgW3GRc_Q&pp=ygUMRXhjZWwgQ2hhbXBz
+                        - text: 10 Mind Blowing Excel Tricks I Wish I Knew Earlier
+                    - generic [ref=e190]:
+                      - generic [ref=e191]: 21K views
+                      - generic [ref=e192]: •4 days ago
+                  - generic [ref=e193]:
+                    - link "Go to channel Excel Champs" [ref=e194]:
+                      - /url: /@excelchamps
+                    - link "Excel Champs" [ref=e200]:
+                      - /url: /@excelchamps
+                  - generic [ref=e201]:
+                    - text: "Get the sample file: https://excelchamps.com/downloads (EC0059) Free Gift: https://excelchamps.com/free."
+                    - tooltip "tooltip"
+                  - generic [ref=e203]:
+                    - img "New" [ref=e206]:
+                      - generic [ref=e207]: New
+                    - img "4K" [ref=e210]:
+                      - generic [ref=e211]: 4K
+              - generic [ref=e213]:
+                - link [ref=e215] [cursor=pointer]:
+                  - /url: /watch?v=nPKy7u6G14s&pp=ygUMRXhjZWwgQ2hhbXBz
+                - generic [ref=e217] [cursor=pointer]:
+                  - generic [ref=e218]:
+                    - heading "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel 4 minutes, 57 seconds" [level=3] [ref=e220]:
+                      - link "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel 4 minutes, 57 seconds" [ref=e221]:
+                        - /url: /watch?v=nPKy7u6G14s&pp=ygUMRXhjZWwgQ2hhbXBz
+                        - text: I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel
+                    - generic [ref=e224]:
+                      - generic [ref=e225]: 22K views
+                      - generic [ref=e226]: •11 days ago
+                  - generic [ref=e227]:
+                    - link "Go to channel Excel Champs" [ref=e228]:
+                      - /url: /@excelchamps
+                    - link "Excel Champs" [ref=e234]:
+                      - /url: /@excelchamps
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: TOPIC---- Forget XLOOKUP and VLOOKUP for a moment. In this video, you'll learn a powerful Excel lookup method that's faster, ...
+                    - tooltip "tooltip"
+                  - img "4K" [ref=e241]:
+                    - generic [ref=e242]: 4K
+                  - generic [ref=e245]:
+                    - generic [ref=e246]:
+                      - generic [ref=e249]: Summary
+                      - button
+                      - text: ·
+                    - button "More" [ref=e254]
+            - generic "+8 more" [ref=e261] [cursor=pointer]
+        - generic [ref=e263]:
+          - link [ref=e265] [cursor=pointer]:
+            - /url: /@Champ_Excel
+          - generic [ref=e268]:
+            - link "CHAMP EXCEL @Champ_Excel•23.3K subscribers" [ref=e269] [cursor=pointer]:
+              - /url: /@Champ_Excel
+              - generic [ref=e270]:
+                - generic [ref=e274]: CHAMP EXCEL
+                - generic [ref=e275]: "@Champ_Excel•23.3K subscribers"
+            - link "Subscribe" [ref=e280] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DExcel%252BChamps%26continue_action%3DQUFFLUhqa1J0c0Jpc0tfOGRndjVhRjdCMzY0NjRWN1VaZ3xBQ3Jtc0trbElHNUs2V0prNERORVMxU2pBQzdmMXA4SE9VSThYSi1ycnZIZV96U1hVSTNVNWZnVUFHV2pKVVVzdHBmMW1xVDdVWlNsaExVaXlLak1jUG1LaUFyb3FnUzB0b2lLdDZoaDM1MUQ4UkVWOUlUTlVGN0N3SVdVNGJHVlhoY1ZtZkdTbk13N0prLXViQXE2cXJsVXl1SmFYTEhfZnFOVG8yNGlsZXhkVEdhY01wNFJ3VHNjYXVjanV1ci13ZFNlQjJFT05IbWo&hl=en
+              - generic [ref=e281]: Subscribe
+        - generic [ref=e286]:
+          - link [ref=e288] [cursor=pointer]:
+            - /url: /watch?v=EH8VHl8I39g&pp=ygUMRXhjZWwgQ2hhbXBz
+          - generic [ref=e290] [cursor=pointer]:
+            - generic [ref=e291]:
+              - heading "AI + Excel Masterclass (10x Your Excel Skills) 2 hours, 5 minutes" [level=3] [ref=e293]:
+                - link "AI + Excel Masterclass (10x Your Excel Skills) 2 hours, 5 minutes" [ref=e294]:
+                  - /url: /watch?v=EH8VHl8I39g&pp=ygUMRXhjZWwgQ2hhbXBz
+                  - text: AI + Excel Masterclass (10x Your Excel Skills)
+              - generic [ref=e297]:
+                - generic [ref=e298]: 1.9K views
+                - generic [ref=e299]: •4 months ago
+            - generic [ref=e300]:
+              - link "Go to channel Excel Champs" [ref=e301]:
+                - /url: /@excelchamps
+              - link "Excel Champs" [ref=e306]:
+                - /url: /@excelchamps
+            - generic [ref=e307]:
+              - generic [ref=e308]: This is an ultimate course on using AI with Excel to increase your productivity. In this course, I'll take your thought from Zero to ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e313]:
+              - generic [ref=e314]: CC
+            - generic [ref=e317]:
+              - generic [ref=e318]:
+                - generic [ref=e322]: 32 chapters
+                - 'button "Intro | Welcome & Sample Files | Chapter 1: Prompts + Sign Up | Tips to Write Prompts | Sign Up | Chapter 2: Write Excel Formulas with AI | Write Basic Excel Formulas | Write a Nested IF Statement | Improve a Formula | Formula Using an Image of Data | Debugging Formulas | Chapter 3: Transform Data with AI | Export Data from a PDF | Combine Data from Worksheets | Combine Data from Multiple PDFs | Clean Data | Restructure Data | Chapter 4: Writing Codes with AI | Write a Code to Add Sheets | Create a User-Defined Function | Write a Code to Create a Pivot Table | Get the Code Explanation | Improve a Code | Chapter 5: Analyze Data with AI | Compare Two Lists | Get Data Insight | Get Charting Ideas | Sales Forecasting | Sentiment Analysis | Chapter 6: Generative AI | LABS.GENERATIVEAI Function | Custom GPT" [ref=e323]'
+              - button "More" [ref=e328]
+        - generic [ref=e335]:
+          - link [ref=e337] [cursor=pointer]:
+            - /url: /watch?v=eDCXyjkOamk&pp=ygUMRXhjZWwgQ2hhbXBz
+          - generic [ref=e339] [cursor=pointer]:
+            - generic [ref=e340]:
+              - heading "3 New Excel Options I Fell in Love With 4 minutes, 46 seconds" [level=3] [ref=e342]:
+                - link "3 New Excel Options I Fell in Love With 4 minutes, 46 seconds" [ref=e343]:
+                  - /url: /watch?v=eDCXyjkOamk&pp=ygUMRXhjZWwgQ2hhbXBz
+                  - text: 3 New Excel Options I Fell in Love With
+              - generic [ref=e346]:
+                - generic [ref=e347]: 2.8K views
+                - generic [ref=e348]: •4 years ago
+            - generic [ref=e349]:
+              - link "Go to channel Excel Champs" [ref=e350]:
+                - /url: /@excelchamps
+              - link "Excel Champs" [ref=e355]:
+                - /url: /@excelchamps
+            - generic [ref=e356]:
+              - generic [ref=e357]: In Excel, there's always something new that can make you better at work. In today's video, I have shared three NEW Excel options ...
+              - tooltip "tooltip"
+            - generic [ref=e360]:
+              - generic [ref=e361]:
+                - generic [ref=e365]: 4 chapters
+                - button "Introduction | Search Bar | Unhide Multiple Sheets | Analyze Data" [ref=e366]
+              - button "More" [ref=e371]
+        - generic [ref=e378]:
+          - link [ref=e380] [cursor=pointer]:
+            - /url: /watch?v=3QNqRj5ty6U&pp=ygUMRXhjZWwgQ2hhbXBz
+          - generic [ref=e382] [cursor=pointer]:
+            - generic [ref=e383]:
+              - heading "Boost Your Efficiency - 5 Excel Tips to Make YOU Smarter than Your Colleagues 7 minutes, 36 seconds" [level=3] [ref=e385]:
+                - link "Boost Your Efficiency - 5 Excel Tips to Make YOU Smarter than Your Colleagues 7 minutes, 36 seconds" [ref=e386]:
+                  - /url: /watch?v=3QNqRj5ty6U&pp=ygUMRXhjZWwgQ2hhbXBz
+                  - text: Boost Your Efficiency - 5 Excel Tips to Make YOU Smarter than Your Colleagues
+              - generic [ref=e389]:
+                - generic [ref=e390]: 836 views
+                - generic [ref=e391]: •1 year ago
+            - generic [ref=e392]:
+              - link "Go to channel Excel Champs" [ref=e393]:
+                - /url: /@excelchamps
+              - link "Excel Champs" [ref=e398]:
+                - /url: /@excelchamps
+            - generic [ref=e399]:
+              - text: Whether you're crunching numbers, organizing data, or just looking to make your workflow smoother, these tips are designed to ...
+              - tooltip "tooltip"
+        - generic [ref=e401]:
+          - link [ref=e403] [cursor=pointer]:
+            - /url: /watch?v=U7d-2DVNx9E&pp=ygUMRXhjZWwgQ2hhbXBz
+          - generic [ref=e405] [cursor=pointer]:
+            - generic [ref=e406]:
+              - heading "How to Compare Two Tables in Excel (The Best Way Possible) 9 minutes, 53 seconds" [level=3] [ref=e408]:
+                - link "How to Compare Two Tables in Excel (The Best Way Possible) 9 minutes, 53 seconds" [ref=e409]:
+                  - /url: /watch?v=U7d-2DVNx9E&pp=ygUMRXhjZWwgQ2hhbXBz
+                  - text: How to Compare Two Tables in Excel (The Best Way Possible)
+              - generic [ref=e412]:
+                - generic [ref=e413]: 2.4K views
+                - generic [ref=e414]: •1 year ago
+            - generic [ref=e415]:
+              - link "Go to channel Excel Champs" [ref=e416]:
+                - /url: /@excelchamps
+              - link "Excel Champs" [ref=e421]:
+                - /url: /@excelchamps
+            - generic [ref=e422]:
+              - text: Hi, if you want to include AI in your WORKFLOW and to INCREASE YOUR PRODUCTIVITY by 66%, check out my premium ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e427]:
+              - generic [ref=e428]: CC

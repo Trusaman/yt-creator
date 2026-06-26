@@ -1,0 +1,357 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: excel charts
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /watch?v=eHtZrIb0oWY&pp=ygUMZXhjZWwgY2hhcnRz
+            - img [ref=e149]
+            - img [ref=e152]:
+              - generic [ref=e153]: 24:31
+            - generic:
+              - generic: Now playing
+              - generic:
+                - img
+          - generic [ref=e154] [cursor=pointer]:
+            - generic [ref=e155]:
+              - heading "Excel Charts and Graphs Tutorial 24 minutes" [level=3] [ref=e157]:
+                - link "Excel Charts and Graphs Tutorial 24 minutes" [ref=e158]:
+                  - /url: /watch?v=eHtZrIb0oWY&pp=ygUMZXhjZWwgY2hhcnRz
+                  - text: Excel Charts and Graphs Tutorial
+              - generic [ref=e161]:
+                - generic [ref=e162]: 1.3M views
+                - generic [ref=e163]: •2 years ago
+            - generic [ref=e164]:
+              - link "Go to channel Kevin Stratvert" [ref=e165]:
+                - /url: /@KevinStratvert
+              - generic [ref=e167]:
+                - link "Kevin Stratvert" [ref=e171]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e176]
+            - generic [ref=e178]:
+              - generic [ref=e179]: "Learn Excel in just 2 hours: https://kevinstratvert.thinkific.com In this step-by-step tutorial, learn how to pull together charts in Excel."
+              - tooltip "tooltip"
+            - generic [ref=e181]:
+              - img "4K" [ref=e184]:
+                - generic [ref=e185]: 4K
+              - img "Closed captions" [ref=e188]:
+                - generic [ref=e189]: CC
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - generic [ref=e197]: 21 chapters
+                - button "Introduction | Insert chart | Modify chart selection | Avoid totals in charts | Select non-contiguous data | Change chart type | Chart shortcut keys | Chart titles | Chart elements | Styles and colors | Filter | Chart design tab | Chart format tab | Chart templates | Advanced options | Adjust position and size | Switch row and column | Sparklines | Pie charts | Pivot charts | Wrap up" [ref=e198]
+              - button "More" [ref=e203]
+        - generic [ref=e209]:
+          - generic [ref=e212]:
+            - img [ref=e214]
+            - heading "Shorts" [level=2] [ref=e217]
+          - generic [ref=e219]:
+            - generic [ref=e222]:
+              - link [ref=e223] [cursor=pointer]:
+                - /url: /shorts/PS6wxaIeA8A
+                - img [ref=e228]:
+                  - generic [ref=e229]: New
+              - generic [ref=e230] [cursor=pointer]:
+                - link "Creating Dashboard Using Charts and Graphs in Excel | Credit data | PythonLife" [ref=e231]:
+                  - /url: /shorts/PS6wxaIeA8A
+                - generic [ref=e232]: 189 views
+              - button "More actions" [ref=e234] [cursor=pointer]
+            - generic [ref=e242]:
+              - link [ref=e243] [cursor=pointer]:
+                - /url: /shorts/jofk2GYk7mo
+                - img [ref=e248]:
+                  - generic [ref=e249]: New
+              - generic [ref=e250] [cursor=pointer]:
+                - link "Creating Pie Chart Bar Chart and Column Chart in Excel | GDP Dataset | PythonLife" [ref=e251]:
+                  - /url: /shorts/jofk2GYk7mo
+                - generic [ref=e252]: 558 views
+              - button "More actions" [ref=e254] [cursor=pointer]
+            - generic [ref=e262]:
+              - link [ref=e263] [cursor=pointer]:
+                - /url: /shorts/uyOcnXLiKOE
+                - img [ref=e268]:
+                  - generic [ref=e269]: New
+              - generic [ref=e270] [cursor=pointer]:
+                - link "How to Create Excel Charts for CO2 Emissions Data Analysis" [ref=e271]:
+                  - /url: /shorts/uyOcnXLiKOE
+                - generic [ref=e272]: 162 views
+              - button "More actions" [ref=e274] [cursor=pointer]
+            - generic [ref=e282]:
+              - link [ref=e283] [cursor=pointer]:
+                - /url: /shorts/VTg8pTAQjhc
+                - img [ref=e288]:
+                  - generic [ref=e289]: New
+              - generic [ref=e290] [cursor=pointer]:
+                - 'link "Understanding Clustered Column Charts in Excel #shorts" [ref=e291]':
+                  - /url: /shorts/VTg8pTAQjhc
+                - generic [ref=e292]: 682 views
+              - button "More actions" [ref=e294] [cursor=pointer]
+            - generic [ref=e302]:
+              - link [ref=e303] [cursor=pointer]:
+                - /url: /shorts/Qwj20uM1JnM
+              - generic [ref=e307] [cursor=pointer]:
+                - 'link "Add data to chart in excel #exceltips #exceltutorials #charts" [ref=e308]':
+                  - /url: /shorts/Qwj20uM1JnM
+                - generic [ref=e309]: 2M views
+              - button "More actions" [ref=e311] [cursor=pointer]
+        - generic [ref=e318] [cursor=pointer]:
+          - link [ref=e319]:
+            - /url: /watch?v=DAU0qqh_I-A&list=PLmHVyfmcRKyyEj7oQkCf7TL9yQQWXbGOQ
+            - generic [ref=e331]: 50 videos
+          - generic [ref=e334]:
+            - heading "Excel Charts" [level=3] [ref=e335]:
+              - link "Excel Charts" [ref=e336]:
+                - /url: /watch?v=DAU0qqh_I-A&list=PLmHVyfmcRKyyEj7oQkCf7TL9yQQWXbGOQ
+            - generic [ref=e338]:
+              - group [ref=e339]:
+                - link "Leila Gharani" [ref=e342]:
+                  - /url: /@LeilaGharani
+                  - text: Leila Gharani
+                  - img [ref=e345]
+                - generic [ref=e346]: •
+                - link "Playlist" [ref=e349]:
+                  - /url: /@LeilaGharani
+              - group [ref=e350]
+              - group [ref=e351]:
+                - 'link "Excel Charts & Graphs: Learn the Basics for a Quick Start · 14:10" [ref=e353]':
+                  - /url: /watch?v=DAU0qqh_I-A&list=PLmHVyfmcRKyyEj7oQkCf7TL9yQQWXbGOQ
+              - group [ref=e354]:
+                - link "How to Create a DYNAMIC Map Chart With Drop-Down (works with ANY Excel version) · 17:34" [ref=e356]:
+                  - /url: /watch?v=EoKoN1q2cTk&list=PLmHVyfmcRKyyEj7oQkCf7TL9yQQWXbGOQ
+              - group [ref=e357]
+              - group [ref=e358]:
+                - link "View full playlist" [ref=e361]:
+                  - /url: /playlist?list=PLmHVyfmcRKyyEj7oQkCf7TL9yQQWXbGOQ
+        - generic [ref=e363] [cursor=pointer]:
+          - link [ref=e364]:
+            - /url: /watch?v=7BOPPH2hSNo&list=PLCZxHKdpVXC4yV6mWPj9FzwQDNGoz-ysx&pp=0gcJCe4COCosWNin
+            - generic [ref=e376]: 28 videos
+          - generic [ref=e379]:
+            - heading "📊 Make Professional Charts & Visuals in Excel" [level=3] [ref=e380]:
+              - link "📊 Make Professional Charts & Visuals in Excel" [ref=e381]:
+                - /url: /watch?v=7BOPPH2hSNo&list=PLCZxHKdpVXC4yV6mWPj9FzwQDNGoz-ysx&pp=0gcJCe4COCosWNin
+            - generic [ref=e383]:
+              - group [ref=e384]:
+                - link "Kenji Explains" [ref=e387]:
+                  - /url: /@KenjiExplains
+                  - text: Kenji Explains
+                  - img [ref=e390]
+                - generic [ref=e391]: •
+                - link "Playlist" [ref=e394]:
+                  - /url: /@KenjiExplains
+              - group [ref=e395]
+              - group [ref=e396]:
+                - link "Make Goldman Sachs Visuals in Excel! · 19:07" [ref=e398]:
+                  - /url: /watch?v=7BOPPH2hSNo&list=PLCZxHKdpVXC4yV6mWPj9FzwQDNGoz-ysx
+              - group [ref=e399]:
+                - link "Make Impressive McKinsey Visuals in Excel! · 16:47" [ref=e401]:
+                  - /url: /watch?v=FvjuF9swbdw&list=PLCZxHKdpVXC4yV6mWPj9FzwQDNGoz-ysx
+              - group [ref=e402]
+              - group [ref=e403]:
+                - link "View full playlist" [ref=e406]:
+                  - /url: /playlist?list=PLCZxHKdpVXC4yV6mWPj9FzwQDNGoz-ysx
+        - generic [ref=e408]:
+          - link [ref=e410] [cursor=pointer]:
+            - /url: /watch?v=TfkNkrKMF5c&pp=ygUMZXhjZWwgY2hhcnRz
+          - generic [ref=e412] [cursor=pointer]:
+            - generic [ref=e413]:
+              - heading "Excel Quick and Simple Charts Tutorial 9 minutes, 19 seconds" [level=3] [ref=e415]:
+                - link "Excel Quick and Simple Charts Tutorial 9 minutes, 19 seconds" [ref=e416]:
+                  - /url: /watch?v=TfkNkrKMF5c&pp=ygUMZXhjZWwgY2hhcnRz
+                  - text: Excel Quick and Simple Charts Tutorial
+              - generic [ref=e419]:
+                - generic [ref=e420]: 3.4M views
+                - generic [ref=e421]: •8 years ago
+            - generic [ref=e422]:
+              - link "Go to channel Technology for Teachers and Students" [ref=e423]:
+                - /url: /@techteachersandstudents
+              - generic [ref=e424]:
+                - link "Technology for Teachers and Students" [ref=e428]:
+                  - /url: /@techteachersandstudents
+                - img "Verified" [ref=e433]
+            - generic [ref=e435]:
+              - generic [ref=e436]: In this beginning level Excel tutorial, learn how to make quick and simple Excel charts that show off your data in attractive and ...
+              - tooltip "tooltip"
+            - generic [ref=e439]:
+              - generic [ref=e440]:
+                - generic [ref=e444]: 5 moments
+                - button "Create a Chart | Chart Styles | Quick Layout | Chart Title | Insert Pictures" [ref=e445]
+              - button "More" [ref=e450]
+        - generic [ref=e456]:
+          - generic [ref=e459]:
+            - img [ref=e461]
+            - heading "Shorts" [level=2] [ref=e464]
+          - generic [ref=e465]:
+            - generic [ref=e466]:
+              - generic [ref=e469]:
+                - link [ref=e470] [cursor=pointer]:
+                  - /url: /shorts/iLDIciTJf2M
+                  - img [ref=e475]:
+                    - generic [ref=e476]: New
+                - generic [ref=e477] [cursor=pointer]:
+                  - link "How to Insert Charts in Excel Like a PRO" [ref=e478]:
+                    - /url: /shorts/iLDIciTJf2M
+                  - generic [ref=e479]: 288 views
+                - button "More actions" [ref=e481] [cursor=pointer]
+              - generic [ref=e489]:
+                - link [ref=e490] [cursor=pointer]:
+                  - /url: /shorts/dMcCBykp4go
+                - generic [ref=e494] [cursor=pointer]:
+                  - link "Progress Charts in Excel! 8 Types That Will Help You Get Ahead" [ref=e495]:
+                    - /url: /shorts/dMcCBykp4go
+                  - generic [ref=e496]: 62K views
+                - button "More actions" [ref=e498] [cursor=pointer]
+              - generic [ref=e506]:
+                - link [ref=e507] [cursor=pointer]:
+                  - /url: /shorts/sd07TcXreKE
+                  - img [ref=e512]:
+                    - generic [ref=e513]: New
+                - generic [ref=e514] [cursor=pointer]:
+                  - link "Personal Finance Dashboard for Income vs Expenses Tracker Excel Template" [ref=e515]:
+                    - /url: /shorts/sd07TcXreKE
+                  - generic [ref=e516]: 307 views
+                - button "More actions" [ref=e518] [cursor=pointer]
+              - generic [ref=e526]:
+                - link [ref=e527] [cursor=pointer]:
+                  - /url: /shorts/acQrrAvEkqU
+                - generic [ref=e531] [cursor=pointer]:
+                  - link "How to insert a chart in Microsoft Excel in seconds. Easy shortcut you can do to insert a chart" [ref=e532]:
+                    - /url: /shorts/acQrrAvEkqU
+                  - generic [ref=e533]: 115K views
+                - button "More actions" [ref=e535] [cursor=pointer]
+              - generic [ref=e543]:
+                - link [ref=e544] [cursor=pointer]:
+                  - /url: /shorts/TjZW_8Jga6k
+                - generic [ref=e548] [cursor=pointer]:
+                  - 'link "Actual vs Target Charts in Excel: How to make variance charts in Excel with floating markers or bars" [ref=e549]':
+                    - /url: /shorts/TjZW_8Jga6k
+                  - generic [ref=e550]: 797K views
+                - button "More actions" [ref=e552] [cursor=pointer]
+            - generic [ref=e558]:
+              - generic [ref=e561]:
+                - link [ref=e562] [cursor=pointer]:
+                  - /url: /shorts/S_o6NJRz4mg
+                - generic [ref=e566] [cursor=pointer]:
+                  - 'link "Excel Basics: Pie Chart with Percentages from Currency Values" [ref=e567]':
+                    - /url: /shorts/S_o6NJRz4mg
+                  - generic [ref=e568]: 283K views
+                - button "More actions" [ref=e570] [cursor=pointer]
+              - generic [ref=e578]:
+                - link [ref=e579] [cursor=pointer]:
+                  - /url: /shorts/P4cHs8AHbfk
+                - generic [ref=e583] [cursor=pointer]:
+                  - link "MAKE a Progress Bar Chart in Excel LIKE a PRO in 2024!" [ref=e584]:
+                    - /url: /shorts/P4cHs8AHbfk
+                  - generic [ref=e585]: 38K views
+                - button "More actions" [ref=e587] [cursor=pointer]
+              - generic [ref=e595]:
+                - link [ref=e596] [cursor=pointer]:
+                  - /url: /shorts/ZT5dkIRCfDo
+                - generic [ref=e600] [cursor=pointer]:
+                  - 'link "How to create an s-curve combo chart in #excel #exceltips #exceltricks" [ref=e601]':
+                    - /url: /shorts/ZT5dkIRCfDo
+                  - generic [ref=e602]: 1.1M views
+                - button "More actions" [ref=e604] [cursor=pointer]
+              - generic [ref=e612]:
+                - link [ref=e613] [cursor=pointer]:
+                  - /url: /shorts/zrOGLydXs8k
+                - generic [ref=e617] [cursor=pointer]:
+                  - link "How to Create Bar Graphs? draw a multiple Bar diagram In Excel 💯🔥#exceltips" [ref=e618]:
+                    - /url: /shorts/zrOGLydXs8k
+                  - generic [ref=e619]: 471K views
+                - button "More actions" [ref=e621] [cursor=pointer]
+              - generic [ref=e629]:
+                - link [ref=e630] [cursor=pointer]:
+                  - /url: /shorts/j-ZPvLjTjyI
+                - generic [ref=e634] [cursor=pointer]:
+                  - 'link "How to create image bar charts 📊 RIP boring bar charts… #excel #tutorial" [ref=e635]':
+                    - /url: /shorts/j-ZPvLjTjyI
+                  - generic [ref=e636]: 2.6M views
+                - button "More actions" [ref=e638] [cursor=pointer]
+          - button "Show more" [ref=e647] [cursor=pointer]:
+            - generic [ref=e648]: Show more
+        - generic [ref=e655]:
+          - link [ref=e657] [cursor=pointer]:
+            - /url: /@PKAnExcelExpert
+          - generic [ref=e660]:
+            - 'link "PK: An Excel Expert Verified @PKAnExcelExpert•300K subscribers Welcome to \"PK: An Excel Expert\", your digital mentor in the world of Excel and VBA. As a Microsoft Certified Professional with ..." [ref=e661] [cursor=pointer]':
+              - /url: /@PKAnExcelExpert
+              - generic [ref=e662]:
+                - generic [ref=e663]:
+                  - generic [ref=e666]: "PK: An Excel Expert"
+                  - img "Verified" [ref=e671]
+                - generic [ref=e673]: "@PKAnExcelExpert•300K subscribers"
+                - generic [ref=e674]: "Welcome to \"PK: An Excel Expert\", your digital mentor in the world of Excel and VBA. As a Microsoft Certified Professional with ..."
+            - link "Subscribe" [ref=e679] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dexcel%252Bcharts%26continue_action%3DQUFFLUhqbTNEZHJnSjlvTVVoUmlsY09oT3hrdmRyRDVGQXxBQ3Jtc0tuR2FaeS1OQ0VqX0tWRFpYWUpkX2RlUENSLXZUeThzaVFGWkVzZFlRY1hsRmd3TmhRaUhwYnBqNlNOWm1PNkVyMUZ2elpWeHpKYndwY0lXVlZpRUhCdFFvY2ZPbXJkQ09uc3ZyTkZkUWY1SWlEMjVTZURKV1lvaG1YM2lXZVhEWkwzSlpzVnNLUkpRRExJMHkycXRMOC1jM3B5NHAyeW1kYUZBMzA0Zjl0OEhjdjQ2cjNObkRBMGRKZ18zMUdmN0hVdGdlc18&hl=en
+              - generic [ref=e680]: Subscribe
+        - generic [ref=e685]:
+          - link [ref=e687] [cursor=pointer]:
+            - /url: /watch?v=wP8NWRR0Fdg&pp=ygUMZXhjZWwgY2hhcnRz
+          - generic [ref=e689] [cursor=pointer]:
+            - generic [ref=e690]:
+              - heading "Make Beautiful Excel Charts Like The Economist (file included) 19 minutes" [level=3] [ref=e692]:
+                - link "Make Beautiful Excel Charts Like The Economist (file included) 19 minutes" [ref=e693]:
+                  - /url: /watch?v=wP8NWRR0Fdg&pp=ygUMZXhjZWwgY2hhcnRz
+                  - text: Make Beautiful Excel Charts Like The Economist (file included)
+              - generic [ref=e696]:
+                - generic [ref=e697]: 641K views
+                - generic [ref=e698]: •2 years ago
+            - generic [ref=e699]:
+              - link "Go to channel Leila Gharani" [ref=e700]:
+                - /url: /@LeilaGharani
+              - generic [ref=e701]:
+                - link "Leila Gharani" [ref=e705]:
+                  - /url: /@LeilaGharani
+                - img "Verified" [ref=e710]
+            - generic [ref=e712]:
+              - generic [ref=e713]: "Try think-cell for free: https://tinyurl.com/xelplus Create professional business charts in Excel—start here ..."
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e718]:
+              - generic [ref=e719]: CC
+            - generic [ref=e722]:
+              - generic [ref=e723]:
+                - generic [ref=e727]: 6 chapters
+                - button "How to Make a Graph in Excel like The Economist Magazine | Bar Chart | Dumbbell Chart | Sponsor think-cell | Color-Coded Table | Outro" [ref=e728]
+              - button "More" [ref=e733]

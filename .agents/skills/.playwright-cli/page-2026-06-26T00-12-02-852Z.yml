@@ -1,0 +1,291 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: MyExcelOnline
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e50]:
+        - button "Settings" [ref=e55] [cursor=pointer]
+        - link "Sign in" [ref=e59] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253DMyExcelOnline&hl=en&ec=65620
+          - generic [ref=e62]: Sign in
+  - navigation [ref=e66]
+  - main [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - tablist [ref=e76]:
+          - tab "All" [selected] [ref=e80] [cursor=pointer]:
+            - generic [ref=e82]: All
+          - tab "Shorts" [ref=e89] [cursor=pointer]:
+            - generic [ref=e91]: Shorts
+          - tab "Unwatched" [ref=e98] [cursor=pointer]:
+            - generic [ref=e100]: Unwatched
+          - tab "Watched" [ref=e107] [cursor=pointer]:
+            - generic [ref=e109]: Watched
+          - tab "Videos" [ref=e116] [cursor=pointer]:
+            - generic [ref=e118]: Videos
+          - tab "Recently uploaded" [ref=e125] [cursor=pointer]:
+            - generic [ref=e127]: Recently uploaded
+          - tab "Live" [ref=e134] [cursor=pointer]:
+            - generic [ref=e136]: Live
+        - generic [ref=e141]:
+          - button "Search filters" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e155]:
+        - generic [ref=e157]:
+          - link [ref=e159] [cursor=pointer]:
+            - /url: /@MyExcelOnline
+          - generic [ref=e162]:
+            - link "MyExcelOnline.com @MyExcelOnline•153K subscribers Subscribe to our channel to receive FREE weekly Microsoft Excel tutorials, training & online courses! G'day, my name is John ..." [ref=e163] [cursor=pointer]:
+              - /url: /@MyExcelOnline
+              - generic [ref=e164]:
+                - generic [ref=e168]: MyExcelOnline.com
+                - generic [ref=e169]: "@MyExcelOnline•153K subscribers"
+                - generic [ref=e170]: Subscribe to our channel to receive FREE weekly Microsoft Excel tutorials, training & online courses! G'day, my name is John ...
+            - link "Subscribe" [ref=e175] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMyExcelOnline%26continue_action%3DQUFFLUhqa29UNERPMHhPbHhWbXZ6WUlPOEkwZlRyMjdod3xBQ3Jtc0tra0l4WS1wdWNuWnU1dEFMaE5FTkFDRDB4b1FKRkRpNXhEV09EVlpHTkE3cDF4YTgtMVJQWVlsaUZ6VGhFSGg0WUhvZHBGaUFLd3c2MUpWU1I4ZC12SnlhTW1rcTg0VlY0ZGx2azBJSzNab3RBRy1yWTlfOWNQTzVLcEc0OUlhSHFQS3VzZGpidnlpN1JZTHAwRDhqa1BsNzlzeGxWMzhZWGxKTDZBSXpfOU9UbHZZMXZmNms2bGpzQ2NFS2xFbThQYlc2VlQ&hl=en
+              - generic [ref=e176]: Subscribe
+        - generic [ref=e180]:
+          - generic [ref=e183]:
+            - img [ref=e185]
+            - heading "Recent from MyExcelOnline.com" [level=2] [ref=e188]
+          - generic [ref=e190]:
+            - generic [ref=e193]:
+              - link [ref=e194] [cursor=pointer]:
+                - /url: /shorts/RiB41hUt9Qw
+                - img [ref=e199]:
+                  - generic [ref=e200]: New
+              - generic [ref=e201] [cursor=pointer]:
+                - 'link "Fill Data Excel Hack ✨ #myexcelonline #excel #shorts #exceltips" [ref=e202]':
+                  - /url: /shorts/RiB41hUt9Qw
+                - generic [ref=e203]: 157 views
+              - button "More actions" [ref=e205] [cursor=pointer]
+            - generic [ref=e213]:
+              - link [ref=e214] [cursor=pointer]:
+                - /url: /shorts/SbXa9QCrhWA
+              - generic [ref=e218] [cursor=pointer]:
+                - 'link "Easy Formatting in Excel 🔥 #myexcelonline #excel #shorts #exceltips" [ref=e219]':
+                  - /url: /shorts/SbXa9QCrhWA
+                - generic [ref=e220]: 216 views
+              - button "More actions" [ref=e222] [cursor=pointer]
+            - generic [ref=e230]:
+              - link [ref=e231] [cursor=pointer]:
+                - /url: /shorts/1l-SrHCTmDE
+              - generic [ref=e235] [cursor=pointer]:
+                - link "👇Click here for Exclusive Excel Access!👇https://join.myexcelonline.com/one-dollar-trial-launch/" [ref=e236]:
+                  - /url: /shorts/1l-SrHCTmDE
+                - generic [ref=e237]: 57 views
+              - button "More actions" [ref=e239] [cursor=pointer]
+            - generic [ref=e247]:
+              - link [ref=e248] [cursor=pointer]:
+                - /url: /shorts/WJrCxV2jgbQ
+              - generic [ref=e252] [cursor=pointer]:
+                - link "👇Click here for Exclusive Excel Access!👇https://join.myexcelonline.com/one-dollar-trial-launch/" [ref=e253]:
+                  - /url: /shorts/WJrCxV2jgbQ
+                - generic [ref=e254]: 41 views
+              - button "More actions" [ref=e256] [cursor=pointer]
+            - generic [ref=e264]:
+              - link [ref=e265] [cursor=pointer]:
+                - /url: /shorts/iOY_gICxoZ0
+              - generic [ref=e269] [cursor=pointer]:
+                - link "👇Click here for Exclusive Excel Access!👇https://join.myexcelonline.com/one-dollar-trial-launch/" [ref=e270]:
+                  - /url: /shorts/iOY_gICxoZ0
+                - generic [ref=e271]: 24 views
+              - button "More actions" [ref=e273] [cursor=pointer]
+          - button "Show more" [ref=e282] [cursor=pointer]:
+            - generic [ref=e283]: Show more
+        - generic [ref=e290]:
+          - link [ref=e292] [cursor=pointer]:
+            - /url: /@MyOnlineTrainingHub
+          - generic [ref=e295]:
+            - 'link "MyOnlineTrainingHub Verified @MyOnlineTrainingHub•867K subscribers Teaching you Excel and Power BI skills that will get you noticed and promoted. For more, check out my courses here: ..." [ref=e296] [cursor=pointer]':
+              - /url: /@MyOnlineTrainingHub
+              - generic [ref=e297]:
+                - generic [ref=e298]:
+                  - generic [ref=e301]: MyOnlineTrainingHub
+                  - img "Verified" [ref=e306]
+                - generic [ref=e308]: "@MyOnlineTrainingHub•867K subscribers"
+                - generic [ref=e309]: "Teaching you Excel and Power BI skills that will get you noticed and promoted. For more, check out my courses here: ..."
+            - link "Subscribe" [ref=e314] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMyExcelOnline%26continue_action%3DQUFFLUhqbHpJVGx5eTJ2dWZfTDJPTVZncW9VVjlkVS1YZ3xBQ3Jtc0tuUzV6U3hoejR2LVpvY3NXcnYwM2szTlFRUER5R3pTR0k0MXhwczdKdWxCYnhONTduY1h4b2xXSmpyUjBFMFJVdjc1bVJ4TkM2QjBkRkFPUVpyY2s4QVpXR1AxMXBCcE5GTk5iVzU1NVpPM1dud3VPLUxfSFhZTVhqdUN2c1VZNjhtdHFwb3VZcGxFQi10Rk9vcFhvMXhERU1mZ2ZPUmdJekNQNFRRWmtNVGpUQWJzMW1KaUdwamRwZlhXVUxsbXo5LTJzNFY&hl=en
+              - generic [ref=e315]: Subscribe
+        - generic [ref=e320]:
+          - link [ref=e322] [cursor=pointer]:
+            - /url: /watch?v=vA2NiYiGkgs&pp=ugMICgJ2aRABGAHKBQ1NeUV4Y2VsT25saW5l
+          - generic [ref=e324] [cursor=pointer]:
+            - generic [ref=e325]:
+              - heading "Master Excel Pivot Tables, Excel Slicers and Interactive Excel Dashboards - FULL COURSE! 10 hours, 37 minutes" [level=3] [ref=e327]:
+                - link "Master Excel Pivot Tables, Excel Slicers and Interactive Excel Dashboards - FULL COURSE! 10 hours, 37 minutes" [ref=e328]:
+                  - /url: /watch?v=vA2NiYiGkgs&pp=ugMICgJ2aRABGAHKBQ1NeUV4Y2VsT25saW5l
+                  - text: Master Excel Pivot Tables, Excel Slicers and Interactive Excel Dashboards - FULL COURSE!
+              - generic [ref=e331]:
+                - generic [ref=e332]: 925K views
+                - generic [ref=e333]: •6 years ago
+            - generic [ref=e334]:
+              - link "Go to channel MyExcelOnline.com" [ref=e335]:
+                - /url: /@MyExcelOnline
+              - link "MyExcelOnline.com" [ref=e341]:
+                - /url: /@MyExcelOnline
+            - generic [ref=e342]:
+              - text: This Free Microsoft Excel online course shows you how to use Excel & Pivot Tables in Microsoft Excel 2010, 2013, 2016, 2019 ...
+              - tooltip "tooltip"
+            - generic [ref=e344]:
+              - img "Closed captions" [ref=e347]:
+                - generic [ref=e348]: CC
+              - img "Audio in English" [ref=e351]:
+                - generic [ref=e353]: English
+            - generic [ref=e356]:
+              - generic [ref=e357]:
+                - generic [ref=e361]: 28 chapters
+                - button "SET UP & CUSTOMIZE YOUR PIVOT TABLE | Styles | SUMMARIZE VALUES BY | Count Numbers | SHOW VALUES AS | Difference From | GROUP BY | Fiscal Years & Quarters | SORT BY | FILTER BY | Text wildcards * and ? | SLICERS | Connect Slicers to multiple Pivot Tables | CALCULATED FIELDS & ITEMS | Solve Order | PIVOT CHARTS | Paste to your email | Pivot Table Slicer Dashboard | CONDITIONAL FORMATTING | Top or Bottom values | GETPIVOTDATA | MACROS | REDUCE FILE MEMORY BY | BONUS VIDEOS | Interactive Dashboard for Balance Sheets | NEW EXCEL 2013 FEATURES | NEW EXCEL 2016 FEATURES | NEW EXCEL 2019 & OFFICE 365 FEATURES" [ref=e362]
+              - button "More" [ref=e367]
+        - generic [ref=e373]:
+          - generic [ref=e376]:
+            - img [ref=e378]
+            - heading "Shorts" [level=2] [ref=e381]
+          - generic [ref=e383]:
+            - generic [ref=e386]:
+              - link [ref=e387] [cursor=pointer]:
+                - /url: /shorts/3S3URNQGZzQ
+              - generic [ref=e391] [cursor=pointer]:
+                - link "Free Excel Masterclass! 🧑‍🏫 https://www.myexcelonline.com/free-excel-pivot-tables-webinar/" [ref=e392]:
+                  - /url: /shorts/3S3URNQGZzQ
+                - generic [ref=e393]: 120 views
+              - button "More actions" [ref=e395] [cursor=pointer]
+            - generic [ref=e403]:
+              - link [ref=e404] [cursor=pointer]:
+                - /url: /shorts/gs0YMs4gHZ8
+              - generic [ref=e408] [cursor=pointer]:
+                - link "Invest $1 in Your Excel Career! 🔥 https://join.myexcelonline.com/one-dollar-trial-black-friday" [ref=e409]:
+                  - /url: /shorts/gs0YMs4gHZ8
+                - generic [ref=e410]: 106 views
+              - button "More actions" [ref=e412] [cursor=pointer]
+            - generic [ref=e420]:
+              - link [ref=e421] [cursor=pointer]:
+                - /url: /shorts/g25DX7Jdrk4
+              - generic [ref=e425] [cursor=pointer]:
+                - link "Excel in EXCEL Today! https://www.myexcelonline.com/free-excel-productivity-tips-webinar/" [ref=e426]:
+                  - /url: /shorts/g25DX7Jdrk4
+                - generic [ref=e427]: 221 views
+              - button "More actions" [ref=e429] [cursor=pointer]
+            - generic [ref=e437]:
+              - link [ref=e438] [cursor=pointer]:
+                - /url: /shorts/s7565aBq7Tw
+              - generic [ref=e442] [cursor=pointer]:
+                - link "Free Excel Masterclass! 🧑‍🏫 https://www.myexcelonline.com/free-excel-pivot-tables-webinar/" [ref=e443]:
+                  - /url: /shorts/s7565aBq7Tw
+                - generic [ref=e444]: 73 views
+              - button "More actions" [ref=e446] [cursor=pointer]
+            - generic [ref=e454]:
+              - link [ref=e455] [cursor=pointer]:
+                - /url: /shorts/k6Vwrg8zZy4
+              - generic [ref=e459] [cursor=pointer]:
+                - link "Free Excel Masterclass! 🧑‍🏫 https://www.myexcelonline.com/free-excel-productivity-tips-webinar/" [ref=e460]:
+                  - /url: /shorts/k6Vwrg8zZy4
+                - generic [ref=e461]: 125 views
+              - button "More actions" [ref=e463] [cursor=pointer]
+        - generic [ref=e469]:
+          - generic [ref=e472]:
+            - img [ref=e474]
+            - heading "Shorts" [level=2] [ref=e477]
+          - generic [ref=e478]:
+            - generic [ref=e479]:
+              - generic [ref=e482]:
+                - link [ref=e483] [cursor=pointer]:
+                  - /url: /shorts/dbso6rFlQx8
+                - generic [ref=e487] [cursor=pointer]:
+                  - link "Free Excel Masterclass! 🧑‍🏫 https://www.myexcelonline.com/free-excel-pivot-tables-webinar/" [ref=e488]:
+                    - /url: /shorts/dbso6rFlQx8
+                  - generic [ref=e489]: 104 views
+                - button "More actions" [ref=e491] [cursor=pointer]
+              - generic [ref=e499]:
+                - link [ref=e500] [cursor=pointer]:
+                  - /url: /shorts/KmcPhy5OFQ8
+                - generic [ref=e504] [cursor=pointer]:
+                  - link "How to Master Pivot Tables Book 🤩 https://shop.myexcelonline.com/" [ref=e505]:
+                    - /url: /shorts/KmcPhy5OFQ8
+                  - generic [ref=e506]: 225 views
+                - button "More actions" [ref=e508] [cursor=pointer]
+              - generic [ref=e516]:
+                - link [ref=e517] [cursor=pointer]:
+                  - /url: /shorts/OnZY20EncFM
+                - generic [ref=e521] [cursor=pointer]:
+                  - link "Become an Excel Pro for $1! ⚡ https://join.myexcelonline.com/one-dollar-trial-black-friday" [ref=e522]:
+                    - /url: /shorts/OnZY20EncFM
+                  - generic [ref=e523]: 143 views
+                - button "More actions" [ref=e525] [cursor=pointer]
+              - generic [ref=e533]:
+                - link [ref=e534] [cursor=pointer]:
+                  - /url: /shorts/a2bryHnQfBk
+                - generic [ref=e538] [cursor=pointer]:
+                  - 'link "Highlight Unique Values in Excel 🤯 #excel #msexcel #shorts #myexcelonline" [ref=e539]':
+                    - /url: /shorts/a2bryHnQfBk
+                  - generic [ref=e540]: 290 views
+                - button "More actions" [ref=e542] [cursor=pointer]
+              - generic [ref=e550]:
+                - link [ref=e551] [cursor=pointer]:
+                  - /url: /shorts/keP9cBWet54
+                - generic [ref=e555] [cursor=pointer]:
+                  - link "FREE EXCEL MASTERCLASS - https://www.myexcelonline.com/free-excel-productivity-tips-webinar/" [ref=e556]:
+                    - /url: /shorts/keP9cBWet54
+                  - generic [ref=e557]: 228 views
+                - button "More actions" [ref=e559] [cursor=pointer]
+            - generic [ref=e565]:
+              - generic [ref=e568]:
+                - link [ref=e569] [cursor=pointer]:
+                  - /url: /shorts/1ISroma-nn0
+                - generic [ref=e573] [cursor=pointer]:
+                  - link "Get the 101 MOST POPULAR EXCEL FORMULAS E-BOOK! https://shop.myexcelonline.com" [ref=e574]:
+                    - /url: /shorts/1ISroma-nn0
+                  - generic [ref=e575]: 393 views
+                - button "More actions" [ref=e577] [cursor=pointer]
+              - generic [ref=e585]:
+                - link [ref=e586] [cursor=pointer]:
+                  - /url: /shorts/ygn7JlNeKDw
+                - generic [ref=e590] [cursor=pointer]:
+                  - link "https://www.myexcelonline.com/free-4-step-framework-to-advance-your-excel-level-webinar/" [ref=e591]:
+                    - /url: /shorts/ygn7JlNeKDw
+                  - generic [ref=e592]: 173 views
+                - button "More actions" [ref=e594] [cursor=pointer]
+              - generic [ref=e602]:
+                - link [ref=e603] [cursor=pointer]:
+                  - /url: /shorts/yRZWKNa6D4s
+                - generic [ref=e607] [cursor=pointer]:
+                  - link "Learn Excel for $1! 💵 https://join.myexcelonline.com/one-dollar-trial-black-friday" [ref=e608]:
+                    - /url: /shorts/yRZWKNa6D4s
+                  - generic [ref=e609]: 74 views
+                - button "More actions" [ref=e611] [cursor=pointer]
+              - generic [ref=e619]:
+                - link [ref=e620] [cursor=pointer]:
+                  - /url: /shorts/1zbToyoYT_s
+                - generic [ref=e624] [cursor=pointer]:
+                  - link "https://www.myexcelonline.com/free-4-step-framework-to-advance-your-excel-level-webinar/" [ref=e625]:
+                    - /url: /shorts/1zbToyoYT_s
+                  - generic [ref=e626]: 223 views
+                - button "More actions" [ref=e628] [cursor=pointer]
+              - generic [ref=e636]:
+                - link [ref=e637] [cursor=pointer]:
+                  - /url: /shorts/iAhwLIKU3jk
+                - generic [ref=e641] [cursor=pointer]:
+                  - 'link "Best Excel Tip 🔥 https://join.myexcelonline.com/one-dollar-trial #shorts #excel #msexcel" [ref=e642]':
+                    - /url: /shorts/iAhwLIKU3jk
+                  - generic [ref=e643]: 346 views
+                - button "More actions" [ref=e645] [cursor=pointer]
+          - button "Show more" [ref=e654] [cursor=pointer]:
+            - generic [ref=e655]: Show more

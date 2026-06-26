@@ -1,0 +1,188 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - combobox [expanded] [ref=e18]: excel formula
+            - button [ref=e20] [cursor=pointer]
+          - button "Search" [ref=e25] [cursor=pointer]
+  - navigation [ref=e32]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - tablist [ref=e42]:
+            - tab "All" [selected] [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: All
+            - tab "Shorts" [ref=e55] [cursor=pointer]:
+              - generic [ref=e57]: Shorts
+            - tab "Unwatched" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Unwatched
+            - tab "Watched" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Watched
+            - tab "Videos" [ref=e82] [cursor=pointer]:
+              - generic [ref=e84]: Videos
+            - tab "Recently uploaded" [ref=e91] [cursor=pointer]:
+              - generic [ref=e93]: Recently uploaded
+            - tab "Live" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]: Live
+          - button "Next" [ref=e110] [cursor=pointer]
+        - generic [ref=e117]:
+          - button "Search filters" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - link [ref=e135] [cursor=pointer]:
+            - /url: /watch?v=Jl0Qk63z2ZY&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+          - generic [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]:
+              - heading "Excel Formulas and Functions Tutorial 12 minutes, 29 seconds" [level=3] [ref=e140]:
+                - link "Excel Formulas and Functions Tutorial 12 minutes, 29 seconds" [ref=e141]:
+                  - /url: /watch?v=Jl0Qk63z2ZY&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+                  - text: Excel Formulas and Functions Tutorial
+              - generic [ref=e144]:
+                - generic [ref=e145]: 4.2M views
+                - generic [ref=e146]: •6 years ago
+            - generic [ref=e147]:
+              - link "Go to channel Kevin Stratvert" [ref=e148]:
+                - /url: /@KevinStratvert
+              - generic [ref=e149]:
+                - link "Kevin Stratvert" [ref=e153]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e158]
+            - generic [ref=e160]:
+              - generic [ref=e161]: "Go from Excel novice to data analysis ninja in just 2 hours with my Excel for Beginners course: https://kevinstratvert.thinkific.com ..."
+              - tooltip "tooltip"
+            - generic [ref=e163]:
+              - img "4K" [ref=e166]:
+                - generic [ref=e167]: 4K
+              - img "Closed captions" [ref=e170]:
+                - generic [ref=e171]: CC
+            - generic [ref=e174]:
+              - generic [ref=e175]:
+                - generic [ref=e179]: 18 chapters
+                - button "Introduction | Add | Subtract | Multiply | Divide | Sum | Min | Max | Count | Counta | Average | Median | Concatenate | If | Countif | Vlookup | Sumif | Current Time" [ref=e180]
+              - button "More" [ref=e185]
+        - generic [ref=e192]:
+          - link [ref=e194] [cursor=pointer]:
+            - /url: /watch?v=ShBTJrdioLo&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+          - generic [ref=e196] [cursor=pointer]:
+            - generic [ref=e197]:
+              - heading "Top 10 Most Important Excel Formulas - Made Easy! 27 minutes" [level=3] [ref=e199]:
+                - link "Top 10 Most Important Excel Formulas - Made Easy! 27 minutes" [ref=e200]:
+                  - /url: /watch?v=ShBTJrdioLo&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+                  - text: Top 10 Most Important Excel Formulas - Made Easy!
+              - generic [ref=e203]:
+                - generic [ref=e204]: 8.7M views
+                - generic [ref=e205]: •8 years ago
+            - generic [ref=e206]:
+              - link "Go to channel The Organic Chemistry Tutor" [ref=e207]:
+                - /url: /@TheOrganicChemistryTutor
+              - generic [ref=e208]:
+                - link "The Organic Chemistry Tutor" [ref=e212]:
+                  - /url: /@TheOrganicChemistryTutor
+                - img "Verified" [ref=e217]
+            - generic [ref=e219]:
+              - generic [ref=e220]: This video provides a basic introduction into the top 10 most important formulas used in excel. These include the average function, ...
+              - tooltip "tooltip"
+            - generic [ref=e223]:
+              - generic [ref=e224]:
+                - generic [ref=e227]: Summary
+                - button
+                - text: ·
+              - button "More" [ref=e232]
+        - generic [ref=e239]:
+          - link [ref=e241] [cursor=pointer]:
+            - /url: /watch?v=Y8xhrUa3KH4&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+          - generic [ref=e243] [cursor=pointer]:
+            - generic [ref=e244]:
+              - heading "Excel Formulas and Functions | Full Course 52 minutes" [level=3] [ref=e246]:
+                - link "Excel Formulas and Functions | Full Course 52 minutes" [ref=e247]:
+                  - /url: /watch?v=Y8xhrUa3KH4&pp=ygUNZXhjZWwgZm9ybXVsYQ%3D%3D
+                  - text: Excel Formulas and Functions | Full Course
+              - generic [ref=e250]:
+                - generic [ref=e251]: 2.6M views
+                - generic [ref=e252]: •4 years ago
+            - generic [ref=e253]:
+              - link "Go to channel Kevin Stratvert" [ref=e254]:
+                - /url: /@KevinStratvert
+              - generic [ref=e255]:
+                - link "Kevin Stratvert" [ref=e259]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e264]
+            - generic [ref=e266]:
+              - generic [ref=e267]: "Learn Excel in just 2 hours: https://kevinstratvert.thinkific.com In this step-by-step Microsoft Excel tutorial, learn how to use ..."
+              - tooltip "tooltip"
+            - generic [ref=e269]:
+              - img "4K" [ref=e272]:
+                - generic [ref=e273]: 4K
+              - img "Closed captions" [ref=e276]:
+                - generic [ref=e277]: CC
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e285]: 53 chapters
+                - button [ref=e286]
+              - button "More" [ref=e291]
+        - generic [ref=e297]:
+          - generic [ref=e300]:
+            - img [ref=e302]
+            - heading "Shorts" [level=2] [ref=e305]
+          - generic [ref=e307]:
+            - generic [ref=e310]:
+              - link [ref=e311] [cursor=pointer]:
+                - /url: /shorts/ZmjgWyLg1CI
+                - img [ref=e316]:
+                  - generic [ref=e317]: New
+              - generic [ref=e318] [cursor=pointer]:
+                - link "Three Formula Tips" [ref=e319]:
+                  - /url: /shorts/ZmjgWyLg1CI
+                - generic [ref=e320]: 1.6K views
+              - button "More actions" [ref=e322] [cursor=pointer]
+            - generic [ref=e330]:
+              - link [ref=e331] [cursor=pointer]:
+                - /url: /shorts/xKDDyco1oNU
+                - img [ref=e336]:
+                  - generic [ref=e337]: New
+              - generic [ref=e338] [cursor=pointer]:
+                - 'link "The Essential Excel Formulas Every Beginner Must Learn Today! #excel #exceltips #excelformula" [ref=e339]':
+                  - /url: /shorts/xKDDyco1oNU
+                - generic [ref=e340]: 1.4K views
+              - button "More actions" [ref=e342] [cursor=pointer]
+            - generic [ref=e350]:
+              - link [ref=e351] [cursor=pointer]:
+                - /url: /shorts/qD37PFanvJQ
+                - img [ref=e356]:
+                  - generic [ref=e357]: New
+              - generic [ref=e358] [cursor=pointer]:
+                - 'link "How to Automatically Assign Ratings with the SWITCH Formula 🚀 #excel #office #spreadsheet" [ref=e359]':
+                  - /url: /shorts/qD37PFanvJQ
+                - generic [ref=e360]: 1.4K views
+              - button "More actions" [ref=e362] [cursor=pointer]
+            - generic [ref=e370]:
+              - link [ref=e371] [cursor=pointer]:
+                - /url: /shorts/DO_5Qtx0-ac
+              - generic [ref=e375] [cursor=pointer]:
+                - link "Excel Formula's | Excel Formula Hacks" [ref=e376]:
+                  - /url: /shorts/DO_5Qtx0-ac
+                - generic [ref=e377]: 2M views
+              - button "More actions" [ref=e379] [cursor=pointer]
+            - generic [ref=e387]:
+              - link [ref=e388] [cursor=pointer]:
+                - /url: /shorts/-UZnsXpI1Do
+                - img [ref=e393]:
+                  - generic [ref=e394]: New
+              - generic [ref=e395] [cursor=pointer]:
+                - 'link "excel formula, sum formula, excel sum formula#excelformula #excel" [ref=e396]':
+                  - /url: /shorts/-UZnsXpI1Do
+                - generic [ref=e397]: 28 views
+              - button "More actions" [ref=e399] [cursor=pointer]

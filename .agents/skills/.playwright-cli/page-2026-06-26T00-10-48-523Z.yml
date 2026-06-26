@@ -1,0 +1,336 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - button "Guide" [active] [ref=e9] [cursor=pointer]
+          - generic [ref=e11]:
+            - link "YouTube Home" [ref=e12] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e16]: VN
+          - button "Skip navigation" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]: Skip navigation
+        - generic [ref=e25]:
+          - search [ref=e26]:
+            - generic [ref=e28]:
+              - generic [ref=e29]:
+                - combobox "Search" [expanded] [ref=e31]: Leila Gharani
+                - button "Clear search query" [ref=e33] [cursor=pointer]
+              - button "Search" [ref=e38] [cursor=pointer]
+          - generic [ref=e41]:
+            - button "Search with your voice" [ref=e43] [cursor=pointer]
+            - tooltip "tooltip"
+    - navigation [ref=e54]
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e59]:
+          - tablist [ref=e64]:
+            - tab "All" [selected] [ref=e68] [cursor=pointer]:
+              - generic [ref=e70]: All
+            - tab "Shorts" [ref=e77] [cursor=pointer]:
+              - generic [ref=e79]: Shorts
+            - tab "Unwatched" [ref=e86] [cursor=pointer]:
+              - generic [ref=e88]: Unwatched
+            - tab "Watched" [ref=e95] [cursor=pointer]:
+              - generic [ref=e97]: Watched
+            - tab "Videos" [ref=e104] [cursor=pointer]:
+              - generic [ref=e106]: Videos
+            - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+              - generic [ref=e115]: Recently uploaded
+            - tab "Live" [ref=e122] [cursor=pointer]:
+              - generic [ref=e124]: Live
+          - generic [ref=e129]:
+            - button "Search filters" [ref=e131] [cursor=pointer]:
+              - generic [ref=e132]: Filters
+            - tooltip "tooltip"
+        - generic [ref=e141]:
+          - generic [ref=e143]:
+            - generic [ref=e152] [cursor=pointer]:
+              - link [ref=e153]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C2pvMhcM9aoyVO8KyrfcPm7bxoQimgtj3hwHtnsifyxWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB9ZjmjD6pAlpMP0ER48Q9qAMEqgS6Ak_QnivNC3EqKCP3sxSknXXXpsNScsx2AEi7Fu3SyuV7pdXxTvB9XqsWXecn4ADQjk8Z3usEqFr6T_j_e0E5ixQEx8sk5Qntrd0E6JwxDH1U4Ypz3RJHKrUdcF13zYeIFCLurtmOxiFIZz_OMKOIGSsm9QjykPhD7muURh8ZlWpPclWWAh_Lw-q3y3YPmbqH8JB6QnCKJ6FUW4-eTMVx51JPtZE4vM4PrNAkKEujs0ARIp5WSyMDkBjWwJ-qcIjKkeULPRYKtU5vzxKX2yPZTVzPj3WCJUHvSmZKACuasdThzB3YIs4plpYZXt9C8BvcJjXtQPAv6MGBfLuSnNDi0D0C_ZnHVD7O4yP90ZjeMp92C_OUW8doEvCxw4v0EhZOzf0cN-pWEHgBTFnRndwDxYmkgacT20MFdRugiAX578TjWJIFDQgSMLPhjoqJ25Xu_QGSBQgIE3jq66_3GKAGVYAH9dC27BiQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfZHhXMkpGRHNMTagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWJjZy4XPo5UDYAGaCTJodHRwczovL3d3dy5za2lsbHNicmlkZ2Uudm4vY29sbGVjdGlvbnMva3ktbmFuZy1habEJBqa1ztsztSvICRfICY8ByAmQAcgJwgGYCwG6C0EIAxAFGBYgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDCXZpdHBlemFhYdALEqIMDCoKCgiO37ECleKxAtIMAhABmg0BEqoNAlZOyA0B0g2aAWh0dHBzOi8vd3d3LnNraWxsc2JyaWRnZS52bi9jb2xsZWN0aW9ucy9reS1uYW5nLWFpP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1wbWF4X3NraWxsc2JyaWRnZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MzEwNjY2MTewDv6v7_8YuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFzCq1ndnvD6ZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIzOvLhc-jlQMVQlnrCB0bWzyEEAEYASAAEgIgGfD_BwE&num=1&cid=CAASqwHkaCekO-DG3OIN2nVEC2eqgFLDNuyPDoXZkju3s-8BpYKpHfg2W065KwHZbUGFjDQNr0QFQroChvHcQGmCHwRnyjrqiPbdRsFLySWXBehf_Phd9P5yihTx4Cu_aNG5I5xL9g_d8-ndemeRzF69oKG6cYt5bnph-8zfgkMSZ9bzE0H3drpBheZZZDeTSvwDB2vxHcv5G5GKKtYnHKNgsaPn0vfLcopomDXQvC8&ad_cpn=%5BCPN%5D&sig=AOD64_3oo-XBsX3prHRGqTdoFOZ6F8V7BA&ctype=110&video_id=_dxW2JFDsLM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D
+                - button [ref=e158]
+              - generic [ref=e164]:
+                - generic [ref=e165]:
+                  - generic [ref=e166]:
+                    - 'link "Khóa Học AI Productivity: Đột Phá X10 Hiệu Suất Và Giảm 50% Giờ Làm Việc" [ref=e169]':
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C2pvMhcM9aoyVO8KyrfcPm7bxoQimgtj3hwHtnsifyxWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB9ZjmjD6pAlpMP0ER48Q9qAMEqgS6Ak_QnivNC3EqKCP3sxSknXXXpsNScsx2AEi7Fu3SyuV7pdXxTvB9XqsWXecn4ADQjk8Z3usEqFr6T_j_e0E5ixQEx8sk5Qntrd0E6JwxDH1U4Ypz3RJHKrUdcF13zYeIFCLurtmOxiFIZz_OMKOIGSsm9QjykPhD7muURh8ZlWpPclWWAh_Lw-q3y3YPmbqH8JB6QnCKJ6FUW4-eTMVx51JPtZE4vM4PrNAkKEujs0ARIp5WSyMDkBjWwJ-qcIjKkeULPRYKtU5vzxKX2yPZTVzPj3WCJUHvSmZKACuasdThzB3YIs4plpYZXt9C8BvcJjXtQPAv6MGBfLuSnNDi0D0C_ZnHVD7O4yP90ZjeMp92C_OUW8doEvCxw4v0EhZOzf0cN-pWEHgBTFnRndwDxYmkgacT20MFdRugiAX578TjWJIFDQgSMLPhjoqJ25Xu_QGSBQgIE3jq66_3GKAGVYAH9dC27BiQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfZHhXMkpGRHNMTagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWJjZy4XPo5UDYAGaCTJodHRwczovL3d3dy5za2lsbHNicmlkZ2Uudm4vY29sbGVjdGlvbnMva3ktbmFuZy1habEJBqa1ztsztSvICRfICY8ByAmQAcgJwgGYCwG6C0EIAxAFGBYgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDCXZpdHBlemFhYdALEqIMDCoKCgiO37ECleKxAtIMAhABmg0BEqoNAlZOyA0B0g2aAWh0dHBzOi8vd3d3LnNraWxsc2JyaWRnZS52bi9jb2xsZWN0aW9ucy9reS1uYW5nLWFpP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1wbWF4X3NraWxsc2JyaWRnZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MzEwNjY2MTewDv6v7_8YuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFzCq1ndnvD6ZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIzOvLhc-jlQMVQlnrCB0bWzyEEAEYASAAEgIgGfD_BwE&num=1&cid=CAASqwHkaCekO-DG3OIN2nVEC2eqgFLDNuyPDoXZkju3s-8BpYKpHfg2W065KwHZbUGFjDQNr0QFQroChvHcQGmCHwRnyjrqiPbdRsFLySWXBehf_Phd9P5yihTx4Cu_aNG5I5xL9g_d8-ndemeRzF69oKG6cYt5bnph-8zfgkMSZ9bzE0H3drpBheZZZDeTSvwDB2vxHcv5G5GKKtYnHKNgsaPn0vfLcopomDXQvC8&ad_cpn=%5BCPN%5D&sig=AOD64_3oo-XBsX3prHRGqTdoFOZ6F8V7BA&ctype=110&video_id=_dxW2JFDsLM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D
+                    - link "Học online chủ động tăng tốc độ làm việc, đạt hiệu suất nhanh hơn trong thời gian sớm" [ref=e172]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C2pvMhcM9aoyVO8KyrfcPm7bxoQimgtj3hwHtnsifyxWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB9ZjmjD6pAlpMP0ER48Q9qAMEqgS6Ak_QnivNC3EqKCP3sxSknXXXpsNScsx2AEi7Fu3SyuV7pdXxTvB9XqsWXecn4ADQjk8Z3usEqFr6T_j_e0E5ixQEx8sk5Qntrd0E6JwxDH1U4Ypz3RJHKrUdcF13zYeIFCLurtmOxiFIZz_OMKOIGSsm9QjykPhD7muURh8ZlWpPclWWAh_Lw-q3y3YPmbqH8JB6QnCKJ6FUW4-eTMVx51JPtZE4vM4PrNAkKEujs0ARIp5WSyMDkBjWwJ-qcIjKkeULPRYKtU5vzxKX2yPZTVzPj3WCJUHvSmZKACuasdThzB3YIs4plpYZXt9C8BvcJjXtQPAv6MGBfLuSnNDi0D0C_ZnHVD7O4yP90ZjeMp92C_OUW8doEvCxw4v0EhZOzf0cN-pWEHgBTFnRndwDxYmkgacT20MFdRugiAX578TjWJIFDQgSMLPhjoqJ25Xu_QGSBQgIE3jq66_3GKAGVYAH9dC27BiQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfZHhXMkpGRHNMTagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWJjZy4XPo5UDYAGaCTJodHRwczovL3d3dy5za2lsbHNicmlkZ2Uudm4vY29sbGVjdGlvbnMva3ktbmFuZy1habEJBqa1ztsztSvICRfICY8ByAmQAcgJwgGYCwG6C0EIAxAFGBYgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDCXZpdHBlemFhYdALEqIMDCoKCgiO37ECleKxAtIMAhABmg0BEqoNAlZOyA0B0g2aAWh0dHBzOi8vd3d3LnNraWxsc2JyaWRnZS52bi9jb2xsZWN0aW9ucy9reS1uYW5nLWFpP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1wbWF4X3NraWxsc2JyaWRnZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MzEwNjY2MTewDv6v7_8YuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFzCq1ndnvD6ZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIzOvLhc-jlQMVQlnrCB0bWzyEEAEYASAAEgIgGfD_BwE&num=1&cid=CAASqwHkaCekO-DG3OIN2nVEC2eqgFLDNuyPDoXZkju3s-8BpYKpHfg2W065KwHZbUGFjDQNr0QFQroChvHcQGmCHwRnyjrqiPbdRsFLySWXBehf_Phd9P5yihTx4Cu_aNG5I5xL9g_d8-ndemeRzF69oKG6cYt5bnph-8zfgkMSZ9bzE0H3drpBheZZZDeTSvwDB2vxHcv5G5GKKtYnHKNgsaPn0vfLcopomDXQvC8&ad_cpn=%5BCPN%5D&sig=AOD64_3oo-XBsX3prHRGqTdoFOZ6F8V7BA&ctype=110&video_id=_dxW2JFDsLM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D
+                    - generic [ref=e173]:
+                      - button "Thái Vân Linh Skills Bridge" [ref=e177]
+                      - generic [ref=e181]:
+                        - generic [ref=e182]: Sponsored
+                        - text: ·
+                      - generic [ref=e184]: Skills Bridge
+                  - button "My Ad Center" [ref=e187]
+                - generic [ref=e195]:
+                  - link "Watch" [ref=e198]:
+                    - /url: /watch?v=_dxW2JFDsLM
+                    - generic [ref=e199]: Watch
+                  - link "Visit site" [ref=e205]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C2pvMhcM9aoyVO8KyrfcPm7bxoQimgtj3hwHtnsifyxWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB9ZjmjD6pAlpMP0ER48Q9qAMEqgS6Ak_QnivNC3EqKCP3sxSknXXXpsNScsx2AEi7Fu3SyuV7pdXxTvB9XqsWXecn4ADQjk8Z3usEqFr6T_j_e0E5ixQEx8sk5Qntrd0E6JwxDH1U4Ypz3RJHKrUdcF13zYeIFCLurtmOxiFIZz_OMKOIGSsm9QjykPhD7muURh8ZlWpPclWWAh_Lw-q3y3YPmbqH8JB6QnCKJ6FUW4-eTMVx51JPtZE4vM4PrNAkKEujs0ARIp5WSyMDkBjWwJ-qcIjKkeULPRYKtU5vzxKX2yPZTVzPj3WCJUHvSmZKACuasdThzB3YIs4plpYZXt9C8BvcJjXtQPAv6MGBfLuSnNDi0D0C_ZnHVD7O4yP90ZjeMp92C_OUW8doEvCxw4v0EhZOzf0cN-pWEHgBTFnRndwDxYmkgacT20MFdRugiAX578TjWJIFDQgSMLPhjoqJ25Xu_QGSBQgIE3jq66_3GKAGVYAH9dC27BiQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfZHhXMkpGRHNMTagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWJjZy4XPo5UDYAGaCTJodHRwczovL3d3dy5za2lsbHNicmlkZ2Uudm4vY29sbGVjdGlvbnMva3ktbmFuZy1habEJBqa1ztsztSvICRfICY8ByAmQAcgJwgGYCwG6C0EIAxAFGBYgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDCXZpdHBlemFhYdALEqIMDCoKCgiO37ECleKxAtIMAhABmg0BEqoNAlZOyA0B0g2aAWh0dHBzOi8vd3d3LnNraWxsc2JyaWRnZS52bi9jb2xsZWN0aW9ucy9reS1uYW5nLWFpP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1wbWF4X3NraWxsc2JyaWRnZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MzEwNjY2MTewDv6v7_8YuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFzCq1ndnvD6ZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIzOvLhc-jlQMVQlnrCB0bWzyEEAEYASAAEgIgGfD_BwE&num=1&cid=CAASqwHkaCekO-DG3OIN2nVEC2eqgFLDNuyPDoXZkju3s-8BpYKpHfg2W065KwHZbUGFjDQNr0QFQroChvHcQGmCHwRnyjrqiPbdRsFLySWXBehf_Phd9P5yihTx4Cu_aNG5I5xL9g_d8-ndemeRzF69oKG6cYt5bnph-8zfgkMSZ9bzE0H3drpBheZZZDeTSvwDB2vxHcv5G5GKKtYnHKNgsaPn0vfLcopomDXQvC8&ad_cpn=%5BCPN%5D&sig=AOD64_3oo-XBsX3prHRGqTdoFOZ6F8V7BA&ctype=110&video_id=_dxW2JFDsLM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D
+                    - generic [ref=e206]: Visit site
+            - generic [ref=e211]:
+              - link [ref=e213] [cursor=pointer]:
+                - /url: /@LeilaGharani
+              - generic [ref=e216]:
+                - link "Leila Gharani Verified @LeilaGharani•3.05M subscribers Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint. You use them every day to automate Excel and your work - so why ..." [ref=e217] [cursor=pointer]:
+                  - /url: /@LeilaGharani
+                  - generic [ref=e218]:
+                    - generic [ref=e219]:
+                      - generic [ref=e222]: Leila Gharani
+                      - img "Verified" [ref=e227]
+                    - generic [ref=e229]: "@LeilaGharani•3.05M subscribers"
+                    - generic [ref=e230]: Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint. You use them every day to automate Excel and your work - so why ...
+                - link "Subscribe" [ref=e235] [cursor=pointer]:
+                  - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DLeila%252BGharani%26continue_action%3DQUFFLUhqbHJnVVpOaTlzb3pXQldxSncyaTZEdVdEUmJaQXxBQ3Jtc0tsRGZZUzIySmxZdVhETGZfTkM0U2RyS2VjakxmNDItSEdIMmx6bTJkdDVYLXdzUTJfbVhFZ1Y5c2UwMFVLeEd5a1g5aERLQ3ZHQlRxVHBuRzBKZ0I1ZEdERUlCaG5wSGR5QVNaeUdhd1ZGWXRycTEzZ2RUOFFrUkswc2VFUTdPR29sN3MxQWNzdXN6amR4VE01NW8wcEM5cmNzeWJrTHB0Y3UtalFDNlpjYUV6Nl9FYlpKcm9lZzFSaW5JNVUzbXAxTF9vdXA&hl=en
+                  - generic [ref=e236]: Subscribe
+            - generic [ref=e241]:
+              - heading "Recent from Leila Gharani" [level=2] [ref=e244]:
+                - generic [ref=e246]: Recent from Leila Gharani
+              - generic [ref=e248]:
+                - generic [ref=e249]:
+                  - generic [ref=e251]:
+                    - link [ref=e253] [cursor=pointer]:
+                      - /url: /watch?v=si61bqW4AEo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                      - img [ref=e255]
+                      - img [ref=e258]:
+                        - generic [ref=e259]: 5:33
+                      - generic:
+                        - generic: Now playing
+                        - generic:
+                          - img
+                    - generic [ref=e260] [cursor=pointer]:
+                      - generic [ref=e261]:
+                        - 'heading "NEW: Copilot in Excel Finally Lets You Personalize It 5 minutes, 33 seconds" [level=3] [ref=e263]':
+                          - 'link "NEW: Copilot in Excel Finally Lets You Personalize It 5 minutes, 33 seconds" [ref=e264]':
+                            - /url: /watch?v=si61bqW4AEo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                            - text: "NEW: Copilot in Excel Finally Lets You Personalize It"
+                        - generic [ref=e267]:
+                          - generic [ref=e268]: 7.2K views
+                          - generic [ref=e269]: •15 hours ago
+                      - generic [ref=e270]:
+                        - link "Go to channel Leila Gharani" [ref=e271]:
+                          - /url: /@LeilaGharani
+                        - generic [ref=e273]:
+                          - link "Leila Gharani" [ref=e277]:
+                            - /url: /@LeilaGharani
+                          - img "Verified" [ref=e282]
+                      - generic [ref=e284]:
+                        - text: Personalize Copilot in Excel so it formats your tables, dates, and numbers your way, automatically. Microsoft just added ...
+                        - tooltip "tooltip"
+                      - generic [ref=e286]:
+                        - img "New" [ref=e289]:
+                          - generic [ref=e290]: New
+                        - img "Closed captions" [ref=e293]:
+                          - generic [ref=e294]: CC
+                      - generic [ref=e297]:
+                        - generic [ref=e298]:
+                          - generic [ref=e302]: 8 chapters
+                          - 'button "What Copilot Gets Wrong by Default | The Formatting I Fix Every Time | New: Copilot in Excel Personalization | The 4 Settings I Changed | Testing It on a Fresh Table | What Copilot Got Right (and Didn''t) | More Personalization Ideas Worth Stealing | Wrap Up" [ref=e303]'
+                        - button "More" [ref=e308]
+                  - generic [ref=e315]:
+                    - link [ref=e317] [cursor=pointer]:
+                      - /url: /watch?v=tsIiiXWqqdo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                    - generic [ref=e319] [cursor=pointer]:
+                      - generic [ref=e320]:
+                        - heading "The \"Autopilot\" Power Query Mistake that Returns Wrong Results 8 minutes, 28 seconds" [level=3] [ref=e322]:
+                          - link "The \"Autopilot\" Power Query Mistake that Returns Wrong Results 8 minutes, 28 seconds" [ref=e323]:
+                            - /url: /watch?v=tsIiiXWqqdo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                            - text: The "Autopilot" Power Query Mistake that Returns Wrong Results
+                        - generic [ref=e326]:
+                          - generic [ref=e327]: 31K views
+                          - generic [ref=e328]: •2 weeks ago
+                      - generic [ref=e329]:
+                        - link "Go to channel Leila Gharani" [ref=e330]:
+                          - /url: /@LeilaGharani
+                        - generic [ref=e332]:
+                          - link "Leila Gharani" [ref=e336]:
+                            - /url: /@LeilaGharani
+                          - img "Verified" [ref=e341]
+                      - generic [ref=e343]:
+                        - text: "Get our brandnew Power Query exercise pack (including the GroupBy method): ..."
+                        - tooltip "tooltip"
+                      - img "Closed captions" [ref=e348]:
+                        - generic [ref=e349]: CC
+                      - generic [ref=e352]:
+                        - generic [ref=e353]:
+                          - generic [ref=e357]: 7 chapters
+                          - 'button "The \"Remove Duplicates\" Power Query Trap | The task: finding the latest stock count | The \"logical\" way (sort + remove duplicates) | Checking the result against the CSV | Why Power Query kept the wrong record | The fix: Table.Buffer | A second method: Group By" [ref=e358]'
+                        - button "More" [ref=e363]
+                - generic "+8 more" [ref=e370] [cursor=pointer]
+          - generic [ref=e377]:
+            - img [ref=e383]
+            - generic [ref=e385] [cursor=pointer]:
+              - generic [ref=e386]:
+                - link "Leila Gharani | Microsoft MVP, Bestselling Instructor | Udemy" [ref=e389]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwjctteFz6OVAxU06RYFHXhULJcYACICCAEQABoCdGw&co=1&ase=2&gclid=EAIaIQobChMI3LbXhc-jlQMVNOkWBR14VCyXEAEYASAAEgKlMvD_BwE&num=1&cid=CAASuwHkaFjU4gN02caJOcK9K86-2jpcTRRY9LSofAbh8uwiEgQ_DXx3JKlAO34JEcND5BfYJRECF43-U4MY_0TNXy8IBumLjR7UAypzLd4dwGrrMli0SymGdvcYB5a3K8hLb9bbsXXw1kWITVVWaeih3sBD9EjK_xw3J6O9TqSgKEogN0T-RBRquKYnStA-PWIlchhx-AJ_wd1t8sHSCcS5skwtZgtSZSJjeQcjwGvALpl0ETS2PwUEYBs4CWnR&cce=2&category=acrcp_v1_32&sig=AOD64_0Ad2EM5TysrmCcNshVpX81difr2Q&adurl=https://www.udemy.com/user/leila-gharani/%3Fpersist_locale%26locale%3Dfr_FR%26utm_campaign%3DSearch_DSA_GammaCatchall_NonP_la.EN_cc.ROW-English%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-English%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_169801645584_._ad_700876640599_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21341313808&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+                - link "Find the right instructor for you. Choose from many topics, skill levels, and languages. Join millions of learners from around the world..." [ref=e392]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwjctteFz6OVAxU06RYFHXhULJcYACICCAEQABoCdGw&co=1&ase=2&gclid=EAIaIQobChMI3LbXhc-jlQMVNOkWBR14VCyXEAEYASAAEgKlMvD_BwE&num=1&cid=CAASuwHkaFjU4gN02caJOcK9K86-2jpcTRRY9LSofAbh8uwiEgQ_DXx3JKlAO34JEcND5BfYJRECF43-U4MY_0TNXy8IBumLjR7UAypzLd4dwGrrMli0SymGdvcYB5a3K8hLb9bbsXXw1kWITVVWaeih3sBD9EjK_xw3J6O9TqSgKEogN0T-RBRquKYnStA-PWIlchhx-AJ_wd1t8sHSCcS5skwtZgtSZSJjeQcjwGvALpl0ETS2PwUEYBs4CWnR&cce=2&category=acrcp_v1_32&sig=AOD64_0Ad2EM5TysrmCcNshVpX81difr2Q&adurl=https://www.udemy.com/user/leila-gharani/%3Fpersist_locale%26locale%3Dfr_FR%26utm_campaign%3DSearch_DSA_GammaCatchall_NonP_la.EN_cc.ROW-English%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-English%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_169801645584_._ad_700876640599_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21341313808&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=7
+                - generic [ref=e393]:
+                  - generic [ref=e395]:
+                    - generic [ref=e396]: Sponsored
+                    - text: ·
+                  - generic [ref=e398]: https://www.udemy.com/
+              - button "My Ad Center" [ref=e401]
+          - generic [ref=e408]:
+            - generic [ref=e409]:
+              - generic [ref=e412]:
+                - img [ref=e414]
+                - heading "Recent from Leila Gharani" [level=2] [ref=e417]
+              - generic [ref=e419]:
+                - generic [ref=e422]:
+                  - link [ref=e423] [cursor=pointer]:
+                    - /url: /shorts/dqewd9bLFIU
+                    - img [ref=e428]:
+                      - generic [ref=e429]: New
+                  - generic [ref=e430] [cursor=pointer]:
+                    - link "It's not the sound of your voice." [ref=e431]:
+                      - /url: /shorts/dqewd9bLFIU
+                    - generic [ref=e432]: 19K views
+                  - button "More actions" [ref=e434] [cursor=pointer]
+                - generic [ref=e442]:
+                  - link [ref=e443] [cursor=pointer]:
+                    - /url: /shorts/lnDGrYsLLcg
+                  - generic [ref=e447] [cursor=pointer]:
+                    - link "Stop Using Bullet Points (Do This Instead)" [ref=e448]:
+                      - /url: /shorts/lnDGrYsLLcg
+                    - generic [ref=e449]: 73K views
+                  - button "More actions" [ref=e451] [cursor=pointer]
+                - generic [ref=e459]:
+                  - link [ref=e460] [cursor=pointer]:
+                    - /url: /shorts/Jfl4J3FagNc
+                  - generic [ref=e464] [cursor=pointer]:
+                    - link "Work hard and you'll be noticed" [ref=e465]:
+                      - /url: /shorts/Jfl4J3FagNc
+                    - generic [ref=e466]: 74K views
+                  - button "More actions" [ref=e468] [cursor=pointer]
+                - generic [ref=e476]:
+                  - link [ref=e477] [cursor=pointer]:
+                    - /url: /shorts/bQVsg7km9eE
+                  - generic [ref=e481] [cursor=pointer]:
+                    - link "Stop Copying & Pasting Like This! 🛑" [ref=e482]:
+                      - /url: /shorts/bQVsg7km9eE
+                    - generic [ref=e483]: 154K views
+                  - button "More actions" [ref=e485] [cursor=pointer]
+                - generic [ref=e493]:
+                  - link [ref=e494] [cursor=pointer]:
+                    - /url: /shorts/QR0LTb2pcsk
+                  - generic [ref=e498] [cursor=pointer]:
+                    - link "Stop scrolling through your data for 4-digit codes" [ref=e499]:
+                      - /url: /shorts/QR0LTb2pcsk
+                    - generic [ref=e500]: 61K views
+                  - button "More actions" [ref=e502] [cursor=pointer]
+              - button "Show more" [ref=e511] [cursor=pointer]:
+                - generic [ref=e512]: Show more
+            - generic [ref=e519]:
+              - link [ref=e521] [cursor=pointer]:
+                - /url: /watch?v=7eqGp_K4hIE&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+              - generic [ref=e523] [cursor=pointer]:
+                - generic [ref=e524]:
+                  - heading "Stop Sending Ugly Pivot Tables to Your Boss 16 minutes" [level=3] [ref=e526]:
+                    - link "Stop Sending Ugly Pivot Tables to Your Boss 16 minutes" [ref=e527]:
+                      - /url: /watch?v=7eqGp_K4hIE&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                      - text: Stop Sending Ugly Pivot Tables to Your Boss
+                  - generic [ref=e530]:
+                    - generic [ref=e531]: 601K views
+                    - generic [ref=e532]: •2 months ago
+                - generic [ref=e533]:
+                  - link "Go to channel Leila Gharani" [ref=e534]:
+                    - /url: /@LeilaGharani
+                  - generic [ref=e535]:
+                    - link "Leila Gharani" [ref=e539]:
+                      - /url: /@LeilaGharani
+                    - img "Verified" [ref=e544]
+                - generic [ref=e546]:
+                  - text: 500000+ enrolled in our courses. Join them https://link.xelplus.com/yt-d-all-courses Tired of copying and pasting Pivot Table ...
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e551]:
+                  - generic [ref=e552]: CC
+                - generic [ref=e555]:
+                  - generic [ref=e556]:
+                    - generic [ref=e560]: 12 chapters
+                    - 'button "The problem with standard Pivot Tables | Setting up the source data and initial Pivot Table | Adding a Calculated Field for Variance (Budget vs. Actual) | Improving the layout: Blank rows and compact forms | Removing clutter: Disabling buttons and field headers | Renaming Grand Totals and fixing header errors | Creating a Custom Pivot Table Style from scratch | Modifying borders and vertical separators for a clean look | Visualizing Variance with Emojis and Custom Number Formatting | Essential Settings: Disabling Auto-Fit and handling blanks/errors | Testing dynamicity: Adding new data to the report | How to copy your custom style to other workbooks" [ref=e561]'
+                  - button "More" [ref=e566]
+            - generic [ref=e573]:
+              - link [ref=e575] [cursor=pointer]:
+                - /url: /watch?v=x7mzOYEn0XA&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+              - generic [ref=e577] [cursor=pointer]:
+                - generic [ref=e578]:
+                  - heading "Learn to Automate Everything with Power Query in Excel (Download Files) 27 minutes" [level=3] [ref=e580]:
+                    - link "Learn to Automate Everything with Power Query in Excel (Download Files) 27 minutes" [ref=e581]:
+                      - /url: /watch?v=x7mzOYEn0XA&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                      - text: Learn to Automate Everything with Power Query in Excel (Download Files)
+                  - generic [ref=e584]:
+                    - generic [ref=e585]: 713K views
+                    - generic [ref=e586]: •11 months ago
+                - generic [ref=e587]:
+                  - link "Go to channel Leila Gharani" [ref=e588]:
+                    - /url: /@LeilaGharani
+                  - generic [ref=e589]:
+                    - link "Leila Gharani" [ref=e593]:
+                      - /url: /@LeilaGharani
+                    - img "Verified" [ref=e598]
+                - generic [ref=e600]:
+                  - text: Join our bestselling Power Query course https://www.xelplus.com/course/excel-power-query/ Download the sample files and ...
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e605]:
+                  - generic [ref=e606]: CC
+                - generic [ref=e609]:
+                  - generic [ref=e610]:
+                    - generic [ref=e614]: 16 chapters
+                    - 'button "Why you need Power Query to save time | Cleaning messy data: Removing blanks and double headers | Where to find Power Query in Excel (Get & Transform) | Connecting to external Excel workbooks | Navigating the Power Query Editor and Applied Steps | How to remove top rows and promote headers | Using the Column Quality tool for data auditing | Removing blank rows and filling down empty cells | Formatting data: Replacing values and changing case | Performing calculations within Power Query | Loading cleaned data back into Excel | How to automatically refresh your data | Combining multiple CSV files from a folder | Adding quarter numbers and extension filters | Unpivoting reports into proper data sets | Creating and refreshing Pivot Tables from queries" [ref=e615]'
+                  - button "More" [ref=e620]
+            - generic [ref=e626]:
+              - generic [ref=e629]:
+                - img [ref=e631]
+                - heading "Shorts" [level=2] [ref=e634]
+              - generic [ref=e636]:
+                - generic [ref=e639]:
+                  - link [ref=e640] [cursor=pointer]:
+                    - /url: /shorts/AFLHhROTgZM
+                  - generic [ref=e644] [cursor=pointer]:
+                    - 'link "When you realize Excel can do this 👀 #excel40" [ref=e645]':
+                      - /url: /shorts/AFLHhROTgZM
+                    - generic [ref=e646]: 124K views
+                  - button "More actions" [ref=e648] [cursor=pointer]
+                - generic [ref=e656]:
+                  - link [ref=e657] [cursor=pointer]:
+                    - /url: /shorts/JZewxiKFplk
+                  - generic [ref=e661] [cursor=pointer]:
+                    - 'link "How to Create a Dynamic Numbered List in Excel #shorts" [ref=e662]':
+                      - /url: /shorts/JZewxiKFplk
+                    - generic [ref=e663]: 5.7M views
+                  - button "More actions" [ref=e665] [cursor=pointer]
+                - generic [ref=e673]:
+                  - link [ref=e674] [cursor=pointer]:
+                    - /url: /shorts/_f69T15uwcs
+                  - generic [ref=e678] [cursor=pointer]:
+                    - 'link "Learn how to Solve a Rubik''s Cube once and for all #shorts" [ref=e679]':
+                      - /url: /shorts/_f69T15uwcs
+                    - generic [ref=e680]: 72K views
+                  - button "More actions" [ref=e682] [cursor=pointer]
+                - generic [ref=e690]:
+                  - link [ref=e691] [cursor=pointer]:
+                    - /url: /shorts/WY_y0apzeGs
+                  - generic [ref=e695] [cursor=pointer]:
+                    - 'link "TOP 10 Excel Shortcuts in 1 Minute #shorts" [ref=e696]':
+                      - /url: /shorts/WY_y0apzeGs
+                    - generic [ref=e697]: 989K views
+                  - button "More actions" [ref=e699] [cursor=pointer]
+                - generic [ref=e707]:
+                  - link [ref=e708] [cursor=pointer]:
+                    - /url: /shorts/eTHtfDQmWvQ
+                  - generic [ref=e712] [cursor=pointer]:
+                    - 'link "How to Freeze Panes in Excel (freeze rows and columns) #shorts" [ref=e713]':
+                      - /url: /shorts/eTHtfDQmWvQ
+                    - generic [ref=e714]: 250K views
+                  - button "More actions" [ref=e716] [cursor=pointer]
+  - generic [ref=e747]:
+    - link:
+      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C2pvMhcM9aoyVO8KyrfcPm7bxoQimgtj3hwHtnsifyxWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaAB9ZjmjD6pAlpMP0ER48Q9qAMEqgS6Ak_QnivNC3EqKCP3sxSknXXXpsNScsx2AEi7Fu3SyuV7pdXxTvB9XqsWXecn4ADQjk8Z3usEqFr6T_j_e0E5ixQEx8sk5Qntrd0E6JwxDH1U4Ypz3RJHKrUdcF13zYeIFCLurtmOxiFIZz_OMKOIGSsm9QjykPhD7muURh8ZlWpPclWWAh_Lw-q3y3YPmbqH8JB6QnCKJ6FUW4-eTMVx51JPtZE4vM4PrNAkKEujs0ARIp5WSyMDkBjWwJ-qcIjKkeULPRYKtU5vzxKX2yPZTVzPj3WCJUHvSmZKACuasdThzB3YIs4plpYZXt9C8BvcJjXtQPAv6MGBfLuSnNDi0D0C_ZnHVD7O4yP90ZjeMp92C_OUW8doEvCxw4v0EhZOzf0cN-pWEHgBTFnRndwDxYmkgacT20MFdRugiAX578TjWJIFDQgSMLPhjoqJ25Xu_QGSBQgIE3jq66_3GKAGVYAH9dC27BiQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfZHhXMkpGRHNMTagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWJjZy4XPo5UDYAGaCTJodHRwczovL3d3dy5za2lsbHNicmlkZ2Uudm4vY29sbGVjdGlvbnMva3ktbmFuZy1habEJBqa1ztsztSvICRfICY8ByAmQAcgJwgGYCwG6C0EIAxAFGBYgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDCXZpdHBlemFhYdALEqIMDCoKCgiO37ECleKxAtIMAhABmg0BEqoNAlZOyA0B0g2aAWh0dHBzOi8vd3d3LnNraWxsc2JyaWRnZS52bi9jb2xsZWN0aW9ucy9reS1uYW5nLWFpP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1wbWF4X3NraWxsc2JyaWRnZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MzEwNjY2MTewDv6v7_8YuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFzCq1ndnvD6ZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIzOvLhc-jlQMVQlnrCB0bWzyEEAEYASAAEgIgGfD_BwE&num=1&cid=CAASqwHkaCekO-DG3OIN2nVEC2eqgFLDNuyPDoXZkju3s-8BpYKpHfg2W065KwHZbUGFjDQNr0QFQroChvHcQGmCHwRnyjrqiPbdRsFLySWXBehf_Phd9P5yihTx4Cu_aNG5I5xL9g_d8-ndemeRzF69oKG6cYt5bnph-8zfgkMSZ9bzE0H3drpBheZZZDeTSvwDB2vxHcv5G5GKKtYnHKNgsaPn0vfLcopomDXQvC8&ad_cpn=%5BCPN%5D&sig=AOD64_3oo-XBsX3prHRGqTdoFOZ6F8V7BA&ctype=110&video_id=_dxW2JFDsLM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D
+      - generic [ref=e748] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic:
+              - img

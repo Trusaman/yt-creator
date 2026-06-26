@@ -1,0 +1,318 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: Computergaga
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@Computergaga
+          - generic [ref=e150]:
+            - link "Computergaga @Computergaga•128K subscribers Welcome to my channel where you can expect videos on Excel tips and formulas to help you in your day to day work. Videos on ..." [ref=e151] [cursor=pointer]:
+              - /url: /@Computergaga
+              - generic [ref=e152]:
+                - generic [ref=e156]: Computergaga
+                - generic [ref=e157]: "@Computergaga•128K subscribers"
+                - generic [ref=e158]: Welcome to my channel where you can expect videos on Excel tips and formulas to help you in your day to day work. Videos on ...
+            - link "Subscribe" [ref=e163] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DComputergaga%26continue_action%3DQUFFLUhqbk5pQnd1N21VUHdFem5iajFYaVNnMjZhTGZtd3xBQ3Jtc0ttQjFvVWdIS290Z0Rrd0FldDV0TXkyMFJBVndFVXlTdUJ4YlZUYl9BcXdPbFpFQk1lZ3d1alhyNVRUcUJYWE1ROXU2UDBtUTB3RFdoMDJ0TVpEV1VJaEtoUzdYWFY3US1sVzhaRFgwR2d1Tkt1SVUzTHVEQVdOMEhqdUxtd0NsVGVBdElFQnc4RkEzVjRzM253eld0SC1NNUhxV29nRHk2UUtPREtpejFFaE84VjFkMHZXRFVCX1ZsWVprZGlheGlOWVhRb2I&hl=en
+              - generic [ref=e164]: Subscribe
+        - generic [ref=e168]:
+          - generic [ref=e171]:
+            - img [ref=e173]
+            - heading "Recent from Computergaga" [level=2] [ref=e176]
+          - generic [ref=e178]:
+            - generic [ref=e181]:
+              - link [ref=e182] [cursor=pointer]:
+                - /url: /shorts/G9fFcq5RrP0
+                - img [ref=e187]:
+                  - generic [ref=e188]: New
+              - generic [ref=e189] [cursor=pointer]:
+                - 'link "Excel Tips #214: Dynamic Group Banding in Excel (Better Than Banded Rows!)" [ref=e190]':
+                  - /url: /shorts/G9fFcq5RrP0
+                - generic [ref=e191]: 3.3K views
+              - button "More actions" [ref=e193] [cursor=pointer]
+            - generic [ref=e201]:
+              - link [ref=e202] [cursor=pointer]:
+                - /url: /shorts/_YnWyA50JMs
+              - generic [ref=e206] [cursor=pointer]:
+                - 'link "Excel Tips #213: How to Create a Dynamic Calendar in Excel 👉 (With Automatic Notes)" [ref=e207]':
+                  - /url: /shorts/_YnWyA50JMs
+                - generic [ref=e208]: 4.2K views
+              - button "More actions" [ref=e210] [cursor=pointer]
+            - generic [ref=e218]:
+              - link [ref=e219] [cursor=pointer]:
+                - /url: /shorts/vBIQEC__q7s
+              - generic [ref=e223] [cursor=pointer]:
+                - 'link "Excel Tips #212: Excel Habit Tracker That Updates Automatically ✅" [ref=e224]':
+                  - /url: /shorts/vBIQEC__q7s
+                - generic [ref=e225]: 2.4K views
+              - button "More actions" [ref=e227] [cursor=pointer]
+            - generic [ref=e235]:
+              - link [ref=e236] [cursor=pointer]:
+                - /url: /shorts/eKJz1q-hjos
+              - generic [ref=e240] [cursor=pointer]:
+                - 'link "Excel Tips #211: Create a Circular Progress Chart in Excel 🤯" [ref=e241]':
+                  - /url: /shorts/eKJz1q-hjos
+                - generic [ref=e242]: 3.8K views
+              - button "More actions" [ref=e244] [cursor=pointer]
+            - generic [ref=e252]:
+              - link [ref=e253] [cursor=pointer]:
+                - /url: /shorts/E_ULVheQ0RU
+              - generic [ref=e257] [cursor=pointer]:
+                - 'link "Excel Tips #210:🚨 Your Hidden Excel Sheets Aren''t Actually Hidden! (Do This Instead)" [ref=e258]':
+                  - /url: /shorts/E_ULVheQ0RU
+                - generic [ref=e259]: 2.9K views
+              - button "More actions" [ref=e261] [cursor=pointer]
+          - button "Show more" [ref=e270] [cursor=pointer]:
+            - generic [ref=e271]: Show more
+        - generic [ref=e277]:
+          - generic [ref=e280]:
+            - img [ref=e282]
+            - heading "Shorts" [level=2] [ref=e285]
+          - generic [ref=e287]:
+            - generic [ref=e290]:
+              - link [ref=e291] [cursor=pointer]:
+                - /url: /shorts/sf_Gcj_XPAY
+              - generic [ref=e295] [cursor=pointer]:
+                - 'link "Excel Tips #37: Bar Charts Made Easy – Design Like a Pro! 📊" [ref=e296]':
+                  - /url: /shorts/sf_Gcj_XPAY
+                - generic [ref=e297]: 2.3K views
+              - button "More actions" [ref=e299] [cursor=pointer]
+            - generic [ref=e307]:
+              - link [ref=e308] [cursor=pointer]:
+                - /url: /shorts/5Z7CPC_daVI
+              - generic [ref=e312] [cursor=pointer]:
+                - 'link "Excel Tips #153: How to Make an Invoice in Excel 🤔" [ref=e313]':
+                  - /url: /shorts/5Z7CPC_daVI
+                - generic [ref=e314]: 3.9K views
+              - button "More actions" [ref=e316] [cursor=pointer]
+            - generic [ref=e324]:
+              - link [ref=e325] [cursor=pointer]:
+                - /url: /shorts/RI2DIvQ2Lbw
+              - generic [ref=e329] [cursor=pointer]:
+                - 'link "Excel Tips #77: Top 3 Excel Pro Tips You Need To Know 💡" [ref=e330]':
+                  - /url: /shorts/RI2DIvQ2Lbw
+                - generic [ref=e331]: 2.5K views
+              - button "More actions" [ref=e333] [cursor=pointer]
+            - generic [ref=e341]:
+              - link [ref=e342] [cursor=pointer]:
+                - /url: /shorts/0_W4N3mkNEE
+              - generic [ref=e346] [cursor=pointer]:
+                - 'link "Excel Tips #30 Make Excel Charts Interactive with Slicers! 🚀📊" [ref=e347]':
+                  - /url: /shorts/0_W4N3mkNEE
+                - generic [ref=e348]: 2K views
+              - button "More actions" [ref=e350] [cursor=pointer]
+            - generic [ref=e358]:
+              - link [ref=e359] [cursor=pointer]:
+                - /url: /shorts/FtTLSj2iOBo
+              - generic [ref=e363] [cursor=pointer]:
+                - link "EASY Count Unique Formula in Excel 🚀" [ref=e364]:
+                  - /url: /shorts/FtTLSj2iOBo
+                - generic [ref=e365]: 4.7K views
+              - button "More actions" [ref=e367] [cursor=pointer]
+        - generic [ref=e374] [cursor=pointer]:
+          - link [ref=e375]:
+            - /url: /watch?v=_uQDxzLPNbo&list=PLltsfUU5YxPzm8SCzO6ajr_eV-GqU8Rc-
+            - generic [ref=e387]: 15 videos
+          - generic [ref=e390]:
+            - heading "Computergaga" [level=3] [ref=e391]:
+              - link "Computergaga" [ref=e392]:
+                - /url: /watch?v=_uQDxzLPNbo&list=PLltsfUU5YxPzm8SCzO6ajr_eV-GqU8Rc-
+            - generic [ref=e394]:
+              - group [ref=e395]:
+                - link "Debbie" [ref=e398]:
+                  - /url: /@debbie6085
+                - generic [ref=e399]: •
+                - link "Playlist" [ref=e402]:
+                  - /url: /@debbie6085
+              - group [ref=e403]
+              - group [ref=e404]:
+                - link "Combine Tables from Multiple Worksheets with Excel.CurrentWorkbook() · 10:13" [ref=e406]:
+                  - /url: /watch?v=_uQDxzLPNbo&list=PLltsfUU5YxPzm8SCzO6ajr_eV-GqU8Rc-&pp=0gcJCcsE0aJEHMZM
+              - group [ref=e407]:
+                - link "Drop Down List of Hyperlinks - Excel Hyperlinks Tip · 8:13" [ref=e409]:
+                  - /url: /watch?v=LTWvuIWMbhc&list=PLltsfUU5YxPzm8SCzO6ajr_eV-GqU8Rc-
+              - group [ref=e410]
+              - group [ref=e411]:
+                - link "View full playlist" [ref=e414]:
+                  - /url: /playlist?list=PLltsfUU5YxPzm8SCzO6ajr_eV-GqU8Rc-
+        - generic [ref=e416] [cursor=pointer]:
+          - link [ref=e417]:
+            - /url: /watch?v=L5_3hbgrAtM&list=PLxv7tqbNjU9Veb-WHFch2FeyUPwJtPpKo
+            - generic [ref=e429]: 57 videos
+          - generic [ref=e432]:
+            - heading "London Excel Meetup" [level=3] [ref=e433]:
+              - link "London Excel Meetup" [ref=e434]:
+                - /url: /watch?v=L5_3hbgrAtM&list=PLxv7tqbNjU9Veb-WHFch2FeyUPwJtPpKo
+            - generic [ref=e436]:
+              - group [ref=e437]:
+                - link "Computergaga" [ref=e440]:
+                  - /url: /@Computergaga
+                - generic [ref=e441]: •
+                - link "Playlist" [ref=e444]:
+                  - /url: /@Computergaga
+              - group [ref=e445]
+              - group [ref=e446]:
+                - link "All the Cool Things you can do in Power Query Online | Alex Powers · 1:23:30" [ref=e448]:
+                  - /url: /watch?v=L5_3hbgrAtM&list=PLxv7tqbNjU9Veb-WHFch2FeyUPwJtPpKo
+              - group [ref=e449]:
+                - link "Best Excel Tricks from Malina Cierzniewska-Skweres - 13th January 2021 · 1:20:09" [ref=e451]:
+                  - /url: /watch?v=XtRRSHjAeSo&list=PLxv7tqbNjU9Veb-WHFch2FeyUPwJtPpKo
+              - group [ref=e452]
+              - group [ref=e453]:
+                - link "View full playlist" [ref=e456]:
+                  - /url: /playlist?list=PLxv7tqbNjU9Veb-WHFch2FeyUPwJtPpKo
+        - generic [ref=e458]:
+          - link [ref=e460] [cursor=pointer]:
+            - /url: /watch?v=euzheB5BfTQ&pp=ygUMQ29tcHV0ZXJnYWdh
+          - generic [ref=e462] [cursor=pointer]:
+            - generic [ref=e463]:
+              - heading "Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function 10 minutes, 56 seconds" [level=3] [ref=e465]:
+                - link "Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function 10 minutes, 56 seconds" [ref=e466]:
+                  - /url: /watch?v=euzheB5BfTQ&pp=ygUMQ29tcHV0ZXJnYWdh
+                  - text: Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function
+              - generic [ref=e469]:
+                - generic [ref=e470]: 634K views
+                - generic [ref=e471]: •1 year ago
+            - generic [ref=e472]:
+              - link "Go to channel Computergaga" [ref=e473]:
+                - /url: /@Computergaga
+              - link "Computergaga" [ref=e478]:
+                - /url: /@Computergaga
+            - generic [ref=e479]:
+              - text: The TRIMRANGE function and dot operator in Excel are game changers. They will change how you write formulas in Excel.
+              - tooltip "tooltip"
+            - generic [ref=e482]:
+              - generic [ref=e483]:
+                - generic [ref=e487]: 7 chapters
+                - button "Pitfalls of dragging formulas in Excel | TRIMRANGE function in Excel | Introducing the dot operator in Excel | Trimming entire column references | DROP function to remove headers | Dot operator with rows | Dynamic formula expansion" [ref=e488]
+              - button "More" [ref=e493]
+        - generic [ref=e499]:
+          - generic [ref=e502]:
+            - img [ref=e504]
+            - heading "Shorts" [level=2] [ref=e507]
+          - generic [ref=e508]:
+            - generic [ref=e509]:
+              - generic [ref=e512]:
+                - link [ref=e513] [cursor=pointer]:
+                  - /url: /shorts/FtTLSj2iOBo
+                - generic [ref=e517] [cursor=pointer]:
+                  - link "EASY Count Unique Formula in Excel 🚀" [ref=e518]:
+                    - /url: /shorts/FtTLSj2iOBo
+                  - generic [ref=e519]: 4.7K views
+                - button "More actions" [ref=e521] [cursor=pointer]
+              - generic [ref=e529]:
+                - link [ref=e530] [cursor=pointer]:
+                  - /url: /shorts/qa2YZJEZt90
+                - generic [ref=e534] [cursor=pointer]:
+                  - link "Excel Goal Seek to Determine Maximum Loan Amount 💰" [ref=e535]:
+                    - /url: /shorts/qa2YZJEZt90
+                  - generic [ref=e536]: 3.3K views
+                - button "More actions" [ref=e538] [cursor=pointer]
+              - generic [ref=e546]:
+                - link [ref=e547] [cursor=pointer]:
+                  - /url: /shorts/3AeygaqF6Ns
+                - generic [ref=e551] [cursor=pointer]:
+                  - 'link "Excel Tips #86: Track Your Stock in Excel Like a Pro!" [ref=e552]':
+                    - /url: /shorts/3AeygaqF6Ns
+                  - generic [ref=e553]: 2.6K views
+                - button "More actions" [ref=e555] [cursor=pointer]
+              - generic [ref=e563]:
+                - link [ref=e564] [cursor=pointer]:
+                  - /url: /shorts/0L313ANnbFU
+                - generic [ref=e568] [cursor=pointer]:
+                  - 'link "Excel Tips #149: How to Add Images to Dropdown List in Excel ✨" [ref=e569]':
+                    - /url: /shorts/0L313ANnbFU
+                  - generic [ref=e570]: 8.5K views
+                - button "More actions" [ref=e572] [cursor=pointer]
+              - generic [ref=e580]:
+                - link [ref=e581] [cursor=pointer]:
+                  - /url: /shorts/uAMYAZs4NkA
+                - generic [ref=e585] [cursor=pointer]:
+                  - 'link "Excel Tips #135: Translate Any Language Instantly in Excel! 🌍" [ref=e586]':
+                    - /url: /shorts/uAMYAZs4NkA
+                  - generic [ref=e587]: 4.6K views
+                - button "More actions" [ref=e589] [cursor=pointer]
+            - generic [ref=e595]:
+              - generic [ref=e598]:
+                - link [ref=e599] [cursor=pointer]:
+                  - /url: /shorts/3T6iWxtqe5A
+                - generic [ref=e603] [cursor=pointer]:
+                  - link "BEST Excel Chart Trick 🤩 Chart Templates in Excel" [ref=e604]:
+                    - /url: /shorts/3T6iWxtqe5A
+                  - generic [ref=e605]: 2.8K views
+                - button "More actions" [ref=e607] [cursor=pointer]
+              - generic [ref=e615]:
+                - link [ref=e616] [cursor=pointer]:
+                  - /url: /shorts/P3mzLRcOjDs
+                - generic [ref=e620] [cursor=pointer]:
+                  - link "Create MULTIPLE Formula Columns with Copilot in Excel (SINGLE Copilot Prompt)" [ref=e621]:
+                    - /url: /shorts/P3mzLRcOjDs
+                  - generic [ref=e622]: 2.5K views
+                - button "More actions" [ref=e624] [cursor=pointer]
+              - generic [ref=e632]:
+                - link [ref=e633] [cursor=pointer]:
+                  - /url: /shorts/_zOeuIJp-yw
+                - generic [ref=e637] [cursor=pointer]:
+                  - link "Percentage of Total Formula in Excel | EASY Formula Example" [ref=e638]:
+                    - /url: /shorts/_zOeuIJp-yw
+                  - generic [ref=e639]: 62K views
+                - button "More actions" [ref=e641] [cursor=pointer]
+              - generic [ref=e649]:
+                - link [ref=e650] [cursor=pointer]:
+                  - /url: /shorts/IzTIgW1kqU0
+                - generic [ref=e654] [cursor=pointer]:
+                  - 'link "Excel Tips #140: How to Create Professional Charts in Excel 📊" [ref=e655]':
+                    - /url: /shorts/IzTIgW1kqU0
+                  - generic [ref=e656]: 9.9K views
+                - button "More actions" [ref=e658] [cursor=pointer]
+              - generic [ref=e666]:
+                - link [ref=e667] [cursor=pointer]:
+                  - /url: /shorts/kOsY6kLTNQM
+                - generic [ref=e671] [cursor=pointer]:
+                  - link "Interactive Checklist in Excel (Auto-highlight completed tasks ✔️)" [ref=e672]:
+                    - /url: /shorts/kOsY6kLTNQM
+                  - generic [ref=e673]: 2.8K views
+                - button "More actions" [ref=e675] [cursor=pointer]
+          - button "Show more" [ref=e684] [cursor=pointer]:
+            - generic [ref=e685]: Show more

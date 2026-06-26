@@ -1,0 +1,146 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - combobox [expanded] [ref=e18]: Melissa de Korte
+            - button [ref=e20] [cursor=pointer]
+          - button "Search" [ref=e25] [cursor=pointer]
+  - navigation [ref=e32]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - tablist [ref=e42]:
+            - tab "All" [selected] [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: All
+            - tab "Shorts" [ref=e55] [cursor=pointer]:
+              - generic [ref=e57]: Shorts
+            - tab "Unwatched" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Unwatched
+            - tab "Watched" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Watched
+            - tab "Videos" [ref=e82] [cursor=pointer]:
+              - generic [ref=e84]: Videos
+            - tab "Recently uploaded" [ref=e91] [cursor=pointer]:
+              - generic [ref=e93]: Recently uploaded
+            - tab "Live" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]: Live
+          - button "Next" [ref=e110] [cursor=pointer]
+        - generic [ref=e117]:
+          - button "Search filters" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - link [ref=e135] [cursor=pointer]:
+            - /url: /@melissa_de_korte
+          - generic [ref=e138]:
+            - link "Melissa de Korte @melissa_de_korte•591 subscribers Hi I'm Melissa de Korte, and this channel is here to help you learn Power Query without fear. If you use Excel or Power BI and ..." [ref=e139] [cursor=pointer]:
+              - /url: /@melissa_de_korte
+              - generic [ref=e140]:
+                - generic [ref=e144]: Melissa de Korte
+                - generic [ref=e145]: "@melissa_de_korte•591 subscribers"
+                - generic [ref=e146]: Hi I'm Melissa de Korte, and this channel is here to help you learn Power Query without fear. If you use Excel or Power BI and ...
+            - link "Subscribe" [ref=e151] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMelissa%252Bde%252BKorte%26continue_action%3DQUFFLUhqbUVsVU8yS1RNOHBmdHBlM19SbmR2OHl2dzNkQXxBQ3Jtc0tsaU1HZjJJMnhYZTRtOFFxMTkydC04MVExNmFTeC1kdWJKX3o2V3dyc1NUT1VKdTdUVUFGcEltTHFqZzl2NkNDbXJvWnJPZ1NDQ0xEWW9fOUZGYmJ3eFdud05YWVBXOFhnb3drQzBuZ2tPeUFEdXpzcExpb1JjTmJrWmx6Z1ozYnFldUowcllHMTdMYW13NzlHWnAzU1NvWm9ZNG54eTNlcFZrYU9TTk1FSlhWb2JZMzBnX01zaUszNW5IOUFna3ZJZnVmVTQ&hl=en
+              - generic [ref=e152]: Subscribe
+        - generic [ref=e157]:
+          - link [ref=e159] [cursor=pointer]:
+            - /url: /watch?v=Gn6Y0jc3T5w&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+          - generic [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]:
+              - heading "EVG2025 - 33 - Melissa de Korte - Prep Your Data Like a Pro 46 minutes" [level=3] [ref=e164]:
+                - link "EVG2025 - 33 - Melissa de Korte - Prep Your Data Like a Pro 46 minutes" [ref=e165]:
+                  - /url: /watch?v=Gn6Y0jc3T5w&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+                  - text: EVG2025 - 33 - Melissa de Korte - Prep Your Data Like a Pro
+              - generic [ref=e168]:
+                - generic [ref=e169]: 352 views
+                - generic [ref=e170]: •8 months ago
+            - generic [ref=e171]:
+              - link "Go to channel SumProduct" [ref=e172]:
+                - /url: /@SumProductOnline
+              - link "SumProduct" [ref=e177]:
+                - /url: /@SumProductOnline
+            - generic [ref=e178]:
+              - text: Still hunting through past files for that one fix? Done re-creating the same logic over and over again? In this session we'll work ...
+              - tooltip "tooltip"
+        - generic [ref=e180]:
+          - link [ref=e182] [cursor=pointer]:
+            - /url: /watch?v=qWnGpQJdQ3Q&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+          - generic [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]:
+              - heading "Split Column with List.Zip - Based on Character Positions in Power Query. 1 minute, 13 seconds" [level=3] [ref=e187]:
+                - link "Split Column with List.Zip - Based on Character Positions in Power Query. 1 minute, 13 seconds" [ref=e188]:
+                  - /url: /watch?v=qWnGpQJdQ3Q&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+                  - text: Split Column with List.Zip - Based on Character Positions in Power Query.
+              - generic [ref=e191]:
+                - generic [ref=e192]: 33 views
+                - generic [ref=e193]: •9 hours ago
+            - generic [ref=e194]:
+              - link "Go to channel Melissa de Korte" [ref=e195]:
+                - /url: /@melissa_de_korte
+              - link "Melissa de Korte" [ref=e200]:
+                - /url: /@melissa_de_korte
+            - generic [ref=e201]:
+              - text: "In this Power Query Quick Build, we solve a column split challenge using `List.Zip`. The task is to split each ID into three columns ..."
+              - tooltip "tooltip"
+            - img "New" [ref=e206]:
+              - generic [ref=e207]: New
+        - generic [ref=e209]:
+          - heading "Recent from Melissa de Korte" [level=2] [ref=e212]:
+            - generic [ref=e214]: Recent from Melissa de Korte
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - generic [ref=e219]:
+                - link [ref=e221] [cursor=pointer]:
+                  - /url: /shorts/muySqF7sf9w
+                - generic [ref=e223] [cursor=pointer]:
+                  - generic [ref=e224]:
+                    - 'heading "Extended Date Table Update: New Home by Melissa de Korte 127 views 3 days ago 59 seconds - play Short" [level=3] [ref=e226]':
+                      - 'link "Extended Date Table Update: New Home by Melissa de Korte 127 views 3 days ago 59 seconds - play Short" [ref=e227]':
+                        - /url: /shorts/muySqF7sf9w
+                        - text: "Extended Date Table Update: New Home"
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: 127 views
+                      - generic [ref=e232]: •3 days ago
+                  - generic [ref=e233]:
+                    - link "Go to channel Melissa de Korte" [ref=e234]:
+                      - /url: /@melissa_de_korte
+                    - link "Melissa de Korte" [ref=e239]:
+                      - /url: /@melissa_de_korte
+                  - generic [ref=e240]:
+                    - text: The Extended Date Table (Power Query, M function) has moved. With the Enterprise DNA forum retired, the Power Query M ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e245]:
+                    - generic [ref=e246]: New
+              - generic [ref=e248]:
+                - link [ref=e250] [cursor=pointer]:
+                  - /url: /watch?v=2BeL2F8avEY&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+                - generic [ref=e252] [cursor=pointer]:
+                  - generic [ref=e253]:
+                    - heading "Text Wrangling with List.Zip - Replace Masked Characters in Power Query. 1 minute, 6 seconds" [level=3] [ref=e255]:
+                      - link "Text Wrangling with List.Zip - Replace Masked Characters in Power Query. 1 minute, 6 seconds" [ref=e256]:
+                        - /url: /watch?v=2BeL2F8avEY&pp=ygUQTWVsaXNzYSBkZSBLb3J0ZQ%3D%3D
+                        - text: Text Wrangling with List.Zip - Replace Masked Characters in Power Query.
+                    - generic [ref=e259]:
+                      - generic [ref=e260]: 227 views
+                      - generic [ref=e261]: •7 days ago
+                  - generic [ref=e262]:
+                    - link "Go to channel Melissa de Korte" [ref=e263]:
+                      - /url: /@melissa_de_korte
+                    - link "Melissa de Korte" [ref=e268]:
+                      - /url: /@melissa_de_korte
+                  - generic [ref=e269]:
+                    - text: In this Power Query Quick Build, we solve a small text challenge. Column A contains strings where some letters are masked with ...
+                    - tooltip "tooltip"
+            - generic "+7 more" [ref=e271] [cursor=pointer]

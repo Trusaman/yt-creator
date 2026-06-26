@@ -1,0 +1,529 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540ExcelSifu%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "ExcelSifu" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@ExcelSifu"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "3.02 thousand subscribers" [ref=e93]: 3.02K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 170 videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: The purpose of this channel is to share various topics and case studies on Microsoft Excel. The potential topics are Excel Tips, Formulas, Shortcuts, PivotTable, PowerPivot, PowerQuery, VBA/Macro and beyond.
+          - button "Description. The purpose of this channel is to share various topics and c...tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - generic [ref=e102]:
+          - link "LinkedIn" [ref=e105] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbjdRT3I3ZHpKWWZHMl9OejhfblVOVzVLNVo3Z3xBQ3Jtc0trTmdoYk5ILVB4UDdzbzJ5OGJJaThjbDVuaXBTbWlBUDhubUpUQzZFeWNzMm1RdGxoSGw2cGtwSEJqUW50WTllVHFsLW1TS0RkUDROeEZqRDZ2TnJuRGd0bzZZOF82YngzS0FXZ2RPdnN0Xzl0QVRpYw&q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fexcelsifu%2F
+            - img [ref=e107]
+            - text: LinkedIn
+          - button "and 4 more links" [ref=e110] [cursor=pointer]
+        - button "Subscribe" [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]: Subscribe
+      - tablist [ref=e122]:
+        - button [ref=e123] [cursor=pointer]:
+          - generic [ref=e124]:
+            - img
+        - tablist [ref=e128]:
+          - tab "Home" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Home
+          - tab "Videos" [selected] [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Videos
+          - tab "Live" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: Live
+          - tab "Courses" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Courses
+          - tab "Playlists" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Playlists
+          - tab "Posts" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Posts
+          - button "Search" [ref=e144] [cursor=pointer]
+        - button [ref=e148] [cursor=pointer]:
+          - generic [ref=e149]:
+            - img
+    - generic [ref=e152]:
+      - tablist [ref=e155]:
+        - tab "Latest" [selected] [ref=e158] [cursor=pointer]:
+          - generic [ref=e160]: Latest
+        - tab "Popular" [ref=e166] [cursor=pointer]:
+          - generic [ref=e168]: Popular
+        - tab "Oldest" [ref=e174] [cursor=pointer]:
+          - generic [ref=e176]: Oldest
+      - generic [ref=e180]:
+        - generic [ref=e184] [cursor=pointer]:
+          - link [ref=e185]:
+            - /url: /watch?v=BLL96flVaEU
+            - generic [ref=e192]: 2:02:54
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - heading "ROCK Your Data with Power Query | Group Study 4 | Excel Sifu" [level=3] [ref=e196]:
+                - link "ROCK Your Data with Power Query | Group Study 4 | Excel Sifu 2 hours, 2 minutes" [ref=e197]:
+                  - /url: /watch?v=BLL96flVaEU
+                  - text: ROCK Your Data with Power Query | Group Study 4 | Excel Sifu
+              - group [ref=e200]:
+                - generic [ref=e201]: 40 views
+                - generic [ref=e202]: •
+                - generic "5 days ago" [ref=e203]
+            - button "More actions" [ref=e206]
+        - generic [ref=e215] [cursor=pointer]:
+          - link [ref=e216]:
+            - /url: /watch?v=Ymy_-xvsuyU
+            - generic [ref=e223]: 7:39
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - heading "Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu" [level=3] [ref=e227]:
+                - link "Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu 7 minutes, 39 seconds" [ref=e228]:
+                  - /url: /watch?v=Ymy_-xvsuyU
+                  - text: Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu
+              - group [ref=e231]:
+                - generic [ref=e232]: 37 views
+                - generic [ref=e233]: •
+                - generic "2 weeks ago" [ref=e234]
+            - button "More actions" [ref=e237]
+        - generic [ref=e246] [cursor=pointer]:
+          - link [ref=e247]:
+            - /url: /watch?v=zzsBdVwkk0Y
+            - generic [ref=e254]: 1:54:49
+          - generic [ref=e256]:
+            - generic [ref=e257]:
+              - heading "ROCK Your Data with Power Query | Group Study 3 | Excel Sifu" [level=3] [ref=e258]:
+                - link "ROCK Your Data with Power Query | Group Study 3 | Excel Sifu 1 hour, 54 minutes" [ref=e259]:
+                  - /url: /watch?v=zzsBdVwkk0Y
+                  - text: ROCK Your Data with Power Query | Group Study 3 | Excel Sifu
+              - group [ref=e262]:
+                - generic [ref=e263]: 82 views
+                - generic [ref=e264]: •
+                - generic "3 weeks ago" [ref=e265]
+            - button "More actions" [ref=e268]
+        - generic [ref=e277] [cursor=pointer]:
+          - link [ref=e278]:
+            - /url: /watch?v=Un45jbd8ehE
+            - generic [ref=e285]: 1:48:52
+          - generic [ref=e287]:
+            - generic [ref=e288]:
+              - heading "ROCK Your Data with Power Query | Group Study 2 | Excel Sifu" [level=3] [ref=e289]:
+                - link "ROCK Your Data with Power Query | Group Study 2 | Excel Sifu 1 hour, 48 minutes" [ref=e290]:
+                  - /url: /watch?v=Un45jbd8ehE
+                  - text: ROCK Your Data with Power Query | Group Study 2 | Excel Sifu
+              - group [ref=e293]:
+                - generic [ref=e294]: 68 views
+                - generic [ref=e295]: •
+                - generic "1 month ago" [ref=e296]
+            - button "More actions" [ref=e299]
+        - generic [ref=e308] [cursor=pointer]:
+          - link [ref=e309]:
+            - /url: /watch?v=fFXWzI4832Q
+            - generic [ref=e316]: 22:04
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - heading "AMA 2026.05.14 | Simplify Large Positive / Negative Numbers to M, K | YY.MM Calculation | Excel Sifu" [level=3] [ref=e320]:
+                - link "AMA 2026.05.14 | Simplify Large Positive / Negative Numbers to M, K | YY.MM Calculation | Excel Sifu 22 minutes" [ref=e321]:
+                  - /url: /watch?v=fFXWzI4832Q
+                  - text: AMA 2026.05.14 | Simplify Large Positive / Negative Numbers to M, K | YY.MM Calculation | Excel Sifu
+              - group [ref=e324]:
+                - generic [ref=e325]: 23 views
+                - generic [ref=e326]: •
+                - generic "1 month ago" [ref=e327]
+            - button "More actions" [ref=e330]
+        - generic [ref=e339] [cursor=pointer]:
+          - link [ref=e340]:
+            - /url: /watch?v=fu0w61M5T2A
+            - generic [ref=e347]: 1:55:14
+          - generic [ref=e349]:
+            - generic [ref=e350]:
+              - heading "ROCK Your Data with Power Query | Group Study 1 | NTW 2026 | Excel Sifu" [level=3] [ref=e351]:
+                - link "ROCK Your Data with Power Query | Group Study 1 | NTW 2026 | Excel Sifu 1 hour, 55 minutes" [ref=e352]:
+                  - /url: /watch?v=fu0w61M5T2A
+                  - text: ROCK Your Data with Power Query | Group Study 1 | NTW 2026 | Excel Sifu
+              - group [ref=e355]:
+                - generic [ref=e356]: 83 views
+                - generic [ref=e357]: •
+                - generic "2 months ago" [ref=e358]
+            - button "More actions" [ref=e361]
+        - generic [ref=e370] [cursor=pointer]:
+          - link [ref=e371]:
+            - /url: /watch?v=bQHfqKCYFbE
+            - generic [ref=e378]: 1:54:32
+          - generic [ref=e380]:
+            - generic [ref=e381]:
+              - heading "The Recipe of an Effective HR Dashboard | Excel for HR | NTW 2026 | Excel Sifu" [level=3] [ref=e382]:
+                - link "The Recipe of an Effective HR Dashboard | Excel for HR | NTW 2026 | Excel Sifu 1 hour, 54 minutes" [ref=e383]:
+                  - /url: /watch?v=bQHfqKCYFbE
+                  - text: The Recipe of an Effective HR Dashboard | Excel for HR | NTW 2026 | Excel Sifu
+              - group [ref=e386]:
+                - generic [ref=e387]: 93 views
+                - generic [ref=e388]: •
+                - generic "2 months ago" [ref=e389]
+            - button "More actions" [ref=e392]
+        - generic [ref=e401] [cursor=pointer]:
+          - link [ref=e402]:
+            - /url: /watch?v=6oku2obd2W8
+            - generic [ref=e409]: 1:54:58
+          - generic [ref=e411]:
+            - generic [ref=e412]:
+              - heading "NTW 2026 | ROCK Your Data with Power Query - Jump Start Power Query | Excel Sifu" [level=3] [ref=e413]:
+                - link "NTW 2026 | ROCK Your Data with Power Query - Jump Start Power Query | Excel Sifu 1 hour, 54 minutes" [ref=e414]:
+                  - /url: /watch?v=6oku2obd2W8
+                  - text: NTW 2026 | ROCK Your Data with Power Query - Jump Start Power Query | Excel Sifu
+              - group [ref=e417]:
+                - generic [ref=e418]: 154 views
+                - generic [ref=e419]: •
+                - generic "2 months ago" [ref=e420]
+            - button "More actions" [ref=e423]
+        - generic [ref=e432] [cursor=pointer]:
+          - link [ref=e433]:
+            - /url: /watch?v=8Tt6a6Bgc8Y
+            - generic [ref=e440]: 1:58:15
+          - generic [ref=e442]:
+            - generic [ref=e443]:
+              - heading "NTW 2026 | HR Dashboard - Bridge HR and Business | Excel Sifu" [level=3] [ref=e444]:
+                - link "NTW 2026 | HR Dashboard - Bridge HR and Business | Excel Sifu 1 hour, 58 minutes" [ref=e445]:
+                  - /url: /watch?v=8Tt6a6Bgc8Y
+                  - text: NTW 2026 | HR Dashboard - Bridge HR and Business | Excel Sifu
+              - group [ref=e448]:
+                - generic [ref=e449]: 94 views
+                - generic [ref=e450]: •
+                - generic "2 months ago" [ref=e451]
+            - button "More actions" [ref=e454]
+        - generic [ref=e463] [cursor=pointer]:
+          - link [ref=e464]:
+            - /url: /watch?v=5xP2gw2R59w
+            - generic [ref=e471]: 1:02:40
+          - generic [ref=e473]:
+            - generic [ref=e474]:
+              - heading "AMA 2026.04.09 | Combine Tabs from Files | Reverse VLOOKUP | Lookup Questions | Excel Sifu" [level=3] [ref=e475]:
+                - link "AMA 2026.04.09 | Combine Tabs from Files | Reverse VLOOKUP | Lookup Questions | Excel Sifu 1 hour, 2 minutes" [ref=e476]:
+                  - /url: /watch?v=5xP2gw2R59w
+                  - text: AMA 2026.04.09 | Combine Tabs from Files | Reverse VLOOKUP | Lookup Questions | Excel Sifu
+              - group [ref=e479]:
+                - generic [ref=e480]: 58 views
+                - generic [ref=e481]: •
+                - generic "2 months ago" [ref=e482]
+            - button "More actions" [ref=e485]
+        - generic [ref=e494] [cursor=pointer]:
+          - link [ref=e495]:
+            - /url: /watch?v=H4DWZHrS9tc
+            - generic [ref=e502]: 1:46
+          - generic [ref=e504]:
+            - generic [ref=e505]:
+              - heading "Tai Choo Tack | Speaker Showreel | Excel Sifu" [level=3] [ref=e506]:
+                - link "Tai Choo Tack | Speaker Showreel | Excel Sifu 1 minute, 46 seconds" [ref=e507]:
+                  - /url: /watch?v=H4DWZHrS9tc
+                  - text: Tai Choo Tack | Speaker Showreel | Excel Sifu
+              - group [ref=e510]:
+                - generic [ref=e511]: 13 views
+                - generic [ref=e512]: •
+                - generic "3 months ago" [ref=e513]
+            - button "More actions" [ref=e516]
+        - generic [ref=e525] [cursor=pointer]:
+          - link [ref=e526]:
+            - /url: /watch?v=4FbuKc4bniM
+            - generic [ref=e533]: 2:36
+          - generic [ref=e535]:
+            - generic [ref=e536]:
+              - heading "Excel for HR | Cohort 2 | ExcelSifu" [level=3] [ref=e537]:
+                - link "Excel for HR | Cohort 2 | ExcelSifu 2 minutes, 36 seconds" [ref=e538]:
+                  - /url: /watch?v=4FbuKc4bniM
+                  - text: Excel for HR | Cohort 2 | ExcelSifu
+              - group [ref=e541]:
+                - generic [ref=e542]: 41 views
+                - generic [ref=e543]: •
+                - generic "3 months ago" [ref=e544]
+            - button "More actions" [ref=e547]
+        - generic [ref=e556] [cursor=pointer]:
+          - link [ref=e557]:
+            - /url: /watch?v=QaKLUY8-VsQ&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e564]: 2:50
+          - generic [ref=e566]:
+            - generic [ref=e567]:
+              - heading "Excel for HR | Cohort 1 | ExcelSifu" [level=3] [ref=e568]:
+                - link "Excel for HR | Cohort 1 | ExcelSifu 2 minutes, 50 seconds" [ref=e569]:
+                  - /url: /watch?v=QaKLUY8-VsQ&pp=0gcJCUELAYcqIYzv
+                  - text: Excel for HR | Cohort 1 | ExcelSifu
+              - group [ref=e572]:
+                - generic [ref=e573]: 26 views
+                - generic [ref=e574]: •
+                - generic "3 months ago" [ref=e575]
+            - button "More actions" [ref=e578]
+        - generic [ref=e587] [cursor=pointer]:
+          - link [ref=e588]:
+            - /url: /watch?v=arxUZ_2lQjQ
+            - generic [ref=e595]: 34:34
+          - generic [ref=e597]:
+            - generic [ref=e598]:
+              - heading "Practical Macro Questions Answered | AMA 2026 Jan | Excel Sifu" [level=3] [ref=e599]:
+                - link "Practical Macro Questions Answered | AMA 2026 Jan | Excel Sifu 34 minutes" [ref=e600]:
+                  - /url: /watch?v=arxUZ_2lQjQ
+                  - text: Practical Macro Questions Answered | AMA 2026 Jan | Excel Sifu
+              - group [ref=e603]:
+                - generic [ref=e604]: 138 views
+                - generic [ref=e605]: •
+                - generic "4 months ago" [ref=e606]
+            - button "More actions" [ref=e609]
+        - generic [ref=e618] [cursor=pointer]:
+          - link [ref=e619]:
+            - /url: /watch?v=oy8baHlNhXg
+            - generic [ref=e626]: 2:50:36
+          - generic [ref=e628]:
+            - generic [ref=e629]:
+              - heading "NTW 2026 | The Essential of Macro Automation in Excel | Excel Sifu" [level=3] [ref=e630]:
+                - link "NTW 2026 | The Essential of Macro Automation in Excel | Excel Sifu 2 hours, 50 minutes" [ref=e631]:
+                  - /url: /watch?v=oy8baHlNhXg
+                  - text: NTW 2026 | The Essential of Macro Automation in Excel | Excel Sifu
+              - group [ref=e634]:
+                - generic [ref=e635]: 116 views
+                - generic [ref=e636]: •
+                - generic "5 months ago" [ref=e637]
+            - button "More actions" [ref=e640]
+        - generic [ref=e649] [cursor=pointer]:
+          - link [ref=e650]:
+            - /url: /watch?v=fcyFmg3xM5I
+            - generic [ref=e657]: 1:00:34
+          - generic [ref=e659]:
+            - generic [ref=e660]:
+              - heading "AMA 2025.11.12 | Consolidate Multiple Invoices, PivotTable, Power Pivot | Excel Sifu" [level=3] [ref=e661]:
+                - link "AMA 2025.11.12 | Consolidate Multiple Invoices, PivotTable, Power Pivot | Excel Sifu 1 hour" [ref=e662]:
+                  - /url: /watch?v=fcyFmg3xM5I
+                  - text: AMA 2025.11.12 | Consolidate Multiple Invoices, PivotTable, Power Pivot | Excel Sifu
+              - group [ref=e665]:
+                - generic [ref=e666]: 80 views
+                - generic [ref=e667]: •
+                - generic "6 months ago" [ref=e668]
+            - button "More actions" [ref=e671]
+        - generic [ref=e680] [cursor=pointer]:
+          - link [ref=e681]:
+            - /url: /watch?v=O9pLBEnCyco
+            - generic [ref=e688]: 1:19:15
+          - generic [ref=e690]:
+            - generic [ref=e691]:
+              - heading "Essential Data Processing | Excel Intermediate Series | Excel Sifu" [level=3] [ref=e692]:
+                - link "Essential Data Processing | Excel Intermediate Series | Excel Sifu 1 hour, 19 minutes" [ref=e693]:
+                  - /url: /watch?v=O9pLBEnCyco
+                  - text: Essential Data Processing | Excel Intermediate Series | Excel Sifu
+              - group [ref=e696]:
+                - generic [ref=e697]: 122 views
+                - generic [ref=e698]: •
+                - generic "7 months ago" [ref=e699]
+            - button "More actions" [ref=e702]
+        - generic [ref=e711] [cursor=pointer]:
+          - link [ref=e712]:
+            - /url: /watch?v=GJx7Fw6D5Y8
+            - generic [ref=e719]: 1:38:39
+          - generic [ref=e721]:
+            - generic [ref=e722]:
+              - heading "The RSM of Excel Dashboard | NTW 2025.11.14 | Excel Sifu" [level=3] [ref=e723]:
+                - link "The RSM of Excel Dashboard | NTW 2025.11.14 | Excel Sifu 1 hour, 38 minutes" [ref=e724]:
+                  - /url: /watch?v=GJx7Fw6D5Y8
+                  - text: The RSM of Excel Dashboard | NTW 2025.11.14 | Excel Sifu
+              - group [ref=e727]:
+                - generic [ref=e728]: 142 views
+                - generic [ref=e729]: •
+                - generic "7 months ago" [ref=e730]
+            - button "More actions" [ref=e733]
+        - generic [ref=e742] [cursor=pointer]:
+          - link [ref=e743]:
+            - /url: /watch?v=cauj7xQnRyY
+            - generic [ref=e750]: 1:00:42
+          - generic [ref=e752]:
+            - generic [ref=e753]:
+              - heading "AMA 2025.11.13 | Format NRIC, Standardize Mobile No, Risk Register | Excel Sifu" [level=3] [ref=e754]:
+                - link "AMA 2025.11.13 | Format NRIC, Standardize Mobile No, Risk Register | Excel Sifu 1 hour" [ref=e755]:
+                  - /url: /watch?v=cauj7xQnRyY
+                  - text: AMA 2025.11.13 | Format NRIC, Standardize Mobile No, Risk Register | Excel Sifu
+              - group [ref=e758]:
+                - generic [ref=e759]: 47 views
+                - generic [ref=e760]: •
+                - generic "7 months ago" [ref=e761]
+            - button "More actions" [ref=e764]
+        - generic [ref=e773] [cursor=pointer]:
+          - link [ref=e774]:
+            - /url: /watch?v=W4Pwero9xPA
+            - generic [ref=e781]: 1:14:02
+          - generic [ref=e783]:
+            - generic [ref=e784]:
+              - heading "VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu" [level=3] [ref=e785]:
+                - link "VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu 1 hour, 14 minutes" [ref=e786]:
+                  - /url: /watch?v=W4Pwero9xPA
+                  - text: VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu
+              - group [ref=e789]:
+                - generic [ref=e790]: 181 views
+                - generic [ref=e791]: •
+                - generic "7 months ago" [ref=e792]
+            - button "More actions" [ref=e795]
+        - generic [ref=e804] [cursor=pointer]:
+          - link [ref=e805]:
+            - /url: /watch?v=y_Pi6f5TkIs
+            - generic [ref=e812]: 1:04:04
+          - generic [ref=e814]:
+            - generic [ref=e815]:
+              - heading "AMA 2025.10.09 | Excel Sifu" [level=3] [ref=e816]:
+                - link "AMA 2025.10.09 | Excel Sifu 1 hour, 4 minutes" [ref=e817]:
+                  - /url: /watch?v=y_Pi6f5TkIs
+                  - text: AMA 2025.10.09 | Excel Sifu
+              - group [ref=e820]:
+                - generic [ref=e821]: 16 views
+                - generic [ref=e822]: •
+                - generic "8 months ago" [ref=e823]
+            - button "More actions" [ref=e826]
+        - generic [ref=e835] [cursor=pointer]:
+          - link [ref=e836]:
+            - /url: /watch?v=peuEEB-ubtc
+            - generic [ref=e843]: 6:17
+          - generic [ref=e845]:
+            - generic [ref=e846]:
+              - heading "Demostration of Excel Automation | Excel Sifu" [level=3] [ref=e847]:
+                - link "Demostration of Excel Automation | Excel Sifu 6 minutes, 17 seconds" [ref=e848]:
+                  - /url: /watch?v=peuEEB-ubtc
+                  - text: Demostration of Excel Automation | Excel Sifu
+              - group [ref=e851]:
+                - generic [ref=e852]: 71 views
+                - generic [ref=e853]: •
+                - generic "8 months ago" [ref=e854]
+            - button "More actions" [ref=e857]
+        - generic [ref=e866] [cursor=pointer]:
+          - link [ref=e867]:
+            - /url: /watch?v=BwhyA3yFZGo
+            - generic [ref=e874]: 1:00:08
+          - generic [ref=e876]:
+            - generic [ref=e877]:
+              - heading "AMA 2025.09.11 | Different Scenarios of Power Query | Excel Sifu" [level=3] [ref=e878]:
+                - link "AMA 2025.09.11 | Different Scenarios of Power Query | Excel Sifu 1 hour" [ref=e879]:
+                  - /url: /watch?v=BwhyA3yFZGo
+                  - text: AMA 2025.09.11 | Different Scenarios of Power Query | Excel Sifu
+              - group [ref=e882]:
+                - generic [ref=e883]: 43 views
+                - generic [ref=e884]: •
+                - generic "9 months ago" [ref=e885]
+            - button "More actions" [ref=e888]
+        - generic [ref=e897] [cursor=pointer]:
+          - link [ref=e898]:
+            - /url: /watch?v=qm7mwHneLAM
+            - generic [ref=e905]: 1:03:34
+          - generic [ref=e907]:
+            - generic [ref=e908]:
+              - heading "AMA 2025.08.14 | File Protection, Import PDF, Troubleshooting, FILTER | Excel Sifu" [level=3] [ref=e909]:
+                - link "AMA 2025.08.14 | File Protection, Import PDF, Troubleshooting, FILTER | Excel Sifu 1 hour, 3 minutes" [ref=e910]:
+                  - /url: /watch?v=qm7mwHneLAM
+                  - text: AMA 2025.08.14 | File Protection, Import PDF, Troubleshooting, FILTER | Excel Sifu
+              - group [ref=e913]:
+                - generic [ref=e914]: 38 views
+                - generic [ref=e915]: •
+                - generic "10 months ago" [ref=e916]
+            - button "More actions" [ref=e919]
+        - generic [ref=e928] [cursor=pointer]:
+          - link [ref=e929]:
+            - /url: /watch?v=fkNQLzLcRNo
+            - generic [ref=e936]: 21:01
+          - generic [ref=e938]:
+            - generic [ref=e939]:
+              - heading "AMA 2025.07.10 | Talent Grid and Checking Overworked Staff | Excel Sifu" [level=3] [ref=e940]:
+                - link "AMA 2025.07.10 | Talent Grid and Checking Overworked Staff | Excel Sifu 21 minutes" [ref=e941]:
+                  - /url: /watch?v=fkNQLzLcRNo
+                  - text: AMA 2025.07.10 | Talent Grid and Checking Overworked Staff | Excel Sifu
+              - group [ref=e944]:
+                - generic [ref=e945]: 65 views
+                - generic [ref=e946]: •
+                - generic "11 months ago" [ref=e947]
+            - button "More actions" [ref=e950]
+        - generic [ref=e959] [cursor=pointer]:
+          - link [ref=e960]:
+            - /url: /watch?v=W_ValJrLY74
+            - generic [ref=e967]: 35:42
+          - generic [ref=e969]:
+            - generic [ref=e970]:
+              - heading "AMA | 2025.06.12 | Excel Sifu" [level=3] [ref=e971]:
+                - link "AMA | 2025.06.12 | Excel Sifu 35 minutes" [ref=e972]:
+                  - /url: /watch?v=W_ValJrLY74
+                  - text: AMA | 2025.06.12 | Excel Sifu
+              - group [ref=e975]:
+                - generic [ref=e976]: 33 views
+                - generic [ref=e977]: •
+                - generic "1 year ago" [ref=e978]
+            - button "More actions" [ref=e981]
+        - generic [ref=e990] [cursor=pointer]:
+          - link [ref=e991]:
+            - /url: /watch?v=8N9tirGYrjI
+            - generic [ref=e998]: 8:47
+          - generic [ref=e1000]:
+            - generic [ref=e1001]:
+              - heading "MAPS Convention 2025 | Insightful Story - Elevate the Impact of Stories with Data | Excel Sifu" [level=3] [ref=e1002]:
+                - link "MAPS Convention 2025 | Insightful Story - Elevate the Impact of Stories with Data | Excel Sifu 8 minutes, 47 seconds" [ref=e1003]:
+                  - /url: /watch?v=8N9tirGYrjI
+                  - text: MAPS Convention 2025 | Insightful Story - Elevate the Impact of Stories with Data | Excel Sifu
+              - group [ref=e1006]:
+                - generic [ref=e1007]: 25 views
+                - generic [ref=e1008]: •
+                - generic "1 year ago" [ref=e1009]
+            - button "More actions" [ref=e1012]
+        - generic [ref=e1021] [cursor=pointer]:
+          - link [ref=e1022]:
+            - /url: /watch?v=Y73ypJFc94U
+            - generic [ref=e1029]: 2:57:00
+          - generic [ref=e1031]:
+            - generic [ref=e1032]:
+              - heading "NTW 2025 | ROCK Your Data with Power Query in MAC | Excel Sifu" [level=3] [ref=e1033]:
+                - link "NTW 2025 | ROCK Your Data with Power Query in MAC | Excel Sifu 2 hours, 57 minutes" [ref=e1034]:
+                  - /url: /watch?v=Y73ypJFc94U
+                  - text: NTW 2025 | ROCK Your Data with Power Query in MAC | Excel Sifu
+              - group [ref=e1037]:
+                - generic [ref=e1038]: 117 views
+                - generic [ref=e1039]: •
+                - generic "1 year ago" [ref=e1040]
+            - button "More actions" [ref=e1043]
+        - generic [ref=e1052] [cursor=pointer]:
+          - link [ref=e1053]:
+            - /url: /watch?v=gjkFSdLv5cM&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1060]: 3:16:56
+          - generic [ref=e1062]:
+            - generic [ref=e1063]:
+              - heading "NTW 2025 | Excel Macro Automation with AI | Excel Sifu" [level=3] [ref=e1064]:
+                - link "NTW 2025 | Excel Macro Automation with AI | Excel Sifu 3 hours, 16 minutes" [ref=e1065]:
+                  - /url: /watch?v=gjkFSdLv5cM&pp=0gcJCUELAYcqIYzv
+                  - text: NTW 2025 | Excel Macro Automation with AI | Excel Sifu
+              - group [ref=e1068]:
+                - generic [ref=e1069]: 260 views
+                - generic [ref=e1070]: •
+                - generic "1 year ago" [ref=e1071]
+            - button "More actions" [ref=e1074]
+        - generic [ref=e1083] [cursor=pointer]:
+          - link [ref=e1084]:
+            - /url: /watch?v=14x7Iv4__SA
+            - generic [ref=e1091]: 8:33
+          - generic [ref=e1093]:
+            - generic [ref=e1094]:
+              - heading "HR Data Analysis - Finding Staff Movement Between Two Excel Files | Excel Sifu" [level=3] [ref=e1095]:
+                - link "HR Data Analysis - Finding Staff Movement Between Two Excel Files | Excel Sifu 8 minutes, 33 seconds" [ref=e1096]:
+                  - /url: /watch?v=14x7Iv4__SA
+                  - text: HR Data Analysis - Finding Staff Movement Between Two Excel Files | Excel Sifu
+              - group [ref=e1099]:
+                - generic [ref=e1100]: 175 views
+                - generic [ref=e1101]: •
+                - generic "1 year ago" [ref=e1102]
+            - button "More actions" [ref=e1105]

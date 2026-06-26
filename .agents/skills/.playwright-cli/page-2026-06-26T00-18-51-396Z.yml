@@ -1,0 +1,529 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540excelchamps%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Excel Champs" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@excelchamps"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "22.7 thousand subscribers" [ref=e93]: 22.7K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 322 videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. This YouTube Channel is my Excel home with all the Excel, Data Analysis, and Automation tutorials.
+          - button "Description. Hi, Excel Folks, I am Puneet Gogia. I am a Microsoft MVP. Th...tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - generic [ref=e102]:
+          - link "excelchamps.com/free" [ref=e105] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbDZXYVhKdEhkZGcySFN6eldSbnJwbTQ1ZnZIZ3xBQ3Jtc0ttdFh6MzNLcm40V0ZlODFZNnloMGcxa0x6b0VsejlVYTFYNy02ODhTdXpsWU1ZYXZyZ3FoX3JibGI3ek9fVFhDUWRXb2RQWDNFajl0OVpmNTZ3Vl9RbmEwV1R0WE1Za09rRUNfMVF2N1RzQm5rMXVYQQ&q=https%3A%2F%2Fexcelchamps.com%2Ffree%2F
+            - img [ref=e107]
+            - text: excelchamps.com/free
+          - button "and 4 more links" [ref=e110] [cursor=pointer]
+        - generic [ref=e111]:
+          - button "Subscribe" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: Subscribe
+          - link "Community" [ref=e121] [cursor=pointer]:
+            - /url: /@excelchamps/community
+            - generic [ref=e124]: Community
+      - tablist [ref=e131]:
+        - tablist [ref=e135]:
+          - tab "Home" [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]: Home
+          - tab "Videos" [selected] [ref=e138] [cursor=pointer]:
+            - generic [ref=e139]: Videos
+          - tab "Shorts" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]: Shorts
+          - tab "Live" [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]: Live
+          - tab "Courses" [ref=e144] [cursor=pointer]:
+            - generic [ref=e145]: Courses
+          - tab "Playlists" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: Playlists
+          - tab "Posts" [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: Posts
+          - button "Search" [ref=e153] [cursor=pointer]
+    - generic [ref=e160]:
+      - tablist [ref=e163]:
+        - tab "Latest" [selected] [ref=e166] [cursor=pointer]:
+          - generic [ref=e168]: Latest
+        - tab "Popular" [ref=e174] [cursor=pointer]:
+          - generic [ref=e176]: Popular
+        - tab "Oldest" [ref=e182] [cursor=pointer]:
+          - generic [ref=e184]: Oldest
+      - generic [ref=e188]:
+        - generic [ref=e192] [cursor=pointer]:
+          - link [ref=e193]:
+            - /url: /watch?v=9JpgW3GRc_Q
+            - generic [ref=e200]: 12:39
+          - generic [ref=e202]:
+            - generic [ref=e203]:
+              - heading "10 Mind Blowing Excel Tricks I Wish I Knew Earlier" [level=3] [ref=e204]:
+                - link "10 Mind Blowing Excel Tricks I Wish I Knew Earlier 12 minutes, 39 seconds" [ref=e205]:
+                  - /url: /watch?v=9JpgW3GRc_Q
+                  - text: 10 Mind Blowing Excel Tricks I Wish I Knew Earlier
+              - group [ref=e208]:
+                - generic [ref=e209]: 21K views
+                - generic [ref=e210]: •
+                - generic "4 days ago" [ref=e211]
+            - button "More actions" [ref=e214]
+        - generic [ref=e223] [cursor=pointer]:
+          - link [ref=e224]:
+            - /url: /watch?v=nPKy7u6G14s
+            - generic [ref=e231]: 4:57
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - heading "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel" [level=3] [ref=e235]:
+                - link "I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel 4 minutes, 57 seconds" [ref=e236]:
+                  - /url: /watch?v=nPKy7u6G14s
+                  - text: I Stopped Using XLOOKUP After Discovering This (You Should Too) | Excel
+              - group [ref=e239]:
+                - generic [ref=e240]: 22K views
+                - generic [ref=e241]: •
+                - generic "11 days ago" [ref=e242]
+            - button "More actions" [ref=e245]
+        - generic [ref=e254] [cursor=pointer]:
+          - link [ref=e255]:
+            - /url: /watch?v=bNi8YjKyn4k
+            - generic [ref=e262]: 3:30
+          - generic [ref=e264]:
+            - generic [ref=e265]:
+              - heading "This AI Excel Dashboard Blows my Mind (My Job Might Be Over)" [level=3] [ref=e266]:
+                - link "This AI Excel Dashboard Blows my Mind (My Job Might Be Over) 3 minutes, 30 seconds" [ref=e267]:
+                  - /url: /watch?v=bNi8YjKyn4k
+                  - text: This AI Excel Dashboard Blows my Mind (My Job Might Be Over)
+              - group [ref=e270]:
+                - generic [ref=e271]: 331 views
+                - generic [ref=e272]: •
+                - generic "2 weeks ago" [ref=e273]
+            - button "More actions" [ref=e276]
+        - generic [ref=e285] [cursor=pointer]:
+          - link [ref=e286]:
+            - /url: /watch?v=9WQX3oHzTEg
+            - generic [ref=e293]: 8:25
+          - generic [ref=e295]:
+            - generic [ref=e296]:
+              - heading "I Automated the Most Useless Excel Task (you should too)" [level=3] [ref=e297]:
+                - link "I Automated the Most Useless Excel Task (you should too) 8 minutes, 25 seconds" [ref=e298]:
+                  - /url: /watch?v=9WQX3oHzTEg
+                  - text: I Automated the Most Useless Excel Task (you should too)
+              - group [ref=e301]:
+                - generic [ref=e302]: 509 views
+                - generic [ref=e303]: •
+                - generic "3 weeks ago" [ref=e304]
+            - button "More actions" [ref=e307]
+        - generic [ref=e316] [cursor=pointer]:
+          - link [ref=e317]:
+            - /url: /watch?v=6DrbI8tTfwA&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e324]: 2:02:52
+          - generic [ref=e326]:
+            - generic [ref=e327]:
+              - heading "Power Query for Beginners - (Complete Masterclass + Practice Files)" [level=3] [ref=e328]:
+                - link "Power Query for Beginners - (Complete Masterclass + Practice Files) 2 hours, 2 minutes" [ref=e329]:
+                  - /url: /watch?v=6DrbI8tTfwA&pp=0gcJCUELAYcqIYzv
+                  - text: Power Query for Beginners - (Complete Masterclass + Practice Files)
+              - group [ref=e332]:
+                - generic [ref=e333]: 2.5K views
+                - generic [ref=e334]: •
+                - generic "1 month ago" [ref=e335]
+            - button "More actions" [ref=e338]
+        - generic [ref=e347] [cursor=pointer]:
+          - link [ref=e348]:
+            - /url: /watch?v=uBF9d9Ad43w&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e355]: 11:25
+          - generic [ref=e357]:
+            - generic [ref=e358]:
+              - heading "This Excel Automation Saved My Job (Got Promoted Too)" [level=3] [ref=e359]:
+                - link "This Excel Automation Saved My Job (Got Promoted Too) 11 minutes, 25 seconds" [ref=e360]:
+                  - /url: /watch?v=uBF9d9Ad43w&pp=0gcJCUELAYcqIYzv
+                  - text: This Excel Automation Saved My Job (Got Promoted Too)
+              - group [ref=e363]:
+                - generic [ref=e364]: 854 views
+                - generic [ref=e365]: •
+                - generic "1 month ago" [ref=e366]
+            - button "More actions" [ref=e369]
+        - generic [ref=e378] [cursor=pointer]:
+          - link [ref=e379]:
+            - /url: /watch?v=zVYafR0Wwkc
+            - generic [ref=e386]: 10:47
+          - generic [ref=e388]:
+            - generic [ref=e389]:
+              - heading "Learn Power Query in 10 Minutes - (Super Fast, Files Included)" [level=3] [ref=e390]:
+                - link "Learn Power Query in 10 Minutes - (Super Fast, Files Included) 10 minutes, 47 seconds" [ref=e391]:
+                  - /url: /watch?v=zVYafR0Wwkc
+                  - text: Learn Power Query in 10 Minutes - (Super Fast, Files Included)
+              - group [ref=e394]:
+                - generic [ref=e395]: 2K views
+                - generic [ref=e396]: •
+                - generic "1 month ago" [ref=e397]
+            - button "More actions" [ref=e400]
+        - generic [ref=e409] [cursor=pointer]:
+          - link [ref=e410]:
+            - /url: /watch?v=C1QCIVNtySo
+            - generic [ref=e417]: 6:25
+          - generic [ref=e419]:
+            - generic [ref=e420]:
+              - heading "10 Excel Keyboard Shortcuts I use to Work 10x Faster than Others" [level=3] [ref=e421]:
+                - link "10 Excel Keyboard Shortcuts I use to Work 10x Faster than Others 6 minutes, 25 seconds" [ref=e422]:
+                  - /url: /watch?v=C1QCIVNtySo
+                  - text: 10 Excel Keyboard Shortcuts I use to Work 10x Faster than Others
+              - group [ref=e425]:
+                - generic [ref=e426]: 513 views
+                - generic [ref=e427]: •
+                - generic "1 month ago" [ref=e428]
+            - button "More actions" [ref=e431]
+        - generic [ref=e440] [cursor=pointer]:
+          - link [ref=e441]:
+            - /url: /watch?v=pQ5priCnrFs
+            - generic [ref=e448]: 14:27
+          - generic [ref=e450]:
+            - generic [ref=e451]:
+              - heading "10 Mind Blowing Power Query Features that Help Me Get Promoted" [level=3] [ref=e452]:
+                - link "10 Mind Blowing Power Query Features that Help Me Get Promoted 14 minutes, 27 seconds" [ref=e453]:
+                  - /url: /watch?v=pQ5priCnrFs
+                  - text: 10 Mind Blowing Power Query Features that Help Me Get Promoted
+              - group [ref=e456]:
+                - generic [ref=e457]: 3.7K views
+                - generic [ref=e458]: •
+                - generic "1 month ago" [ref=e459]
+            - button "More actions" [ref=e462]
+        - generic [ref=e471] [cursor=pointer]:
+          - link [ref=e472]:
+            - /url: /watch?v=DkOjXTV4FuM
+            - generic [ref=e479]: 5:16:27
+          - generic [ref=e481]:
+            - generic [ref=e482]:
+              - heading "Learn 40+ Excel Formulas (Excel Masterclass)" [level=3] [ref=e483]:
+                - link "Learn 40+ Excel Formulas (Excel Masterclass) 5 hours, 16 minutes" [ref=e484]:
+                  - /url: /watch?v=DkOjXTV4FuM
+                  - text: Learn 40+ Excel Formulas (Excel Masterclass)
+              - group [ref=e487]:
+                - generic [ref=e488]: 1.7K views
+                - generic [ref=e489]: •
+                - generic "2 months ago" [ref=e490]
+            - button "More actions" [ref=e493]
+        - generic [ref=e502] [cursor=pointer]:
+          - link [ref=e503]:
+            - /url: /watch?v=0xX5dFReSlk
+            - generic [ref=e510]: 1:41:55
+          - generic [ref=e512]:
+            - generic [ref=e513]:
+              - heading "10 New Excel Functions, 80% Work Done (Beginner Masterclass)" [level=3] [ref=e514]:
+                - link "10 New Excel Functions, 80% Work Done (Beginner Masterclass) 1 hour, 41 minutes" [ref=e515]:
+                  - /url: /watch?v=0xX5dFReSlk
+                  - text: 10 New Excel Functions, 80% Work Done (Beginner Masterclass)
+              - group [ref=e518]:
+                - generic [ref=e519]: 597 views
+                - generic [ref=e520]: •
+                - generic "2 months ago" [ref=e521]
+            - button "More actions" [ref=e524]
+        - generic [ref=e533] [cursor=pointer]:
+          - link [ref=e534]:
+            - /url: /watch?v=OQVgG2iKUbg
+            - generic [ref=e541]: 12:29
+          - generic [ref=e543]:
+            - generic [ref=e544]:
+              - heading "10 Mind-Blowing Excel Tricks I Wish I Knew Earlier" [level=3] [ref=e545]:
+                - link "10 Mind-Blowing Excel Tricks I Wish I Knew Earlier 12 minutes, 29 seconds" [ref=e546]:
+                  - /url: /watch?v=OQVgG2iKUbg
+                  - text: 10 Mind-Blowing Excel Tricks I Wish I Knew Earlier
+              - group [ref=e549]:
+                - generic [ref=e550]: 23K views
+                - generic [ref=e551]: •
+                - generic "2 months ago" [ref=e552]
+            - button "More actions" [ref=e555]
+        - generic [ref=e564] [cursor=pointer]:
+          - link [ref=e565]:
+            - /url: /watch?v=2HYtPMwP38k
+            - generic [ref=e572]: 17:05
+          - generic [ref=e574]:
+            - generic [ref=e575]:
+              - heading "10 Excel Formulas That Make You Irreplaceable at Work" [level=3] [ref=e576]:
+                - link "10 Excel Formulas That Make You Irreplaceable at Work 17 minutes" [ref=e577]:
+                  - /url: /watch?v=2HYtPMwP38k
+                  - text: 10 Excel Formulas That Make You Irreplaceable at Work
+              - group [ref=e580]:
+                - generic [ref=e581]: 670 views
+                - generic [ref=e582]: •
+                - generic "2 months ago" [ref=e583]
+            - button "More actions" [ref=e586]
+        - generic [ref=e595] [cursor=pointer]:
+          - link [ref=e596]:
+            - /url: /watch?v=J4B-lUqxuIc
+            - generic [ref=e603]: 9:20
+          - generic [ref=e605]:
+            - generic [ref=e606]:
+              - heading "Why It's Super Easy to Build Fully Automated Excel Userform" [level=3] [ref=e607]:
+                - link "Why It's Super Easy to Build Fully Automated Excel Userform 9 minutes, 20 seconds" [ref=e608]:
+                  - /url: /watch?v=J4B-lUqxuIc
+                  - text: Why It's Super Easy to Build Fully Automated Excel Userform
+              - group [ref=e611]:
+                - generic [ref=e612]: 630 views
+                - generic [ref=e613]: •
+                - generic "3 months ago" [ref=e614]
+            - button "More actions" [ref=e617]
+        - generic [ref=e626] [cursor=pointer]:
+          - link [ref=e627]:
+            - /url: /watch?v=QFxu_360ILQ
+            - generic [ref=e634]: 20:33
+          - generic [ref=e636]:
+            - generic [ref=e637]:
+              - heading "Impress Your Boss with this Awesome Excel Dashboard" [level=3] [ref=e638]:
+                - link "Impress Your Boss with this Awesome Excel Dashboard 20 minutes" [ref=e639]:
+                  - /url: /watch?v=QFxu_360ILQ
+                  - text: Impress Your Boss with this Awesome Excel Dashboard
+              - group [ref=e642]:
+                - generic [ref=e643]: 464 views
+                - generic [ref=e644]: •
+                - generic "3 months ago" [ref=e645]
+            - button "More actions" [ref=e648]
+        - generic [ref=e657] [cursor=pointer]:
+          - link [ref=e658]:
+            - /url: /watch?v=dvJk-D18NGg
+            - generic [ref=e665]: 15:45
+          - generic [ref=e667]:
+            - generic [ref=e668]:
+              - heading "21 Insanely Powerful Excel Keyboard Shortcuts" [level=3] [ref=e669]:
+                - link "21 Insanely Powerful Excel Keyboard Shortcuts 15 minutes" [ref=e670]:
+                  - /url: /watch?v=dvJk-D18NGg
+                  - text: 21 Insanely Powerful Excel Keyboard Shortcuts
+              - group [ref=e673]:
+                - generic [ref=e674]: 571 views
+                - generic [ref=e675]: •
+                - generic "3 months ago" [ref=e676]
+            - button "More actions" [ref=e679]
+        - generic [ref=e688] [cursor=pointer]:
+          - link [ref=e689]:
+            - /url: /watch?v=lOZO-ZqwBcE
+            - generic [ref=e696]: 12:42
+          - generic [ref=e698]:
+            - generic [ref=e699]:
+              - heading "I Tested Claude in Excel and It has Blown my Mind" [level=3] [ref=e700]:
+                - link "I Tested Claude in Excel and It has Blown my Mind 12 minutes, 42 seconds" [ref=e701]:
+                  - /url: /watch?v=lOZO-ZqwBcE
+                  - text: I Tested Claude in Excel and It has Blown my Mind
+              - group [ref=e704]:
+                - generic [ref=e705]: 72K views
+                - generic [ref=e706]: •
+                - generic "4 months ago" [ref=e707]
+            - button "More actions" [ref=e710]
+        - generic [ref=e719] [cursor=pointer]:
+          - link [ref=e720]:
+            - /url: /watch?v=lgAHni78S08
+            - generic [ref=e727]: 7:11
+          - generic [ref=e729]:
+            - generic [ref=e730]:
+              - heading "I found the coolest way to filter Data with Checkboxes in Excel" [level=3] [ref=e731]:
+                - link "I found the coolest way to filter Data with Checkboxes in Excel 7 minutes, 11 seconds" [ref=e732]:
+                  - /url: /watch?v=lgAHni78S08
+                  - text: I found the coolest way to filter Data with Checkboxes in Excel
+              - group [ref=e735]:
+                - generic [ref=e736]: 502 views
+                - generic [ref=e737]: •
+                - generic "4 months ago" [ref=e738]
+            - button "More actions" [ref=e741]
+        - generic [ref=e750] [cursor=pointer]:
+          - link [ref=e751]:
+            - /url: /watch?v=EH8VHl8I39g
+            - generic [ref=e758]: 2:05:09
+          - generic [ref=e760]:
+            - generic [ref=e761]:
+              - heading "AI + Excel Masterclass (10x Your Excel Skills)" [level=3] [ref=e762]:
+                - link "AI + Excel Masterclass (10x Your Excel Skills) 2 hours, 5 minutes" [ref=e763]:
+                  - /url: /watch?v=EH8VHl8I39g
+                  - text: AI + Excel Masterclass (10x Your Excel Skills)
+              - group [ref=e766]:
+                - generic [ref=e767]: 1.9K views
+                - generic [ref=e768]: •
+                - generic "4 months ago" [ref=e769]
+            - button "More actions" [ref=e772]
+        - generic [ref=e781] [cursor=pointer]:
+          - link [ref=e782]:
+            - /url: /watch?v=0rdBWOCs1Mw
+            - generic [ref=e789]: 9:33
+          - generic [ref=e791]:
+            - generic [ref=e792]:
+              - heading "That’s How PROs Clean Data in Excel, Without Wasting Time" [level=3] [ref=e793]:
+                - link "That’s How PROs Clean Data in Excel, Without Wasting Time 9 minutes, 33 seconds" [ref=e794]:
+                  - /url: /watch?v=0rdBWOCs1Mw
+                  - text: That’s How PROs Clean Data in Excel, Without Wasting Time
+              - group [ref=e797]:
+                - generic [ref=e798]: 370 views
+                - generic [ref=e799]: •
+                - generic "4 months ago" [ref=e800]
+            - button "More actions" [ref=e803]
+        - generic [ref=e812] [cursor=pointer]:
+          - link [ref=e813]:
+            - /url: /watch?v=9ySqQXSsKzI
+            - generic [ref=e820]: 10:04
+          - generic [ref=e822]:
+            - generic [ref=e823]:
+              - heading "This is Better than XLOOKUP or VLOOKUP" [level=3] [ref=e824]:
+                - link "This is Better than XLOOKUP or VLOOKUP 10 minutes, 4 seconds" [ref=e825]:
+                  - /url: /watch?v=9ySqQXSsKzI
+                  - text: This is Better than XLOOKUP or VLOOKUP
+              - group [ref=e828]:
+                - generic [ref=e829]: 393 views
+                - generic [ref=e830]: •
+                - generic "5 months ago" [ref=e831]
+            - button "More actions" [ref=e834]
+        - generic [ref=e843] [cursor=pointer]:
+          - link [ref=e844]:
+            - /url: /watch?v=l5T2RSdSr7U
+            - generic [ref=e851]: 8:12
+          - generic [ref=e853]:
+            - generic [ref=e854]:
+              - heading "Stop Building VBA UserForms. Use This Instead." [level=3] [ref=e855]:
+                - link "Stop Building VBA UserForms. Use This Instead. 8 minutes, 12 seconds" [ref=e856]:
+                  - /url: /watch?v=l5T2RSdSr7U
+                  - text: Stop Building VBA UserForms. Use This Instead.
+              - group [ref=e859]:
+                - generic [ref=e860]: 413 views
+                - generic [ref=e861]: •
+                - generic "5 months ago" [ref=e862]
+            - button "More actions" [ref=e865]
+        - generic [ref=e874] [cursor=pointer]:
+          - link [ref=e875]:
+            - /url: /watch?v=eA8nY8Inwrc
+            - generic [ref=e882]: 6:39
+          - generic [ref=e884]:
+            - generic [ref=e885]:
+              - heading "Ever Tried Multi Selection Drop Down List in Excel" [level=3] [ref=e886]:
+                - link "Ever Tried Multi Selection Drop Down List in Excel 6 minutes, 39 seconds" [ref=e887]:
+                  - /url: /watch?v=eA8nY8Inwrc
+                  - text: Ever Tried Multi Selection Drop Down List in Excel
+              - group [ref=e890]:
+                - generic [ref=e891]: 1.9K views
+                - generic [ref=e892]: •
+                - generic "5 months ago" [ref=e893]
+            - button "More actions" [ref=e896]
+        - generic [ref=e905] [cursor=pointer]:
+          - link [ref=e906]:
+            - /url: /watch?v=EuMMhKgXxxU
+            - generic [ref=e913]: 2:36
+          - generic [ref=e915]:
+            - generic [ref=e916]:
+              - heading "😲 THIS IS WHAT HAPPENED When I Pasted Data from the Web" [level=3] [ref=e917]:
+                - link "😲 THIS IS WHAT HAPPENED When I Pasted Data from the Web 2 minutes, 36 seconds" [ref=e918]:
+                  - /url: /watch?v=EuMMhKgXxxU
+                  - text: 😲 THIS IS WHAT HAPPENED When I Pasted Data from the Web
+              - group [ref=e921]:
+                - generic [ref=e922]: 118 views
+                - generic [ref=e923]: •
+                - generic "6 months ago" [ref=e924]
+            - button "More actions" [ref=e927]
+        - generic [ref=e936] [cursor=pointer]:
+          - link [ref=e937]:
+            - /url: /watch?v=5azY5NCk3Zk&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e944]: 2:02
+          - generic [ref=e946]:
+            - generic [ref=e947]:
+              - heading "Hidden Excel Function to List All Sheet Names (2 Min Trick)" [level=3] [ref=e948]:
+                - link "Hidden Excel Function to List All Sheet Names (2 Min Trick) 2 minutes, 2 seconds" [ref=e949]:
+                  - /url: /watch?v=5azY5NCk3Zk&pp=0gcJCUELAYcqIYzv
+                  - text: Hidden Excel Function to List All Sheet Names (2 Min Trick)
+              - group [ref=e952]:
+                - generic [ref=e953]: 212 views
+                - generic [ref=e954]: •
+                - generic "7 months ago" [ref=e955]
+            - button "More actions" [ref=e958]
+        - generic [ref=e967] [cursor=pointer]:
+          - link [ref=e968]:
+            - /url: /watch?v=qno90FUB0k0
+            - generic [ref=e975]: 2:44
+          - generic [ref=e977]:
+            - generic [ref=e978]:
+              - heading "Top Excel Expert Reveals BEST DATE SERIAL Techniques for 2026" [level=3] [ref=e979]:
+                - link "Top Excel Expert Reveals BEST DATE SERIAL Techniques for 2026 2 minutes, 44 seconds" [ref=e980]:
+                  - /url: /watch?v=qno90FUB0k0
+                  - text: Top Excel Expert Reveals BEST DATE SERIAL Techniques for 2026
+              - group [ref=e983]:
+                - generic [ref=e984]: 133 views
+                - generic [ref=e985]: •
+                - generic "7 months ago" [ref=e986]
+            - button "More actions" [ref=e989]
+        - generic [ref=e998] [cursor=pointer]:
+          - link [ref=e999]:
+            - /url: /watch?v=7NEb8Paz4s8
+            - generic [ref=e1006]: 3:55
+          - generic [ref=e1008]:
+            - generic [ref=e1009]:
+              - heading "LIKE a PRO - Count dates for a particular Month and Year (Without Helper Column)" [level=3] [ref=e1010]:
+                - link "LIKE a PRO - Count dates for a particular Month and Year (Without Helper Column) 3 minutes, 55 seconds" [ref=e1011]:
+                  - /url: /watch?v=7NEb8Paz4s8
+                  - text: LIKE a PRO - Count dates for a particular Month and Year (Without Helper Column)
+              - group [ref=e1014]:
+                - generic [ref=e1015]: 417 views
+                - generic [ref=e1016]: •
+                - generic "8 months ago" [ref=e1017]
+            - button "More actions" [ref=e1020]
+        - generic [ref=e1029] [cursor=pointer]:
+          - link [ref=e1030]:
+            - /url: /watch?v=Dh-sD80EJGI
+            - generic [ref=e1037]: 2:38
+          - generic [ref=e1039]:
+            - generic [ref=e1040]:
+              - heading "How to Get the Top 10 Products from Data in Excel (Top 10 or 5 or N)" [level=3] [ref=e1041]:
+                - link "How to Get the Top 10 Products from Data in Excel (Top 10 or 5 or N) 2 minutes, 38 seconds" [ref=e1042]:
+                  - /url: /watch?v=Dh-sD80EJGI
+                  - text: How to Get the Top 10 Products from Data in Excel (Top 10 or 5 or N)
+              - group [ref=e1045]:
+                - generic [ref=e1046]: 831 views
+                - generic [ref=e1047]: •
+                - generic "8 months ago" [ref=e1048]
+            - button "More actions" [ref=e1051]
+        - generic [ref=e1060] [cursor=pointer]:
+          - link [ref=e1061]:
+            - /url: /watch?v=ipu9lhaCLcs
+            - generic [ref=e1068]: 2:42
+          - generic [ref=e1070]:
+            - generic [ref=e1071]:
+              - heading "🎯 LIKE A PRO - Skip Weekends When Add Serial Dates in Excel" [level=3] [ref=e1072]:
+                - link "🎯 LIKE A PRO - Skip Weekends When Add Serial Dates in Excel 2 minutes, 42 seconds" [ref=e1073]:
+                  - /url: /watch?v=ipu9lhaCLcs
+                  - text: 🎯 LIKE A PRO - Skip Weekends When Add Serial Dates in Excel
+              - group [ref=e1076]:
+                - generic [ref=e1077]: 187 views
+                - generic [ref=e1078]: •
+                - generic "8 months ago" [ref=e1079]
+            - button "More actions" [ref=e1082]
+        - generic [ref=e1091] [cursor=pointer]:
+          - link [ref=e1092]:
+            - /url: /watch?v=BfJIuw4pH0Y
+            - generic [ref=e1099]: 3:40
+          - generic [ref=e1101]:
+            - generic [ref=e1102]:
+              - heading "🔥 Count Gainers/Losers from Data without Helper Column in Excel" [level=3] [ref=e1103]:
+                - link "🔥 Count Gainers/Losers from Data without Helper Column in Excel 3 minutes, 40 seconds" [ref=e1104]:
+                  - /url: /watch?v=BfJIuw4pH0Y
+                  - text: 🔥 Count Gainers/Losers from Data without Helper Column in Excel
+              - group [ref=e1107]:
+                - generic [ref=e1108]: 159 views
+                - generic [ref=e1109]: •
+                - generic "9 months ago" [ref=e1110]
+            - button "More actions" [ref=e1113]

@@ -1,0 +1,553 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: VN
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e32]:
+            - combobox "Search" [expanded] [ref=e35]
+            - button "Search" [ref=e36] [cursor=pointer]:
+              - generic [ref=e39]:
+                - img
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e50]:
+        - button "Settings" [ref=e55] [cursor=pointer]
+        - link "Sign in" [ref=e59] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540LeilaGharani%252Fvideos&hl=en&ec=65620
+          - generic [ref=e62]: Sign in
+  - navigation [ref=e66]:
+    - generic [ref=e67]:
+      - link "Home" [ref=e69] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e71]: Home
+      - link "Shorts" [ref=e73] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e75]: Shorts
+      - link "Subscriptions" [ref=e77] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e79]: Subscriptions
+      - link "You" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e83]: You
+  - main [ref=e85]:
+    - generic [ref=e92]:
+      - generic [ref=e108]:
+        - heading "Leila Gharani, Verified" [level=1] [ref=e110]:
+          - generic [ref=e111]:
+            - text: Leila Gharani
+            - img [ref=e114]
+        - generic [ref=e115]:
+          - group [ref=e116]:
+            - generic [ref=e117]: "@LeilaGharani"
+          - generic [ref=e118]: •
+          - group [ref=e119]:
+            - generic "3.05 million subscribers" [ref=e120]: 3.05M subscribers
+            - generic [ref=e121]: •
+            - generic [ref=e122]: 638 videos
+        - generic [ref=e124] [cursor=pointer]:
+          - generic [ref=e125]: Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint.
+          - button "Description. Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint....tap for more." [ref=e126]:
+            - generic [ref=e127]: ...more
+        - generic [ref=e129]:
+          - link "xelplus.com/courses" [ref=e132] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbURfV2pldTQzZWdqMXVoWWxBMklvVFFyaUhTUXxBQ3Jtc0trRlY5V1YtdVA5aUJ1dVRFc0k4cDZpN1MxenpPMW8yMEU3V0xvejFIZnhfempLR0psNENlWUtyUTdlOU1CUmFaME1tdzgzYU8wbmFnQnBKU1cwMWJ0aFN5bUFSZElfd1hIdHMyc2J0YlJSeGMzeVI5WQ&q=https%3A%2F%2Fwww.xelplus.com%2Fcourses
+            - img [ref=e134]
+            - text: xelplus.com/courses
+          - button "and 3 more links" [ref=e137] [cursor=pointer]
+        - generic [ref=e138]:
+          - button "Subscribe" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Subscribe
+          - button "Join this channel" [ref=e148] [cursor=pointer]:
+            - generic [ref=e151]: Join
+      - tablist [ref=e158]:
+        - tablist [ref=e162]:
+          - tab "Home" [ref=e163] [cursor=pointer]:
+            - generic [ref=e164]: Home
+          - tab "Videos" [selected] [ref=e165] [cursor=pointer]:
+            - generic [ref=e166]: Videos
+          - tab "Shorts" [ref=e167] [cursor=pointer]:
+            - generic [ref=e168]: Shorts
+          - tab "Courses" [ref=e169] [cursor=pointer]:
+            - generic [ref=e170]: Courses
+          - tab "Playlists" [ref=e171] [cursor=pointer]:
+            - generic [ref=e172]: Playlists
+          - tab "Posts" [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]: Posts
+          - tab "Store" [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]: Store
+          - button "Search" [ref=e180] [cursor=pointer]:
+            - generic [ref=e183]:
+              - img
+    - generic [ref=e189]:
+      - tablist [ref=e192]:
+        - combobox [ref=e195] [cursor=pointer]:
+          - generic [ref=e197]: Latest
+        - tab "Members only" [ref=e204] [cursor=pointer]:
+          - generic [ref=e206]: Members only
+        - tab "Public" [ref=e212] [cursor=pointer]:
+          - generic [ref=e214]: Public
+      - generic [ref=e218]:
+        - generic [ref=e222] [cursor=pointer]:
+          - link [ref=e223]:
+            - /url: /watch?v=si61bqW4AEo
+            - generic [ref=e230]: 5:33
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - 'heading "NEW: Copilot in Excel Finally Lets You Personalize It" [level=3] [ref=e234]':
+                - 'link "NEW: Copilot in Excel Finally Lets You Personalize It 5 minutes, 33 seconds" [ref=e235]':
+                  - /url: /watch?v=si61bqW4AEo
+                  - text: "NEW: Copilot in Excel Finally Lets You Personalize It"
+              - group [ref=e238]:
+                - generic [ref=e239]: 7.3K views
+                - generic [ref=e240]: •
+                - generic "15 hours ago" [ref=e241]
+            - button "More actions" [ref=e244]
+        - generic [ref=e253] [cursor=pointer]:
+          - link [ref=e254]:
+            - /url: /watch?v=tsIiiXWqqdo
+            - generic [ref=e261]: 8:28
+          - generic [ref=e263]:
+            - generic [ref=e264]:
+              - heading "The \"Autopilot\" Power Query Mistake that Returns Wrong Results" [level=3] [ref=e265]:
+                - link "The \"Autopilot\" Power Query Mistake that Returns Wrong Results 8 minutes, 28 seconds" [ref=e266]:
+                  - /url: /watch?v=tsIiiXWqqdo
+                  - text: The "Autopilot" Power Query Mistake that Returns Wrong Results
+              - group [ref=e269]:
+                - generic [ref=e270]: 31K views
+                - generic [ref=e271]: •
+                - generic "2 weeks ago" [ref=e272]
+            - button "More actions" [ref=e275]
+        - generic [ref=e284] [cursor=pointer]:
+          - link [ref=e285]:
+            - /url: /watch?v=RwcEa9fJsAk
+            - generic [ref=e292]: 13:05
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - heading "Microsoft Quietly Added Email to Excel - Here's How to Use It" [level=3] [ref=e296]:
+                - link "Microsoft Quietly Added Email to Excel - Here's How to Use It 13 minutes, 5 seconds" [ref=e297]:
+                  - /url: /watch?v=RwcEa9fJsAk
+                  - text: Microsoft Quietly Added Email to Excel - Here's How to Use It
+              - group [ref=e300]:
+                - generic [ref=e301]: 55K views
+                - generic [ref=e302]: •
+                - generic "1 month ago" [ref=e303]
+            - button "More actions" [ref=e306]
+        - generic [ref=e315] [cursor=pointer]:
+          - link [ref=e316]:
+            - /url: /watch?v=7eqGp_K4hIE
+            - generic [ref=e323]: 16:19
+          - generic [ref=e325]:
+            - generic [ref=e326]:
+              - heading "Stop Sending Ugly Pivot Tables to Your Boss" [level=3] [ref=e327]:
+                - link "Stop Sending Ugly Pivot Tables to Your Boss 16 minutes" [ref=e328]:
+                  - /url: /watch?v=7eqGp_K4hIE
+                  - text: Stop Sending Ugly Pivot Tables to Your Boss
+              - group [ref=e331]:
+                - generic [ref=e332]: 601K views
+                - generic [ref=e333]: •
+                - generic "2 months ago" [ref=e334]
+            - button "More actions" [ref=e337]
+        - generic [ref=e346] [cursor=pointer]:
+          - link [ref=e347]:
+            - /url: /watch?v=jWE3ypXpuTY
+            - generic [ref=e354]: 14:28
+          - generic [ref=e356]:
+            - generic [ref=e357]:
+              - heading "The New Excel Trick to Link CSV Files Instantly" [level=3] [ref=e358]:
+                - link "The New Excel Trick to Link CSV Files Instantly 14 minutes, 28 seconds" [ref=e359]:
+                  - /url: /watch?v=jWE3ypXpuTY
+                  - text: The New Excel Trick to Link CSV Files Instantly
+              - group [ref=e362]:
+                - generic [ref=e363]: 83K views
+                - generic [ref=e364]: •
+                - generic "3 months ago" [ref=e365]
+            - button "More actions" [ref=e368]
+        - generic [ref=e377] [cursor=pointer]:
+          - link [ref=e378]:
+            - /url: /watch?v=4S8ljn8Pawk
+            - generic [ref=e385]: 9:08
+          - generic [ref=e387]:
+            - generic [ref=e388]:
+              - heading "Stop Using Pie Charts (Do THIS Instead)" [level=3] [ref=e389]:
+                - link "Stop Using Pie Charts (Do THIS Instead) 9 minutes, 8 seconds" [ref=e390]:
+                  - /url: /watch?v=4S8ljn8Pawk
+                  - text: Stop Using Pie Charts (Do THIS Instead)
+              - group [ref=e393]:
+                - generic [ref=e394]: 61K views
+                - generic [ref=e395]: •
+                - generic "4 months ago" [ref=e396]
+            - button "More actions" [ref=e399]
+        - generic [ref=e408] [cursor=pointer]:
+          - link [ref=e409]:
+            - /url: /watch?v=pIh0dzyz2bw
+            - generic [ref=e416]: 9:56
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - heading "Stop Scrolling! 4 Pro Ways to Navigate Excel" [level=3] [ref=e420]:
+                - link "Stop Scrolling! 4 Pro Ways to Navigate Excel 9 minutes, 56 seconds" [ref=e421]:
+                  - /url: /watch?v=pIh0dzyz2bw
+                  - text: Stop Scrolling! 4 Pro Ways to Navigate Excel
+              - group [ref=e424]:
+                - generic [ref=e425]: 373K views
+                - generic [ref=e426]: •
+                - generic "4 months ago" [ref=e427]
+            - button "More actions" [ref=e430]
+        - generic [ref=e439] [cursor=pointer]:
+          - link [ref=e440]:
+            - /url: /watch?v=oAbLb-K8VZo
+            - generic [ref=e447]: 13:44
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - heading "10 Copilot Chat Prompts I Use Every Week" [level=3] [ref=e451]:
+                - link "10 Copilot Chat Prompts I Use Every Week 13 minutes, 44 seconds" [ref=e452]:
+                  - /url: /watch?v=oAbLb-K8VZo
+                  - text: 10 Copilot Chat Prompts I Use Every Week
+              - group [ref=e455]:
+                - generic [ref=e456]: 185K views
+                - generic [ref=e457]: •
+                - generic "5 months ago" [ref=e458]
+            - button "More actions" [ref=e461]
+        - generic [ref=e470] [cursor=pointer]:
+          - link [ref=e471]:
+            - /url: /watch?v=WRoVgUD3tBU
+            - generic [ref=e478]: 15:37
+          - generic [ref=e480]:
+            - generic [ref=e481]:
+              - heading "Power BI Card Visuals - Full Tutorial (2026)" [level=3] [ref=e482]:
+                - link "Power BI Card Visuals - Full Tutorial (2026) 15 minutes" [ref=e483]:
+                  - /url: /watch?v=WRoVgUD3tBU
+                  - text: Power BI Card Visuals - Full Tutorial (2026)
+              - group [ref=e486]:
+                - generic [ref=e487]: 83K views
+                - generic [ref=e488]: •
+                - generic "6 months ago" [ref=e489]
+            - button "More actions" [ref=e492]
+        - generic [ref=e501] [cursor=pointer]:
+          - link [ref=e502]:
+            - /url: /watch?v=GP1W4fKWUrA
+            - generic [ref=e509]: 10:56
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - heading "The Excel Timeline chart you'll actually keep using (free template included)" [level=3] [ref=e513]:
+                - link "The Excel Timeline chart you'll actually keep using (free template included) 10 minutes, 56 seconds" [ref=e514]:
+                  - /url: /watch?v=GP1W4fKWUrA
+                  - text: The Excel Timeline chart you'll actually keep using (free template included)
+              - group [ref=e517]:
+                - generic [ref=e518]: 748K views
+                - generic [ref=e519]: •
+                - generic "7 months ago" [ref=e520]
+            - button "More actions" [ref=e523]
+        - generic [ref=e532] [cursor=pointer]:
+          - link [ref=e533]:
+            - /url: /watch?v=lkG1283Ev78
+            - generic [ref=e540]: 11:48
+          - generic [ref=e542]:
+            - generic [ref=e543]:
+              - heading "Stop Doing Extra Work in Excel! (8 Hidden Features)" [level=3] [ref=e544]:
+                - link "Stop Doing Extra Work in Excel! (8 Hidden Features) 11 minutes, 48 seconds" [ref=e545]:
+                  - /url: /watch?v=lkG1283Ev78
+                  - text: Stop Doing Extra Work in Excel! (8 Hidden Features)
+              - group [ref=e548]:
+                - generic [ref=e549]: 246K views
+                - generic [ref=e550]: •
+                - generic "7 months ago" [ref=e551]
+            - button "More actions" [ref=e554]
+        - generic [ref=e563] [cursor=pointer]:
+          - link [ref=e564]:
+            - /url: /watch?v=p7_VEAziL2I
+            - generic [ref=e571]: 17:35
+          - generic [ref=e573]:
+            - generic [ref=e574]:
+              - heading "Questions you've been asking me (marriage, Excel dying, AI, VBA)" [level=3] [ref=e575]:
+                - link "Questions you've been asking me (marriage, Excel dying, AI, VBA) 17 minutes" [ref=e576]:
+                  - /url: /watch?v=p7_VEAziL2I
+                  - text: Questions you've been asking me (marriage, Excel dying, AI, VBA)
+              - group [ref=e579]:
+                - generic [ref=e580]: 37K views
+                - generic [ref=e581]: •
+                - generic "8 months ago" [ref=e582]
+            - button "More actions" [ref=e585]
+        - generic [ref=e594] [cursor=pointer]:
+          - link [ref=e595]:
+            - /url: /watch?v=ofL-YUcMNxw
+            - generic [ref=e602]: 1:03
+          - generic [ref=e604]:
+            - generic [ref=e605]:
+              - 'heading "(Approaching) 3M Q&A Bloopers: The Bits You Didn’t See" [level=3] [ref=e606]':
+                - 'link "(Approaching) 3M Q&A Bloopers: The Bits You Didn’t See 1 minute, 3 seconds" [ref=e607]':
+                  - /url: /watch?v=ofL-YUcMNxw
+                  - text: "(Approaching) 3M Q&A Bloopers: The Bits You Didn’t See"
+              - generic [ref=e609]:
+                - group [ref=e610]:
+                  - generic "8 months ago" [ref=e611]
+                - group [ref=e612]:
+                  - generic [ref=e617]: Members only
+            - button "More actions" [ref=e620]
+        - generic [ref=e629] [cursor=pointer]:
+          - link [ref=e630]:
+            - /url: /watch?v=xWs0ZXY7gTY
+            - generic [ref=e637]: 6:07
+          - generic [ref=e639]:
+            - generic [ref=e640]:
+              - 'heading "The New Excel Trick: Instantly Convert Words ↔ Numbers" [level=3] [ref=e641]':
+                - 'link "The New Excel Trick: Instantly Convert Words ↔ Numbers 6 minutes, 7 seconds" [ref=e642]':
+                  - /url: /watch?v=xWs0ZXY7gTY
+                  - text: "The New Excel Trick: Instantly Convert Words ↔ Numbers"
+              - group [ref=e645]:
+                - generic [ref=e646]: 65K views
+                - generic [ref=e647]: •
+                - generic "9 months ago" [ref=e648]
+            - button "More actions" [ref=e651]
+        - generic [ref=e660] [cursor=pointer]:
+          - link [ref=e661]:
+            - /url: /watch?v=CGxt_ENdsvE
+            - generic [ref=e668]: 12:29
+          - generic [ref=e670]:
+            - generic [ref=e671]:
+              - heading "Excel's New AI Function is Absolutely Insane (Copilot Function)" [level=3] [ref=e672]:
+                - link "Excel's New AI Function is Absolutely Insane (Copilot Function) 12 minutes, 29 seconds" [ref=e673]:
+                  - /url: /watch?v=CGxt_ENdsvE
+                  - text: Excel's New AI Function is Absolutely Insane (Copilot Function)
+              - group [ref=e676]:
+                - generic [ref=e677]: 131K views
+                - generic [ref=e678]: •
+                - generic "9 months ago" [ref=e679]
+            - button "More actions" [ref=e682]
+        - generic [ref=e691] [cursor=pointer]:
+          - link [ref=e692]:
+            - /url: /watch?v=x7mzOYEn0XA
+            - generic [ref=e699]: 27:01
+          - generic [ref=e701]:
+            - generic [ref=e702]:
+              - heading "Learn to Automate Everything with Power Query in Excel (Download Files)" [level=3] [ref=e703]:
+                - link "Learn to Automate Everything with Power Query in Excel (Download Files) 27 minutes" [ref=e704]:
+                  - /url: /watch?v=x7mzOYEn0XA
+                  - text: Learn to Automate Everything with Power Query in Excel (Download Files)
+              - group [ref=e707]:
+                - generic [ref=e708]: 713K views
+                - generic [ref=e709]: •
+                - generic "11 months ago" [ref=e710]
+            - button "More actions" [ref=e713]
+        - generic [ref=e722] [cursor=pointer]:
+          - link [ref=e723]:
+            - /url: /watch?v=5PB4yeZucUk
+            - generic [ref=e730]: 8:18
+          - generic [ref=e732]:
+            - generic [ref=e733]:
+              - heading "Is Python in Excel Actually Useful? (What You Need to Know)" [level=3] [ref=e734]:
+                - link "Is Python in Excel Actually Useful? (What You Need to Know) 8 minutes, 18 seconds" [ref=e735]:
+                  - /url: /watch?v=5PB4yeZucUk
+                  - text: Is Python in Excel Actually Useful? (What You Need to Know)
+              - group [ref=e738]:
+                - generic [ref=e739]: 109K views
+                - generic [ref=e740]: •
+                - generic "11 months ago" [ref=e741]
+            - button "More actions" [ref=e744]
+        - generic [ref=e753] [cursor=pointer]:
+          - link [ref=e754]:
+            - /url: /watch?v=FicDbWkofnI
+            - generic [ref=e761]: 10:22
+          - generic [ref=e763]:
+            - generic [ref=e764]:
+              - 'heading "Python in Excel: 1-minute Hacks You Can Use Today" [level=3] [ref=e765]':
+                - 'link "Python in Excel: 1-minute Hacks You Can Use Today 10 minutes, 22 seconds" [ref=e766]':
+                  - /url: /watch?v=FicDbWkofnI
+                  - text: "Python in Excel: 1-minute Hacks You Can Use Today"
+              - group [ref=e769]:
+                - generic [ref=e770]: 383K views
+                - generic [ref=e771]: •
+                - generic "1 year ago" [ref=e772]
+            - button "More actions" [ref=e775]
+        - generic [ref=e784] [cursor=pointer]:
+          - link [ref=e785]:
+            - /url: /watch?v=ije_fF8SWcw
+            - generic [ref=e792]: 10:42
+          - generic [ref=e794]:
+            - generic [ref=e795]:
+              - 'heading "Python in Excel: The Smarter Way to Use External Data" [level=3] [ref=e796]':
+                - 'link "Python in Excel: The Smarter Way to Use External Data 10 minutes, 42 seconds" [ref=e797]':
+                  - /url: /watch?v=ije_fF8SWcw
+                  - text: "Python in Excel: The Smarter Way to Use External Data"
+              - group [ref=e800]:
+                - generic [ref=e801]: 176K views
+                - generic [ref=e802]: •
+                - generic "1 year ago" [ref=e803]
+            - button "More actions" [ref=e806]
+        - generic [ref=e815] [cursor=pointer]:
+          - link [ref=e816]:
+            - /url: /watch?v=5h4wRTbmsSw&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e823]: 10:24
+          - generic [ref=e825]:
+            - generic [ref=e826]:
+              - heading "You're ONE DOT Away from Cleaner Excel Reports | Before vs. After TRIMRANGE" [level=3] [ref=e827]:
+                - link "You're ONE DOT Away from Cleaner Excel Reports | Before vs. After TRIMRANGE 10 minutes, 24 seconds" [ref=e828]:
+                  - /url: /watch?v=5h4wRTbmsSw&pp=0gcJCUELAYcqIYzv
+                  - text: You're ONE DOT Away from Cleaner Excel Reports | Before vs. After TRIMRANGE
+              - group [ref=e831]:
+                - generic [ref=e832]: 1M views
+                - generic [ref=e833]: •
+                - generic "1 year ago" [ref=e834]
+            - button "More actions" [ref=e837]
+        - generic [ref=e846] [cursor=pointer]:
+          - link [ref=e847]:
+            - /url: /watch?v=yhppTEj5wqs&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e854]: 15:45
+          - generic [ref=e856]:
+            - generic [ref=e857]:
+              - heading "Stop Using Pivot Tables! 7 New Excel GROUPBY Tricks" [level=3] [ref=e858]:
+                - link "Stop Using Pivot Tables! 7 New Excel GROUPBY Tricks 15 minutes" [ref=e859]:
+                  - /url: /watch?v=yhppTEj5wqs&pp=0gcJCUELAYcqIYzv
+                  - text: Stop Using Pivot Tables! 7 New Excel GROUPBY Tricks
+              - group [ref=e862]:
+                - generic [ref=e863]: 206K views
+                - generic [ref=e864]: •
+                - generic "1 year ago" [ref=e865]
+            - button "More actions" [ref=e868]
+        - generic [ref=e877] [cursor=pointer]:
+          - link [ref=e878]:
+            - /url: /watch?v=4eeSlyGwUzg
+            - generic [ref=e885]: 11:17
+          - generic [ref=e887]:
+            - generic [ref=e888]:
+              - heading "Create Bulk QR Codes in Excel (No Add-ins Required!)" [level=3] [ref=e889]:
+                - link "Create Bulk QR Codes in Excel (No Add-ins Required!) 11 minutes, 17 seconds" [ref=e890]:
+                  - /url: /watch?v=4eeSlyGwUzg
+                  - text: Create Bulk QR Codes in Excel (No Add-ins Required!)
+              - group [ref=e893]:
+                - generic [ref=e894]: 81K views
+                - generic [ref=e895]: •
+                - generic "1 year ago" [ref=e896]
+            - button "More actions" [ref=e899]
+        - generic [ref=e908] [cursor=pointer]:
+          - link [ref=e909]:
+            - /url: /watch?v=0Ti5CKsQLts
+            - generic [ref=e916]: 36:03
+          - generic [ref=e918]:
+            - generic [ref=e919]:
+              - heading "Easiest Rubik's Cube Tutorial You'll EVER Need!" [level=3] [ref=e920]:
+                - link "Easiest Rubik's Cube Tutorial You'll EVER Need! 36 minutes" [ref=e921]:
+                  - /url: /watch?v=0Ti5CKsQLts
+                  - text: Easiest Rubik's Cube Tutorial You'll EVER Need!
+              - group [ref=e924]:
+                - generic [ref=e925]: 3.4M views
+                - generic [ref=e926]: •
+                - generic "1 year ago" [ref=e927]
+            - button "More actions" [ref=e930]
+        - generic [ref=e939] [cursor=pointer]:
+          - link [ref=e940]:
+            - /url: /watch?v=6WEqOrx6_Rg
+            - generic [ref=e947]: 11:34
+          - generic [ref=e949]:
+            - generic [ref=e950]:
+              - heading "Copilot in OneDrive - Who thought THIS was possible?!" [level=3] [ref=e951]:
+                - link "Copilot in OneDrive - Who thought THIS was possible?! 11 minutes, 34 seconds" [ref=e952]:
+                  - /url: /watch?v=6WEqOrx6_Rg
+                  - text: Copilot in OneDrive - Who thought THIS was possible?!
+              - group [ref=e955]:
+                - generic [ref=e956]: 335K views
+                - generic [ref=e957]: •
+                - generic "1 year ago" [ref=e958]
+            - button "More actions" [ref=e961]
+        - generic [ref=e970] [cursor=pointer]:
+          - link [ref=e971]:
+            - /url: /watch?v=YOeW8UIWJRQ
+            - generic [ref=e978]: 10:37
+          - generic [ref=e980]:
+            - generic [ref=e981]:
+              - heading "You Won’t Believe What Excel’s Copilot Can Do! (new updates)" [level=3] [ref=e982]:
+                - link "You Won’t Believe What Excel’s Copilot Can Do! (new updates) 10 minutes, 37 seconds" [ref=e983]:
+                  - /url: /watch?v=YOeW8UIWJRQ
+                  - text: You Won’t Believe What Excel’s Copilot Can Do! (new updates)
+              - group [ref=e986]:
+                - generic [ref=e987]: 963K views
+                - generic [ref=e988]: •
+                - generic "1 year ago" [ref=e989]
+            - button "More actions" [ref=e992]
+        - generic [ref=e1001] [cursor=pointer]:
+          - link [ref=e1002]:
+            - /url: /watch?v=3mkfF1pNw0U
+            - generic [ref=e1009]: 10:20
+          - generic [ref=e1011]:
+            - generic [ref=e1012]:
+              - heading "Stop Wasting Time! 3 Easy Ways to Remove Blank Rows in Excel" [level=3] [ref=e1013]:
+                - link "Stop Wasting Time! 3 Easy Ways to Remove Blank Rows in Excel 10 minutes, 20 seconds" [ref=e1014]:
+                  - /url: /watch?v=3mkfF1pNw0U
+                  - text: Stop Wasting Time! 3 Easy Ways to Remove Blank Rows in Excel
+              - group [ref=e1017]:
+                - generic [ref=e1018]: 397K views
+                - generic [ref=e1019]: •
+                - generic "1 year ago" [ref=e1020]
+            - button "More actions" [ref=e1023]
+        - generic [ref=e1032] [cursor=pointer]:
+          - link [ref=e1033]:
+            - /url: /watch?v=ShlArTuHKQ8
+            - generic [ref=e1040]: 9:45
+          - generic [ref=e1042]:
+            - generic [ref=e1043]:
+              - heading "Pivot Table Mistakes You're Probably Making (And How to Fix Them!)" [level=3] [ref=e1044]:
+                - link "Pivot Table Mistakes You're Probably Making (And How to Fix Them!) 9 minutes, 45 seconds" [ref=e1045]:
+                  - /url: /watch?v=ShlArTuHKQ8
+                  - text: Pivot Table Mistakes You're Probably Making (And How to Fix Them!)
+              - group [ref=e1048]:
+                - generic [ref=e1049]: 201K views
+                - generic [ref=e1050]: •
+                - generic "1 year ago" [ref=e1051]
+            - button "More actions" [ref=e1054]
+        - generic [ref=e1063] [cursor=pointer]:
+          - link [ref=e1064]:
+            - /url: /watch?v=VjMCsHT2pAY
+            - generic [ref=e1071]: 12:45
+          - generic [ref=e1073]:
+            - generic [ref=e1074]:
+              - heading "Common Excel Pivot Table Features People Miss (and you?)" [level=3] [ref=e1075]:
+                - link "Common Excel Pivot Table Features People Miss (and you?) 12 minutes, 45 seconds" [ref=e1076]:
+                  - /url: /watch?v=VjMCsHT2pAY
+                  - text: Common Excel Pivot Table Features People Miss (and you?)
+              - group [ref=e1079]:
+                - generic [ref=e1080]: 217K views
+                - generic [ref=e1081]: •
+                - generic "1 year ago" [ref=e1082]
+            - button "More actions" [ref=e1085]
+        - generic [ref=e1094] [cursor=pointer]:
+          - link [ref=e1095]:
+            - /url: /watch?v=vOeD8C_5o04
+            - generic [ref=e1102]: 12:18
+          - generic [ref=e1104]:
+            - generic [ref=e1105]:
+              - heading "Stop Using COUNTIF! The Better Way to Count in Excel" [level=3] [ref=e1106]:
+                - link "Stop Using COUNTIF! The Better Way to Count in Excel 12 minutes, 18 seconds" [ref=e1107]:
+                  - /url: /watch?v=vOeD8C_5o04
+                  - text: Stop Using COUNTIF! The Better Way to Count in Excel
+              - group [ref=e1110]:
+                - generic [ref=e1111]: 167K views
+                - generic [ref=e1112]: •
+                - generic "1 year ago" [ref=e1113]
+            - button "More actions" [ref=e1116]
+        - generic [ref=e1125] [cursor=pointer]:
+          - link [ref=e1126]:
+            - /url: /watch?v=AQgVr4euJ4U&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1133]: 9:04
+          - generic [ref=e1135]:
+            - generic [ref=e1136]:
+              - heading "Stop Copy-Pasting! New Excel TRANSLATE Function is Here" [level=3] [ref=e1137]:
+                - link "Stop Copy-Pasting! New Excel TRANSLATE Function is Here 9 minutes, 4 seconds" [ref=e1138]:
+                  - /url: /watch?v=AQgVr4euJ4U&pp=0gcJCUELAYcqIYzv
+                  - text: Stop Copy-Pasting! New Excel TRANSLATE Function is Here
+              - group [ref=e1141]:
+                - generic [ref=e1142]: 96K views
+                - generic [ref=e1143]: •
+                - generic "1 year ago" [ref=e1144]
+            - button "More actions" [ref=e1147]

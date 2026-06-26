@@ -1,0 +1,129 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - combobox [expanded] [ref=e18]
+          - button "Search" [ref=e19] [cursor=pointer]
+  - navigation [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e35]:
+      - generic [ref=e51]:
+        - heading "MrExcel.com" [level=1] [ref=e53]
+        - generic [ref=e54]:
+          - group [ref=e55]:
+            - generic [ref=e56]: "@MrXL"
+            - generic [ref=e57]: •
+            - tooltip "he" [ref=e58]
+          - generic [ref=e59]: •
+          - group [ref=e60]:
+            - generic "169 thousand subscribers" [ref=e61]: 169K subscribers
+            - generic [ref=e62]: •
+            - generic [ref=e63]: 2.6K videos
+        - generic [ref=e65] [cursor=pointer]:
+          - generic [ref=e66]: If you use Excel 40 hours a week (and those are the weeks you are on vacation), welcome to the MrExcel channel. Home to 2,400 free Excel tutorials. Bill "MrExcel" Jelen is the author of 67 books about Excel and host of MrExcel.com. I love hearing your Excel questions. Post a comment on any video and I can help. I love solving data problems in Excel. I am an Excel MVP since 2005. I write about Excel in Strategic Finance magazine. I've made 80 guest appearances on Leo Laporte's TechTV show. BBA '87 from Notre Dame, but I love all college football from the Big 10, Big 12, SEC, and ACC. I am a scouting member of Florida Citrus Sports. Rocket launch photographer. Subscribe and ring the bell to know the latest features in Excel.
+          - button "Description. If you use Excel 40 hours a week (and those are the weeks yo...tap for more." [ref=e67]:
+            - generic [ref=e68]: ...more
+        - generic [ref=e70]:
+          - link "mrexcel.com" [ref=e73] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbU9WTVhHMVRCTWliY25vVkVTZWFBSnE2Q2RzZ3xBQ3Jtc0tsVHpaVHByaHJHU1VRNTNreXRzaldWS1BrdVJtX2YtUHVNMWFSaHVhWEFza1ZsNDZtcWU0NDN3bTFxcm9KY3dHcGptWXBNNVlyanZyT2VUb0RtYjFEWW9vZG9oY0NMSFJmT2x6VG14dEY5OG55TUhBdw&q=http%3A%2F%2Fwww.MrExcel.com
+            - img [ref=e75]
+            - text: mrexcel.com
+          - button "and 5 more links" [ref=e78] [cursor=pointer]
+        - generic [ref=e79]:
+          - button "Subscribe" [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]: Subscribe
+          - button "Join this channel" [ref=e89] [cursor=pointer]:
+            - generic [ref=e92]: Join
+          - link "Community" [ref=e98] [cursor=pointer]:
+            - /url: /@MrXL/community
+            - generic [ref=e101]: Community
+      - tablist [ref=e108]:
+        - button [ref=e109] [cursor=pointer]:
+          - generic [ref=e110]:
+            - img
+        - tablist [ref=e114]:
+          - tab "Home" [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]: Home
+          - tab "Videos" [selected] [ref=e117] [cursor=pointer]:
+            - generic [ref=e118]: Videos
+          - tab "Shorts" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Shorts
+          - tab "Live" [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: Live
+          - tab "Podcasts" [ref=e123] [cursor=pointer]:
+            - generic [ref=e124]: Podcasts
+          - tab "Courses" [ref=e125] [cursor=pointer]:
+            - generic [ref=e126]: Courses
+          - tab "Playlists" [ref=e127] [cursor=pointer]:
+            - generic [ref=e128]: Playlists
+          - tab "Posts" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Posts
+          - tab "Store" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Store
+          - button "Search" [ref=e136] [cursor=pointer]
+        - button [ref=e140] [cursor=pointer]:
+          - generic [ref=e141]:
+            - img
+    - generic [ref=e144]:
+      - tablist [ref=e147]:
+        - combobox [ref=e150] [cursor=pointer]:
+          - generic [ref=e152]: Latest
+        - tab "Members only" [ref=e159] [cursor=pointer]:
+          - generic [ref=e161]: Members only
+        - tab "Public" [ref=e167] [cursor=pointer]:
+          - generic [ref=e169]: Public
+      - generic [ref=e173]:
+        - generic [ref=e177] [cursor=pointer]:
+          - link [ref=e178]:
+            - /url: /watch?v=Ht2yMCLYHMI
+            - generic [ref=e185]: 1:40
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - heading "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739" [level=3] [ref=e189]:
+                - link "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739 1 minute, 40 seconds" [ref=e190]:
+                  - /url: /watch?v=Ht2yMCLYHMI
+                  - text: Excel =COPILOT() Now Shows Web Sources or Python Code - 2739
+              - group [ref=e193]:
+                - generic [ref=e194]: 726 views
+                - generic [ref=e195]: •
+                - generic "2 days ago" [ref=e196]
+            - button "More actions" [ref=e199]
+        - generic [ref=e208] [cursor=pointer]:
+          - link [ref=e209]:
+            - /url: /watch?v=UCagQRrEk2M
+            - generic [ref=e216]: 5:46
+          - generic [ref=e218]:
+            - generic [ref=e219]:
+              - 'heading "Copilot Planning Mode in Excel: Plan Before Editing - 2736a" [level=3] [ref=e220]':
+                - 'link "Copilot Planning Mode in Excel: Plan Before Editing - 2736a 5 minutes, 46 seconds" [ref=e221]':
+                  - /url: /watch?v=UCagQRrEk2M
+                  - text: "Copilot Planning Mode in Excel: Plan Before Editing - 2736a"
+              - group [ref=e224]:
+                - generic [ref=e225]: 991 views
+                - generic [ref=e226]: •
+                - generic "13 days ago" [ref=e227]
+            - button "More actions" [ref=e230]
+        - generic [ref=e239] [cursor=pointer]:
+          - link [ref=e240]:
+            - /url: /watch?v=eBKiRtBee-o
+            - generic [ref=e247]: 3:13
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - heading "What Are We Going To Do About AI? Fair Game Explained" [level=3] [ref=e251]:
+                - link "What Are We Going To Do About AI? Fair Game Explained 3 minutes, 13 seconds" [ref=e252]:
+                  - /url: /watch?v=eBKiRtBee-o
+                  - text: What Are We Going To Do About AI? Fair Game Explained
+              - group [ref=e255]:
+                - generic [ref=e256]: 579 views
+                - generic [ref=e257]: •
+                - generic "2 weeks ago" [ref=e258]
+            - button "More actions" [ref=e261]

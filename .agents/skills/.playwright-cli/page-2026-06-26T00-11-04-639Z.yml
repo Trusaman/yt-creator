@@ -1,0 +1,218 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - combobox [expanded] [ref=e18]: Leila Gharani
+            - button [ref=e20] [cursor=pointer]
+          - button "Search" [ref=e25] [cursor=pointer]
+  - navigation [ref=e32]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - tablist [ref=e42]:
+            - tab "All" [selected] [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: All
+            - tab "Shorts" [ref=e55] [cursor=pointer]:
+              - generic [ref=e57]: Shorts
+            - tab "Unwatched" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Unwatched
+            - tab "Watched" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Watched
+            - tab "Videos" [ref=e82] [cursor=pointer]:
+              - generic [ref=e84]: Videos
+            - tab "Recently uploaded" [ref=e91] [cursor=pointer]:
+              - generic [ref=e93]: Recently uploaded
+            - tab "Live" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]: Live
+          - button "Next" [ref=e110] [cursor=pointer]
+        - generic [ref=e117]:
+          - button "Search filters" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e129]:
+        - generic [ref=e136]:
+          - img [ref=e142]
+          - generic [ref=e144] [cursor=pointer]:
+            - generic [ref=e145]:
+              - link "Leila Gharani | Microsoft MVP, Bestselling Instructor | Udemy" [ref=e148]:
+                - /url: https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjjqqqNz6OVAxWKLnsHHcQPFyYYACICCAEQABoCdG0&co=1&ase=2&gclid=EAIaIQobChMI46qqjc-jlQMVii57Bx3EDxcmEAAYASAAEgK7CfD_BwE&cid=CAASuwHkaH6G7pXIAcsaMEhxCTTol0tdCxCsWLNwAyn1pqQruMQy-zJ57UXHSBDv1xeXw00tFf8NVs5wm5tfrZySd360ysNjhrVskDniUmSL07v4YGw8V3x6d6yjYPJUii0WWfXF_RWkZHDwhjkBOnS5WPOdexzrkXtxdeROHXBdWZMW0MzOpMuk0qzUv2HDzFVfnRP47NKjTRsvidpDrWpZMiZtm3R-yerSKXQl5QNwccSX1keTFvFRnUC77z20&cce=2&category=acrcp_v1_32&sig=AOD64_2-gNyi6I32gQd0QvE9GlkxmEzzKQ&adurl=https://www.udemy.com/user/leila-gharani/%3Futm_campaign%3DSearch_Keyword_Alpha_Prof_la.ES_cc.ROW-Spanish%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-Spanish%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_160294400530_._ad_765554954283_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21487757262%26gclid%3DEAIaIQobChMI46qqjc-jlQMVii57Bx3EDxcmEAAYASAAEgK7CfD_BwE&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+              - 'link "Leila Gharani is a Udemy instructor with educational courses available for enrollment. Check out the latest courses taught by Leila Gharani. Profesores expertos. Clases en línea. Acceso permanente. Certificación en línea. Cursos en línea. Cursos: Android Studio, Java." [ref=e151]':
+                - /url: https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjjqqqNz6OVAxWKLnsHHcQPFyYYACICCAEQABoCdG0&co=1&ase=2&gclid=EAIaIQobChMI46qqjc-jlQMVii57Bx3EDxcmEAAYASAAEgK7CfD_BwE&cid=CAASuwHkaH6G7pXIAcsaMEhxCTTol0tdCxCsWLNwAyn1pqQruMQy-zJ57UXHSBDv1xeXw00tFf8NVs5wm5tfrZySd360ysNjhrVskDniUmSL07v4YGw8V3x6d6yjYPJUii0WWfXF_RWkZHDwhjkBOnS5WPOdexzrkXtxdeROHXBdWZMW0MzOpMuk0qzUv2HDzFVfnRP47NKjTRsvidpDrWpZMiZtm3R-yerSKXQl5QNwccSX1keTFvFRnUC77z20&cce=2&category=acrcp_v1_32&sig=AOD64_2-gNyi6I32gQd0QvE9GlkxmEzzKQ&adurl=https://www.udemy.com/user/leila-gharani/%3Futm_campaign%3DSearch_Keyword_Alpha_Prof_la.ES_cc.ROW-Spanish%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-Spanish%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_160294400530_._ad_765554954283_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21487757262%26gclid%3DEAIaIQobChMI46qqjc-jlQMVii57Bx3EDxcmEAAYASAAEgK7CfD_BwE&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=7
+              - generic [ref=e152]:
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Sponsored
+                  - text: ·
+                - generic [ref=e157]: https://www.udemy.com/
+            - button "My Ad Center" [ref=e160]
+        - generic [ref=e167]:
+          - generic [ref=e169]:
+            - link [ref=e171] [cursor=pointer]:
+              - /url: /@LeilaGharani
+            - generic [ref=e174]:
+              - link "Leila Gharani Verified @LeilaGharani•3.05M subscribers Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint. You use them every day to automate Excel and your work - so why ..." [ref=e175] [cursor=pointer]:
+                - /url: /@LeilaGharani
+                - generic [ref=e176]:
+                  - generic [ref=e177]:
+                    - generic [ref=e180]: Leila Gharani
+                    - img "Verified" [ref=e185]
+                  - generic [ref=e187]: "@LeilaGharani•3.05M subscribers"
+                  - generic [ref=e188]: Excel. Power Query. Copilot. ChatGPT. Power BI. PowerPoint. You use them every day to automate Excel and your work - so why ...
+              - link "Subscribe" [ref=e193] [cursor=pointer]:
+                - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DLeila%252BGharani%26continue_action%3DQUFFLUhqa296MWVUN01ZZWJoU3FTeEFaVkRUeGFMQVUtZ3xBQ3Jtc0tuaFZ5WXlCVWRfV0k0RU5KRVpzUGZBblZ0aXNHNE5abUlQUnVXbHFvMTNiTW10WHQ0WjR3M0JRLXFuVHplbXIyM2tPQkpVYnJjUUtQMFdGTlg4bFBMbWNsZy1ROThpNjJTZV9HaFJBMUxzSWhEdnU0T1dlNldMYUc1bk1MQVpTTURiMEJMWkNtVXVFWEtiRzhFU3lQS1hfQmpGdHNIYk5TOXltRW9xVi1RZkRrR1BaQkJxb3pmQldLWFNMRnc4VF9MdXphQjc&hl=en
+                - generic [ref=e194]: Subscribe
+          - generic [ref=e199]:
+            - heading "Recent from Leila Gharani" [level=2] [ref=e202]:
+              - generic [ref=e204]: Recent from Leila Gharani
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - generic [ref=e209]:
+                  - link [ref=e211] [cursor=pointer]:
+                    - /url: /watch?v=si61bqW4AEo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                  - generic [ref=e213] [cursor=pointer]:
+                    - generic [ref=e214]:
+                      - 'heading "NEW: Copilot in Excel Finally Lets You Personalize It 5 minutes, 33 seconds" [level=3] [ref=e216]':
+                        - 'link "NEW: Copilot in Excel Finally Lets You Personalize It 5 minutes, 33 seconds" [ref=e217]':
+                          - /url: /watch?v=si61bqW4AEo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                          - text: "NEW: Copilot in Excel Finally Lets You Personalize It"
+                      - generic [ref=e220]:
+                        - generic [ref=e221]: 7.2K views
+                        - generic [ref=e222]: •15 hours ago
+                    - generic [ref=e223]:
+                      - link "Go to channel Leila Gharani" [ref=e224]:
+                        - /url: /@LeilaGharani
+                      - generic [ref=e225]:
+                        - link "Leila Gharani" [ref=e229]:
+                          - /url: /@LeilaGharani
+                        - img "Verified" [ref=e234]
+                    - generic [ref=e236]:
+                      - text: Personalize Copilot in Excel so it formats your tables, dates, and numbers your way, automatically. Microsoft just added ...
+                      - tooltip "tooltip"
+                    - generic [ref=e238]:
+                      - img "New" [ref=e241]:
+                        - generic [ref=e242]: New
+                      - img "Closed captions" [ref=e245]:
+                        - generic [ref=e246]: CC
+                    - generic [ref=e249]:
+                      - generic [ref=e250]:
+                        - generic [ref=e254]: 8 chapters
+                        - 'button "What Copilot Gets Wrong by Default | The Formatting I Fix Every Time | New: Copilot in Excel Personalization | The 4 Settings I Changed | Testing It on a Fresh Table | What Copilot Got Right (and Didn''t) | More Personalization Ideas Worth Stealing | Wrap Up" [ref=e255]'
+                      - button "More" [ref=e260]
+                - generic [ref=e267]:
+                  - link [ref=e269] [cursor=pointer]:
+                    - /url: /watch?v=tsIiiXWqqdo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                  - generic [ref=e271] [cursor=pointer]:
+                    - generic [ref=e272]:
+                      - heading "The \"Autopilot\" Power Query Mistake that Returns Wrong Results 8 minutes, 28 seconds" [level=3] [ref=e274]:
+                        - link "The \"Autopilot\" Power Query Mistake that Returns Wrong Results 8 minutes, 28 seconds" [ref=e275]:
+                          - /url: /watch?v=tsIiiXWqqdo&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                          - text: The "Autopilot" Power Query Mistake that Returns Wrong Results
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: 31K views
+                        - generic [ref=e280]: •2 weeks ago
+                    - generic [ref=e281]:
+                      - link "Go to channel Leila Gharani" [ref=e282]:
+                        - /url: /@LeilaGharani
+                      - generic [ref=e283]:
+                        - link "Leila Gharani" [ref=e287]:
+                          - /url: /@LeilaGharani
+                        - img "Verified" [ref=e292]
+                    - generic [ref=e294]:
+                      - text: "Get our brandnew Power Query exercise pack (including the GroupBy method): ..."
+                      - tooltip "tooltip"
+                    - img "Closed captions" [ref=e299]:
+                      - generic [ref=e300]: CC
+                    - generic [ref=e303]:
+                      - generic [ref=e304]:
+                        - generic [ref=e308]: 7 chapters
+                        - 'button "The \"Remove Duplicates\" Power Query Trap | The task: finding the latest stock count | The \"logical\" way (sort + remove duplicates) | Checking the result against the CSV | Why Power Query kept the wrong record | The fix: Table.Buffer | A second method: Group By" [ref=e309]'
+                      - button "More" [ref=e314]
+              - generic "+8 more" [ref=e321] [cursor=pointer]
+          - generic [ref=e322]:
+            - generic [ref=e325]:
+              - img [ref=e327]
+              - heading "Recent from Leila Gharani" [level=2] [ref=e330]
+            - generic [ref=e332]:
+              - generic [ref=e335]:
+                - link [ref=e336] [cursor=pointer]:
+                  - /url: /shorts/dqewd9bLFIU
+                  - img [ref=e341]:
+                    - generic [ref=e342]: New
+                - generic [ref=e343] [cursor=pointer]:
+                  - link "It's not the sound of your voice." [ref=e344]:
+                    - /url: /shorts/dqewd9bLFIU
+                  - generic [ref=e345]: 19K views
+                - button "More actions" [ref=e347] [cursor=pointer]
+              - generic [ref=e355]:
+                - link [ref=e356] [cursor=pointer]:
+                  - /url: /shorts/lnDGrYsLLcg
+                - generic [ref=e360] [cursor=pointer]:
+                  - link "Stop Using Bullet Points (Do This Instead)" [ref=e361]:
+                    - /url: /shorts/lnDGrYsLLcg
+                  - generic [ref=e362]: 73K views
+                - button "More actions" [ref=e364] [cursor=pointer]
+              - generic [ref=e372]:
+                - link [ref=e373] [cursor=pointer]:
+                  - /url: /shorts/Jfl4J3FagNc
+                - generic [ref=e377] [cursor=pointer]:
+                  - link "Work hard and you'll be noticed" [ref=e378]:
+                    - /url: /shorts/Jfl4J3FagNc
+                  - generic [ref=e379]: 74K views
+                - button "More actions" [ref=e381] [cursor=pointer]
+              - generic [ref=e389]:
+                - link [ref=e390] [cursor=pointer]:
+                  - /url: /shorts/bQVsg7km9eE
+                - generic [ref=e394] [cursor=pointer]:
+                  - link "Stop Copying & Pasting Like This! 🛑" [ref=e395]:
+                    - /url: /shorts/bQVsg7km9eE
+                  - generic [ref=e396]: 154K views
+                - button "More actions" [ref=e398] [cursor=pointer]
+              - generic [ref=e406]:
+                - link [ref=e407] [cursor=pointer]:
+                  - /url: /shorts/QR0LTb2pcsk
+                - generic [ref=e411] [cursor=pointer]:
+                  - link "Stop scrolling through your data for 4-digit codes" [ref=e412]:
+                    - /url: /shorts/QR0LTb2pcsk
+                  - generic [ref=e413]: 61K views
+                - button "More actions" [ref=e415] [cursor=pointer]
+            - button "Show more" [ref=e424] [cursor=pointer]:
+              - generic [ref=e425]: Show more
+          - generic [ref=e432]:
+            - link [ref=e434] [cursor=pointer]:
+              - /url: /watch?v=7eqGp_K4hIE&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+            - generic [ref=e436] [cursor=pointer]:
+              - generic [ref=e437]:
+                - heading "Stop Sending Ugly Pivot Tables to Your Boss 16 minutes" [level=3] [ref=e439]:
+                  - link "Stop Sending Ugly Pivot Tables to Your Boss 16 minutes" [ref=e440]:
+                    - /url: /watch?v=7eqGp_K4hIE&pp=ygUNTGVpbGEgR2hhcmFuaQ%3D%3D
+                    - text: Stop Sending Ugly Pivot Tables to Your Boss
+                - generic [ref=e443]:
+                  - generic [ref=e444]: 601K views
+                  - generic [ref=e445]: •2 months ago
+              - generic [ref=e446]:
+                - link "Go to channel Leila Gharani" [ref=e447]:
+                  - /url: /@LeilaGharani
+                - generic [ref=e448]:
+                  - link "Leila Gharani" [ref=e452]:
+                    - /url: /@LeilaGharani
+                  - img "Verified" [ref=e457]
+              - generic [ref=e459]:
+                - text: 500000+ enrolled in our courses. Join them https://link.xelplus.com/yt-d-all-courses Tired of copying and pasting Pivot Table ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e464]:
+                - generic [ref=e465]: CC
+              - generic [ref=e468]:
+                - generic [ref=e469]:
+                  - generic [ref=e473]: 12 chapters
+                  - 'button "The problem with standard Pivot Tables | Setting up the source data and initial Pivot Table | Adding a Calculated Field for Variance (Budget vs. Actual) | Improving the layout: Blank rows and compact forms | Removing clutter: Disabling buttons and field headers | Renaming Grand Totals and fixing header errors | Creating a Custom Pivot Table Style from scratch | Modifying borders and vertical separators for a clean look | Visualizing Variance with Emojis and Custom Number Formatting | Essential Settings: Disabling Auto-Fit and handling blanks/errors | Testing dynamicity: Adding new data to the report | How to copy your custom style to other workbooks" [ref=e474]'
+                - button "More" [ref=e479]

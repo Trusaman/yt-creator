@@ -1,0 +1,252 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: ExcelSifu
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@ExcelSifu
+          - generic [ref=e150]:
+            - link "ExcelSifu @ExcelSifu•3.02K subscribers The purpose of this channel is to share various topics and case studies on Microsoft Excel. The potential topics are Excel Tips, ..." [ref=e151] [cursor=pointer]:
+              - /url: /@ExcelSifu
+              - generic [ref=e152]:
+                - generic [ref=e156]: ExcelSifu
+                - generic [ref=e157]: "@ExcelSifu•3.02K subscribers"
+                - generic [ref=e158]: The purpose of this channel is to share various topics and case studies on Microsoft Excel. The potential topics are Excel Tips, ...
+            - link "Subscribe" [ref=e163] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DExcelSifu%26continue_action%3DQUFFLUhqbUdEQWJLY0ZQV3FqeDV0SjRfWkQyWlA1cFM0UXxBQ3Jtc0ttUmVXZTQtNnE2alRqbWZlYk9OLUstNENQTnFLS0ktdTlzUUE5b3FlSTZXTERjd0FveS1iVGtlSWxSeWZtTTlZQXg5dzJsbE5qX2ZzcmhISUNZZ0FONUNRSDROVUdIM3lrODJja2JuVlBPXzNjenBGYXFCSzZfU054UnQ1aHBWekUyZDRzaFVIaVhyMDY4RTF5RVZIdFdPQmpFeUJ3cmtmdzdUYkdQbk1Hakx3cDFPZkRORHp4Tjl1UkNEM05YY1Rmb1RHbEY&hl=en
+              - generic [ref=e164]: Subscribe
+        - generic [ref=e169]:
+          - heading "Recent from ExcelSifu" [level=2] [ref=e172]:
+            - generic [ref=e174]: Recent from ExcelSifu
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e179]:
+                - link [ref=e181] [cursor=pointer]:
+                  - /url: /watch?v=BLL96flVaEU&pp=ygUJRXhjZWxTaWZ1
+                - generic [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]:
+                    - heading "ROCK Your Data with Power Query | Group Study 4 | Excel Sifu 2 hours, 2 minutes" [level=3] [ref=e186]:
+                      - link "ROCK Your Data with Power Query | Group Study 4 | Excel Sifu 2 hours, 2 minutes" [ref=e187]:
+                        - /url: /watch?v=BLL96flVaEU&pp=ygUJRXhjZWxTaWZ1
+                        - text: ROCK Your Data with Power Query | Group Study 4 | Excel Sifu
+                    - generic [ref=e190]:
+                      - generic [ref=e191]: 41 views
+                      - generic [ref=e192]: •5 days ago
+                  - generic [ref=e193]:
+                    - link "Go to channel ExcelSifu" [ref=e194]:
+                      - /url: /@ExcelSifu
+                    - link "ExcelSifu" [ref=e200]:
+                      - /url: /@ExcelSifu
+                  - generic [ref=e201]:
+                    - text: 00:00 Welcome & Introduction 11:43 The R.O.C.K. Framework 17:55 The R.S.M. 19:13 Applying The O of R.O.C.K. Framework ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e206]:
+                    - generic [ref=e207]: New
+                  - generic [ref=e210]:
+                    - generic [ref=e211]:
+                      - generic [ref=e215]: 7 chapters
+                      - button "Welcome & Introduction | The R.O.C.K. Framework | The R.S.M. | Applying The O of R.O.C.K. Framework | The Practice | Group Photo | Quick Update" [ref=e216]
+                    - button "More" [ref=e221]
+              - generic [ref=e228]:
+                - link [ref=e230] [cursor=pointer]:
+                  - /url: /watch?v=Ymy_-xvsuyU&pp=ygUJRXhjZWxTaWZ1
+                - generic [ref=e232] [cursor=pointer]:
+                  - generic [ref=e233]:
+                    - heading "Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu 7 minutes, 39 seconds" [level=3] [ref=e235]:
+                      - link "Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu 7 minutes, 39 seconds" [ref=e236]:
+                        - /url: /watch?v=Ymy_-xvsuyU&pp=ygUJRXhjZWxTaWZ1
+                        - text: Calculate Next Working Date - Exclude Weekends and Public Holiday | AMA 2026.06.11 | Excel Sifu
+                    - generic [ref=e239]:
+                      - generic [ref=e240]: 37 views
+                      - generic [ref=e241]: •2 weeks ago
+                  - generic [ref=e242]:
+                    - link "Go to channel ExcelSifu" [ref=e243]:
+                      - /url: /@ExcelSifu
+                    - link "ExcelSifu" [ref=e249]:
+                      - /url: /@ExcelSifu
+                  - generic [ref=e250]:
+                    - text: This is the fastest and shortest AMA session. I hope the answer helps you in achieving that. Connect to me in LinkedIn ...
+                    - tooltip "tooltip"
+            - generic "+8 more" [ref=e252] [cursor=pointer]
+        - generic [ref=e254] [cursor=pointer]:
+          - link [ref=e255]:
+            - /url: /watch?v=arxUZ_2lQjQ&list=PLJqxO8_mqKLoWnHEX36N5i3lqLs8iLzr6
+            - generic [ref=e267]: 21 videos
+          - generic [ref=e270]:
+            - heading "Practical Excel Tips by Excel Sifu" [level=3] [ref=e271]:
+              - link "Practical Excel Tips by Excel Sifu" [ref=e272]:
+                - /url: /watch?v=arxUZ_2lQjQ&list=PLJqxO8_mqKLoWnHEX36N5i3lqLs8iLzr6
+            - generic [ref=e274]:
+              - group [ref=e275]:
+                - link "ExcelSifu" [ref=e278]:
+                  - /url: /@ExcelSifu
+                - generic [ref=e279]: •
+                - link "Playlist" [ref=e282]:
+                  - /url: /@ExcelSifu
+              - group [ref=e283]
+              - group [ref=e284]:
+                - link "Practical Macro Questions Answered | AMA 2026 Jan | Excel Sifu · 34:34" [ref=e286]:
+                  - /url: /watch?v=arxUZ_2lQjQ&list=PLJqxO8_mqKLoWnHEX36N5i3lqLs8iLzr6
+              - group [ref=e287]:
+                - link "HR Data Analysis - Finding Staff Movement Between Two Excel Files | Excel Sifu · 8:33" [ref=e289]:
+                  - /url: /watch?v=14x7Iv4__SA&list=PLJqxO8_mqKLoWnHEX36N5i3lqLs8iLzr6
+              - group [ref=e290]
+              - group [ref=e291]:
+                - link "View full playlist" [ref=e294]:
+                  - /url: /playlist?list=PLJqxO8_mqKLoWnHEX36N5i3lqLs8iLzr6
+        - generic [ref=e296]:
+          - link [ref=e298] [cursor=pointer]:
+            - /url: /watch?v=Hz5giwg87LQ&pp=ygUJRXhjZWxTaWZ1
+          - generic [ref=e300] [cursor=pointer]:
+            - generic [ref=e301]:
+              - heading "Excel Madness Event Intro | 2021-08-15 | Excel Sifu 3 minutes, 37 seconds" [level=3] [ref=e303]:
+                - link "Excel Madness Event Intro | 2021-08-15 | Excel Sifu 3 minutes, 37 seconds" [ref=e304]:
+                  - /url: /watch?v=Hz5giwg87LQ&pp=ygUJRXhjZWxTaWZ1
+                  - text: Excel Madness Event Intro | 2021-08-15 | Excel Sifu
+              - generic [ref=e307]:
+                - generic [ref=e308]: 27 views
+                - generic [ref=e309]: •4 years ago
+            - generic [ref=e310]:
+              - link "Go to channel ExcelSifu" [ref=e311]:
+                - /url: /@ExcelSifu
+              - link "ExcelSifu" [ref=e316]:
+                - /url: /@ExcelSifu
+            - generic [ref=e317]:
+              - text: "Look out at fb.com/whyexcel Download eBook: The 5 Magic to Master Business Data https://5-secrets-biz-data.mailerpage.com ..."
+              - tooltip "tooltip"
+        - generic [ref=e319]:
+          - link [ref=e321] [cursor=pointer]:
+            - /url: /watch?v=peuEEB-ubtc&pp=ygUJRXhjZWxTaWZ10gcJCUELAYcqIYzv
+          - generic [ref=e323] [cursor=pointer]:
+            - generic [ref=e324]:
+              - heading "Demostration of Excel Automation | Excel Sifu 6 minutes, 17 seconds" [level=3] [ref=e326]:
+                - link "Demostration of Excel Automation | Excel Sifu 6 minutes, 17 seconds" [ref=e327]:
+                  - /url: /watch?v=peuEEB-ubtc&pp=ygUJRXhjZWxTaWZ10gcJCUELAYcqIYzv
+                  - text: Demostration of Excel Automation | Excel Sifu
+              - generic [ref=e330]:
+                - generic [ref=e331]: 71 views
+                - generic [ref=e332]: •8 months ago
+            - generic [ref=e333]:
+              - link "Go to channel ExcelSifu" [ref=e334]:
+                - /url: /@ExcelSifu
+              - link "ExcelSifu" [ref=e339]:
+                - /url: /@ExcelSifu
+            - generic [ref=e340]:
+              - text: Here are some project demostration on what're possible in automating your manual works in Excel. All you need is --- Excel ...
+              - tooltip "tooltip"
+        - generic [ref=e342]:
+          - link [ref=e344] [cursor=pointer]:
+            - /url: /watch?v=O9pLBEnCyco&pp=ygUJRXhjZWxTaWZ1
+          - generic [ref=e346] [cursor=pointer]:
+            - generic [ref=e347]:
+              - heading "Essential Data Processing | Excel Intermediate Series | Excel Sifu 1 hour, 19 minutes" [level=3] [ref=e349]:
+                - link "Essential Data Processing | Excel Intermediate Series | Excel Sifu 1 hour, 19 minutes" [ref=e350]:
+                  - /url: /watch?v=O9pLBEnCyco&pp=ygUJRXhjZWxTaWZ1
+                  - text: Essential Data Processing | Excel Intermediate Series | Excel Sifu
+              - generic [ref=e353]:
+                - generic [ref=e354]: 122 views
+                - generic [ref=e355]: •7 months ago
+            - generic [ref=e356]:
+              - link "Go to channel ExcelSifu" [ref=e357]:
+                - /url: /@ExcelSifu
+              - link "ExcelSifu" [ref=e362]:
+                - /url: /@ExcelSifu
+            - generic [ref=e363]:
+              - text: Timestamp 0:00 Welcome and Introduction 1:34 Removing Duplicates with Mouse and Keyboard 19:33 Getting a list of unique ...
+              - tooltip "tooltip"
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e371]: 9 chapters
+                - button "Welcome and Introduction | Removing Duplicates with Mouse and Keyboard | Getting a list of unique names | Transposing data orientation | Text to Columns, by Delimiter | Using TEXTBEFORE and TEXTAFTER | Text to Columns, by Fixed Width | The Finale Project | Closing" [ref=e372]
+              - button "More" [ref=e377]
+        - generic [ref=e384]:
+          - link [ref=e386] [cursor=pointer]:
+            - /url: /watch?v=W4Pwero9xPA&pp=ygUJRXhjZWxTaWZ1
+          - generic [ref=e388] [cursor=pointer]:
+            - generic [ref=e389]:
+              - heading "VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu 1 hour, 14 minutes" [level=3] [ref=e391]:
+                - link "VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu 1 hour, 14 minutes" [ref=e392]:
+                  - /url: /watch?v=W4Pwero9xPA&pp=ygUJRXhjZWxTaWZ1
+                  - text: VLOOKUP XLOOKUP Masterclass | 2025.11.07 | NTW | Excel Sifu
+              - generic [ref=e395]:
+                - generic [ref=e396]: 181 views
+                - generic [ref=e397]: •7 months ago
+            - generic [ref=e398]:
+              - link "Go to channel ExcelSifu" [ref=e399]:
+                - /url: /@ExcelSifu
+              - link "ExcelSifu" [ref=e404]:
+                - /url: /@ExcelSifu
+            - generic [ref=e405]:
+              - text: 0:00:00 Welcome & Introduction 0:01:20 Why learn VLOOKUP 0:03:04 Learning VLOOKUP with exact match 0:13:32 Practice ...
+              - tooltip "tooltip"
+            - generic [ref=e408]:
+              - generic [ref=e409]:
+                - generic [ref=e413]: 14 chapters
+                - 'button "Welcome & Introduction | Why learn VLOOKUP | Learning VLOOKUP with exact match | Practice Project time | Debrief on the projects | Overcoming VLOOKUP limitations with INDEX-MATCH | Learning XLOOKUP with exact match | Practice Project time | Handling errors of #N/A! | Only 0.01% of the top users know this | Using VLOOKUP with numerical range lookup (approximate match) | Using VLOOKUP on effective date range | My evil question (lol) | Using XLOOKUP on effective date range" [ref=e414]'
+              - button "More" [ref=e419]
+        - generic [ref=e426]:
+          - link [ref=e428] [cursor=pointer]:
+            - /url: /watch?v=eqqvRTc_T34&pp=ygUJRXhjZWxTaWZ1
+          - generic [ref=e430] [cursor=pointer]:
+            - generic [ref=e431]:
+              - heading "Excel Automation is So Simple | Excel Sifu 36 minutes" [level=3] [ref=e433]:
+                - link "Excel Automation is So Simple | Excel Sifu 36 minutes" [ref=e434]:
+                  - /url: /watch?v=eqqvRTc_T34&pp=ygUJRXhjZWxTaWZ1
+                  - text: Excel Automation is So Simple | Excel Sifu
+              - generic [ref=e437]:
+                - generic [ref=e438]: 573 views
+                - generic [ref=e439]: •4 years ago
+            - generic [ref=e440]:
+              - link "Go to channel ExcelSifu" [ref=e441]:
+                - /url: /@ExcelSifu
+              - link "ExcelSifu" [ref=e446]:
+                - /url: /@ExcelSifu
+            - generic [ref=e447]:
+              - text: Follow this simple tutorial to experience the fun of automation in Excel. 0:00 Introduction and Welcoming 0:29 Showing Developer ...
+              - tooltip "tooltip"
+            - generic [ref=e450]:
+              - generic [ref=e451]:
+                - generic [ref=e455]: 10 chapters
+                - button "Introduction and Welcoming | Showing Developer Ribbon in Microsoft Excel | Unhide All Rows and Columns with Macro Shortcut Key | Paste as Values with Macro Shortcut Key | Automate Page Header and Footer with Macro | Duplicate Worksheet as Values in New Worksheet via Macro | Saving Recorded Macro as Macro-enabled Workbook | Security Warning When Opening Macro-Enabled Workbook | Making a Macro Available to All Excel Files | Summarizing and Closing" [ref=e456]
+              - button "More" [ref=e461]

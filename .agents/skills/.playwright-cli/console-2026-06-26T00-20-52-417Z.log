@@ -1,0 +1,4 @@
+[    1625ms] [INFO] BSSO Telemetry: {"result":"Error","error":"NoExtension","type":"ChromeSsoTelemetry","data":{},"traces":["BrowserSSO Initialized","Creating ChromeBrowserCore provider","Sending message for method CreateProviderAsync","Received message for method CreateProviderAsync","Error: ChromeBrowserCore error NoExtension: Extension is not installed."]} @ https://aadcdn.msauth.net/shared/1.0/content/js/BssoInterrupt_Core_Pub9GRdfCt-pUOuUnzQRBw2.js:17
+[    2475ms] [LOG] true @ https://login.live.com/Me.htm?v=3:0
+[    2475ms] [LOG] Storage access: true @ https://login.live.com/Me.htm?v=3:0
+[    2706ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://support.microsoft.com/en-us/silentsigninhandler:0

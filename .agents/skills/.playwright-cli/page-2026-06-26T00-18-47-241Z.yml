@@ -1,0 +1,533 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540MyExcelOnline%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "MyExcelOnline.com" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@MyExcelOnline"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "153 thousand subscribers" [ref=e93]: 153K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 1.3K videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: Subscribe to our channel to receive FREE weekly Microsoft Excel tutorials, training & online courses!
+          - button "Description. Subscribe to our channel to receive FREE weekly Microsoft Ex...tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - generic [ref=e102]:
+          - link "linktr.ee/myexcelonline" [ref=e105] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbGVOYkFEOEY3bTc5RldBYVU1YldhSGQ1aXhSUXxBQ3Jtc0tsN0puY2piVGpKaC1rWUo1N1ZicnhBUUthWXRoeW5xcmMyeXBMcHFOeEpMejJLTGZJb1d5SjBNaFBIal9rbjdsLTktclNnMWRxNGwzQ0tFOHVubUlIcjk2RlE5WjFSeENXbm5yT1d2bUU5dXRSZzF5bw&q=https%3A%2F%2Flinktr.ee%2Fmyexcelonline
+            - img [ref=e107]
+            - text: linktr.ee/myexcelonline
+          - button "and 10 more links" [ref=e110] [cursor=pointer]
+        - button "Subscribe" [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]: Subscribe
+      - tablist [ref=e122]:
+        - button [ref=e123] [cursor=pointer]:
+          - generic [ref=e124]:
+            - img
+        - tablist [ref=e128]:
+          - tab "Home" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Home
+          - tab "Videos" [selected] [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Videos
+          - tab "Shorts" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: Shorts
+          - tab "Live" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Live
+          - tab "Podcasts" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Podcasts
+          - tab "Courses" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Courses
+          - tab "Playlists" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Playlists
+          - tab "Posts" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Posts
+          - button "Search" [ref=e148] [cursor=pointer]
+        - button [ref=e152] [cursor=pointer]:
+          - generic [ref=e153]:
+            - img
+    - generic [ref=e156]:
+      - tablist [ref=e159]:
+        - tab "Latest" [selected] [ref=e162] [cursor=pointer]:
+          - generic [ref=e164]: Latest
+        - tab "Popular" [ref=e170] [cursor=pointer]:
+          - generic [ref=e172]: Popular
+        - tab "Oldest" [ref=e178] [cursor=pointer]:
+          - generic [ref=e180]: Oldest
+      - generic [ref=e184]:
+        - generic [ref=e188] [cursor=pointer]:
+          - link [ref=e189]:
+            - /url: /watch?v=qIR_tO4edOk
+            - generic [ref=e196]: 0:47
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - heading "[Only $1] 30 Excel & Office Courses + Brand New Copilot Course Added (Ends Tonight at 23.59 PST)" [level=3] [ref=e200]:
+                - link "[Only $1] 30 Excel & Office Courses + Brand New Copilot Course Added (Ends Tonight at 23.59 PST) 47 seconds" [ref=e201]:
+                  - /url: /watch?v=qIR_tO4edOk
+                  - text: "[Only $1] 30 Excel & Office Courses + Brand New Copilot Course Added (Ends Tonight at 23.59 PST)"
+              - group [ref=e204]:
+                - generic [ref=e205]: 200 views
+                - generic [ref=e206]: •
+                - generic "13 days ago" [ref=e207]
+            - button "More actions" [ref=e210]
+        - generic [ref=e219] [cursor=pointer]:
+          - link [ref=e220]:
+            - /url: /watch?v=yFDYxrsm8Ic
+            - generic [ref=e227]: 1:14:16
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - heading "Free Excel Formulas, Pivot Tables & Dashboards Workshop 📈" [level=3] [ref=e231]:
+                - link "Free Excel Formulas, Pivot Tables & Dashboards Workshop 📈 1 hour, 14 minutes" [ref=e232]:
+                  - /url: /watch?v=yFDYxrsm8Ic
+                  - text: Free Excel Formulas, Pivot Tables & Dashboards Workshop 📈
+              - group [ref=e235]:
+                - generic [ref=e236]: 289 views
+                - generic [ref=e237]: •
+                - generic "2 weeks ago" [ref=e238]
+            - button "More actions" [ref=e241]
+        - generic [ref=e250] [cursor=pointer]:
+          - link [ref=e251]:
+            - /url: /watch?v=mOE-eUP0qgo
+            - generic [ref=e258]: 0:47
+          - generic [ref=e260]:
+            - generic [ref=e261]:
+              - heading "Quick RSVP - Get full Excel access for just $1" [level=3] [ref=e262]:
+                - link "Quick RSVP - Get full Excel access for just $1 47 seconds" [ref=e263]:
+                  - /url: /watch?v=mOE-eUP0qgo
+                  - text: Quick RSVP - Get full Excel access for just $1
+              - group [ref=e266]:
+                - generic [ref=e267]: 266 views
+                - generic [ref=e268]: •
+                - generic "6 months ago" [ref=e269]
+            - button "More actions" [ref=e272]
+        - generic [ref=e281] [cursor=pointer]:
+          - link [ref=e282]:
+            - /url: /watch?v=NTVkhTo6DN8
+            - generic [ref=e289]: 2:44
+          - generic [ref=e291]:
+            - generic [ref=e292]:
+              - heading "Conditional Formatting with a Microsoft Excel Icon Set - A Step-by-Step Guide" [level=3] [ref=e293]:
+                - link "Conditional Formatting with a Microsoft Excel Icon Set - A Step-by-Step Guide 2 minutes, 44 seconds" [ref=e294]:
+                  - /url: /watch?v=NTVkhTo6DN8
+                  - text: Conditional Formatting with a Microsoft Excel Icon Set - A Step-by-Step Guide
+              - group [ref=e297]:
+                - generic [ref=e298]: 3.9K views
+                - generic [ref=e299]: •
+                - generic "11 months ago" [ref=e300]
+            - button "More actions" [ref=e303]
+        - generic [ref=e312] [cursor=pointer]:
+          - link [ref=e313]:
+            - /url: /watch?v=MSSY6r1bIqY
+            - generic [ref=e320]: 5:02
+          - generic [ref=e322]:
+            - generic [ref=e323]:
+              - heading "How to Find Not Exact Matches with Excel Fuzzy Lookup Setup Fast" [level=3] [ref=e324]:
+                - link "How to Find Not Exact Matches with Excel Fuzzy Lookup Setup Fast 5 minutes, 2 seconds" [ref=e325]:
+                  - /url: /watch?v=MSSY6r1bIqY
+                  - text: How to Find Not Exact Matches with Excel Fuzzy Lookup Setup Fast
+              - group [ref=e328]:
+                - generic [ref=e329]: 5.7K views
+                - generic [ref=e330]: •
+                - generic "11 months ago" [ref=e331]
+            - button "More actions" [ref=e334]
+        - generic [ref=e343] [cursor=pointer]:
+          - link [ref=e344]:
+            - /url: /watch?v=VcjXIGaAd2A
+            - generic [ref=e351]: 2:27
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - heading "How to Make Cells Bigger in Microsoft Excel" [level=3] [ref=e355]:
+                - link "How to Make Cells Bigger in Microsoft Excel 2 minutes, 27 seconds" [ref=e356]:
+                  - /url: /watch?v=VcjXIGaAd2A
+                  - text: How to Make Cells Bigger in Microsoft Excel
+              - group [ref=e359]:
+                - generic [ref=e360]: 329 views
+                - generic [ref=e361]: •
+                - generic "1 year ago" [ref=e362]
+            - button "More actions" [ref=e365]
+        - generic [ref=e374] [cursor=pointer]:
+          - link [ref=e375]:
+            - /url: /watch?v=eDpS4h6mozA
+            - generic [ref=e382]: 3:30
+          - generic [ref=e384]:
+            - generic [ref=e385]:
+              - 'heading "Excel Tips: How to Sum Cells by Color in Excel Effortlessly" [level=3] [ref=e386]':
+                - 'link "Excel Tips: How to Sum Cells by Color in Excel Effortlessly 3 minutes, 30 seconds" [ref=e387]':
+                  - /url: /watch?v=eDpS4h6mozA
+                  - text: "Excel Tips: How to Sum Cells by Color in Excel Effortlessly"
+              - group [ref=e390]:
+                - generic [ref=e391]: 2.5K views
+                - generic [ref=e392]: •
+                - generic "1 year ago" [ref=e393]
+            - button "More actions" [ref=e396]
+        - generic [ref=e405] [cursor=pointer]:
+          - link [ref=e406]:
+            - /url: /watch?v=ISFR6mG50Ig
+            - generic [ref=e413]: 2:56
+          - generic [ref=e415]:
+            - generic [ref=e416]:
+              - heading "How to Delete Rows in Microsoft Excel with Shortcuts Fast" [level=3] [ref=e417]:
+                - link "How to Delete Rows in Microsoft Excel with Shortcuts Fast 2 minutes, 56 seconds" [ref=e418]:
+                  - /url: /watch?v=ISFR6mG50Ig
+                  - text: How to Delete Rows in Microsoft Excel with Shortcuts Fast
+              - group [ref=e421]:
+                - generic [ref=e422]: 13K views
+                - generic [ref=e423]: •
+                - generic "1 year ago" [ref=e424]
+            - button "More actions" [ref=e427]
+        - generic [ref=e436] [cursor=pointer]:
+          - link [ref=e437]:
+            - /url: /watch?v=_SzZuNK4NY8
+            - generic [ref=e444]: 5:48
+          - generic [ref=e446]:
+            - generic [ref=e447]:
+              - heading "How to Loop Through a Defined Range in Microsoft Excel VBA" [level=3] [ref=e448]:
+                - link "How to Loop Through a Defined Range in Microsoft Excel VBA 5 minutes, 48 seconds" [ref=e449]:
+                  - /url: /watch?v=_SzZuNK4NY8
+                  - text: How to Loop Through a Defined Range in Microsoft Excel VBA
+              - group [ref=e452]:
+                - generic [ref=e453]: 1.1K views
+                - generic [ref=e454]: •
+                - generic "1 year ago" [ref=e455]
+            - button "More actions" [ref=e458]
+        - generic [ref=e467] [cursor=pointer]:
+          - link [ref=e468]:
+            - /url: /watch?v=juz3471xwCs
+            - generic [ref=e475]: 3:04
+          - generic [ref=e477]:
+            - generic [ref=e478]:
+              - heading "Cropping an Image in Microsoft PowerPoint" [level=3] [ref=e479]:
+                - link "Cropping an Image in Microsoft PowerPoint 3 minutes, 4 seconds" [ref=e480]:
+                  - /url: /watch?v=juz3471xwCs
+                  - text: Cropping an Image in Microsoft PowerPoint
+              - group [ref=e483]:
+                - generic [ref=e484]: 1K views
+                - generic [ref=e485]: •
+                - generic "1 year ago" [ref=e486]
+            - button "More actions" [ref=e489]
+        - generic [ref=e498] [cursor=pointer]:
+          - link [ref=e499]:
+            - /url: /watch?v=iU6hO-uYIpE
+            - generic [ref=e506]: 4:41
+          - generic [ref=e508]:
+            - generic [ref=e509]:
+              - heading "How to Capitalize First Letter in Excel Cells" [level=3] [ref=e510]:
+                - link "How to Capitalize First Letter in Excel Cells 4 minutes, 41 seconds" [ref=e511]:
+                  - /url: /watch?v=iU6hO-uYIpE
+                  - text: How to Capitalize First Letter in Excel Cells
+              - group [ref=e514]:
+                - generic [ref=e515]: 2.2K views
+                - generic [ref=e516]: •
+                - generic "1 year ago" [ref=e517]
+            - button "More actions" [ref=e520]
+        - generic [ref=e529] [cursor=pointer]:
+          - link [ref=e530]:
+            - /url: /watch?v=83VZqWmmQkc
+            - generic [ref=e537]: 2:26
+          - generic [ref=e539]:
+            - generic [ref=e540]:
+              - heading "How to Create a Dotted Line in Microsoft PowerPoint" [level=3] [ref=e541]:
+                - link "How to Create a Dotted Line in Microsoft PowerPoint 2 minutes, 26 seconds" [ref=e542]:
+                  - /url: /watch?v=83VZqWmmQkc
+                  - text: How to Create a Dotted Line in Microsoft PowerPoint
+              - group [ref=e545]:
+                - generic [ref=e546]: 2.8K views
+                - generic [ref=e547]: •
+                - generic "1 year ago" [ref=e548]
+            - button "More actions" [ref=e551]
+        - generic [ref=e560] [cursor=pointer]:
+          - link [ref=e561]:
+            - /url: /watch?v=zfplOrEWSHM
+            - generic [ref=e568]: 2:39
+          - generic [ref=e570]:
+            - generic [ref=e571]:
+              - heading "How to Rotate and Flip Pictures in Microsoft PowerPoint" [level=3] [ref=e572]:
+                - link "How to Rotate and Flip Pictures in Microsoft PowerPoint 2 minutes, 39 seconds" [ref=e573]:
+                  - /url: /watch?v=zfplOrEWSHM
+                  - text: How to Rotate and Flip Pictures in Microsoft PowerPoint
+              - group [ref=e576]:
+                - generic [ref=e577]: 3.1K views
+                - generic [ref=e578]: •
+                - generic "1 year ago" [ref=e579]
+            - button "More actions" [ref=e582]
+        - generic [ref=e591] [cursor=pointer]:
+          - link [ref=e592]:
+            - /url: /watch?v=p-BGJbyESV4&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e599]: 2:46
+          - generic [ref=e601]:
+            - generic [ref=e602]:
+              - heading "Logo Transparency in PowerPoint - Step by Step Guide" [level=3] [ref=e603]:
+                - link "Logo Transparency in PowerPoint - Step by Step Guide 2 minutes, 46 seconds" [ref=e604]:
+                  - /url: /watch?v=p-BGJbyESV4&pp=0gcJCUELAYcqIYzv
+                  - text: Logo Transparency in PowerPoint - Step by Step Guide
+              - group [ref=e607]:
+                - generic [ref=e608]: 1.6K views
+                - generic [ref=e609]: •
+                - generic "1 year ago" [ref=e610]
+            - button "More actions" [ref=e613]
+        - generic [ref=e622] [cursor=pointer]:
+          - link [ref=e623]:
+            - /url: /watch?v=zSLFcc4OrbU
+            - generic [ref=e630]: 4:06
+          - generic [ref=e632]:
+            - generic [ref=e633]:
+              - heading "How to Remove the Last Character from Strings in Excel" [level=3] [ref=e634]:
+                - link "How to Remove the Last Character from Strings in Excel 4 minutes, 6 seconds" [ref=e635]:
+                  - /url: /watch?v=zSLFcc4OrbU
+                  - text: How to Remove the Last Character from Strings in Excel
+              - group [ref=e638]:
+                - generic [ref=e639]: 9.7K views
+                - generic [ref=e640]: •
+                - generic "1 year ago" [ref=e641]
+            - button "More actions" [ref=e644]
+        - generic [ref=e653] [cursor=pointer]:
+          - link [ref=e654]:
+            - /url: /watch?v=PmpCHwkmlcE&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e661]: 3:03
+          - generic [ref=e663]:
+            - generic [ref=e664]:
+              - heading "Best Guide to Excel Worksheet Split Screen for Optimized Viewing" [level=3] [ref=e665]:
+                - link "Best Guide to Excel Worksheet Split Screen for Optimized Viewing 3 minutes, 3 seconds" [ref=e666]:
+                  - /url: /watch?v=PmpCHwkmlcE&pp=0gcJCUELAYcqIYzv
+                  - text: Best Guide to Excel Worksheet Split Screen for Optimized Viewing
+              - group [ref=e669]:
+                - generic [ref=e670]: 1.7K views
+                - generic [ref=e671]: •
+                - generic "1 year ago" [ref=e672]
+            - button "More actions" [ref=e675]
+        - generic [ref=e684] [cursor=pointer]:
+          - link [ref=e685]:
+            - /url: /watch?v=zldb0fEycdo
+            - generic [ref=e692]: 2:42
+          - generic [ref=e694]:
+            - generic [ref=e695]:
+              - heading "How to Invert Image Color in PowerPoint Fast" [level=3] [ref=e696]:
+                - link "How to Invert Image Color in PowerPoint Fast 2 minutes, 42 seconds" [ref=e697]:
+                  - /url: /watch?v=zldb0fEycdo
+                  - text: How to Invert Image Color in PowerPoint Fast
+              - group [ref=e700]:
+                - generic [ref=e701]: 6K views
+                - generic [ref=e702]: •
+                - generic "1 year ago" [ref=e703]
+            - button "More actions" [ref=e706]
+        - generic [ref=e715] [cursor=pointer]:
+          - link [ref=e716]:
+            - /url: /watch?v=3vZlkALLfgw
+            - generic [ref=e723]: 2:33
+          - generic [ref=e725]:
+            - generic [ref=e726]:
+              - heading "Excel Row Height and Column Width Changes - Step by Step Guide" [level=3] [ref=e727]:
+                - link "Excel Row Height and Column Width Changes - Step by Step Guide 2 minutes, 33 seconds" [ref=e728]:
+                  - /url: /watch?v=3vZlkALLfgw
+                  - text: Excel Row Height and Column Width Changes - Step by Step Guide
+              - group [ref=e731]:
+                - generic [ref=e732]: 2.1K views
+                - generic [ref=e733]: •
+                - generic "1 year ago" [ref=e734]
+            - button "More actions" [ref=e737]
+        - generic [ref=e746] [cursor=pointer]:
+          - link [ref=e747]:
+            - /url: /watch?v=f5-kYmoMPl0
+            - generic [ref=e754]: 2:44
+          - generic [ref=e756]:
+            - generic [ref=e757]:
+              - heading "Calculate Payment Periods in Excel with the NPER Function" [level=3] [ref=e758]:
+                - link "Calculate Payment Periods in Excel with the NPER Function 2 minutes, 44 seconds" [ref=e759]:
+                  - /url: /watch?v=f5-kYmoMPl0
+                  - text: Calculate Payment Periods in Excel with the NPER Function
+              - group [ref=e762]:
+                - generic [ref=e763]: 739 views
+                - generic [ref=e764]: •
+                - generic "1 year ago" [ref=e765]
+            - button "More actions" [ref=e768]
+        - generic [ref=e777] [cursor=pointer]:
+          - link [ref=e778]:
+            - /url: /watch?v=ulaBccGIpfw
+            - generic [ref=e785]: 3:10
+          - generic [ref=e787]:
+            - generic [ref=e788]:
+              - 'heading "Microsoft Excel IFNA Function: Your Ultimate Tool for Error Handling" [level=3] [ref=e789]':
+                - 'link "Microsoft Excel IFNA Function: Your Ultimate Tool for Error Handling 3 minutes, 10 seconds" [ref=e790]':
+                  - /url: /watch?v=ulaBccGIpfw
+                  - text: "Microsoft Excel IFNA Function: Your Ultimate Tool for Error Handling"
+              - group [ref=e793]:
+                - generic [ref=e794]: 1.1K views
+                - generic [ref=e795]: •
+                - generic "1 year ago" [ref=e796]
+            - button "More actions" [ref=e799]
+        - generic [ref=e808] [cursor=pointer]:
+          - link [ref=e809]:
+            - /url: /watch?v=-pbfG_GsG84
+            - generic [ref=e816]: 2:53
+          - generic [ref=e818]:
+            - generic [ref=e819]:
+              - heading "Month over Month Comparison Chart in Excel Pivot Tables" [level=3] [ref=e820]:
+                - link "Month over Month Comparison Chart in Excel Pivot Tables 2 minutes, 53 seconds" [ref=e821]:
+                  - /url: /watch?v=-pbfG_GsG84
+                  - text: Month over Month Comparison Chart in Excel Pivot Tables
+              - group [ref=e824]:
+                - generic [ref=e825]: 6.5K views
+                - generic [ref=e826]: •
+                - generic "1 year ago" [ref=e827]
+            - button "More actions" [ref=e830]
+        - generic [ref=e839] [cursor=pointer]:
+          - link [ref=e840]:
+            - /url: /watch?v=hHgsXrDm9HM&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e847]: 4:02
+          - generic [ref=e849]:
+            - generic [ref=e850]:
+              - heading "The Ultimate Guide to Text to Columns in Microsoft Excel" [level=3] [ref=e851]:
+                - link "The Ultimate Guide to Text to Columns in Microsoft Excel 4 minutes, 2 seconds" [ref=e852]:
+                  - /url: /watch?v=hHgsXrDm9HM&pp=0gcJCUELAYcqIYzv
+                  - text: The Ultimate Guide to Text to Columns in Microsoft Excel
+              - group [ref=e855]:
+                - generic [ref=e856]: 1.4K views
+                - generic [ref=e857]: •
+                - generic "1 year ago" [ref=e858]
+            - button "More actions" [ref=e861]
+        - generic [ref=e870] [cursor=pointer]:
+          - link [ref=e871]:
+            - /url: /watch?v=3H4IcvCnRGY
+            - generic [ref=e878]: 2:49
+          - generic [ref=e880]:
+            - generic [ref=e881]:
+              - heading "How to Add Chart Axis Labels in Microsoft Excel" [level=3] [ref=e882]:
+                - link "How to Add Chart Axis Labels in Microsoft Excel 2 minutes, 49 seconds" [ref=e883]:
+                  - /url: /watch?v=3H4IcvCnRGY
+                  - text: How to Add Chart Axis Labels in Microsoft Excel
+              - group [ref=e886]:
+                - generic [ref=e887]: 6.6K views
+                - generic [ref=e888]: •
+                - generic "1 year ago" [ref=e889]
+            - button "More actions" [ref=e892]
+        - generic [ref=e901] [cursor=pointer]:
+          - link [ref=e902]:
+            - /url: /watch?v=JIQNniuyTaQ&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e909]: 3:07
+          - generic [ref=e911]:
+            - generic [ref=e912]:
+              - heading "Combine First and Last Names in Cells in Excel" [level=3] [ref=e913]:
+                - link "Combine First and Last Names in Cells in Excel 3 minutes, 7 seconds" [ref=e914]:
+                  - /url: /watch?v=JIQNniuyTaQ&pp=0gcJCUELAYcqIYzv
+                  - text: Combine First and Last Names in Cells in Excel
+              - group [ref=e917]:
+                - generic [ref=e918]: 6.5K views
+                - generic [ref=e919]: •
+                - generic "1 year ago" [ref=e920]
+            - button "More actions" [ref=e923]
+        - generic [ref=e932] [cursor=pointer]:
+          - link [ref=e933]:
+            - /url: /watch?v=EhONzEIt-hw
+            - generic [ref=e940]: 3:56
+          - generic [ref=e942]:
+            - generic [ref=e943]:
+              - heading "How to Remove a Character from Text in Excel Fast" [level=3] [ref=e944]:
+                - link "How to Remove a Character from Text in Excel Fast 3 minutes, 56 seconds" [ref=e945]:
+                  - /url: /watch?v=EhONzEIt-hw
+                  - text: How to Remove a Character from Text in Excel Fast
+              - group [ref=e948]:
+                - generic [ref=e949]: 9.9K views
+                - generic [ref=e950]: •
+                - generic "1 year ago" [ref=e951]
+            - button "More actions" [ref=e954]
+        - generic [ref=e963] [cursor=pointer]:
+          - link [ref=e964]:
+            - /url: /watch?v=h_RT5w3v4ok
+            - generic [ref=e971]: 3:17
+          - generic [ref=e973]:
+            - generic [ref=e974]:
+              - heading "Enhance Your Presentations with Circle Key Points in PowerPoint" [level=3] [ref=e975]:
+                - link "Enhance Your Presentations with Circle Key Points in PowerPoint 3 minutes, 17 seconds" [ref=e976]:
+                  - /url: /watch?v=h_RT5w3v4ok
+                  - text: Enhance Your Presentations with Circle Key Points in PowerPoint
+              - group [ref=e979]:
+                - generic [ref=e980]: 2.9K views
+                - generic [ref=e981]: •
+                - generic "1 year ago" [ref=e982]
+            - button "More actions" [ref=e985]
+        - generic [ref=e994] [cursor=pointer]:
+          - link [ref=e995]:
+            - /url: /watch?v=JZ_ZH2TxQ-w
+            - generic [ref=e1002]: 3:38
+          - generic [ref=e1004]:
+            - generic [ref=e1005]:
+              - heading "How to Outline Text in PowerPoint" [level=3] [ref=e1006]:
+                - link "How to Outline Text in PowerPoint 3 minutes, 38 seconds" [ref=e1007]:
+                  - /url: /watch?v=JZ_ZH2TxQ-w
+                  - text: How to Outline Text in PowerPoint
+              - group [ref=e1010]:
+                - generic [ref=e1011]: 16K views
+                - generic [ref=e1012]: •
+                - generic "1 year ago" [ref=e1013]
+            - button "More actions" [ref=e1016]
+        - generic [ref=e1025] [cursor=pointer]:
+          - link [ref=e1026]:
+            - /url: /watch?v=VYY9AHX1lB8
+            - generic [ref=e1033]: 3:11
+          - generic [ref=e1035]:
+            - generic [ref=e1036]:
+              - heading "How to Use a Curved Arrow in Microsoft PowerPoint Easily" [level=3] [ref=e1037]:
+                - link "How to Use a Curved Arrow in Microsoft PowerPoint Easily 3 minutes, 11 seconds" [ref=e1038]:
+                  - /url: /watch?v=VYY9AHX1lB8
+                  - text: How to Use a Curved Arrow in Microsoft PowerPoint Easily
+              - group [ref=e1041]:
+                - generic [ref=e1042]: 1.5K views
+                - generic [ref=e1043]: •
+                - generic "1 year ago" [ref=e1044]
+            - button "More actions" [ref=e1047]
+        - generic [ref=e1056] [cursor=pointer]:
+          - link [ref=e1057]:
+            - /url: /watch?v=lRqqUdG3lH8
+            - generic [ref=e1064]: 2:56
+          - generic [ref=e1066]:
+            - generic [ref=e1067]:
+              - heading "How to Format Stunning Text Shadow in Microsoft PowerPoint" [level=3] [ref=e1068]:
+                - link "How to Format Stunning Text Shadow in Microsoft PowerPoint 2 minutes, 56 seconds" [ref=e1069]:
+                  - /url: /watch?v=lRqqUdG3lH8
+                  - text: How to Format Stunning Text Shadow in Microsoft PowerPoint
+              - group [ref=e1072]:
+                - generic [ref=e1073]: 3.6K views
+                - generic [ref=e1074]: •
+                - generic "1 year ago" [ref=e1075]
+            - button "More actions" [ref=e1078]
+        - generic [ref=e1087] [cursor=pointer]:
+          - link [ref=e1088]:
+            - /url: /watch?v=dIAp1GaTJv0
+            - generic [ref=e1095]: 2:51
+          - generic [ref=e1097]:
+            - generic [ref=e1098]:
+              - heading "How to Change the Footer in PowerPoint Presentation Fast" [level=3] [ref=e1099]:
+                - link "How to Change the Footer in PowerPoint Presentation Fast 2 minutes, 51 seconds" [ref=e1100]:
+                  - /url: /watch?v=dIAp1GaTJv0
+                  - text: How to Change the Footer in PowerPoint Presentation Fast
+              - group [ref=e1103]:
+                - generic [ref=e1104]: 8.7K views
+                - generic [ref=e1105]: •
+                - generic "1 year ago" [ref=e1106]
+            - button "More actions" [ref=e1109]

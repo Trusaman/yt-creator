@@ -1,0 +1,119 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - combobox [expanded] [ref=e18]: Contextures
+            - button [ref=e20] [cursor=pointer]
+          - button "Search" [ref=e25] [cursor=pointer]
+  - navigation [ref=e32]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - tablist [ref=e42]:
+            - tab "All" [selected] [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: All
+            - tab "Shorts" [ref=e55] [cursor=pointer]:
+              - generic [ref=e57]: Shorts
+            - tab "Unwatched" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Unwatched
+            - tab "Watched" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Watched
+            - tab "Videos" [ref=e82] [cursor=pointer]:
+              - generic [ref=e84]: Videos
+            - tab "Recently uploaded" [ref=e91] [cursor=pointer]:
+              - generic [ref=e93]: Recently uploaded
+            - tab "Live" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]: Live
+          - button "Next" [ref=e110] [cursor=pointer]
+        - generic [ref=e117]:
+          - button "Search filters" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - link [ref=e135] [cursor=pointer]:
+            - /url: /@contextures
+          - generic [ref=e138]:
+            - link "Contextures Inc. @contextures•64.2K subscribers Master new Microsoft Excel skills - watch these short videos, with clear and simple step-by-step instructions. And go beyond the ..." [ref=e139] [cursor=pointer]:
+              - /url: /@contextures
+              - generic [ref=e140]:
+                - generic [ref=e144]: Contextures Inc.
+                - generic [ref=e145]: "@contextures•64.2K subscribers"
+                - generic [ref=e146]: Master new Microsoft Excel skills - watch these short videos, with clear and simple step-by-step instructions. And go beyond the ...
+            - link "Subscribe" [ref=e151] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DContextures%26continue_action%3DQUFFLUhqbVpDWXNUbUIyYlllaDRMbFVGUDEtNXhIZVRsd3xBQ3Jtc0tsRzM0TWRSUXFNMUk0QURVNXlWMlFxbWxUeF9XcUJ5TGplcjYwdWxKNklqVHVIM3FRSTQ1ZVI5RmQ0Y0NIajNNZ3NHWTdRVUw4THBPTllKV1lWbDVQcDZfTUhsRF91Q2haUzhXQ21JRXpVVXozLWdtZENGeTVCckttc3piNGhPbVJvczB6eDJ0cU9fN1RRVkZXZnpSRnFZUmhMMFZRWTMxUDh3UjBNbVlKTk1FWWwyYTdBV29rcUc1YXZxVkxZMkJlalBWeXk&hl=en
+              - generic [ref=e152]: Subscribe
+        - generic [ref=e157] [cursor=pointer]:
+          - link [ref=e158]:
+            - /url: /watch?v=R_mjzkDJQbg&list=PLab46WmnjFFYCq0bLaoA9T8jrM6OEP-Gt
+            - generic [ref=e170]: 159 videos
+          - generic [ref=e173]:
+            - heading "Contextures" [level=3] [ref=e174]:
+              - link "Contextures" [ref=e175]:
+                - /url: /watch?v=R_mjzkDJQbg&list=PLab46WmnjFFYCq0bLaoA9T8jrM6OEP-Gt
+            - generic [ref=e177]:
+              - group [ref=e178]:
+                - link "TJITRAWATI SANTOSO" [ref=e181]:
+                  - /url: /@tjitrawatisantoso5443
+                - generic [ref=e182]: •
+                - link "Playlist" [ref=e185]:
+                  - /url: /@tjitrawatisantoso5443
+              - group [ref=e186]
+              - group [ref=e187]:
+                - link "Apply Excel's Conditional Formatting to a Row · 2:34" [ref=e189]:
+                  - /url: /watch?v=R_mjzkDJQbg&list=PLab46WmnjFFYCq0bLaoA9T8jrM6OEP-Gt
+              - group [ref=e190]:
+                - link "Change Pivot Table Report Filter Layout · 2:15" [ref=e192]:
+                  - /url: /watch?v=uT9VTu8a7zQ&list=PLab46WmnjFFYCq0bLaoA9T8jrM6OEP-Gt
+              - group [ref=e193]
+              - group [ref=e194]:
+                - link "View full playlist" [ref=e197]:
+                  - /url: /playlist?list=PLab46WmnjFFYCq0bLaoA9T8jrM6OEP-Gt
+        - generic [ref=e199]:
+          - link [ref=e201] [cursor=pointer]:
+            - /url: /channel/UC4fDySOc8L8K_ymdqSJwgQw
+          - generic [ref=e204]:
+            - link "Contextures - Topic 5 videos" [ref=e205] [cursor=pointer]:
+              - /url: /channel/UC4fDySOc8L8K_ymdqSJwgQw
+              - generic [ref=e206]:
+                - generic [ref=e210]: Contextures - Topic
+                - generic [ref=e211]: 5 videos
+            - link "Subscribe" [ref=e216] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DContextures%26continue_action%3DQUFFLUhqa3hHVnhxYlM3MkF2UDZZQnJkLUpDSVpTcWR2d3xBQ3Jtc0tsY2ozRFJTWG5vTE0xeGFoNXNmNXQ3MURWNjdNNGpFaEdtQXB0ckpMaDFiTElkRkY4UEFzdVdxNUhtUnU1cm5LMEVLTG1tWHppamxxdUhpcVl1RDBNVWhxMHd5ejdfTFJveENMQ2QtbkRKQ045WHZ3TlhuaVRkRjlQTEw5Y1FTd0poZmVqOHRyZEVFOVlMcjEtd1RtRS04MmpXTzZrWFlfdzhSWkhyc1M2RHRlUkNYQzg5eVhXSTY4RFdIa1NpYWtBV3Q0NFY&hl=en
+              - generic [ref=e217]: Subscribe
+        - generic [ref=e222]:
+          - link [ref=e224] [cursor=pointer]:
+            - /url: /watch?v=PYVxR5kPDtE&pp=ygULQ29udGV4dHVyZXM%3D
+          - generic [ref=e226] [cursor=pointer]:
+            - generic [ref=e227]:
+              - heading "Excel Multiple Dependent Drop Downs 15 minutes" [level=3] [ref=e229]:
+                - link "Excel Multiple Dependent Drop Downs 15 minutes" [ref=e230]:
+                  - /url: /watch?v=PYVxR5kPDtE&pp=ygULQ29udGV4dHVyZXM%3D
+                  - text: Excel Multiple Dependent Drop Downs
+              - generic [ref=e233]:
+                - generic [ref=e234]: 67K views
+                - generic [ref=e235]: •8 years ago
+            - generic [ref=e236]:
+              - link "Go to channel Contextures Inc." [ref=e237]:
+                - /url: /@contextures
+              - link "Contextures Inc." [ref=e242]:
+                - /url: /@contextures
+            - generic [ref=e243]:
+              - generic [ref=e244]: Go to http://www.contextures.com/exceldatavaldependindextables.html to get the sample workbook with tables and formulas ...
+              - tooltip "tooltip"
+            - generic [ref=e247]:
+              - generic [ref=e248]:
+                - generic [ref=e252]: 10 chapters
+                - button "Intro | Source Lists | Start the Workbook | Add More Columns | Named Ranges | Named Range 1 | Named Range 2 | Named Range 3 | Drop Down Lists | Get the Sample File" [ref=e253]
+              - button "More" [ref=e258]

@@ -1,0 +1,526 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540SimonSezIT%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Simon Sez IT, Verified" [level=1] [ref=e87]:
+          - generic [ref=e88]:
+            - text: Simon Sez IT
+            - img [ref=e91]
+        - generic [ref=e92]:
+          - group [ref=e93]:
+            - generic [ref=e94]: "@SimonSezIT"
+          - generic [ref=e95]: •
+          - group [ref=e96]:
+            - generic "719 thousand subscribers" [ref=e97]: 719K subscribers
+            - generic [ref=e98]: •
+            - generic [ref=e99]: 1.5K videos
+        - generic [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: 🌟 Welcome to our channel! 🚀 Get ready for a software training extravaganza brought to you by Simon Sez IT! 🤓
+          - button "Description. 🌟 Welcome to our channel! 🚀 Get ready for a software t...tap for more." [ref=e103]:
+            - generic [ref=e104]: ...more
+        - generic [ref=e106]:
+          - link "simonsezit.com" [ref=e109] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqa1ZTcVdjNDl6emxIYW41dHlXa1A2U1Ewak1Od3xBQ3Jtc0trOUJEWUhLT2FrbnU5NUtOQ1ppbWNzTVlFUFBUNkxXUWRiaThIcDZaX1M3MnR5OElNMVBybWRESkhrdGU1R0N4QV9hUFFXN0lzaDJRRE1uWGYzYUFLY2U2YzRROTJwMmF4SnFQTHdKTU52elZ3M1JFOA&q=https%3A%2F%2Fwww.simonsezit.com
+            - img [ref=e111]
+            - text: simonsezit.com
+          - button "and 6 more links" [ref=e114] [cursor=pointer]
+        - button "Subscribe" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Subscribe
+      - tablist [ref=e126]:
+        - tablist [ref=e130]:
+          - tab "Home" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Home
+          - tab "Videos" [selected] [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: Videos
+          - tab "Shorts" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Shorts
+          - tab "Live" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Live
+          - tab "Podcasts" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Podcasts
+          - tab "Courses" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Courses
+          - tab "Playlists" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Playlists
+          - tab "Posts" [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]: Posts
+          - tab "Store" [ref=e147] [cursor=pointer]:
+            - generic [ref=e148]: Store
+          - button "Search" [ref=e152] [cursor=pointer]
+    - generic [ref=e159]:
+      - tablist [ref=e162]:
+        - tab "Latest" [selected] [ref=e165] [cursor=pointer]:
+          - generic [ref=e167]: Latest
+        - tab "Popular" [ref=e173] [cursor=pointer]:
+          - generic [ref=e175]: Popular
+        - tab "Oldest" [ref=e181] [cursor=pointer]:
+          - generic [ref=e183]: Oldest
+      - generic [ref=e187]:
+        - generic [ref=e191] [cursor=pointer]:
+          - link [ref=e192]:
+            - /url: /watch?v=8MB9nvuIJzo
+            - generic [ref=e199]: 8:13
+          - generic [ref=e201]:
+            - generic [ref=e202]:
+              - 'heading "Microsoft Word 365 Essentials: Alignment, Tabs & Ruler" [level=3] [ref=e203]':
+                - 'link "Microsoft Word 365 Essentials: Alignment, Tabs & Ruler 8 minutes, 13 seconds" [ref=e204]':
+                  - /url: /watch?v=8MB9nvuIJzo
+                  - text: "Microsoft Word 365 Essentials: Alignment, Tabs & Ruler"
+              - group [ref=e207]:
+                - generic [ref=e208]: 151 views
+                - generic [ref=e209]: •
+                - generic "10 hours ago" [ref=e210]
+            - button "More actions" [ref=e213]
+        - generic [ref=e222] [cursor=pointer]:
+          - link [ref=e223]:
+            - /url: /watch?v=DbSqjgDu1nE
+            - generic [ref=e230]: 2:46
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - heading "How to Track Payroll Taxes in QuickBooks Online (with AI Agent Update)" [level=3] [ref=e234]:
+                - link "How to Track Payroll Taxes in QuickBooks Online (with AI Agent Update) 2 minutes, 46 seconds" [ref=e235]:
+                  - /url: /watch?v=DbSqjgDu1nE
+                  - text: How to Track Payroll Taxes in QuickBooks Online (with AI Agent Update)
+              - group [ref=e238]:
+                - generic [ref=e239]: 126 views
+                - generic [ref=e240]: •
+                - generic "1 day ago" [ref=e241]
+            - button "More actions" [ref=e244]
+        - generic [ref=e253] [cursor=pointer]:
+          - link [ref=e254]:
+            - /url: /watch?v=00WFE2IsBPk&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e261]: 6:13
+          - generic [ref=e263]:
+            - generic [ref=e264]:
+              - heading "How to Adjust Line Spacing in Microsoft Word" [level=3] [ref=e265]:
+                - link "How to Adjust Line Spacing in Microsoft Word 6 minutes, 13 seconds" [ref=e266]:
+                  - /url: /watch?v=00WFE2IsBPk&pp=0gcJCUELAYcqIYzv
+                  - text: How to Adjust Line Spacing in Microsoft Word
+              - group [ref=e269]:
+                - generic [ref=e270]: 448 views
+                - generic [ref=e271]: •
+                - generic "2 days ago" [ref=e272]
+            - button "More actions" [ref=e275]
+        - generic [ref=e284] [cursor=pointer]:
+          - link [ref=e285]:
+            - /url: /watch?v=-9-O79unOQw
+            - generic [ref=e292]: 31:32
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - heading "ChatGPT Features for Excel to Improve Your Data Analysis Skills - AI Essential Beginner Course" [level=3] [ref=e296]:
+                - link "ChatGPT Features for Excel to Improve Your Data Analysis Skills - AI Essential Beginner Course 31 minutes" [ref=e297]:
+                  - /url: /watch?v=-9-O79unOQw
+                  - text: ChatGPT Features for Excel to Improve Your Data Analysis Skills - AI Essential Beginner Course
+              - group [ref=e300]:
+                - generic [ref=e301]: 433 views
+                - generic [ref=e302]: •
+                - generic "3 days ago" [ref=e303]
+            - button "More actions" [ref=e306]
+        - generic [ref=e315] [cursor=pointer]:
+          - link [ref=e316]:
+            - /url: /watch?v=87jUIsV5XG4
+            - generic [ref=e323]: 6:10
+          - generic [ref=e325]:
+            - generic [ref=e326]:
+              - 'heading "Learn Microsoft Project: Set Up your Project Calendar" [level=3] [ref=e327]':
+                - 'link "Learn Microsoft Project: Set Up your Project Calendar 6 minutes, 10 seconds" [ref=e328]':
+                  - /url: /watch?v=87jUIsV5XG4
+                  - text: "Learn Microsoft Project: Set Up your Project Calendar"
+              - group [ref=e331]:
+                - generic [ref=e332]: 436 views
+                - generic [ref=e333]: •
+                - generic "7 days ago" [ref=e334]
+            - button "More actions" [ref=e337]
+        - generic [ref=e346] [cursor=pointer]:
+          - link [ref=e347]:
+            - /url: /watch?v=o30rXPD6FWE
+            - generic [ref=e354]: 6:53
+          - generic [ref=e356]:
+            - generic [ref=e357]:
+              - 'heading "Copilot in Excel: Ask Questions And Understand Your Datasets INSTANTLY (AI For Data Analysis)" [level=3] [ref=e358]':
+                - 'link "Copilot in Excel: Ask Questions And Understand Your Datasets INSTANTLY (AI For Data Analysis) 6 minutes, 53 seconds" [ref=e359]':
+                  - /url: /watch?v=o30rXPD6FWE
+                  - text: "Copilot in Excel: Ask Questions And Understand Your Datasets INSTANTLY (AI For Data Analysis)"
+              - group [ref=e362]:
+                - generic [ref=e363]: 308 views
+                - generic [ref=e364]: •
+                - generic "8 days ago" [ref=e365]
+            - button "More actions" [ref=e368]
+        - generic [ref=e377] [cursor=pointer]:
+          - link [ref=e378]:
+            - /url: /watch?v=c0XFRxdEEmk
+            - generic [ref=e385]: 3:02
+          - generic [ref=e387]:
+            - generic [ref=e388]:
+              - 'heading "Microsoft Word 365 Essentials: Selecting and Inserting Text" [level=3] [ref=e389]':
+                - 'link "Microsoft Word 365 Essentials: Selecting and Inserting Text 3 minutes, 2 seconds" [ref=e390]':
+                  - /url: /watch?v=c0XFRxdEEmk
+                  - text: "Microsoft Word 365 Essentials: Selecting and Inserting Text"
+              - group [ref=e393]:
+                - generic [ref=e394]: 313 views
+                - generic [ref=e395]: •
+                - generic "9 days ago" [ref=e396]
+            - button "More actions" [ref=e399]
+        - generic [ref=e408] [cursor=pointer]:
+          - link [ref=e409]:
+            - /url: /watch?v=CiJxkX8U018
+            - generic [ref=e416]: 3:45
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - heading "How to Use Watch Window in Excel 365" [level=3] [ref=e420]:
+                - link "How to Use Watch Window in Excel 365 3 minutes, 45 seconds" [ref=e421]:
+                  - /url: /watch?v=CiJxkX8U018
+                  - text: How to Use Watch Window in Excel 365
+              - group [ref=e424]:
+                - generic [ref=e425]: 1.5K views
+                - generic [ref=e426]: •
+                - generic "10 days ago" [ref=e427]
+            - button "More actions" [ref=e430]
+        - generic [ref=e439] [cursor=pointer]:
+          - link [ref=e440]:
+            - /url: /watch?v=9hZrO4S_aYY&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e447]: 3:08
+          - generic [ref=e449]:
+            - generic [ref=e450]:
+              - heading "How to Manage Employee Payroll in QuickBooks Online (with AI Agent Update)" [level=3] [ref=e451]:
+                - link "How to Manage Employee Payroll in QuickBooks Online (with AI Agent Update) 3 minutes, 8 seconds" [ref=e452]:
+                  - /url: /watch?v=9hZrO4S_aYY&pp=0gcJCUELAYcqIYzv
+                  - text: How to Manage Employee Payroll in QuickBooks Online (with AI Agent Update)
+              - group [ref=e455]:
+                - generic [ref=e456]: 261 views
+                - generic [ref=e457]: •
+                - generic "2 weeks ago" [ref=e458]
+            - button "More actions" [ref=e461]
+        - generic [ref=e470] [cursor=pointer]:
+          - link [ref=e471]:
+            - /url: /watch?v=fVmF4HJrtoI&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e478]: 7:27
+          - generic [ref=e480]:
+            - generic [ref=e481]:
+              - heading "How to Use Copilot in PowerPoint to Create Presentations for Different Audiences | NEW Copilot" [level=3] [ref=e482]:
+                - link "How to Use Copilot in PowerPoint to Create Presentations for Different Audiences | NEW Copilot 7 minutes, 27 seconds" [ref=e483]:
+                  - /url: /watch?v=fVmF4HJrtoI&pp=0gcJCUELAYcqIYzv
+                  - text: How to Use Copilot in PowerPoint to Create Presentations for Different Audiences | NEW Copilot
+              - group [ref=e486]:
+                - generic [ref=e487]: 493 views
+                - generic [ref=e488]: •
+                - generic "2 weeks ago" [ref=e489]
+            - button "More actions" [ref=e492]
+        - generic [ref=e501] [cursor=pointer]:
+          - link [ref=e502]:
+            - /url: /watch?v=zylQMbZhrfY
+            - generic [ref=e509]: 10:57
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - heading "Summarise Anything Like a Pro in ChatGPT (Master the Perfect ChatGPT Prompts)" [level=3] [ref=e513]:
+                - link "Summarise Anything Like a Pro in ChatGPT (Master the Perfect ChatGPT Prompts) 10 minutes, 57 seconds" [ref=e514]:
+                  - /url: /watch?v=zylQMbZhrfY
+                  - text: Summarise Anything Like a Pro in ChatGPT (Master the Perfect ChatGPT Prompts)
+              - group [ref=e517]:
+                - generic [ref=e518]: 384 views
+                - generic [ref=e519]: •
+                - generic "2 weeks ago" [ref=e520]
+            - button "More actions" [ref=e523]
+        - generic [ref=e532] [cursor=pointer]:
+          - link [ref=e533]:
+            - /url: /watch?v=v86pYXuqgd4
+            - generic [ref=e540]: 8:24
+          - generic [ref=e542]:
+            - generic [ref=e543]:
+              - heading "How to Use Agent Mode in Excel for Sentiment Analysis" [level=3] [ref=e544]:
+                - link "How to Use Agent Mode in Excel for Sentiment Analysis 8 minutes, 24 seconds" [ref=e545]:
+                  - /url: /watch?v=v86pYXuqgd4
+                  - text: How to Use Agent Mode in Excel for Sentiment Analysis
+              - group [ref=e548]:
+                - generic [ref=e549]: 576 views
+                - generic [ref=e550]: •
+                - generic "2 weeks ago" [ref=e551]
+            - button "More actions" [ref=e554]
+        - generic [ref=e563] [cursor=pointer]:
+          - link [ref=e564]:
+            - /url: /watch?v=peAuzp2KevA
+            - generic [ref=e571]: 4:19
+          - generic [ref=e573]:
+            - generic [ref=e574]:
+              - 'heading "Microsoft Word Copilot Agent: Prompts to Simplify or Expand Content" [level=3] [ref=e575]':
+                - 'link "Microsoft Word Copilot Agent: Prompts to Simplify or Expand Content 4 minutes, 19 seconds" [ref=e576]':
+                  - /url: /watch?v=peAuzp2KevA
+                  - text: "Microsoft Word Copilot Agent: Prompts to Simplify or Expand Content"
+              - group [ref=e579]:
+                - generic [ref=e580]: 465 views
+                - generic [ref=e581]: •
+                - generic "3 weeks ago" [ref=e582]
+            - button "More actions" [ref=e585]
+        - generic [ref=e594] [cursor=pointer]:
+          - link [ref=e595]:
+            - /url: /watch?v=qIef9drcmVU
+            - generic [ref=e602]: 11:36
+          - generic [ref=e604]:
+            - generic [ref=e605]:
+              - heading "ChatGPT (2026) Prompts Scenarios for Personal and Work Productivity" [level=3] [ref=e606]:
+                - link "ChatGPT (2026) Prompts Scenarios for Personal and Work Productivity 11 minutes, 36 seconds" [ref=e607]:
+                  - /url: /watch?v=qIef9drcmVU
+                  - text: ChatGPT (2026) Prompts Scenarios for Personal and Work Productivity
+              - group [ref=e610]:
+                - generic [ref=e611]: 575 views
+                - generic [ref=e612]: •
+                - generic "3 weeks ago" [ref=e613]
+            - button "More actions" [ref=e616]
+        - generic [ref=e625] [cursor=pointer]:
+          - link [ref=e626]:
+            - /url: /watch?v=UfhtnLyODXg
+            - generic [ref=e633]: 1:20:09
+          - generic [ref=e635]:
+            - generic [ref=e636]:
+              - heading "Microsoft PowerPoint 365 Essentials Training Course" [level=3] [ref=e637]:
+                - link "Microsoft PowerPoint 365 Essentials Training Course 1 hour, 20 minutes" [ref=e638]:
+                  - /url: /watch?v=UfhtnLyODXg
+                  - text: Microsoft PowerPoint 365 Essentials Training Course
+              - group [ref=e641]:
+                - generic [ref=e642]: 1K views
+                - generic [ref=e643]: •
+                - generic "3 weeks ago" [ref=e644]
+            - button "More actions" [ref=e647]
+        - generic [ref=e656] [cursor=pointer]:
+          - link [ref=e657]:
+            - /url: /watch?v=4aPAvRGuorU
+            - generic [ref=e664]: 8:53
+          - generic [ref=e666]:
+            - generic [ref=e667]:
+              - heading "How to Use AI Agent Mode in Excel to Create Charts in Seconds" [level=3] [ref=e668]:
+                - link "How to Use AI Agent Mode in Excel to Create Charts in Seconds 8 minutes, 53 seconds" [ref=e669]:
+                  - /url: /watch?v=4aPAvRGuorU
+                  - text: How to Use AI Agent Mode in Excel to Create Charts in Seconds
+              - group [ref=e672]:
+                - generic [ref=e673]: 785 views
+                - generic [ref=e674]: •
+                - generic "3 weeks ago" [ref=e675]
+            - button "More actions" [ref=e678]
+        - generic [ref=e687] [cursor=pointer]:
+          - link [ref=e688]:
+            - /url: /watch?v=EjzvJioeIMs
+            - generic [ref=e695]: 3:14
+          - generic [ref=e697]:
+            - generic [ref=e698]:
+              - heading "How to Use Format Painter in Microsoft Word" [level=3] [ref=e699]:
+                - link "How to Use Format Painter in Microsoft Word 3 minutes, 14 seconds" [ref=e700]:
+                  - /url: /watch?v=EjzvJioeIMs
+                  - text: How to Use Format Painter in Microsoft Word
+              - group [ref=e703]:
+                - generic [ref=e704]: 721 views
+                - generic [ref=e705]: •
+                - generic "4 weeks ago" [ref=e706]
+            - button "More actions" [ref=e709]
+        - generic [ref=e718] [cursor=pointer]:
+          - link [ref=e719]:
+            - /url: /watch?v=hhV1ZjGzPnY
+            - generic [ref=e726]: 4:38
+          - generic [ref=e728]:
+            - generic [ref=e729]:
+              - heading "How to Set Up Payroll in QuickBooks Online (with AI Agent Update)" [level=3] [ref=e730]:
+                - link "How to Set Up Payroll in QuickBooks Online (with AI Agent Update) 4 minutes, 38 seconds" [ref=e731]:
+                  - /url: /watch?v=hhV1ZjGzPnY
+                  - text: How to Set Up Payroll in QuickBooks Online (with AI Agent Update)
+              - group [ref=e734]:
+                - generic [ref=e735]: 365 views
+                - generic [ref=e736]: •
+                - generic "4 weeks ago" [ref=e737]
+            - button "More actions" [ref=e740]
+        - generic [ref=e749] [cursor=pointer]:
+          - link [ref=e750]:
+            - /url: /watch?v=FKFKwiJDN7Q
+            - generic [ref=e757]: 8:45
+          - generic [ref=e759]:
+            - generic [ref=e760]:
+              - 'heading "Learn Microsoft Project: How to Create Reports" [level=3] [ref=e761]':
+                - 'link "Learn Microsoft Project: How to Create Reports 8 minutes, 45 seconds" [ref=e762]':
+                  - /url: /watch?v=FKFKwiJDN7Q
+                  - text: "Learn Microsoft Project: How to Create Reports"
+              - group [ref=e765]:
+                - generic [ref=e766]: 637 views
+                - generic [ref=e767]: •
+                - generic "4 weeks ago" [ref=e768]
+            - button "More actions" [ref=e771]
+        - generic [ref=e780] [cursor=pointer]:
+          - link [ref=e781]:
+            - /url: /watch?v=4JgrhQlALFI
+            - generic [ref=e788]: Upcoming
+          - generic [ref=e790]:
+            - generic [ref=e791]:
+              - heading "Ultimate ChatGPT Prompts (2026) for Marketing - Beginner Course" [level=3] [ref=e792]:
+                - link "Ultimate ChatGPT Prompts (2026) for Marketing - Beginner Course 1 hour, 11 minutes" [ref=e793]:
+                  - /url: /watch?v=4JgrhQlALFI
+                  - text: Ultimate ChatGPT Prompts (2026) for Marketing - Beginner Course
+              - group [ref=e796]:
+                - generic [ref=e797]: Premieres 7/28/26, 9:00 PM
+            - button "More actions" [ref=e800]
+        - generic [ref=e809] [cursor=pointer]:
+          - link [ref=e810]:
+            - /url: /watch?v=oo2vqgh0iCo
+            - generic [ref=e817]: 7:09
+          - generic [ref=e819]:
+            - generic [ref=e820]:
+              - 'heading "Learn Microsoft Project: Customise the Quick Access Toolbar" [level=3] [ref=e821]':
+                - 'link "Learn Microsoft Project: Customise the Quick Access Toolbar 7 minutes, 9 seconds" [ref=e822]':
+                  - /url: /watch?v=oo2vqgh0iCo
+                  - text: "Learn Microsoft Project: Customise the Quick Access Toolbar"
+              - group [ref=e825]:
+                - generic [ref=e826]: 357 views
+                - generic [ref=e827]: •
+                - generic "1 month ago" [ref=e828]
+            - button "More actions" [ref=e831]
+        - generic [ref=e840] [cursor=pointer]:
+          - link [ref=e841]:
+            - /url: /watch?v=bfmNs0DN1X8
+            - generic [ref=e848]: Upcoming
+          - generic [ref=e850]:
+            - generic [ref=e851]:
+              - heading "How to Use ChatGPT and Copilot for Excel - Beginner Course" [level=3] [ref=e852]:
+                - link "How to Use ChatGPT and Copilot for Excel - Beginner Course 59 minutes" [ref=e853]:
+                  - /url: /watch?v=bfmNs0DN1X8
+                  - text: How to Use ChatGPT and Copilot for Excel - Beginner Course
+              - group [ref=e856]:
+                - generic [ref=e857]: Premieres 7/14/26, 9:00 PM
+            - button "More actions" [ref=e860]
+        - generic [ref=e869] [cursor=pointer]:
+          - link [ref=e870]:
+            - /url: /watch?v=6Gpxifobzwo
+            - generic [ref=e877]: Upcoming
+          - generic [ref=e879]:
+            - generic [ref=e880]:
+              - heading "Copilot Chat and Agent Mode in Excel for Data Analysis and Dashboard - Beginners Course" [level=3] [ref=e881]:
+                - link "Copilot Chat and Agent Mode in Excel for Data Analysis and Dashboard - Beginners Course 1 hour, 7 minutes" [ref=e882]:
+                  - /url: /watch?v=6Gpxifobzwo
+                  - text: Copilot Chat and Agent Mode in Excel for Data Analysis and Dashboard - Beginners Course
+              - group [ref=e885]:
+                - generic [ref=e886]: Premieres 6/30/26, 9:00 PM
+            - button "More actions" [ref=e889]
+        - generic [ref=e898] [cursor=pointer]:
+          - link [ref=e899]:
+            - /url: /watch?v=x6SC5d1wwyg
+            - generic [ref=e906]: 6:41
+          - generic [ref=e908]:
+            - generic [ref=e909]:
+              - 'heading "Excel Copilot Agent Mode: Build KPI Dashboards Automatically (Step-by-Step)" [level=3] [ref=e910]':
+                - 'link "Excel Copilot Agent Mode: Build KPI Dashboards Automatically (Step-by-Step) 6 minutes, 41 seconds" [ref=e911]':
+                  - /url: /watch?v=x6SC5d1wwyg
+                  - text: "Excel Copilot Agent Mode: Build KPI Dashboards Automatically (Step-by-Step)"
+              - group [ref=e914]:
+                - generic [ref=e915]: 927 views
+                - generic [ref=e916]: •
+                - generic "1 month ago" [ref=e917]
+            - button "More actions" [ref=e920]
+        - generic [ref=e929] [cursor=pointer]:
+          - link [ref=e930]:
+            - /url: /watch?v=GuQrhhaVQO4
+            - generic [ref=e937]: 6:26
+          - generic [ref=e939]:
+            - generic [ref=e940]:
+              - heading "How to Use Inventory Reports in QuickBooks Online" [level=3] [ref=e941]:
+                - link "How to Use Inventory Reports in QuickBooks Online 6 minutes, 26 seconds" [ref=e942]:
+                  - /url: /watch?v=GuQrhhaVQO4
+                  - text: How to Use Inventory Reports in QuickBooks Online
+              - group [ref=e945]:
+                - generic [ref=e946]: 365 views
+                - generic [ref=e947]: •
+                - generic "1 month ago" [ref=e948]
+            - button "More actions" [ref=e951]
+        - generic [ref=e960] [cursor=pointer]:
+          - link [ref=e961]:
+            - /url: /watch?v=j7zfRCX4olw
+            - generic [ref=e968]: 6:49
+          - generic [ref=e970]:
+            - generic [ref=e971]:
+              - heading "Protect Your Cells, Worksheets, and Workbooks in Excel" [level=3] [ref=e972]:
+                - link "Protect Your Cells, Worksheets, and Workbooks in Excel 6 minutes, 49 seconds" [ref=e973]:
+                  - /url: /watch?v=j7zfRCX4olw
+                  - text: Protect Your Cells, Worksheets, and Workbooks in Excel
+              - group [ref=e976]:
+                - generic [ref=e977]: 930 views
+                - generic [ref=e978]: •
+                - generic "1 month ago" [ref=e979]
+            - button "More actions" [ref=e982]
+        - generic [ref=e991] [cursor=pointer]:
+          - link [ref=e992]:
+            - /url: /watch?v=KotXAwlIcK8
+            - generic [ref=e999]: 10:16
+          - generic [ref=e1001]:
+            - generic [ref=e1002]:
+              - heading "How to Use Styles in Microsoft Word" [level=3] [ref=e1003]:
+                - link "How to Use Styles in Microsoft Word 10 minutes, 16 seconds" [ref=e1004]:
+                  - /url: /watch?v=KotXAwlIcK8
+                  - text: How to Use Styles in Microsoft Word
+              - group [ref=e1007]:
+                - generic [ref=e1008]: 1.1K views
+                - generic [ref=e1009]: •
+                - generic "1 month ago" [ref=e1010]
+            - button "More actions" [ref=e1013]
+        - generic [ref=e1022] [cursor=pointer]:
+          - link [ref=e1023]:
+            - /url: /watch?v=jUuPajrX_Lo&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1030]: 8:30
+          - generic [ref=e1032]:
+            - generic [ref=e1033]:
+              - heading "Create Trend Analysis and Insights with Agent Mode in Excel" [level=3] [ref=e1034]:
+                - link "Create Trend Analysis and Insights with Agent Mode in Excel 8 minutes, 30 seconds" [ref=e1035]:
+                  - /url: /watch?v=jUuPajrX_Lo&pp=0gcJCUELAYcqIYzv
+                  - text: Create Trend Analysis and Insights with Agent Mode in Excel
+              - group [ref=e1038]:
+                - generic [ref=e1039]: 529 views
+                - generic [ref=e1040]: •
+                - generic "1 month ago" [ref=e1041]
+            - button "More actions" [ref=e1044]
+        - generic [ref=e1053] [cursor=pointer]:
+          - link [ref=e1054]:
+            - /url: /watch?v=4dAPBRZauwg&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1061]: 1:44:39
+          - generic [ref=e1063]:
+            - generic [ref=e1064]:
+              - heading "Microsoft Excel 365 Essentials Training Course" [level=3] [ref=e1065]:
+                - link "Microsoft Excel 365 Essentials Training Course 1 hour, 44 minutes" [ref=e1066]:
+                  - /url: /watch?v=4dAPBRZauwg&pp=0gcJCUELAYcqIYzv
+                  - text: Microsoft Excel 365 Essentials Training Course
+              - group [ref=e1069]:
+                - generic [ref=e1070]: 2.8K views
+                - generic [ref=e1071]: •
+                - generic "1 month ago" [ref=e1072]
+            - button "More actions" [ref=e1075]
+        - generic [ref=e1084] [cursor=pointer]:
+          - link [ref=e1085]:
+            - /url: /watch?v=iMxmCWBgdPU
+            - generic [ref=e1092]: 3:37
+          - generic [ref=e1094]:
+            - generic [ref=e1095]:
+              - heading "How to Create Data Group Outlines in Excel" [level=3] [ref=e1096]:
+                - link "How to Create Data Group Outlines in Excel 3 minutes, 37 seconds" [ref=e1097]:
+                  - /url: /watch?v=iMxmCWBgdPU
+                  - text: How to Create Data Group Outlines in Excel
+              - group [ref=e1100]:
+                - generic [ref=e1101]: 1.1K views
+                - generic [ref=e1102]: •
+                - generic "1 month ago" [ref=e1103]
+            - button "More actions" [ref=e1106]

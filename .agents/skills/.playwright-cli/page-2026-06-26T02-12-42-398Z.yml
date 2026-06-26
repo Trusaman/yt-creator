@@ -1,0 +1,575 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic:
+          - button [disabled]:
+            - img
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e18]:
+        - textbox "Email or phone" [ref=e21]
+        - textbox "Password" [ref=e24]
+        - button "Log in" [ref=e27] [cursor=pointer]:
+          - generic [ref=e31]: Log in
+        - link "Forgotten account?" [ref=e34] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - generic [ref=e38]:
+    - generic [ref=e41]:
+      - link [ref=e42] [cursor=pointer]:
+        - /url: /watch/
+        - heading [level=1] [ref=e44]:
+          - generic [ref=e45]: Video
+      - tablist [ref=e51]:
+        - button [ref=e54] [cursor=pointer]:
+          - generic [ref=e57]: More
+        - tab [ref=e58] [cursor=pointer]:
+          - generic [ref=e60]: Home
+        - tab [ref=e61] [cursor=pointer]:
+          - generic [ref=e63]: Live
+        - tab [ref=e64] [cursor=pointer]:
+          - generic [ref=e66]: Reels
+        - tab [ref=e67] [cursor=pointer]:
+          - generic [ref=e69]: Explore
+      - generic [ref=e76]:
+        - generic:
+          - img
+        - combobox [ref=e77]
+    - generic [ref=e78]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - group [ref=e95]:
+            - generic [ref=e96]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button
+                - generic: 0:01 / 0:13
+              - generic:
+                - generic:
+                  - slider
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button
+              - generic [ref=e98] [cursor=pointer]:
+                - generic [ref=e100]:
+                  - slider
+                - button [ref=e104]:
+                  - img [ref=e105]
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e114]: "“Full Formula List” in Excel in 2026 . . . . . . . . . . Follow @datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #sum xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+              - button [ref=e116] [cursor=pointer]
+            - generic [ref=e121]:
+              - generic [ref=e123]:
+                - button [ref=e124] [cursor=pointer]:
+                  - generic [ref=e129]: Like
+                - button [ref=e130] [cursor=pointer]:
+                  - generic [ref=e135]: Comment
+                - button [ref=e136] [cursor=pointer]:
+                  - generic [ref=e141]: Share
+              - generic [ref=e143]:
+                - generic [ref=e144]:
+                  - toolbar [ref=e145]:
+                    - button [ref=e150] [cursor=pointer]
+                  - button [ref=e151] [cursor=pointer]:
+                    - generic [ref=e153]: 6.9K
+                - generic [ref=e155]: ·
+                - button [ref=e159] [cursor=pointer]:
+                  - generic [ref=e160]: 114 comments
+                - generic [ref=e162]: ·
+                - generic [ref=e166]: 809K views
+        - generic [ref=e167]:
+          - generic [ref=e168]:
+            - generic [ref=e169]:
+              - link [ref=e173] [cursor=pointer]:
+                - /url: https://www.facebook.com/datachampp?__tn__=%3C%3C
+                - img [ref=e175]
+              - generic [ref=e180]:
+                - heading [level=2] [ref=e184]:
+                  - link [ref=e189] [cursor=pointer]:
+                    - /url: https://www.facebook.com/datachampp?__tn__=-UC
+                    - generic [ref=e190]: Datachampp
+                - generic [ref=e193]:
+                  - link [ref=e197] [cursor=pointer]:
+                    - /url: https://www.facebook.com/reel/1270417441743287/?__tn__=%2CO
+                    - text: 22 May
+                  - generic [ref=e199]: ·
+                  - link [ref=e201] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e202]:
+                      - text: Fell For You
+                      - generic [ref=e206]: ·
+                      - text: Shubh
+                  - generic [ref=e209]: ·
+                  - img [ref=e214]
+              - generic [ref=e220]:
+                - button [ref=e224] [cursor=pointer]:
+                  - generic [ref=e228]: Follow
+                - link [ref=e231] [cursor=pointer]:
+                  - /url: /105686871229763/support/?entrypoint_surface=www_live_player&surface=www_live_player
+                - button [ref=e233] [cursor=pointer]
+            - generic [ref=e235]:
+              - generic [ref=e239]: “Full Formula List” in Excel in 2026…
+              - button [ref=e242] [cursor=pointer]: See more
+          - generic [ref=e244]:
+            - heading [level=2] [ref=e245]: Comments
+            - button [ref=e249] [cursor=pointer]:
+              - generic [ref=e250]:
+                - text: Most relevant
+                - img [ref=e253]
+            - generic [ref=e255]:
+              - generic [ref=e259]:
+                - article [ref=e260]:
+                  - link [ref=e264] [cursor=pointer]:
+                    - /url: https://www.facebook.com/asimsiddiqi.siddiqi?comment_id=Y29tbWVudDoxNDUyMTI2MDAzNTk1NjgwXzEwMDU2MTc5MDg2NTg4NTk%3D&__tn__=R
+                    - img [ref=e266]
+                  - generic [ref=e270]:
+                    - generic [ref=e274]:
+                      - link [ref=e277] [cursor=pointer]:
+                        - /url: https://www.facebook.com/asimsiddiqi.siddiqi?comment_id=Y29tbWVudDoxNDUyMTI2MDAzNTk1NjgwXzEwMDU2MTc5MDg2NTg4NTk%3D&__tn__=R
+                        - generic [ref=e279]: Adv Asim Jalil Siddiqi
+                      - generic [ref=e283]: Hello. Madam how you doing. Am very very weak in excel. If I don't use excel some days I forget. Can you tell me how we make or understand formulas?
+                    - generic [ref=e284]:
+                      - list [ref=e285]:
+                        - listitem [ref=e286]:
+                          - generic [ref=e289]: 4w
+                      - button [ref=e294] [cursor=pointer]:
+                        - generic [ref=e296]: "3"
+                - button [ref=e304] [cursor=pointer]:
+                  - generic [ref=e307]:
+                    - img [ref=e310]
+                    - generic [ref=e316]: Datachampp replied
+                    - generic [ref=e319]: ·
+                    - generic [ref=e323]: 1 reply
+              - article [ref=e328]:
+                - link [ref=e332] [cursor=pointer]:
+                  - /url: https://www.facebook.com/asimsiddiqi.siddiqi?comment_id=Y29tbWVudDoxNDUyMTI2MDAzNTk1NjgwXzI0Nzc1NjQxMDYwMTM3ODQ%3D&__tn__=R
+                  - img [ref=e334]
+                - generic [ref=e338]:
+                  - generic [ref=e342]:
+                    - link [ref=e345] [cursor=pointer]:
+                      - /url: https://www.facebook.com/asimsiddiqi.siddiqi?comment_id=Y29tbWVudDoxNDUyMTI2MDAzNTk1NjgwXzI0Nzc1NjQxMDYwMTM3ODQ%3D&__tn__=R
+                      - generic [ref=e347]: Adv Asim Jalil Siddiqi
+                    - generic [ref=e351]: Am from Pakistan If it is not a matter for you
+                  - generic [ref=e352]:
+                    - list [ref=e353]:
+                      - listitem [ref=e354]:
+                        - generic [ref=e357]: 4w
+                    - button [ref=e362] [cursor=pointer]:
+                      - generic [ref=e364]: "3"
+              - generic [ref=e368]:
+                - button [ref=e372] [cursor=pointer]:
+                  - generic [ref=e374]: View more comments
+                - generic [ref=e376]: 2 of 111
+      - main [ref=e379]:
+        - generic [ref=e382]:
+          - generic [ref=e384]:
+            - generic [ref=e391]:
+              - heading [level=2] [ref=e398]:
+                - generic [ref=e400]: Related reels
+              - generic [ref=e402]:
+                - generic:
+                  - button [disabled]:
+                    - img
+                - region [ref=e403]:
+                  - generic [ref=e405]:
+                    - link [ref=e407] [cursor=pointer]:
+                      - /url: /reel/794078510016505/?s=ifu
+                      - generic [ref=e415]:
+                        - generic [ref=e419]: Datachampp
+                        - generic [ref=e422]:
+                          - img [ref=e424]
+                          - generic [ref=e428]: 14K
+                    - link [ref=e430] [cursor=pointer]:
+                      - /url: /reel/797455296069796/?s=ifu
+                      - generic [ref=e438]:
+                        - generic [ref=e442]: Datachampp
+                        - generic [ref=e445]:
+                          - img [ref=e447]
+                          - generic [ref=e451]: 9.1K
+                    - link [ref=e453] [cursor=pointer]:
+                      - /url: /reel/1840153616884084/?s=ifu
+                      - generic [ref=e461]:
+                        - generic [ref=e465]: Datachampp
+                        - generic [ref=e468]:
+                          - img [ref=e470]
+                          - generic [ref=e474]: 244K
+                    - link [ref=e476] [cursor=pointer]:
+                      - /url: /reel/1117363250505596/?s=ifu
+                      - generic [ref=e484]:
+                        - generic [ref=e488]: Datachampp
+                        - generic [ref=e491]:
+                          - img [ref=e493]
+                          - generic [ref=e497]: 2.9K
+                    - link [ref=e499] [cursor=pointer]:
+                      - /url: /reel/25069299436009256/?s=ifu
+                      - generic [ref=e507]:
+                        - generic [ref=e511]: Datachampp
+                        - generic [ref=e514]:
+                          - img [ref=e516]
+                          - generic [ref=e520]: 60K
+                    - link [ref=e522] [cursor=pointer]:
+                      - /url: /reel/1502418614439531/?s=ifu
+                      - generic [ref=e530]:
+                        - generic [ref=e534]: Datachampp
+                        - generic [ref=e537]:
+                          - img [ref=e539]
+                          - generic [ref=e543]: 3.1K
+                    - link [ref=e545] [cursor=pointer]:
+                      - /url: /reel/2887814404939440/?s=ifu
+                      - generic [ref=e553]:
+                        - generic [ref=e557]: Datachampp
+                        - generic [ref=e560]:
+                          - img [ref=e562]
+                          - generic [ref=e566]: 16K
+                    - link [ref=e568] [cursor=pointer]:
+                      - /url: /reel/1846959966164829/?s=ifu
+                      - generic [ref=e576]:
+                        - generic [ref=e580]: Datachampp
+                        - generic [ref=e583]:
+                          - img [ref=e585]
+                          - generic [ref=e589]: 57K
+                    - link [ref=e591] [cursor=pointer]:
+                      - /url: /reel/783301660858514/?s=ifu
+                      - generic [ref=e599]:
+                        - generic [ref=e603]: Datachampp
+                        - generic [ref=e606]:
+                          - img [ref=e608]
+                          - generic [ref=e612]: 188K
+                    - link [ref=e614] [cursor=pointer]:
+                      - /url: /reel/797281106207985/?s=ifu
+                      - generic [ref=e622]:
+                        - generic [ref=e626]: Datachampp
+                        - generic [ref=e629]:
+                          - img [ref=e631]
+                          - generic [ref=e635]: 10K
+                    - link [ref=e637] [cursor=pointer]:
+                      - /url: /reel/674669078326993/?s=ifu
+                      - generic [ref=e645]:
+                        - generic [ref=e649]: Datachampp
+                        - generic [ref=e652]:
+                          - img [ref=e654]
+                          - generic [ref=e658]: 3.8K
+                    - link [ref=e660] [cursor=pointer]:
+                      - /url: /reel/1539242744154363/?s=ifu
+                      - generic [ref=e668]:
+                        - generic [ref=e672]: Datachampp
+                        - generic [ref=e675]:
+                          - img [ref=e677]
+                          - generic [ref=e681]: 19K
+                - button [ref=e684] [cursor=pointer]:
+                  - img [ref=e685]
+            - generic [ref=e688]:
+              - heading [level=2] [ref=e692]:
+                - generic [ref=e694]: Related videos
+              - list [ref=e697]:
+                - listitem [ref=e698]:
+                  - generic [ref=e702]:
+                    - link [ref=e703] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1020200863711917/?__so__=permalink&__cft__[0]=AZaOm4KzABQ2bMGNsHClpeQ15j2qbHzxEnf1J5VLozSiwe8eVDESJ6CAoN3inVsXgvCrM207j3V2o6JuQo5WiMdcb9_PhPT1IqlLce0F25axDY1j8D6PC8OiOzfJOOfqiUapcsNw48Pm5bm-nOoaKaSrOOhVH3TM8-YjdcIYsq7q4Q
+                      - generic [ref=e704]:
+                        - img [ref=e710]
+                        - generic:
+                          - generic: 1:23
+                    - generic [ref=e713]:
+                      - link [ref=e715] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZaOm4KzABQ2bMGNsHClpeQ15j2qbHzxEnf1J5VLozSiwe8eVDESJ6CAoN3inVsXgvCrM207j3V2o6JuQo5WiMdcb9_PhPT1IqlLce0F25axDY1j8D6PC8OiOzfJOOfqiUapcsNw48Pm5bm-nOoaKaSrOOhVH3TM8-YjdcIYsq7q4Q
+                        - img [ref=e717]
+                      - generic [ref=e724]:
+                        - link [ref=e728] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1020200863711917/?__so__=permalink&__cft__[0]=AZaOm4KzABQ2bMGNsHClpeQ15j2qbHzxEnf1J5VLozSiwe8eVDESJ6CAoN3inVsXgvCrM207j3V2o6JuQo5WiMdcb9_PhPT1IqlLce0F25axDY1j8D6PC8OiOzfJOOfqiUapcsNw48Pm5bm-nOoaKaSrOOhVH3TM8-YjdcIYsq7q4Q
+                          - generic [ref=e731]: "“Sum vs Sumx” in Powerbi in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #powerbi #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e734]:
+                          - link [ref=e736] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZaOm4KzABQ2bMGNsHClpeQ15j2qbHzxEnf1J5VLozSiwe8eVDESJ6CAoN3inVsXgvCrM207j3V2o6JuQo5WiMdcb9_PhPT1IqlLce0F25axDY1j8D6PC8OiOzfJOOfqiUapcsNw48Pm5bm-nOoaKaSrOOhVH3TM8-YjdcIYsq7q4Q&__cft__[1]=AZaOm4KzABQ2bMGNsHClpeQ15j2qbHzxEnf1J5VLozSiwe8eVDESJ6CAoN3inVsXgvCrM207j3V2o6JuQo5WiMdcb9_PhPT1IqlLce0F25axDY1j8D6PC8OiOzfJOOfqiUapcsNw48Pm5bm-nOoaKaSrOOhVH3TM8-YjdcIYsq7q4Q
+                            - text: Datachampp
+                          - generic [ref=e737]:
+                            - generic [ref=e738]: 5.7K views
+                            - generic [ref=e740]: ·
+                            - generic [ref=e742]: 12h ago
+                - listitem [ref=e743]:
+                  - generic [ref=e747]:
+                    - link [ref=e748] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1344429544489696/?__so__=permalink&__cft__[0]=AZYsHMKEpXPUFet24a_04w534Lbr_oN9XKwY76lTu-0imtDCm8mcDujMZvXBDexckBSe6JHi94SKvzSYZuSAg1f_VqCIxqxhqdfmUizqRY2JSPWc3dTI3AgAD7Kv-dMQSVZbYHf1i3Gi-ubbJXRlNHsrjhvu7tuFQ1zNTs32qolSWw
+                      - generic [ref=e749]:
+                        - img [ref=e755]
+                        - generic:
+                          - generic: 0:59
+                    - generic [ref=e758]:
+                      - link [ref=e760] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZYsHMKEpXPUFet24a_04w534Lbr_oN9XKwY76lTu-0imtDCm8mcDujMZvXBDexckBSe6JHi94SKvzSYZuSAg1f_VqCIxqxhqdfmUizqRY2JSPWc3dTI3AgAD7Kv-dMQSVZbYHf1i3Gi-ubbJXRlNHsrjhvu7tuFQ1zNTs32qolSWw
+                        - img [ref=e762]
+                      - generic [ref=e769]:
+                        - link [ref=e773] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1344429544489696/?__so__=permalink&__cft__[0]=AZYsHMKEpXPUFet24a_04w534Lbr_oN9XKwY76lTu-0imtDCm8mcDujMZvXBDexckBSe6JHi94SKvzSYZuSAg1f_VqCIxqxhqdfmUizqRY2JSPWc3dTI3AgAD7Kv-dMQSVZbYHf1i3Gi-ubbJXRlNHsrjhvu7tuFQ1zNTs32qolSWw
+                          - generic [ref=e776]: "“Multiple Work Sheet” in Excel in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e779]:
+                          - link [ref=e781] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZYsHMKEpXPUFet24a_04w534Lbr_oN9XKwY76lTu-0imtDCm8mcDujMZvXBDexckBSe6JHi94SKvzSYZuSAg1f_VqCIxqxhqdfmUizqRY2JSPWc3dTI3AgAD7Kv-dMQSVZbYHf1i3Gi-ubbJXRlNHsrjhvu7tuFQ1zNTs32qolSWw&__cft__[1]=AZYsHMKEpXPUFet24a_04w534Lbr_oN9XKwY76lTu-0imtDCm8mcDujMZvXBDexckBSe6JHi94SKvzSYZuSAg1f_VqCIxqxhqdfmUizqRY2JSPWc3dTI3AgAD7Kv-dMQSVZbYHf1i3Gi-ubbJXRlNHsrjhvu7tuFQ1zNTs32qolSWw
+                            - text: Datachampp
+                          - generic [ref=e782]:
+                            - generic [ref=e783]: 10.5K views
+                            - generic [ref=e785]: ·
+                            - generic [ref=e787]: 2d ago
+                - listitem [ref=e788]:
+                  - generic [ref=e792]:
+                    - link [ref=e793] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1320267749687070/?__so__=permalink&__cft__[0]=AZbI0cI7-cnq33Cb2qw7g26y67WCv8L5-xY3DXseeLEIR3HiV6xJ-bB-FROaiOrOVNC6LSxcJJKEqOGmCJIg37uXR2RB4iI_931NAgU-_SPlUmauHrI_G-4QopRbTWh6LY7z25eLYuu4CWMz1pogn66t-rPBwtAo5BC1RPitUajajQ
+                      - generic [ref=e794]:
+                        - img [ref=e800]
+                        - generic:
+                          - generic: 0:05
+                    - generic [ref=e803]:
+                      - link [ref=e805] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZbI0cI7-cnq33Cb2qw7g26y67WCv8L5-xY3DXseeLEIR3HiV6xJ-bB-FROaiOrOVNC6LSxcJJKEqOGmCJIg37uXR2RB4iI_931NAgU-_SPlUmauHrI_G-4QopRbTWh6LY7z25eLYuu4CWMz1pogn66t-rPBwtAo5BC1RPitUajajQ
+                        - img [ref=e807]
+                      - generic [ref=e814]:
+                        - link [ref=e818] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1320267749687070/?__so__=permalink&__cft__[0]=AZbI0cI7-cnq33Cb2qw7g26y67WCv8L5-xY3DXseeLEIR3HiV6xJ-bB-FROaiOrOVNC6LSxcJJKEqOGmCJIg37uXR2RB4iI_931NAgU-_SPlUmauHrI_G-4QopRbTWh6LY7z25eLYuu4CWMz1pogn66t-rPBwtAo5BC1RPitUajajQ
+                          - generic [ref=e821]: I got over 3,000 reactions on my posts last week! Thanks everyone for your support! 🎉
+                        - generic [ref=e824]:
+                          - link [ref=e826] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZbI0cI7-cnq33Cb2qw7g26y67WCv8L5-xY3DXseeLEIR3HiV6xJ-bB-FROaiOrOVNC6LSxcJJKEqOGmCJIg37uXR2RB4iI_931NAgU-_SPlUmauHrI_G-4QopRbTWh6LY7z25eLYuu4CWMz1pogn66t-rPBwtAo5BC1RPitUajajQ&__cft__[1]=AZbI0cI7-cnq33Cb2qw7g26y67WCv8L5-xY3DXseeLEIR3HiV6xJ-bB-FROaiOrOVNC6LSxcJJKEqOGmCJIg37uXR2RB4iI_931NAgU-_SPlUmauHrI_G-4QopRbTWh6LY7z25eLYuu4CWMz1pogn66t-rPBwtAo5BC1RPitUajajQ
+                            - text: Datachampp
+                          - generic [ref=e827]:
+                            - generic [ref=e828]: 1.2K views
+                            - generic [ref=e830]: ·
+                            - generic [ref=e832]: 4d ago
+                - listitem [ref=e833]:
+                  - generic [ref=e837]:
+                    - link [ref=e838] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1533755671680683/?__so__=permalink&__cft__[0]=AZZLKlQ5SXATVEU99yQGZ8UWVu1wmlRc4qKX8e5d1S7RgqlzNKarEWrahN4-tnbXUwUrciKVHLjE-sTTl1gASswqq1UmNvf0rQ4y9q8zk05J-wX0_6sReLFajN57Jc2dYnrAoSxVyZiRh_dEs3gjAi3cWgBN82V0xyaAZviyB7N26A
+                      - generic [ref=e839]:
+                        - img [ref=e845]
+                        - generic:
+                          - generic: 0:44
+                    - generic [ref=e848]:
+                      - link [ref=e850] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZZLKlQ5SXATVEU99yQGZ8UWVu1wmlRc4qKX8e5d1S7RgqlzNKarEWrahN4-tnbXUwUrciKVHLjE-sTTl1gASswqq1UmNvf0rQ4y9q8zk05J-wX0_6sReLFajN57Jc2dYnrAoSxVyZiRh_dEs3gjAi3cWgBN82V0xyaAZviyB7N26A
+                        - img [ref=e852]
+                      - generic [ref=e859]:
+                        - link [ref=e863] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1533755671680683/?__so__=permalink&__cft__[0]=AZZLKlQ5SXATVEU99yQGZ8UWVu1wmlRc4qKX8e5d1S7RgqlzNKarEWrahN4-tnbXUwUrciKVHLjE-sTTl1gASswqq1UmNvf0rQ4y9q8zk05J-wX0_6sReLFajN57Jc2dYnrAoSxVyZiRh_dEs3gjAi3cWgBN82V0xyaAZviyB7N26A
+                          - generic [ref=e866]: "“PIVOTBY” Formula in Excel in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e869]:
+                          - link [ref=e871] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZZLKlQ5SXATVEU99yQGZ8UWVu1wmlRc4qKX8e5d1S7RgqlzNKarEWrahN4-tnbXUwUrciKVHLjE-sTTl1gASswqq1UmNvf0rQ4y9q8zk05J-wX0_6sReLFajN57Jc2dYnrAoSxVyZiRh_dEs3gjAi3cWgBN82V0xyaAZviyB7N26A&__cft__[1]=AZZLKlQ5SXATVEU99yQGZ8UWVu1wmlRc4qKX8e5d1S7RgqlzNKarEWrahN4-tnbXUwUrciKVHLjE-sTTl1gASswqq1UmNvf0rQ4y9q8zk05J-wX0_6sReLFajN57Jc2dYnrAoSxVyZiRh_dEs3gjAi3cWgBN82V0xyaAZviyB7N26A
+                            - text: Datachampp
+                          - generic [ref=e872]:
+                            - generic [ref=e873]: 310.7K views
+                            - generic [ref=e875]: ·
+                            - generic [ref=e877]: 5d ago
+                - listitem [ref=e878]:
+                  - generic [ref=e882]:
+                    - link [ref=e883] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1663320088284477/?__so__=permalink&__cft__[0]=AZauRCWP66AsQdNv4Q5aVDtjf5qmIQRCdT91-S03YQWnW1hLhLA4GEQgEv6L9JnCCT2nGX17Rf8IcdjudFE5spNcjHmjAKU4CZWxcrpf-KgHx4MaSyDohXH4TAv-IKDFbnqd8aMcv22T24zyMTVUIocVsyKDmjfL822bkXZzBALiMA
+                      - generic [ref=e884]:
+                        - img [ref=e890]
+                        - generic:
+                          - generic: 1:07
+                    - generic [ref=e893]:
+                      - link [ref=e895] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZauRCWP66AsQdNv4Q5aVDtjf5qmIQRCdT91-S03YQWnW1hLhLA4GEQgEv6L9JnCCT2nGX17Rf8IcdjudFE5spNcjHmjAKU4CZWxcrpf-KgHx4MaSyDohXH4TAv-IKDFbnqd8aMcv22T24zyMTVUIocVsyKDmjfL822bkXZzBALiMA
+                        - img [ref=e897]
+                      - generic [ref=e904]:
+                        - link [ref=e908] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1663320088284477/?__so__=permalink&__cft__[0]=AZauRCWP66AsQdNv4Q5aVDtjf5qmIQRCdT91-S03YQWnW1hLhLA4GEQgEv6L9JnCCT2nGX17Rf8IcdjudFE5spNcjHmjAKU4CZWxcrpf-KgHx4MaSyDohXH4TAv-IKDFbnqd8aMcv22T24zyMTVUIocVsyKDmjfL822bkXZzBALiMA
+                          - generic [ref=e911]: "“SLICER” Function in Excel in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e914]:
+                          - link [ref=e916] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZauRCWP66AsQdNv4Q5aVDtjf5qmIQRCdT91-S03YQWnW1hLhLA4GEQgEv6L9JnCCT2nGX17Rf8IcdjudFE5spNcjHmjAKU4CZWxcrpf-KgHx4MaSyDohXH4TAv-IKDFbnqd8aMcv22T24zyMTVUIocVsyKDmjfL822bkXZzBALiMA&__cft__[1]=AZauRCWP66AsQdNv4Q5aVDtjf5qmIQRCdT91-S03YQWnW1hLhLA4GEQgEv6L9JnCCT2nGX17Rf8IcdjudFE5spNcjHmjAKU4CZWxcrpf-KgHx4MaSyDohXH4TAv-IKDFbnqd8aMcv22T24zyMTVUIocVsyKDmjfL822bkXZzBALiMA
+                            - text: Datachampp
+                          - generic [ref=e917]:
+                            - generic [ref=e918]: 16.9K views
+                            - generic [ref=e920]: ·
+                            - generic [ref=e922]: 18 June at 20:00
+                - listitem [ref=e923]:
+                  - generic [ref=e927]:
+                    - link [ref=e928] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1508736890628300/?__so__=permalink&__cft__[0]=AZau6KqGUUhzG9pyhci3id0JzB40QU86tnrGbs5_TaizDJRIthgsc6dnzQiwA66SZ56XGIX38Hu9hUc3CWeUJwCSDCvTwVPe30NnF3Yi7cSjpNRaRjDLfidFnfBcv7_s-N3cSIATvsU4kL98u3BAMUJ6jnY0_ZrcP84CcHXGLVCn8A
+                      - generic [ref=e929]:
+                        - img [ref=e935]
+                        - generic:
+                          - generic: 0:20
+                    - generic [ref=e938]:
+                      - link [ref=e940] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZau6KqGUUhzG9pyhci3id0JzB40QU86tnrGbs5_TaizDJRIthgsc6dnzQiwA66SZ56XGIX38Hu9hUc3CWeUJwCSDCvTwVPe30NnF3Yi7cSjpNRaRjDLfidFnfBcv7_s-N3cSIATvsU4kL98u3BAMUJ6jnY0_ZrcP84CcHXGLVCn8A
+                        - img [ref=e942]
+                      - generic [ref=e949]:
+                        - link [ref=e953] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1508736890628300/?__so__=permalink&__cft__[0]=AZau6KqGUUhzG9pyhci3id0JzB40QU86tnrGbs5_TaizDJRIthgsc6dnzQiwA66SZ56XGIX38Hu9hUc3CWeUJwCSDCvTwVPe30NnF3Yi7cSjpNRaRjDLfidFnfBcv7_s-N3cSIATvsU4kL98u3BAMUJ6jnY0_ZrcP84CcHXGLVCn8A
+                          - generic [ref=e956]: "Top 5 Advance Formula in Excel in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e959]:
+                          - link [ref=e961] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZau6KqGUUhzG9pyhci3id0JzB40QU86tnrGbs5_TaizDJRIthgsc6dnzQiwA66SZ56XGIX38Hu9hUc3CWeUJwCSDCvTwVPe30NnF3Yi7cSjpNRaRjDLfidFnfBcv7_s-N3cSIATvsU4kL98u3BAMUJ6jnY0_ZrcP84CcHXGLVCn8A&__cft__[1]=AZau6KqGUUhzG9pyhci3id0JzB40QU86tnrGbs5_TaizDJRIthgsc6dnzQiwA66SZ56XGIX38Hu9hUc3CWeUJwCSDCvTwVPe30NnF3Yi7cSjpNRaRjDLfidFnfBcv7_s-N3cSIATvsU4kL98u3BAMUJ6jnY0_ZrcP84CcHXGLVCn8A
+                            - text: Datachampp
+                          - generic [ref=e962]:
+                            - generic [ref=e963]: 11.1K views
+                            - generic [ref=e965]: ·
+                            - generic [ref=e967]: 16 June at 20:00
+                - listitem [ref=e968]:
+                  - generic [ref=e972]:
+                    - link [ref=e973] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1951656278834930/?__so__=permalink&__cft__[0]=AZa-m_DWiVpuInGUZdVOfoGyJrPrCppPnCKujZjKrpzgE6b4C1WageiKopQ8g4_7WJ_PCm3H1nEorwFiCAprie30CFIjd56egQwT_O05G2hQ3Hm77xLqIJQen_R6aR4BIKOOc07I1yAmehK877OAZU_FauoV8AluZ5_MO_LAyjlwtg
+                      - generic [ref=e974]:
+                        - img [ref=e980]
+                        - generic:
+                          - generic: 1:29
+                    - generic [ref=e983]:
+                      - link [ref=e985] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZa-m_DWiVpuInGUZdVOfoGyJrPrCppPnCKujZjKrpzgE6b4C1WageiKopQ8g4_7WJ_PCm3H1nEorwFiCAprie30CFIjd56egQwT_O05G2hQ3Hm77xLqIJQen_R6aR4BIKOOc07I1yAmehK877OAZU_FauoV8AluZ5_MO_LAyjlwtg
+                        - img [ref=e987]
+                      - generic [ref=e994]:
+                        - link [ref=e998] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1951656278834930/?__so__=permalink&__cft__[0]=AZa-m_DWiVpuInGUZdVOfoGyJrPrCppPnCKujZjKrpzgE6b4C1WageiKopQ8g4_7WJ_PCm3H1nEorwFiCAprie30CFIjd56egQwT_O05G2hQ3Hm77xLqIJQen_R6aR4BIKOOc07I1yAmehK877OAZU_FauoV8AluZ5_MO_LAyjlwtg
+                          - generic [ref=e1001]: "Vlookup vs Xlookup in Excel in 2026!! . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e1004]:
+                          - link [ref=e1006] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZa-m_DWiVpuInGUZdVOfoGyJrPrCppPnCKujZjKrpzgE6b4C1WageiKopQ8g4_7WJ_PCm3H1nEorwFiCAprie30CFIjd56egQwT_O05G2hQ3Hm77xLqIJQen_R6aR4BIKOOc07I1yAmehK877OAZU_FauoV8AluZ5_MO_LAyjlwtg&__cft__[1]=AZa-m_DWiVpuInGUZdVOfoGyJrPrCppPnCKujZjKrpzgE6b4C1WageiKopQ8g4_7WJ_PCm3H1nEorwFiCAprie30CFIjd56egQwT_O05G2hQ3Hm77xLqIJQen_R6aR4BIKOOc07I1yAmehK877OAZU_FauoV8AluZ5_MO_LAyjlwtg
+                            - text: Datachampp
+                          - generic [ref=e1007]:
+                            - generic [ref=e1008]: 15.3K views
+                            - generic [ref=e1010]: ·
+                            - generic [ref=e1012]: 13 June at 20:00
+                - listitem [ref=e1013]:
+                  - generic [ref=e1017]:
+                    - link [ref=e1018] [cursor=pointer]:
+                      - /url: /100063948823137/videos/1376999387602981/?__so__=permalink&__cft__[0]=AZbkxhw8sVxF_E6gJ10daB0oJgR1Mb0iT51RTDxBwYa8324RQqcipK4eE1fyizweX9IOtpn02UF3_pWkT_hscdTcFkqF6rjlJQjd3JZB4L_kB_SRsy-HBJi0DYp5uY3SZk8HuyH_bJhiQDhPFJM_OzpmWQ-84p-hpMlmAhvViItNSQ
+                      - generic [ref=e1019]:
+                        - img [ref=e1025]
+                        - generic:
+                          - generic: 1:55
+                    - generic [ref=e1028]:
+                      - link [ref=e1030] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZbkxhw8sVxF_E6gJ10daB0oJgR1Mb0iT51RTDxBwYa8324RQqcipK4eE1fyizweX9IOtpn02UF3_pWkT_hscdTcFkqF6rjlJQjd3JZB4L_kB_SRsy-HBJi0DYp5uY3SZk8HuyH_bJhiQDhPFJM_OzpmWQ-84p-hpMlmAhvViItNSQ
+                        - img [ref=e1032]
+                      - generic [ref=e1039]:
+                        - link [ref=e1043] [cursor=pointer]:
+                          - /url: /100063948823137/videos/1376999387602981/?__so__=permalink&__cft__[0]=AZbkxhw8sVxF_E6gJ10daB0oJgR1Mb0iT51RTDxBwYa8324RQqcipK4eE1fyizweX9IOtpn02UF3_pWkT_hscdTcFkqF6rjlJQjd3JZB4L_kB_SRsy-HBJi0DYp5uY3SZk8HuyH_bJhiQDhPFJM_OzpmWQ-84p-hpMlmAhvViItNSQ
+                          - generic [ref=e1046]: "Learn Why POWER QUERY is Very Important in Excel Learn Now!! in 2025 . . . . . . . . . . Follow datachampp for Excel tips and tricks. #datachampp #shilpajain #new #filter #advancefilter filters formula vlookup sum xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e1049]:
+                          - link [ref=e1051] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZbkxhw8sVxF_E6gJ10daB0oJgR1Mb0iT51RTDxBwYa8324RQqcipK4eE1fyizweX9IOtpn02UF3_pWkT_hscdTcFkqF6rjlJQjd3JZB4L_kB_SRsy-HBJi0DYp5uY3SZk8HuyH_bJhiQDhPFJM_OzpmWQ-84p-hpMlmAhvViItNSQ&__cft__[1]=AZbkxhw8sVxF_E6gJ10daB0oJgR1Mb0iT51RTDxBwYa8324RQqcipK4eE1fyizweX9IOtpn02UF3_pWkT_hscdTcFkqF6rjlJQjd3JZB4L_kB_SRsy-HBJi0DYp5uY3SZk8HuyH_bJhiQDhPFJM_OzpmWQ-84p-hpMlmAhvViItNSQ
+                            - text: Datachampp
+                          - generic [ref=e1052]:
+                            - generic [ref=e1053]: 76.7K views
+                            - generic [ref=e1055]: ·
+                            - generic [ref=e1057]: 11 June at 21:46
+                - listitem [ref=e1058]:
+                  - generic [ref=e1062]:
+                    - link [ref=e1063] [cursor=pointer]:
+                      - /url: /100063948823137/videos/966543462879591/?__so__=permalink&__cft__[0]=AZYDqukuCya6ChRHGHSOEaQFAl1ndK6dOArtlqTYpGW_dWZFCF7UNPP3NPes1t-dZSpgA_pJ30-5QTfbB8W2pPajDzNusyM9A2Tf1zWJ3mJYRHXvop4_tMwwqn_TasH6HqmldnSHPH_pez2qYre0q4F6kUKAKIUWgUIvMT8WVjId-A
+                      - generic [ref=e1064]:
+                        - img [ref=e1070]
+                        - generic:
+                          - generic: 1:32
+                    - generic [ref=e1073]:
+                      - link [ref=e1075] [cursor=pointer]:
+                        - /url: /watch/100063948823137/?__cft__[0]=AZYDqukuCya6ChRHGHSOEaQFAl1ndK6dOArtlqTYpGW_dWZFCF7UNPP3NPes1t-dZSpgA_pJ30-5QTfbB8W2pPajDzNusyM9A2Tf1zWJ3mJYRHXvop4_tMwwqn_TasH6HqmldnSHPH_pez2qYre0q4F6kUKAKIUWgUIvMT8WVjId-A
+                        - img [ref=e1077]
+                      - generic [ref=e1084]:
+                        - link [ref=e1088] [cursor=pointer]:
+                          - /url: /100063948823137/videos/966543462879591/?__so__=permalink&__cft__[0]=AZYDqukuCya6ChRHGHSOEaQFAl1ndK6dOArtlqTYpGW_dWZFCF7UNPP3NPes1t-dZSpgA_pJ30-5QTfbB8W2pPajDzNusyM9A2Tf1zWJ3mJYRHXvop4_tMwwqn_TasH6HqmldnSHPH_pez2qYre0q4F6kUKAKIUWgUIvMT8WVjId-A
+                          - generic [ref=e1091]: "Vlookup vs Hlookup vs Xlookup in Excel in 2026!! . . . . . . . . . . Follow @datachampp for Excel tips and tricks. #datachampp #shilpajain #formula #vlookup #pivot xlookup excelcheatsheet cheatsheet excelfunctions excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+                        - generic [ref=e1094]:
+                          - link [ref=e1096] [cursor=pointer]:
+                            - /url: /watch/100063948823137/?__cft__[0]=AZYDqukuCya6ChRHGHSOEaQFAl1ndK6dOArtlqTYpGW_dWZFCF7UNPP3NPes1t-dZSpgA_pJ30-5QTfbB8W2pPajDzNusyM9A2Tf1zWJ3mJYRHXvop4_tMwwqn_TasH6HqmldnSHPH_pez2qYre0q4F6kUKAKIUWgUIvMT8WVjId-A&__cft__[1]=AZYDqukuCya6ChRHGHSOEaQFAl1ndK6dOArtlqTYpGW_dWZFCF7UNPP3NPes1t-dZSpgA_pJ30-5QTfbB8W2pPajDzNusyM9A2Tf1zWJ3mJYRHXvop4_tMwwqn_TasH6HqmldnSHPH_pez2qYre0q4F6kUKAKIUWgUIvMT8WVjId-A
+                            - text: Datachampp
+                          - generic [ref=e1097]:
+                            - generic [ref=e1098]: 31.3K views
+                            - generic [ref=e1100]: ·
+                            - generic [ref=e1102]: 7 June at 21:05
+                - listitem [ref=e1103]
+                - listitem [ref=e1104]
+                - listitem [ref=e1105]
+            - generic [ref=e1108]:
+              - link [ref=e1111] [cursor=pointer]:
+                - /url: /pages/category/
+                - generic [ref=e1112]: Pages
+              - link [ref=e1117] [cursor=pointer]:
+                - /url: /pages/category/all-businesses/
+                - generic [ref=e1118]: Businesses
+              - link [ref=e1123] [cursor=pointer]:
+                - /url: /pages/category/education-company/
+                - generic [ref=e1124]: Education
+              - link [ref=e1129] [cursor=pointer]:
+                - /url: https://www.facebook.com/datachampp/
+                - generic [ref=e1130]: Datachampp
+              - link [ref=e1135] [cursor=pointer]:
+                - /url: /datachampp/videos/
+                - generic [ref=e1136]: Videos
+            - button [ref=e1143] [cursor=pointer]:
+              - generic [ref=e1145]: View transcript
+          - generic [ref=e1149]:
+            - list [ref=e1152]:
+              - listitem [ref=e1153]:
+                - link [ref=e1154] [cursor=pointer]:
+                  - /url: /watch/
+                  - generic [ref=e1159]: Home
+              - listitem [ref=e1160]:
+                - link [ref=e1161] [cursor=pointer]:
+                  - /url: /watch/live/?ref=watch
+                  - generic [ref=e1166]: Live
+              - listitem [ref=e1167]:
+                - link [ref=e1168] [cursor=pointer]:
+                  - /url: /watch/topic/
+                  - generic [ref=e1173]: Explore
+              - listitem [ref=e1174]
+            - contentinfo [ref=e1176]:
+              - list [ref=e1178]:
+                - listitem [ref=e1179]:
+                  - link [ref=e1180] [cursor=pointer]:
+                    - /url: /privacy/policy/?entry_point=comet_dropdown
+                    - text: Privacy
+                  - generic [ref=e1181]: ·
+                - listitem [ref=e1183]:
+                  - link [ref=e1184] [cursor=pointer]:
+                    - /url: /policies?ref=pf
+                    - text: Terms
+                  - generic [ref=e1185]: ·
+                - listitem [ref=e1187]:
+                  - link [ref=e1188] [cursor=pointer]:
+                    - /url: /business/
+                    - text: Advertising
+                  - generic [ref=e1189]: ·
+                - listitem [ref=e1191]:
+                  - link [ref=e1192] [cursor=pointer]:
+                    - /url: /help/568137493302217
+                    - text: Ad choices
+                    - img [ref=e1194]
+                  - generic [ref=e1197]: ·
+                - listitem [ref=e1199]:
+                  - link [ref=e1200] [cursor=pointer]:
+                    - /url: /policies/cookies/
+                    - text: Cookies
+                  - generic [ref=e1201]: ·
+                - listitem [ref=e1203]:
+                  - button [ref=e1204] [cursor=pointer]: More
+  - dialog [ref=e1213]:
+    - button "Close" [ref=e1215] [cursor=pointer]
+    - generic [ref=e1222]:
+      - generic [ref=e1225]: See more on Facebook
+      - generic [ref=e1230]:
+        - generic: Email address or phone number
+        - textbox "Email address or phone number" [active] [ref=e1231]
+      - generic [ref=e1236]:
+        - generic: Password
+        - textbox "Password" [ref=e1237]
+      - button "Log in to Facebook" [ref=e1239] [cursor=pointer]:
+        - generic [ref=e1242]: Log in
+      - link "Forgotten password?" [ref=e1244] [cursor=pointer]:
+        - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+        - generic [ref=e1245]: Forgotten password?
+      - generic [ref=e1251]: or
+      - button "Create new account" [ref=e1255] [cursor=pointer]:
+        - generic [ref=e1258]: Create new account

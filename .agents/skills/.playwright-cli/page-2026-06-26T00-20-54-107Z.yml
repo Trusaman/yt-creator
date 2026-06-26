@@ -1,0 +1,482 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: javascript:void(0)
+    - banner [ref=e7]:
+      - generic [ref=e9]:
+        - text:  
+        - link "Microsoft" [ref=e10] [cursor=pointer]:
+          - /url: https://www.microsoft.com
+          - img [ref=e11]
+          - generic [ref=e12]: Microsoft
+        - text:  
+        - link "Support" [ref=e14] [cursor=pointer]:
+          - /url: https://support.microsoft.com/en-us
+          - generic [ref=e15]: Support
+        - navigation "Contextual menu" [ref=e16]:
+          - list [ref=e17]:
+            - listitem [ref=e18]:
+              - link "Microsoft 365" [ref=e19] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365?ocid=cmmttvzgpuy
+            - listitem [ref=e20]:
+              - link "Office" [ref=e21] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365/microsoft-office?ocid=cmml7tr0rib
+            - listitem [ref=e22]:
+              - button "Products " [ref=e24] [cursor=pointer]
+            - listitem [ref=e25]:
+              - button "Devices " [ref=e27] [cursor=pointer]
+            - listitem [ref=e28]:
+              - link "Account & billing" [ref=e29] [cursor=pointer]:
+                - /url: https://support.microsoft.com/accounts-billing/
+            - listitem [ref=e30]:
+              - button "Resources " [ref=e32] [cursor=pointer]
+            - text: 
+            - listitem [ref=e33]:
+              - link "Buy Microsoft 365" [ref=e34] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=849747
+        - generic [ref=e35]:
+          - navigation "All Microsoft menu" [ref=e37]:
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - generic [ref=e40]:
+                  - button "All Microsoft " [ref=e41] [cursor=pointer]
+                  - text: 
+          - search [ref=e42]:
+            - button "Search for help" [ref=e44] [cursor=pointer]: 
+          - link "Sign in to your account" [ref=e47] [cursor=pointer]:
+            - /url: https://support.microsoft.com/en-us/authentication/signin?ru=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fexcel%2Fcopilot%2Fget-started-with-copilot-in-excel
+            - generic [ref=e48]: Sign in to your account
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - text: 
+      - complementary "Related Links" [ref=e55]:
+        - generic [ref=e57]:
+          - link "Copilot in Excel" [ref=e59]:
+            - /url: get-started-with-copilot-in-excel
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - link "Get started" [ref=e62]:
+                - /url: get-started-with-copilot-in-excel
+            - listitem [ref=e63]:
+              - link "Copilot tips" [ref=e64]:
+                - /url: copilot-in-excel-tips
+            - listitem [ref=e65]:
+              - link "Personalization" [ref=e66]:
+                - /url: copilot-in-excel-personalization
+            - listitem [ref=e67]:
+              - link "Set guidelines with rules" [ref=e68]:
+                - /url: copilot-in-excel-rules
+            - listitem [ref=e69]:
+              - link "Get data insights" [ref=e70]:
+                - /url: data-insights-with-copilot-in-excel
+            - listitem [ref=e71]:
+              - link "Visualize your data" [ref=e72]:
+                - /url: visualize-your-data-with-copilot-in-excel
+            - listitem [ref=e73]:
+              - link "Use data from the web and internal sources" [ref=e74]:
+                - /url: import-data-from-the-web-and-internal-sources-with-copilot-in-excel
+            - listitem [ref=e75]:
+              - link "Import data from another Excel file" [ref=e76]:
+                - /url: import-data-from-another-excel-file-with-copilot-in-excel
+            - listitem [ref=e77]:
+              - link "Use skills for repeatable tasks" [ref=e78]:
+                - /url: copilot-in-excel-skills
+            - listitem [ref=e79]:
+              - link "Data sources" [ref=e80]:
+                - /url: copilot-in-excel-data-sources
+            - listitem [ref=e81]:
+              - link "Frequently asked questions" [ref=e82]:
+                - /url: frequently-asked-questions-about-copilot-in-excel
+    - main [ref=e83]:
+      - heading "Get started with Copilot in Excel" [level=1] [ref=e84]
+      - region "L_AppliesTo_RoleDescription" [ref=e85]:
+        - group [ref=e87]:
+          - generic "Applies To" [ref=e88] [cursor=pointer]
+          - text: ", , ,"
+      - generic [ref=e89]:
+        - paragraph [ref=e90]: Copilot in Excel helps you build and edit workbooks. When you're updating budgets, creating financial models, or analyzing data, Copilot uses Excel tools like tables, charts, PivotTables, and formulas to complete your requests.
+        - paragraph [ref=e91]: Copilot updates your workbook using Excel's built-in features. Your content stays editable, and you're in control of everything that's modified.
+        - paragraph [ref=e92]:
+          - link "Screenshot shows Copilot in Excel identifying insights from existing data." [ref=e94] [cursor=pointer]:
+            - /url: ../media/copilot-in-excel-get-started.png#lightbox
+            - img "Screenshot shows Copilot in Excel identifying insights from existing data." [ref=e95]
+        - generic [ref=e96]:
+          - paragraph [ref=e97]: Note
+          - paragraph [ref=e98]:
+            - text: If you don’t see Copilot in Word, Excel, PowerPoint, or OneNote, it might not be included with your Microsoft 365 subscription or available based on your organization’s settings.
+            - link "Learn which Copilot license you have" [ref=e99] [cursor=pointer]:
+              - /url: /en-us/topic/5058f273-5e28-4a9d-9de6-bf07478ae152
+            - text: .
+        - paragraph [ref=e100]:
+          - text: Not yet a subscriber? Start your
+          - link "Microsoft 365 trial" [ref=e101] [cursor=pointer]:
+            - /url: https://www.microsoft.com/microsoft-365-copilot/pricing/individuals?ocid=cmmqi2hzbem
+          - text: and experience Copilot today.
+        - heading "What you can do with Copilot in Excel" [level=2] [ref=e102]
+        - list [ref=e103]:
+          - listitem [ref=e104]:
+            - strong [ref=e105]: "Import data:"
+            - text: Copilot can help you import data from the web, saved files in OneDrive or SharePoint, or communications from within your organization.
+          - listitem [ref=e106]:
+            - strong [ref=e107]: "Highlight, sort, and filter your data:"
+            - text: Use Copilot to highlight data you're interested in or to create custom filters. For example, you can ask Copilot to show cells that contain numbers, or filter for numbers greater than five.
+          - listitem [ref=e108]:
+            - strong [ref=e109]: "Generate and understand formulas:"
+            - text: Create new columns and rows that perform calculations based on your existing data. Copilot can also explain how each formula works.
+          - listitem [ref=e110]:
+            - strong [ref=e111]: "Identify insights:"
+            - text: Ask Copilot questions about your data. Copilot shows insights as charts, PivotTables, summaries, trends, or outliers.
+          - listitem [ref=e112]:
+            - strong [ref=e113]: "Make formatting changes:"
+            - text: Apply conditional formatting, sort and filter, or adjust basic formatting like font size, text-wrapping, or autofitting rows across your tables.
+          - listitem [ref=e114]:
+            - strong [ref=e115]: Complete repeatable tasks
+            - text: ": Use"
+            - link "custom skills" [ref=e116] [cursor=pointer]:
+              - /url: copilot-in-excel-skills
+            - text: to complete repeatable tasks.
+        - heading "Open Copilot in Excel" [level=2] [ref=e117]
+        - paragraph [ref=e118]:
+          - text: Select the Copilot icon in the lower-right corner of Excel. For more information about the Copilot button, see
+          - link "The Copilot Dynamic Action Button in Word, Excel, and PowerPoint" [ref=e119] [cursor=pointer]:
+            - /url: /en-us/topic/40db4cef-3d59-474d-9dec-f649b5bfab8e
+          - text: .
+        - paragraph [ref=e120]:
+          - img "Screenshot of the Copilot in Excel button with a red arrow pointing to the button." [ref=e122]
+        - heading "Choose between edit, chat, and plan mode" [level=2] [ref=e123]
+        - paragraph [ref=e124]: "Copilot in Excel offers three modes: edit, plan, or chat. By default, Copilot in Excel opens in edit mode. In editing mode, Copilot in Excel can edit your workbook directly based on your requests. Use plan mode to come up with a plan before editing your workbook, and use chat mode to keep Copilot responses contained within your chat."
+        - paragraph [ref=e125]:
+          - img "Screenshot of the Copilot in Excel mode options menu." [ref=e127]
+        - list [ref=e128]:
+          - listitem [ref=e129]:
+            - strong [ref=e130]: Allow editing
+            - text: mode supports complex, multi-step tasks like reshaping data, merging sheets, or building reports with multiple elements.
+          - listitem [ref=e131]:
+            - strong [ref=e132]: Plan
+            - text: mode creates a structured approach to completing tasks. Instead of immediate actions, Copilot generates a plan so you can review and confirm the approach before starting.
+          - listitem [ref=e133]:
+            - strong [ref=e134]: Chat only
+            - text: mode can analyze your workbook data and provide insights without making changes to your workbook. For more information about chat mode, see
+            - 'link "How Copilot Chat works in Microsoft 365 apps: Excel." [ref=e135] [cursor=pointer]':
+              - /url: /en-us/Microsoft-365-Copilot/how-copilot-chat-works-in-microsoft-365-apps#bkmk_copilot_excel
+        - heading "What to expect" [level=2] [ref=e136]
+        - paragraph [ref=e137]: After you submit a prompt, Copilot analyzes your task and creates a step-by-step plan. In editing mode, it works directly in your workbook to carry out that plan, review the results, and evaluate whether the outcome matches your intent. You can watch Copilot's reasoning in the pane and see it make changes live in your workbook.
+        - paragraph [ref=e138]:
+          - text: To stop or pause at any time, select the
+          - strong [ref=e139]: Stop
+          - text: button in the lower-right corner of the chat input field.
+        - paragraph [ref=e140]:
+          - img "Screenshot of the Copilot in Excel chat field with the Stop button highlighted." [ref=e142]
+        - generic [ref=e143]:
+          - paragraph [ref=e144]: Tip
+          - paragraph [ref=e145]:
+            - text: For sample prompt ideas, see
+            - link "Get data insights with Copilot in Excel" [ref=e146] [cursor=pointer]:
+              - /url: data-insights-with-copilot-in-excel
+            - text: and
+            - link "Visualize your data with Copilot in Excel" [ref=e147] [cursor=pointer]:
+              - /url: visualize-your-data-with-copilot-in-excel
+            - text: .
+          - paragraph [ref=e148]:
+            - text: For additional Copilot in Excel guidance, see
+            - link "Copilot in Excel tips" [ref=e149] [cursor=pointer]:
+              - /url: copilot-in-excel-tips
+            - text: .
+        - heading "Licensing and availability" [level=2] [ref=e150]
+        - paragraph [ref=e151]:
+          - text: For licensing and availability information, see
+          - 'link "Frequently asked questions about Copilot in Excel: How do I know if I have an eligible license?" [ref=e152] [cursor=pointer]':
+            - /url: frequently-asked-questions-about-copilot-in-excel#how-do-i-know-if-i-have-an-eligible-license
+          - text: .
+        - paragraph [ref=e153]: If you have questions about licensing or access, contact your IT admin or Microsoft account representative.
+        - heading "Learn more" [level=2] [ref=e154]
+        - list [ref=e155]:
+          - listitem [ref=e156]:
+            - link "Personalize Copilot in Excel" [ref=e157] [cursor=pointer]:
+              - /url: copilot-in-excel-personalization
+          - listitem [ref=e158]:
+            - link "Create guidelines for a workbook with Copilot in Excel rules" [ref=e159] [cursor=pointer]:
+              - /url: copilot-in-excel-rules
+          - listitem [ref=e160]:
+            - link "Frequently asked questions about Copilot in Excel" [ref=e161] [cursor=pointer]:
+              - /url: frequently-asked-questions-about-copilot-in-excel
+          - listitem [ref=e162]:
+            - link "Building Agent Mode in Excel" [ref=e163] [cursor=pointer]:
+              - /url: https://techcommunity.microsoft.com/blog/excelblog/building-agent-mode-in-excel/4457320
+          - listitem [ref=e164]:
+            - link "Microsoft Copilot supported languages" [ref=e165] [cursor=pointer]:
+              - /url: /en-us/topic/94518d61-644b-4118-9492-617eea4801d8
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - img [ref=e170]
+        - generic [ref=e171]: Copilot
+      - button "L_Banner_CloseButton_Text" [ref=e172] [cursor=pointer]: 
+      - generic [ref=e173]:
+        - generic [ref=e174]: Need more help? Try Copilot
+        - paragraph [ref=e175]: "Click a prompt below to start a conversation:"
+        - generic [ref=e176]:
+          - link "How do I use Copilot in Excel?" [ref=e177] [cursor=pointer]:
+            - /url: https://m365.cloud.microsoft/chat/entity1-d870f6cd-4aa5-4d42-9626-ab690c041429/eyJpZCI6IjUzYWU1Nzc4LTJlYTQtNGJjNC04MWVkLTQ3Mzk0MGViM2Q5MiIsInNjZW5hcmlvIjoidHJ5aW5hcHB0dXJibyIsInJlZmVycmFsIjp7ImNtbWlkIjoiY21tZmNjbzNxd20ifSwidmVyc2lvbiI6MS4zLCJjaGF0VHlwZSI6IndvcmsiLCJwcm9wZXJ0aWVzIjp7ImNsaWNrVGltZXN0YW1wIjoiMjAyNi0wNi0xMlQwNDowNzoyNi44MTlaIn0sInR1cmJvUHJvbXB0SWQiOiI1M2FlNTc3OC0yZWE0LTRiYzQtODFlZC00NzM5NDBlYjNkOTIiLCJ0dXJib1Byb21wdEVudmlyb25tZW50IjoiUFJPRCIsImNvcnJlbGF0aW9uSWQiOiI5OGE3NzU2ZS1iMjFiLTRhOGYtOWU1MC1jNjYwOTZlMzk2YmYifQ==?fromcode=cmmfcco3qwm&cmmid=cmmfcco3qwm&ocid=cmmfcco3qwm
+          - link "How do I visualize Excel data with Copilot?" [ref=e178] [cursor=pointer]:
+            - /url: https://m365.cloud.microsoft/chat/entity1-d870f6cd-4aa5-4d42-9626-ab690c041429/eyJpZCI6Ijc5N2IxZDE0LWNhZjgtNDkyNC1hZGQ0LWUwMDY1YTQ2MmUwNiIsInNjZW5hcmlvIjoidHJ5aW5hcHB0dXJibyIsInJlZmVycmFsIjp7ImNtbWlkIjoiY21tZmNjbzNxd20ifSwidmVyc2lvbiI6MS4zLCJjaGF0VHlwZSI6IndvcmsiLCJwcm9wZXJ0aWVzIjp7ImNsaWNrVGltZXN0YW1wIjoiMjAyNi0wNi0xMlQwNDowNzoyNi44MTlaIn0sInR1cmJvUHJvbXB0SWQiOiI3OTdiMWQxNC1jYWY4LTQ5MjQtYWRkNC1lMDA2NWE0NjJlMDYiLCJ0dXJib1Byb21wdEVudmlyb25tZW50IjoiUFJPRCIsImNvcnJlbGF0aW9uSWQiOiI4YzA0ZTc4ZS0xNzRkLTQxODctYmI5ZS1hNTI1YjAzZDQ0N2YifQ==?fromcode=cmmfcco3qwm&cmmid=cmmfcco3qwm&ocid=cmmfcco3qwm
+          - link "Create a Copilot in Excel guide for my team." [ref=e179] [cursor=pointer]:
+            - /url: https://m365.cloud.microsoft/chat/entity1-d870f6cd-4aa5-4d42-9626-ab690c041429/eyJpZCI6ImE1NTlmZmIwLTRmYTYtNGI0Yi1iNDBiLTlmOTliNGJjZjhkOSIsInNjZW5hcmlvIjoidHJ5aW5hcHB0dXJibyIsInJlZmVycmFsIjp7ImNtbWlkIjoiY21tZmNjbzNxd20ifSwidmVyc2lvbiI6MS4zLCJjaGF0VHlwZSI6IndvcmsiLCJwcm9wZXJ0aWVzIjp7ImNsaWNrVGltZXN0YW1wIjoiMjAyNi0wNi0xMlQwNDowNzoyNi44MTlaIn0sInR1cmJvUHJvbXB0SWQiOiJhNTU5ZmZiMC00ZmE2LTRiNGItYjQwYi05Zjk5YjRiY2Y4ZDkiLCJ0dXJib1Byb21wdEVudmlyb25tZW50IjoiUFJPRCIsImNvcnJlbGF0aW9uSWQiOiJlNGUxMDZkMy1jNzBkLTRkNjMtODRkNC03M2M2YWQyZDJkOGQifQ==?fromcode=cmmfcco3qwm&cmmid=cmmfcco3qwm&ocid=cmmfcco3qwm
+  - generic [ref=e186]:
+    - region "L_Feedback_RoleDescription" [ref=e188]:
+      - heading "Was this information helpful?" [level=2] [ref=e189]
+      - group "Was this information helpful?" [ref=e190]:
+        - button "Yes" [ref=e191] [cursor=pointer]
+        - button "No" [ref=e192] [cursor=pointer]
+    - text: 
+  - contentinfo [ref=e196]:
+    - navigation "Footer Resource links" [ref=e197]:
+      - generic:
+        - generic [ref=e198]:
+          - heading "What's new" [level=2] [ref=e199]
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "Surface Pro What's new" [ref=e202] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-pro
+                - text: Surface Pro
+            - listitem [ref=e203]:
+              - link "Surface Laptop What's new" [ref=e204] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-laptop
+                - text: Surface Laptop
+            - listitem [ref=e205]:
+              - link "Surface Laptop Ultra What's new" [ref=e206] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra
+                - text: Surface Laptop Ultra
+            - listitem [ref=e207]:
+              - link "Surface RTX Spark Dev Box What's new" [ref=e208] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox
+                - text: Surface RTX Spark Dev Box
+            - listitem [ref=e209]:
+              - link "Copilot for organizations What's new" [ref=e210] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations
+                - text: Copilot for organizations
+            - listitem [ref=e211]:
+              - link "Copilot for personal use What's new" [ref=e212] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj
+                - text: Copilot for personal use
+            - listitem [ref=e213]:
+              - link "Explore Microsoft products What's new" [ref=e214] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-products-and-apps
+                - text: Explore Microsoft products
+            - listitem [ref=e215]:
+              - link "Windows 11 apps What's new" [ref=e216] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps
+                - text: Windows 11 apps
+        - generic [ref=e217]:
+          - heading "Microsoft Store" [level=2] [ref=e218]
+          - list [ref=e219]:
+            - listitem [ref=e220]:
+              - link "Account profile Microsoft Store" [ref=e221] [cursor=pointer]:
+                - /url: https://account.microsoft.com/
+                - text: Account profile
+            - listitem [ref=e222]:
+              - link "Download Center Microsoft Store" [ref=e223] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/download
+                - text: Download Center
+            - listitem [ref=e224]:
+              - link "Microsoft Store support Microsoft Store" [ref=e225] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2139749
+                - text: Microsoft Store support
+            - listitem [ref=e226]:
+              - link "Returns Microsoft Store" [ref=e227] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/returns
+                - text: Returns
+            - listitem [ref=e228]:
+              - link "Order tracking Microsoft Store" [ref=e229] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/order-tracking
+                - text: Order tracking
+            - listitem [ref=e230]:
+              - link "Certified Refurbished Microsoft Store" [ref=e231] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/certified-refurbished-products
+                - text: Certified Refurbished
+            - listitem [ref=e232]:
+              - link "Microsoft Store Promise Microsoft Store" [ref=e233] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store_7102020
+                - text: Microsoft Store Promise
+            - listitem [ref=e234]:
+              - link "Flexible Payments Microsoft Store" [ref=e235] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc
+                - text: Flexible Payments
+        - generic [ref=e236]:
+          - heading "Education" [level=2] [ref=e237]
+          - list [ref=e238]:
+            - listitem [ref=e239]:
+              - link "Microsoft in education Education" [ref=e240] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education
+                - text: Microsoft in education
+            - listitem [ref=e241]:
+              - link "Devices for education Education" [ref=e242] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/devices/overview
+                - text: Devices for education
+            - listitem [ref=e243]:
+              - link "Microsoft Teams for Education Education" [ref=e244] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/teams
+                - text: Microsoft Teams for Education
+            - listitem [ref=e245]:
+              - link "Microsoft 365 Education Education" [ref=e246] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/microsoft-365
+                - text: Microsoft 365 Education
+            - listitem [ref=e247]:
+              - link "How to buy for your school Education" [ref=e248] [cursor=pointer]:
+                - /url: https://www.microsoft.com/education/how-to-buy
+                - text: How to buy for your school
+            - listitem [ref=e249]:
+              - link "Educator training and development Education" [ref=e250] [cursor=pointer]:
+                - /url: https://education.microsoft.com/
+                - text: Educator training and development
+            - listitem [ref=e251]:
+              - link "Deals for students and parents Education" [ref=e252] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/education
+                - text: Deals for students and parents
+            - listitem [ref=e253]:
+              - link "AI for education Education" [ref=e254] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/ai-in-education
+                - text: AI for education
+      - generic:
+        - generic [ref=e255]:
+          - heading "Business" [level=2] [ref=e256]
+          - list [ref=e257]:
+            - listitem [ref=e258]:
+              - link "Microsoft AI Business" [ref=e259] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI
+                - text: Microsoft AI
+            - listitem [ref=e260]:
+              - link "Microsoft Security Business" [ref=e261] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/security
+                - text: Microsoft Security
+            - listitem [ref=e262]:
+              - link "Dynamics 365 Business" [ref=e263] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/dynamics-365
+                - text: Dynamics 365
+            - listitem [ref=e264]:
+              - link "Microsoft 365 Business" [ref=e265] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365/business
+                - text: Microsoft 365
+            - listitem [ref=e266]:
+              - link "Microsoft Power Platform Business" [ref=e267] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/power-platform
+                - text: Microsoft Power Platform
+            - listitem [ref=e268]:
+              - link "Microsoft Teams Business" [ref=e269] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
+                - text: Microsoft Teams
+            - listitem [ref=e270]:
+              - link "Microsoft 365 Copilot Business" [ref=e271] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot
+                - text: Microsoft 365 Copilot
+            - listitem [ref=e272]:
+              - link "Small Business Business" [ref=e273] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore
+                - text: Small Business
+        - generic [ref=e274]:
+          - heading "Developer & IT" [level=2] [ref=e275]
+          - list [ref=e276]:
+            - listitem [ref=e277]:
+              - link "Azure Developer & IT" [ref=e278] [cursor=pointer]:
+                - /url: https://azure.microsoft.com/en-us/
+                - text: Azure
+            - listitem [ref=e279]:
+              - link "Microsoft Developer Developer & IT" [ref=e280] [cursor=pointer]:
+                - /url: https://developer.microsoft.com/en-us/
+                - text: Microsoft Developer
+            - listitem [ref=e281]:
+              - link "Microsoft Learn Developer & IT" [ref=e282] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/
+                - text: Microsoft Learn
+            - listitem [ref=e283]:
+              - link "Support for AI marketplace apps Developer & IT" [ref=e284] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98
+                - text: Support for AI marketplace apps
+            - listitem [ref=e285]:
+              - link "Microsoft Tech Community Developer & IT" [ref=e286] [cursor=pointer]:
+                - /url: https://techcommunity.microsoft.com/
+                - text: Microsoft Tech Community
+            - listitem [ref=e287]:
+              - link "Microsoft Marketplace Developer & IT" [ref=e288] [cursor=pointer]:
+                - /url: https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98
+                - text: Microsoft Marketplace
+            - listitem [ref=e289]:
+              - link "Software companies Developer & IT" [ref=e290] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98
+                - text: Software companies
+            - listitem [ref=e291]:
+              - link "Visual Studio Developer & IT" [ref=e292] [cursor=pointer]:
+                - /url: https://visualstudio.microsoft.com/
+                - text: Visual Studio
+        - generic [ref=e293]:
+          - heading "Company" [level=2] [ref=e294]
+          - list [ref=e295]:
+            - listitem [ref=e296]:
+              - link "Careers Company" [ref=e297] [cursor=pointer]:
+                - /url: https://careers.microsoft.com/
+                - text: Careers
+            - listitem [ref=e298]:
+              - link "About Microsoft Company" [ref=e299] [cursor=pointer]:
+                - /url: https://www.microsoft.com/about
+                - text: About Microsoft
+            - listitem [ref=e300]:
+              - link "Company news Company" [ref=e301] [cursor=pointer]:
+                - /url: https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews
+                - text: Company news
+            - listitem [ref=e302]:
+              - link "Privacy at Microsoft Company" [ref=e303] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy
+                - text: Privacy at Microsoft
+            - listitem [ref=e304]:
+              - link "Investors Company" [ref=e305] [cursor=pointer]:
+                - /url: https://www.microsoft.com/investor/default.aspx
+                - text: Investors
+            - listitem [ref=e306]:
+              - link "Diversity and inclusion Company" [ref=e307] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity
+                - text: Diversity and inclusion
+            - listitem [ref=e308]:
+              - link "Accessibility Company" [ref=e309] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/accessibility
+                - text: Accessibility
+            - listitem [ref=e310]:
+              - link "Sustainability Company" [ref=e311] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability
+                - text: Sustainability
+    - generic [ref=e312]:
+      - link "Content Language Selector. Currently set to English (United States)" [ref=e313] [cursor=pointer]:
+        - /url: https://support.microsoft.com/en-us/worldwide
+        - text:  English (United States)
+      - link "Your Privacy Choices Opt-Out Icon Your Privacy Choices" [ref=e314] [cursor=pointer]:
+        - /url: https://aka.ms/yourcaliforniaprivacychoices
+        - img "Your Privacy Choices Opt-Out Icon" [ref=e315]
+        - generic [ref=e320]: Your Privacy Choices
+      - link "Consumer Health Privacy" [ref=e321] [cursor=pointer]:
+        - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+        - generic [ref=e322]: Consumer Health Privacy
+      - navigation "Microsoft corporate links":
+        - list [ref=e323]:
+          - listitem [ref=e324]:
+            - link "Sitemap" [ref=e325] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/sitemap1.aspx
+          - listitem [ref=e326]:
+            - link "Contact Microsoft" [ref=e327] [cursor=pointer]:
+              - /url: https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=undefined
+          - listitem [ref=e328]:
+            - link "Privacy" [ref=e329] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+          - listitem [ref=e330]:
+            - link "Terms of use" [ref=e331] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkID=206977
+          - listitem [ref=e332]:
+            - link "Trademarks" [ref=e333] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196228
+          - listitem [ref=e334]:
+            - link "Safety & eco" [ref=e335] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196227
+          - listitem [ref=e336]:
+            - link "Recycling" [ref=e337] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/legal/compliance/recycling
+          - listitem [ref=e338]:
+            - link "About our ads" [ref=e339] [cursor=pointer]:
+              - /url: https://choice.microsoft.com
+          - listitem [ref=e340]: © Microsoft 2026

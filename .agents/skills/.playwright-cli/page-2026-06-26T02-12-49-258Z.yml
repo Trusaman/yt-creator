@@ -1,0 +1,572 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic:
+          - button [disabled]:
+            - img
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e16]:
+        - button "Log in with QR code" [ref=e19] [cursor=pointer]:
+          - img [ref=e20]
+        - generic [ref=e23]:
+          - textbox "Email or phone" [ref=e26]
+          - textbox "Password" [ref=e29]
+          - button "Log in" [ref=e32] [cursor=pointer]:
+            - generic [ref=e36]: Log in
+          - link "Forgotten account?" [ref=e39] [cursor=pointer]:
+            - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - generic [ref=e43]:
+    - generic [ref=e46]:
+      - link [ref=e47] [cursor=pointer]:
+        - /url: /watch/
+        - heading [level=1] [ref=e49]:
+          - generic [ref=e50]: Video
+      - tablist [ref=e56]:
+        - button [ref=e59] [cursor=pointer]:
+          - generic [ref=e62]: More
+        - tab [ref=e63] [cursor=pointer]:
+          - generic [ref=e65]: Home
+        - tab [ref=e66] [cursor=pointer]:
+          - generic [ref=e68]: Live
+        - tab [ref=e69] [cursor=pointer]:
+          - generic [ref=e71]: Reels
+        - tab [ref=e72] [cursor=pointer]:
+          - generic [ref=e74]: Explore
+      - generic [ref=e81]:
+        - generic:
+          - img
+        - combobox [ref=e82]
+    - generic [ref=e83]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e90]:
+            - img [ref=e91]
+            - group [ref=e102]:
+              - img [ref=e104]
+              - generic [ref=e107]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+                  - generic: 0:00 / 0:33
+                - generic:
+                  - generic:
+                    - slider
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+                - generic [ref=e109] [cursor=pointer]:
+                  - generic [ref=e111]:
+                    - slider
+                  - button [ref=e115]:
+                    - img [ref=e116]
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e125]: Conditional Formatting Trick
+              - button [ref=e127] [cursor=pointer]
+            - generic [ref=e132]:
+              - generic [ref=e134]:
+                - button [ref=e135] [cursor=pointer]:
+                  - generic [ref=e140]: Like
+                - button [ref=e141] [cursor=pointer]:
+                  - generic [ref=e146]: Comment
+                - button [ref=e147] [cursor=pointer]:
+                  - generic [ref=e152]: Share
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - toolbar [ref=e156]:
+                    - button [ref=e161] [cursor=pointer]
+                  - button [ref=e162] [cursor=pointer]:
+                    - generic [ref=e164]: "154"
+                - generic [ref=e166]: ·
+                - button [ref=e170] [cursor=pointer]:
+                  - generic [ref=e171]: 1 comment
+                - generic [ref=e173]: ·
+                - generic [ref=e177]: 28K views
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - link [ref=e184] [cursor=pointer]:
+                - /url: /stories/102675926099406/UzpfSVNDOjg0MDE2ODY4ODkzODU3Ng==/?view_single=false&__tn__=%3C%3C
+                - img [ref=e186]
+              - generic [ref=e192]:
+                - heading [level=2] [ref=e196]:
+                  - link [ref=e201] [cursor=pointer]:
+                    - /url: https://www.facebook.com/excelfunclub?__tn__=-UC
+                    - generic [ref=e202]: excel_funclub
+                - generic [ref=e205]:
+                  - link [ref=e209] [cursor=pointer]:
+                    - /url: https://www.facebook.com/reel/1583838759478135/?__tn__=%2CO
+                    - text: 20 January
+                  - generic [ref=e211]: ·
+                  - img [ref=e216]
+              - generic [ref=e222]:
+                - button [ref=e226] [cursor=pointer]:
+                  - generic [ref=e230]: Follow
+                - link [ref=e233] [cursor=pointer]:
+                  - /url: /114944068190441/support/?entrypoint_surface=www_live_player&surface=www_live_player
+                - button [ref=e235] [cursor=pointer]
+            - generic [ref=e237]:
+              - generic [ref=e241]:
+                - text: Auto Highlight Status in Excel
+                - img [ref=e243]
+                - text: …
+              - button [ref=e246] [cursor=pointer]: See more
+          - generic [ref=e248]:
+            - heading [level=2] [ref=e249]: Comments
+            - button [ref=e253] [cursor=pointer]:
+              - generic [ref=e254]:
+                - text: Most relevant
+                - img [ref=e257]
+            - article [ref=e264]:
+              - link [ref=e268] [cursor=pointer]:
+                - /url: https://www.facebook.com/excelfunclub?comment_id=Y29tbWVudDo4NDkwNDg4ODE0NjIxMDNfMjg3MDYxMTIzNjYwNzcxMw%3D%3D&__tn__=R
+                - img [ref=e270]
+              - generic [ref=e274]:
+                - generic [ref=e278]:
+                  - button [ref=e279] [cursor=pointer]:
+                    - generic [ref=e281]: Author
+                  - link [ref=e284] [cursor=pointer]:
+                    - /url: https://www.facebook.com/excelfunclub?comment_id=Y29tbWVudDo4NDkwNDg4ODE0NjIxMDNfMjg3MDYxMTIzNjYwNzcxMw%3D%3D&__tn__=R
+                    - generic [ref=e286]: excel_funclub
+                  - generic [ref=e290]:
+                    - text: I now offer videograms on my Storefront! Request a custom video for yourself, friends or family.
+                    - link [ref=e291] [cursor=pointer]:
+                      - /url: https://www.facebook.com/excelfunclub/storefront/videograms?entry=pinned_comment&__tn__=R
+                      - text: https://www.facebook.com/excelfu.../storefront/videograms...
+                - generic [ref=e294]:
+                  - generic:
+                    - img
+                  - generic [ref=e295]:
+                    - generic [ref=e299]: Videograms | excel_funclub
+                    - link [ref=e300] [cursor=pointer]:
+                      - /url: https://www.facebook.com/excelfunclub/storefront/videograms?entry=pinned_comment&__tn__=R
+                      - heading [level=2] [ref=e301]: Videograms | excel_funclub
+                - list [ref=e303]:
+                  - listitem [ref=e304]:
+                    - generic [ref=e307]: 22w
+      - main [ref=e310]:
+        - generic [ref=e313]:
+          - generic [ref=e315]:
+            - generic [ref=e322]:
+              - heading [level=2] [ref=e329]:
+                - generic [ref=e331]: Related reels
+              - generic [ref=e333]:
+                - generic:
+                  - button [disabled]:
+                    - img
+                - region [ref=e334]:
+                  - generic [ref=e336]:
+                    - link [ref=e338] [cursor=pointer]:
+                      - /url: /reel/1696050637725342/?s=ifu
+                      - generic [ref=e346]:
+                        - generic [ref=e350]: excel_funclub
+                        - generic [ref=e353]:
+                          - img [ref=e355]
+                          - generic [ref=e359]: 20K
+                    - link [ref=e361] [cursor=pointer]:
+                      - /url: /reel/1827219538187603/?s=ifu
+                      - generic [ref=e369]:
+                        - generic [ref=e373]: excel_funclub
+                        - generic [ref=e376]:
+                          - img [ref=e378]
+                          - generic [ref=e382]: 777K
+                    - link [ref=e384] [cursor=pointer]:
+                      - /url: /reel/1801624803785420/?s=ifu
+                      - generic [ref=e392]:
+                        - generic [ref=e396]: excel_funclub
+                        - generic [ref=e399]:
+                          - img [ref=e401]
+                          - generic [ref=e405]: 609K
+                    - link [ref=e407] [cursor=pointer]:
+                      - /url: /reel/2593322197686054/?s=ifu
+                      - generic [ref=e415]:
+                        - generic [ref=e419]: excel_funclub
+                        - generic [ref=e422]:
+                          - img [ref=e424]
+                          - generic [ref=e428]: 72K
+                    - link [ref=e430] [cursor=pointer]:
+                      - /url: /reel/2205759026612528/?s=ifu
+                      - generic [ref=e438]:
+                        - generic [ref=e442]: excel_funclub
+                        - generic [ref=e445]:
+                          - img [ref=e447]
+                          - generic [ref=e451]: 521K
+                    - link [ref=e453] [cursor=pointer]:
+                      - /url: /reel/2567184773616145/?s=ifu
+                      - generic [ref=e461]:
+                        - generic [ref=e465]: excel_funclub
+                        - generic [ref=e468]:
+                          - img [ref=e470]
+                          - generic [ref=e474]: 37K
+                    - link [ref=e476] [cursor=pointer]:
+                      - /url: /reel/1470285487639983/?s=ifu
+                      - generic [ref=e484]:
+                        - generic [ref=e488]: excel_funclub
+                        - generic [ref=e491]:
+                          - img [ref=e493]
+                          - generic [ref=e497]: 21K
+                    - link [ref=e499] [cursor=pointer]:
+                      - /url: /reel/1491464315381397/?s=ifu
+                      - generic [ref=e507]:
+                        - generic [ref=e511]: excel_funclub
+                        - generic [ref=e514]:
+                          - img [ref=e516]
+                          - generic [ref=e520]: 47K
+                    - link [ref=e522] [cursor=pointer]:
+                      - /url: /reel/1303479054638425/?s=ifu
+                      - generic [ref=e530]:
+                        - generic [ref=e534]: excel_funclub
+                        - generic [ref=e537]:
+                          - img [ref=e539]
+                          - generic [ref=e543]: 98K
+                    - link [ref=e545] [cursor=pointer]:
+                      - /url: /reel/813512061240397/?s=ifu
+                      - generic [ref=e553]:
+                        - generic [ref=e557]: excel_funclub
+                        - generic [ref=e560]:
+                          - img [ref=e562]
+                          - generic [ref=e566]: 64K
+                    - link [ref=e568] [cursor=pointer]:
+                      - /url: /reel/805736645760902/?s=ifu
+                      - generic [ref=e576]:
+                        - generic [ref=e580]: excel_funclub
+                        - generic [ref=e583]:
+                          - img [ref=e585]
+                          - generic [ref=e589]: 194K
+                    - link [ref=e591] [cursor=pointer]:
+                      - /url: /reel/872102852426240/?s=ifu
+                      - generic [ref=e599]:
+                        - generic [ref=e603]: excel_funclub
+                        - generic [ref=e606]:
+                          - img [ref=e608]
+                          - generic [ref=e612]: 29K
+                - button [ref=e615] [cursor=pointer]:
+                  - img [ref=e616]
+            - generic [ref=e619]:
+              - heading [level=2] [ref=e623]:
+                - generic [ref=e625]: Related videos
+              - list [ref=e628]:
+                - listitem [ref=e629]:
+                  - generic [ref=e633]:
+                    - link [ref=e634] [cursor=pointer]:
+                      - /url: /100090709956428/videos/1002284862600862/?__so__=permalink&__cft__[0]=AZb2C4ncIqCxMeLOjXX6-jj0gczh16AJN_ZWhfS3KwxoWLxfoSYNeVxK1_9GrAEMSwWmFV8Vis7-fqfyaQytFiqudAcrUvlFUwzDuOTkZaB68juXb-c5iG_YNh-6bVRh515Dy3d0XNZ2tXFwdUAtOmaGcuXkiv8rZL-5IXLCaQtV2w
+                      - generic [ref=e635]:
+                        - img [ref=e641]
+                        - generic:
+                          - generic: 5:00
+                    - generic [ref=e644]:
+                      - link [ref=e646] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZb2C4ncIqCxMeLOjXX6-jj0gczh16AJN_ZWhfS3KwxoWLxfoSYNeVxK1_9GrAEMSwWmFV8Vis7-fqfyaQytFiqudAcrUvlFUwzDuOTkZaB68juXb-c5iG_YNh-6bVRh515Dy3d0XNZ2tXFwdUAtOmaGcuXkiv8rZL-5IXLCaQtV2w
+                        - img [ref=e648]
+                      - generic [ref=e655]:
+                        - link [ref=e659] [cursor=pointer]:
+                          - /url: /100090709956428/videos/1002284862600862/?__so__=permalink&__cft__[0]=AZb2C4ncIqCxMeLOjXX6-jj0gczh16AJN_ZWhfS3KwxoWLxfoSYNeVxK1_9GrAEMSwWmFV8Vis7-fqfyaQytFiqudAcrUvlFUwzDuOTkZaB68juXb-c5iG_YNh-6bVRh515Dy3d0XNZ2tXFwdUAtOmaGcuXkiv8rZL-5IXLCaQtV2w
+                          - generic [ref=e662]: "🚀 Learn Excel Basics in Just 5 Minutes! Whether you're a student, job seeker, or working professional — Excel is a must-have skill in 2026. And the good news? You can learn the basics in just 5 minutes! 🎯 In this video you will learn: ✅ Rows and Columns ✅ Data Entry ✅ AutoFill ✅ SUM Formula ✅ AVERAGE Formula ✅ COUNT Formula ✅ Formatting ✅ Sorting & Filtering ✅ Column Chart ✅ Freeze Panes 📌 Save this video so you can watch it anytime! 👍 Like and follow our page @excelfunclub for daily Excel tips and tricks. #LearnExcel #ExcelBasics #ExcelForBeginners #MicrosoftExcel #ExcelTutorial #ExcelTips #ExcelSkills #LearnExcelOnline #ExcelFormulas #ExcelBeginnersGuide"
+                        - generic [ref=e665]:
+                          - link [ref=e667] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZb2C4ncIqCxMeLOjXX6-jj0gczh16AJN_ZWhfS3KwxoWLxfoSYNeVxK1_9GrAEMSwWmFV8Vis7-fqfyaQytFiqudAcrUvlFUwzDuOTkZaB68juXb-c5iG_YNh-6bVRh515Dy3d0XNZ2tXFwdUAtOmaGcuXkiv8rZL-5IXLCaQtV2w&__cft__[1]=AZb2C4ncIqCxMeLOjXX6-jj0gczh16AJN_ZWhfS3KwxoWLxfoSYNeVxK1_9GrAEMSwWmFV8Vis7-fqfyaQytFiqudAcrUvlFUwzDuOTkZaB68juXb-c5iG_YNh-6bVRh515Dy3d0XNZ2tXFwdUAtOmaGcuXkiv8rZL-5IXLCaQtV2w
+                            - text: excel_funclub
+                          - generic [ref=e668]:
+                            - generic [ref=e669]: 8.6K views
+                            - generic [ref=e671]: ·
+                            - generic [ref=e673]: 9h ago
+                - listitem [ref=e674]:
+                  - generic [ref=e678]:
+                    - link [ref=e679] [cursor=pointer]:
+                      - /url: /100090709956428/videos/4487992078145887/?__so__=permalink&__cft__[0]=AZYTFcMpMYV6PwhO0L59NKjbPMT-4EtimzcHcThUl_O3wJ78DqrccVI_YQIDDX3PFm7xd-8fkRDaLnFkuZDnWUqOg5xsB9GTZSuxP84K1aHnTHZ1lT3foJrRy0QODHlFajrZB0XoiIQzCqj03fb5X6XnthkJBiKmPXqAZTBXOAvukw
+                      - generic [ref=e680]:
+                        - img [ref=e686]
+                        - generic:
+                          - generic: 0:31
+                    - generic [ref=e689]:
+                      - link [ref=e691] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZYTFcMpMYV6PwhO0L59NKjbPMT-4EtimzcHcThUl_O3wJ78DqrccVI_YQIDDX3PFm7xd-8fkRDaLnFkuZDnWUqOg5xsB9GTZSuxP84K1aHnTHZ1lT3foJrRy0QODHlFajrZB0XoiIQzCqj03fb5X6XnthkJBiKmPXqAZTBXOAvukw
+                        - img [ref=e693]
+                      - generic [ref=e700]:
+                        - link [ref=e704] [cursor=pointer]:
+                          - /url: /100090709956428/videos/4487992078145887/?__so__=permalink&__cft__[0]=AZYTFcMpMYV6PwhO0L59NKjbPMT-4EtimzcHcThUl_O3wJ78DqrccVI_YQIDDX3PFm7xd-8fkRDaLnFkuZDnWUqOg5xsB9GTZSuxP84K1aHnTHZ1lT3foJrRy0QODHlFajrZB0XoiIQzCqj03fb5X6XnthkJBiKmPXqAZTBXOAvukw
+                          - generic [ref=e707]: Alt + A + V + V and Xlookup in Microsoft Excel
+                        - generic [ref=e710]:
+                          - link [ref=e712] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZYTFcMpMYV6PwhO0L59NKjbPMT-4EtimzcHcThUl_O3wJ78DqrccVI_YQIDDX3PFm7xd-8fkRDaLnFkuZDnWUqOg5xsB9GTZSuxP84K1aHnTHZ1lT3foJrRy0QODHlFajrZB0XoiIQzCqj03fb5X6XnthkJBiKmPXqAZTBXOAvukw&__cft__[1]=AZYTFcMpMYV6PwhO0L59NKjbPMT-4EtimzcHcThUl_O3wJ78DqrccVI_YQIDDX3PFm7xd-8fkRDaLnFkuZDnWUqOg5xsB9GTZSuxP84K1aHnTHZ1lT3foJrRy0QODHlFajrZB0XoiIQzCqj03fb5X6XnthkJBiKmPXqAZTBXOAvukw
+                            - text: excel_funclub
+                          - generic [ref=e713]:
+                            - generic [ref=e714]: 23.8K views
+                            - generic [ref=e716]: ·
+                            - generic [ref=e718]: 12h ago
+                - listitem [ref=e719]:
+                  - generic [ref=e723]:
+                    - link [ref=e724] [cursor=pointer]:
+                      - /url: /100090709956428/videos/1071543888698233/?__so__=permalink&__cft__[0]=AZZoFce4I1N2FqqU82EKElYzaO1rWZ-1IDywEDKXd8dbnRNSnzmKN89vUUfEwPnKyid2QhEjJP8c7JP6jYxRXF3lANziS5O-GjfQJno30bP8lbEP4E6TXDYhcWjKEpUBn8GK1gqwkbwMg9J5QuZt7PuqvlrtNVjPhKQzvfNrLOmp8Q
+                      - generic [ref=e725]:
+                        - img [ref=e731]
+                        - generic:
+                          - generic: 1:00
+                    - generic [ref=e734]:
+                      - link [ref=e736] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZZoFce4I1N2FqqU82EKElYzaO1rWZ-1IDywEDKXd8dbnRNSnzmKN89vUUfEwPnKyid2QhEjJP8c7JP6jYxRXF3lANziS5O-GjfQJno30bP8lbEP4E6TXDYhcWjKEpUBn8GK1gqwkbwMg9J5QuZt7PuqvlrtNVjPhKQzvfNrLOmp8Q
+                        - img [ref=e738]
+                      - generic [ref=e745]:
+                        - link [ref=e749] [cursor=pointer]:
+                          - /url: /100090709956428/videos/1071543888698233/?__so__=permalink&__cft__[0]=AZZoFce4I1N2FqqU82EKElYzaO1rWZ-1IDywEDKXd8dbnRNSnzmKN89vUUfEwPnKyid2QhEjJP8c7JP6jYxRXF3lANziS5O-GjfQJno30bP8lbEP4E6TXDYhcWjKEpUBn8GK1gqwkbwMg9J5QuZt7PuqvlrtNVjPhKQzvfNrLOmp8Q
+                          - generic [ref=e752]: How to insert radio buttons in Microsoft excel
+                        - generic [ref=e755]:
+                          - link [ref=e757] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZZoFce4I1N2FqqU82EKElYzaO1rWZ-1IDywEDKXd8dbnRNSnzmKN89vUUfEwPnKyid2QhEjJP8c7JP6jYxRXF3lANziS5O-GjfQJno30bP8lbEP4E6TXDYhcWjKEpUBn8GK1gqwkbwMg9J5QuZt7PuqvlrtNVjPhKQzvfNrLOmp8Q&__cft__[1]=AZZoFce4I1N2FqqU82EKElYzaO1rWZ-1IDywEDKXd8dbnRNSnzmKN89vUUfEwPnKyid2QhEjJP8c7JP6jYxRXF3lANziS5O-GjfQJno30bP8lbEP4E6TXDYhcWjKEpUBn8GK1gqwkbwMg9J5QuZt7PuqvlrtNVjPhKQzvfNrLOmp8Q
+                            - text: excel_funclub
+                          - generic [ref=e758]:
+                            - generic [ref=e759]: 15.4K views
+                            - generic [ref=e761]: ·
+                            - generic [ref=e763]: 15h ago
+                - listitem [ref=e764]:
+                  - generic [ref=e768]:
+                    - link [ref=e769] [cursor=pointer]:
+                      - /url: /100090709956428/videos/2085474139041617/?__so__=permalink&__cft__[0]=AZaK3oGQb_OxZTpPb2baqiS-2a4OWIM_4nPAwF7vgaK0y0s_LAEPBRdRRZxf3CW36FDlkRpHqRo57R2qAkkyoraK9EOjNf51BMB81g9H3Yk4GCXueKaG-_JKoKGCzv-mTRckNX_IfY6BVm7KMjM0GvEyS54so-QhQL-23J6KemITfQ
+                      - generic [ref=e770]:
+                        - img [ref=e776]
+                        - generic:
+                          - generic: 0:32
+                    - generic [ref=e779]:
+                      - link [ref=e781] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZaK3oGQb_OxZTpPb2baqiS-2a4OWIM_4nPAwF7vgaK0y0s_LAEPBRdRRZxf3CW36FDlkRpHqRo57R2qAkkyoraK9EOjNf51BMB81g9H3Yk4GCXueKaG-_JKoKGCzv-mTRckNX_IfY6BVm7KMjM0GvEyS54so-QhQL-23J6KemITfQ
+                        - img [ref=e783]
+                      - generic [ref=e790]:
+                        - link [ref=e794] [cursor=pointer]:
+                          - /url: /100090709956428/videos/2085474139041617/?__so__=permalink&__cft__[0]=AZaK3oGQb_OxZTpPb2baqiS-2a4OWIM_4nPAwF7vgaK0y0s_LAEPBRdRRZxf3CW36FDlkRpHqRo57R2qAkkyoraK9EOjNf51BMB81g9H3Yk4GCXueKaG-_JKoKGCzv-mTRckNX_IfY6BVm7KMjM0GvEyS54so-QhQL-23J6KemITfQ
+                          - generic [ref=e797]: "Running Total in Pivot Table in Seconds 🤯 [pivot table running total, show values as running total, excel pivot table tricks, excel running total, microsoft excel tips, Excel tips and tricks] #exceltips #exceltricks #viral #explore #office"
+                        - generic [ref=e800]:
+                          - link [ref=e802] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZaK3oGQb_OxZTpPb2baqiS-2a4OWIM_4nPAwF7vgaK0y0s_LAEPBRdRRZxf3CW36FDlkRpHqRo57R2qAkkyoraK9EOjNf51BMB81g9H3Yk4GCXueKaG-_JKoKGCzv-mTRckNX_IfY6BVm7KMjM0GvEyS54so-QhQL-23J6KemITfQ&__cft__[1]=AZaK3oGQb_OxZTpPb2baqiS-2a4OWIM_4nPAwF7vgaK0y0s_LAEPBRdRRZxf3CW36FDlkRpHqRo57R2qAkkyoraK9EOjNf51BMB81g9H3Yk4GCXueKaG-_JKoKGCzv-mTRckNX_IfY6BVm7KMjM0GvEyS54so-QhQL-23J6KemITfQ
+                            - text: excel_funclub
+                          - generic [ref=e803]:
+                            - generic [ref=e804]: 14.8K views
+                            - generic [ref=e806]: ·
+                            - generic [ref=e808]: 1d ago
+                - listitem [ref=e809]:
+                  - generic [ref=e813]:
+                    - link [ref=e814] [cursor=pointer]:
+                      - /url: /100090709956428/videos/1791666038494284/?__so__=permalink&__cft__[0]=AZaqtxrtX9xAk07nPwhkC5e96ZWvOwhOn0Gq8FSvlOK1oQnCE4ZDsE-1_bswypnuaaYyDmAH6esPYPKLvfnW4e9se0tV3a3j7fFjhcWGIUgaMumQwF-elkWcV4LOIAN1yyM4k2th6_iws_ktoi1fZ_MpUTKlRrsg-hTaH3IOhBFp9w
+                      - generic [ref=e815]:
+                        - img [ref=e821]
+                        - generic:
+                          - generic: 0:36
+                    - generic [ref=e824]:
+                      - link [ref=e826] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZaqtxrtX9xAk07nPwhkC5e96ZWvOwhOn0Gq8FSvlOK1oQnCE4ZDsE-1_bswypnuaaYyDmAH6esPYPKLvfnW4e9se0tV3a3j7fFjhcWGIUgaMumQwF-elkWcV4LOIAN1yyM4k2th6_iws_ktoi1fZ_MpUTKlRrsg-hTaH3IOhBFp9w
+                        - img [ref=e828]
+                      - generic [ref=e835]:
+                        - link [ref=e839] [cursor=pointer]:
+                          - /url: /100090709956428/videos/1791666038494284/?__so__=permalink&__cft__[0]=AZaqtxrtX9xAk07nPwhkC5e96ZWvOwhOn0Gq8FSvlOK1oQnCE4ZDsE-1_bswypnuaaYyDmAH6esPYPKLvfnW4e9se0tV3a3j7fFjhcWGIUgaMumQwF-elkWcV4LOIAN1yyM4k2th6_iws_ktoi1fZ_MpUTKlRrsg-hTaH3IOhBFp9w
+                          - generic [ref=e842]: "Sum Text Values in Excel 🤯 [textsplit formula excel, sum text values excel, excel dynamic arrays, advanced excel formulas, microsoft excel tips, Excel tips and tricks] #exceltips #exceltricks #viral #explore #office"
+                        - generic [ref=e845]:
+                          - link [ref=e847] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZaqtxrtX9xAk07nPwhkC5e96ZWvOwhOn0Gq8FSvlOK1oQnCE4ZDsE-1_bswypnuaaYyDmAH6esPYPKLvfnW4e9se0tV3a3j7fFjhcWGIUgaMumQwF-elkWcV4LOIAN1yyM4k2th6_iws_ktoi1fZ_MpUTKlRrsg-hTaH3IOhBFp9w&__cft__[1]=AZaqtxrtX9xAk07nPwhkC5e96ZWvOwhOn0Gq8FSvlOK1oQnCE4ZDsE-1_bswypnuaaYyDmAH6esPYPKLvfnW4e9se0tV3a3j7fFjhcWGIUgaMumQwF-elkWcV4LOIAN1yyM4k2th6_iws_ktoi1fZ_MpUTKlRrsg-hTaH3IOhBFp9w
+                            - text: excel_funclub
+                          - generic [ref=e848]:
+                            - generic [ref=e849]: 27.6K views
+                            - generic [ref=e851]: ·
+                            - generic [ref=e853]: 1d ago
+                - listitem [ref=e854]:
+                  - generic [ref=e858]:
+                    - link [ref=e859] [cursor=pointer]:
+                      - /url: /100090709956428/videos/998252936508521/?__so__=permalink&__cft__[0]=AZaSLY4gTEK7V30MB1npPzvLpYbzvENtfOaR5pJ84k3nCdn2DaM7p9l_6tZ9x2b8nO8PrPimRnNnguB1mN5tO-0DsM1EH5LmZJMLoIRB1Eb9VdUnGVlyU6gzVgyIKdJkSqyEH4O3vTJwbKl7JplErqlhtVO2iSpCepX1_sHB804BtQ
+                      - generic [ref=e860]:
+                        - img [ref=e866]
+                        - generic:
+                          - generic: 0:32
+                    - generic [ref=e869]:
+                      - link [ref=e871] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZaSLY4gTEK7V30MB1npPzvLpYbzvENtfOaR5pJ84k3nCdn2DaM7p9l_6tZ9x2b8nO8PrPimRnNnguB1mN5tO-0DsM1EH5LmZJMLoIRB1Eb9VdUnGVlyU6gzVgyIKdJkSqyEH4O3vTJwbKl7JplErqlhtVO2iSpCepX1_sHB804BtQ
+                        - img [ref=e873]
+                      - generic [ref=e880]:
+                        - link [ref=e884] [cursor=pointer]:
+                          - /url: /100090709956428/videos/998252936508521/?__so__=permalink&__cft__[0]=AZaSLY4gTEK7V30MB1npPzvLpYbzvENtfOaR5pJ84k3nCdn2DaM7p9l_6tZ9x2b8nO8PrPimRnNnguB1mN5tO-0DsM1EH5LmZJMLoIRB1Eb9VdUnGVlyU6gzVgyIKdJkSqyEH4O3vTJwbKl7JplErqlhtVO2iSpCepX1_sHB804BtQ
+                          - generic [ref=e887]: "Still splitting names manually? Use this formula and separate first and last names instantly. Perfect for cleaning customer and employee data. [textsplit formula excel, split names excel, excel data cleaning, excel automation tricks, microsoft excel tips] #textsplit #excel #excelformulas #msexcel #excelfunclub"
+                        - generic [ref=e890]:
+                          - link [ref=e892] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZaSLY4gTEK7V30MB1npPzvLpYbzvENtfOaR5pJ84k3nCdn2DaM7p9l_6tZ9x2b8nO8PrPimRnNnguB1mN5tO-0DsM1EH5LmZJMLoIRB1Eb9VdUnGVlyU6gzVgyIKdJkSqyEH4O3vTJwbKl7JplErqlhtVO2iSpCepX1_sHB804BtQ&__cft__[1]=AZaSLY4gTEK7V30MB1npPzvLpYbzvENtfOaR5pJ84k3nCdn2DaM7p9l_6tZ9x2b8nO8PrPimRnNnguB1mN5tO-0DsM1EH5LmZJMLoIRB1Eb9VdUnGVlyU6gzVgyIKdJkSqyEH4O3vTJwbKl7JplErqlhtVO2iSpCepX1_sHB804BtQ
+                            - text: excel_funclub
+                          - generic [ref=e893]:
+                            - generic [ref=e894]: 12.3K views
+                            - generic [ref=e896]: ·
+                            - generic [ref=e898]: 2d ago
+                - listitem [ref=e899]:
+                  - generic [ref=e903]:
+                    - link [ref=e904] [cursor=pointer]:
+                      - /url: /100090709956428/videos/2002072873848585/?__so__=permalink&__cft__[0]=AZbRFOdMpBCzt9E7yL2C21UD8crhXMB50McuZY8V3wtAOy_B5xaYOAhsTV_U70KwWCtwiFczjdITfkVJuemq7Lq7f5VJsu10bYEKTAyegNXa7Dl1lvmLpogq1ns4m8lmrjxHC6UUeSYBFh5aGiIChJD2fvKio6gkQxxd1HCvKgpPeQ
+                      - generic [ref=e905]:
+                        - img [ref=e911]
+                        - generic:
+                          - generic: 0:34
+                    - generic [ref=e914]:
+                      - link [ref=e916] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZbRFOdMpBCzt9E7yL2C21UD8crhXMB50McuZY8V3wtAOy_B5xaYOAhsTV_U70KwWCtwiFczjdITfkVJuemq7Lq7f5VJsu10bYEKTAyegNXa7Dl1lvmLpogq1ns4m8lmrjxHC6UUeSYBFh5aGiIChJD2fvKio6gkQxxd1HCvKgpPeQ
+                        - img [ref=e918]
+                      - generic [ref=e925]:
+                        - link [ref=e929] [cursor=pointer]:
+                          - /url: /100090709956428/videos/2002072873848585/?__so__=permalink&__cft__[0]=AZbRFOdMpBCzt9E7yL2C21UD8crhXMB50McuZY8V3wtAOy_B5xaYOAhsTV_U70KwWCtwiFczjdITfkVJuemq7Lq7f5VJsu10bYEKTAyegNXa7Dl1lvmLpogq1ns4m8lmrjxHC6UUeSYBFh5aGiIChJD2fvKio6gkQxxd1HCvKgpPeQ
+                          - generic [ref=e932]: "My coworker was deleting blank rows one by one. I showed him this trick: A few seconds later... all blank rows were gone. [remove blank rows excel, excel data cleaning, ctrl g special blanks, excel productivity tricks, microsoft excel tips] #blankrows #excel #excelshortcuts #msexcel #excelfunclub"
+                        - generic [ref=e935]:
+                          - link [ref=e937] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZbRFOdMpBCzt9E7yL2C21UD8crhXMB50McuZY8V3wtAOy_B5xaYOAhsTV_U70KwWCtwiFczjdITfkVJuemq7Lq7f5VJsu10bYEKTAyegNXa7Dl1lvmLpogq1ns4m8lmrjxHC6UUeSYBFh5aGiIChJD2fvKio6gkQxxd1HCvKgpPeQ&__cft__[1]=AZbRFOdMpBCzt9E7yL2C21UD8crhXMB50McuZY8V3wtAOy_B5xaYOAhsTV_U70KwWCtwiFczjdITfkVJuemq7Lq7f5VJsu10bYEKTAyegNXa7Dl1lvmLpogq1ns4m8lmrjxHC6UUeSYBFh5aGiIChJD2fvKio6gkQxxd1HCvKgpPeQ
+                            - text: excel_funclub
+                          - generic [ref=e938]:
+                            - generic [ref=e939]: 30.4K views
+                            - generic [ref=e941]: ·
+                            - generic [ref=e943]: 2d ago
+                - listitem [ref=e944]:
+                  - generic [ref=e948]:
+                    - link [ref=e949] [cursor=pointer]:
+                      - /url: /100090709956428/videos/1343748577721114/?__so__=permalink&__cft__[0]=AZYv-KoqtAMD6zJfTgH681q0BJ_hUuNx55PJ1pVr9NdFOqMPE-AY2-HFLxI86mFDCBTmW_UYQnZqHe4KGT5Zh6g2xMEmGJb7KVVJXNpFzRbkbm3-YOFNdnWQXOtaTKZSgEoqkC5XCLQUCoVIiUBxphcavW4e7hqCYaYCYOdfYDbT1w
+                      - generic [ref=e950]:
+                        - img [ref=e956]
+                        - generic:
+                          - generic: 0:36
+                    - generic [ref=e959]:
+                      - link [ref=e961] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZYv-KoqtAMD6zJfTgH681q0BJ_hUuNx55PJ1pVr9NdFOqMPE-AY2-HFLxI86mFDCBTmW_UYQnZqHe4KGT5Zh6g2xMEmGJb7KVVJXNpFzRbkbm3-YOFNdnWQXOtaTKZSgEoqkC5XCLQUCoVIiUBxphcavW4e7hqCYaYCYOdfYDbT1w
+                        - img [ref=e963]
+                      - generic [ref=e970]:
+                        - link [ref=e974] [cursor=pointer]:
+                          - /url: /100090709956428/videos/1343748577721114/?__so__=permalink&__cft__[0]=AZYv-KoqtAMD6zJfTgH681q0BJ_hUuNx55PJ1pVr9NdFOqMPE-AY2-HFLxI86mFDCBTmW_UYQnZqHe4KGT5Zh6g2xMEmGJb7KVVJXNpFzRbkbm3-YOFNdnWQXOtaTKZSgEoqkC5XCLQUCoVIiUBxphcavW4e7hqCYaYCYOdfYDbT1w
+                          - generic [ref=e977]: "Highlight Overdue Dates Automatically in Excel 🤯 #exceltips #exceltricks #viral #explore #office [conditional formatting excel, overdue date highlight excel, today formula excel, excel date tricks, microsoft excel tips, Excel tips and tricks]"
+                        - generic [ref=e980]:
+                          - link [ref=e982] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZYv-KoqtAMD6zJfTgH681q0BJ_hUuNx55PJ1pVr9NdFOqMPE-AY2-HFLxI86mFDCBTmW_UYQnZqHe4KGT5Zh6g2xMEmGJb7KVVJXNpFzRbkbm3-YOFNdnWQXOtaTKZSgEoqkC5XCLQUCoVIiUBxphcavW4e7hqCYaYCYOdfYDbT1w&__cft__[1]=AZYv-KoqtAMD6zJfTgH681q0BJ_hUuNx55PJ1pVr9NdFOqMPE-AY2-HFLxI86mFDCBTmW_UYQnZqHe4KGT5Zh6g2xMEmGJb7KVVJXNpFzRbkbm3-YOFNdnWQXOtaTKZSgEoqkC5XCLQUCoVIiUBxphcavW4e7hqCYaYCYOdfYDbT1w
+                            - text: excel_funclub
+                          - generic [ref=e983]:
+                            - generic [ref=e984]: 16.1K views
+                            - generic [ref=e986]: ·
+                            - generic [ref=e988]: 3d ago
+                - listitem [ref=e989]:
+                  - generic [ref=e993]:
+                    - link [ref=e994] [cursor=pointer]:
+                      - /url: /100090709956428/videos/1320421216338389/?__so__=permalink&__cft__[0]=AZZXK5zic5zYw4OpPjl0v651CP1hJC6O8G5mtd4eYp409SmuYM4jL2xFrKHoXRB3ISiK6hP-o5Vfc-9UwdGJOEvHDNlnpqGE-dnULJWa6nyp3Xt26HXXO8-AjZA1lyU7cQeQD0VeB_hMBzfmpmOTOucHsAWBdqU_puOEUE4IDi2Nnw
+                      - generic [ref=e995]:
+                        - img [ref=e1001]
+                        - generic:
+                          - generic: 0:40
+                    - generic [ref=e1004]:
+                      - link [ref=e1006] [cursor=pointer]:
+                        - /url: /watch/100090709956428/?__cft__[0]=AZZXK5zic5zYw4OpPjl0v651CP1hJC6O8G5mtd4eYp409SmuYM4jL2xFrKHoXRB3ISiK6hP-o5Vfc-9UwdGJOEvHDNlnpqGE-dnULJWa6nyp3Xt26HXXO8-AjZA1lyU7cQeQD0VeB_hMBzfmpmOTOucHsAWBdqU_puOEUE4IDi2Nnw
+                        - img [ref=e1008]
+                      - generic [ref=e1015]:
+                        - link [ref=e1019] [cursor=pointer]:
+                          - /url: /100090709956428/videos/1320421216338389/?__so__=permalink&__cft__[0]=AZZXK5zic5zYw4OpPjl0v651CP1hJC6O8G5mtd4eYp409SmuYM4jL2xFrKHoXRB3ISiK6hP-o5Vfc-9UwdGJOEvHDNlnpqGE-dnULJWa6nyp3Xt26HXXO8-AjZA1lyU7cQeQD0VeB_hMBzfmpmOTOucHsAWBdqU_puOEUE4IDi2Nnw
+                          - generic [ref=e1022]: "Build This Interactive Map Chart in Excel 🤯 [excel map chart, excel slicer tutorial, excel dashboard tricks, excel data visualization, interactive excel dashboard, Excel tips and tricks] #exceltips #exceltricks #viral #explore #office"
+                        - generic [ref=e1025]:
+                          - link [ref=e1027] [cursor=pointer]:
+                            - /url: /watch/100090709956428/?__cft__[0]=AZZXK5zic5zYw4OpPjl0v651CP1hJC6O8G5mtd4eYp409SmuYM4jL2xFrKHoXRB3ISiK6hP-o5Vfc-9UwdGJOEvHDNlnpqGE-dnULJWa6nyp3Xt26HXXO8-AjZA1lyU7cQeQD0VeB_hMBzfmpmOTOucHsAWBdqU_puOEUE4IDi2Nnw&__cft__[1]=AZZXK5zic5zYw4OpPjl0v651CP1hJC6O8G5mtd4eYp409SmuYM4jL2xFrKHoXRB3ISiK6hP-o5Vfc-9UwdGJOEvHDNlnpqGE-dnULJWa6nyp3Xt26HXXO8-AjZA1lyU7cQeQD0VeB_hMBzfmpmOTOucHsAWBdqU_puOEUE4IDi2Nnw
+                            - text: excel_funclub
+                          - generic [ref=e1028]:
+                            - generic [ref=e1029]: 25.8K views
+                            - generic [ref=e1031]: ·
+                            - generic [ref=e1033]: 3d ago
+                - listitem [ref=e1034]
+                - listitem [ref=e1035]
+                - listitem [ref=e1036]
+            - generic [ref=e1039]:
+              - link [ref=e1042] [cursor=pointer]:
+                - /url: /pages/category/
+                - generic [ref=e1043]: Pages
+              - link [ref=e1048] [cursor=pointer]:
+                - /url: /pages/category/all-businesses/
+                - generic [ref=e1049]: Businesses
+              - link [ref=e1054] [cursor=pointer]:
+                - /url: /pages/category/education-company/
+                - generic [ref=e1055]: Education
+              - link [ref=e1060] [cursor=pointer]:
+                - /url: https://www.facebook.com/excelfunclub/
+                - generic [ref=e1061]: excel_funclub
+              - link [ref=e1066] [cursor=pointer]:
+                - /url: /excelfunclub/videos/
+                - generic [ref=e1067]: Videos
+              - button [disabled] [ref=e1072]:
+                - generic [ref=e1073]: Conditional Formatting Trick
+            - button [ref=e1076] [cursor=pointer]:
+              - generic [ref=e1078]: View transcript
+          - generic [ref=e1082]:
+            - list [ref=e1085]:
+              - listitem [ref=e1086]:
+                - link [ref=e1087] [cursor=pointer]:
+                  - /url: /watch/
+                  - generic [ref=e1092]: Home
+              - listitem [ref=e1093]:
+                - link [ref=e1094] [cursor=pointer]:
+                  - /url: /watch/live/?ref=watch
+                  - generic [ref=e1099]: Live
+              - listitem [ref=e1100]:
+                - link [ref=e1101] [cursor=pointer]:
+                  - /url: /watch/topic/
+                  - generic [ref=e1106]: Explore
+              - listitem [ref=e1107]
+            - contentinfo [ref=e1109]:
+              - list [ref=e1111]:
+                - listitem [ref=e1112]:
+                  - link [ref=e1113] [cursor=pointer]:
+                    - /url: /privacy/policy/?entry_point=comet_dropdown
+                    - text: Privacy
+                  - generic [ref=e1114]: ·
+                - listitem [ref=e1116]:
+                  - link [ref=e1117] [cursor=pointer]:
+                    - /url: /policies?ref=pf
+                    - text: Terms
+                  - generic [ref=e1118]: ·
+                - listitem [ref=e1120]:
+                  - link [ref=e1121] [cursor=pointer]:
+                    - /url: /business/
+                    - text: Advertising
+                  - generic [ref=e1122]: ·
+                - listitem [ref=e1124]:
+                  - link [ref=e1125] [cursor=pointer]:
+                    - /url: /help/568137493302217
+                    - text: Ad choices
+                    - img [ref=e1127]
+                  - generic [ref=e1130]: ·
+                - listitem [ref=e1132]:
+                  - link [ref=e1133] [cursor=pointer]:
+                    - /url: /policies/cookies/
+                    - text: Cookies
+                  - generic [ref=e1134]: ·
+                - listitem [ref=e1136]:
+                  - button [ref=e1137] [cursor=pointer]: More
+  - dialog [ref=e1146]:
+    - button "Close" [ref=e1148] [cursor=pointer]
+    - generic [ref=e1154]:
+      - generic [ref=e1155]:
+        - generic [ref=e1158]: See more on Facebook
+        - generic [ref=e1163]:
+          - generic: Email address or phone number
+          - textbox "Email address or phone number" [active] [ref=e1164]
+        - generic [ref=e1169]:
+          - generic: Password
+          - textbox "Password" [ref=e1170]
+        - button "Log in to Facebook" [ref=e1172] [cursor=pointer]:
+          - generic [ref=e1175]: Log in
+        - link "Forgotten password?" [ref=e1177] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+          - generic [ref=e1178]: Forgotten password?
+        - generic [ref=e1184]: or
+        - button "Create new account" [ref=e1188] [cursor=pointer]:
+          - generic [ref=e1191]: Create new account
+      - generic [ref=e1198]:
+        - generic [ref=e1199]: Scan the QR code and confirm that the codes match to log in.
+        - generic [ref=e1201]: OJW-CZV-NTGZ

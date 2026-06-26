@@ -1,0 +1,545 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540chandoo_%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]:
+    - generic [ref=e61]:
+      - link "Home" [ref=e63] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e65]: Home
+      - link "Shorts" [ref=e67] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e69]: Shorts
+      - link "Subscriptions" [ref=e71] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e73]: Subscriptions
+      - link "You" [ref=e75] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e77]: You
+  - main [ref=e79]:
+    - generic [ref=e86]:
+      - generic [ref=e102]:
+        - heading "Chandoo, Verified" [level=1] [ref=e104]:
+          - generic [ref=e105]:
+            - text: Chandoo
+            - img [ref=e108]
+        - generic [ref=e109]:
+          - group [ref=e110]:
+            - generic [ref=e111]: "@chandoo_"
+          - generic [ref=e112]: •
+          - group [ref=e113]:
+            - generic "865 thousand subscribers" [ref=e114]: 865K subscribers
+            - generic [ref=e115]: •
+            - generic [ref=e116]: 600 videos
+        - generic [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: 👋 Hello. I make you AWESOME at your work 😎
+          - button "Description. 👋 Hello. I make you AWESOME at your work 😎...tap for more." [ref=e120]:
+            - generic [ref=e121]: ...more
+        - generic [ref=e123]:
+          - link "chandoo.org/wp/subscribe" [ref=e126] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbnpPWGlXWXlNQ3B5Rzdvak9MUjFUZFZyTWhXUXxBQ3Jtc0trdERCM3JpZkMwS1AxVERBUEpheEVJalhOM0l5WFYwekpxZE1NdzliX0Fka1EzNHUzRzN2dDJtaHRvTHBVRHl3azhNaVZTbDBYOHNESmhfSzlPWVNFbkxJcjdPNXp1V1BWZEtJcUpabWFSZC1jSEtiTQ&q=https%3A%2F%2Fchandoo.org%2Fwp%2Fsubscribe%2F
+            - img [ref=e128]
+            - text: chandoo.org/wp/subscribe
+          - button "and 4 more links" [ref=e131] [cursor=pointer]
+        - generic [ref=e132]:
+          - button "Subscribe" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Subscribe
+          - link "Community" [ref=e142] [cursor=pointer]:
+            - /url: /@chandoo_/community
+            - generic [ref=e145]: Community
+      - tablist [ref=e152]:
+        - tablist [ref=e156]:
+          - tab "Home" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: Home
+          - tab "Videos" [selected] [ref=e159] [cursor=pointer]:
+            - generic [ref=e160]: Videos
+          - tab "Shorts" [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]: Shorts
+          - tab "Live" [ref=e163] [cursor=pointer]:
+            - generic [ref=e164]: Live
+          - tab "Courses" [ref=e165] [cursor=pointer]:
+            - generic [ref=e166]: Courses
+          - tab "Playlists" [ref=e167] [cursor=pointer]:
+            - generic [ref=e168]: Playlists
+          - tab "Posts" [ref=e169] [cursor=pointer]:
+            - generic [ref=e170]: Posts
+          - button "Search" [ref=e174] [cursor=pointer]
+    - generic [ref=e181]:
+      - tablist [ref=e184]:
+        - tab "Latest" [selected] [ref=e187] [cursor=pointer]:
+          - generic [ref=e189]: Latest
+        - tab "Popular" [ref=e195] [cursor=pointer]:
+          - generic [ref=e197]: Popular
+        - tab "Oldest" [ref=e203] [cursor=pointer]:
+          - generic [ref=e205]: Oldest
+      - generic [ref=e209]:
+        - generic [ref=e213] [cursor=pointer]:
+          - link [ref=e214]:
+            - /url: /watch?v=Oaw4gEhM8B0
+            - generic [ref=e221]: 20:47
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - heading "Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅" [level=3] [ref=e225]:
+                - link "Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅 20 minutes" [ref=e226]:
+                  - /url: /watch?v=Oaw4gEhM8B0
+                  - text: Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅
+              - group [ref=e229]:
+                - generic [ref=e230]: 5.3K views
+                - generic [ref=e231]: •
+                - generic "6 days ago" [ref=e232]
+            - button "More actions" [ref=e235]
+        - generic [ref=e244] [cursor=pointer]:
+          - link [ref=e245]:
+            - /url: /watch?v=bERwIzJZ-KA
+            - generic [ref=e252]: 10:48
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - heading "Excel Pivot Tables in 10mins (free workbook)" [level=3] [ref=e256]:
+                - link "Excel Pivot Tables in 10mins (free workbook) 10 minutes, 48 seconds" [ref=e257]:
+                  - /url: /watch?v=bERwIzJZ-KA
+                  - text: Excel Pivot Tables in 10mins (free workbook)
+              - group [ref=e260]:
+                - generic [ref=e261]: 11K views
+                - generic [ref=e262]: •
+                - generic "10 days ago" [ref=e263]
+            - button "More actions" [ref=e266]
+        - generic [ref=e275] [cursor=pointer]:
+          - link [ref=e276]:
+            - /url: /watch?v=LcQ2hdl8nZs
+            - generic [ref=e283]: 11:59
+          - generic [ref=e285]:
+            - generic [ref=e286]:
+              - heading "FILTER Function Hacks That Save Hours of Work" [level=3] [ref=e287]:
+                - link "FILTER Function Hacks That Save Hours of Work 11 minutes, 59 seconds" [ref=e288]:
+                  - /url: /watch?v=LcQ2hdl8nZs
+                  - text: FILTER Function Hacks That Save Hours of Work
+              - group [ref=e291]:
+                - generic [ref=e292]: 16K views
+                - generic [ref=e293]: •
+                - generic "3 weeks ago" [ref=e294]
+            - button "More actions" [ref=e297]
+        - generic [ref=e306] [cursor=pointer]:
+          - link [ref=e307]:
+            - /url: /watch?v=Ou_8ITNR_Mo
+            - generic [ref=e314]: 19:55
+          - generic [ref=e316]:
+            - generic [ref=e317]:
+              - heading "AI Jargon Confusing you? A No-Nonsense guide to understand top AI terms" [level=3] [ref=e318]:
+                - link "AI Jargon Confusing you? A No-Nonsense guide to understand top AI terms 19 minutes" [ref=e319]:
+                  - /url: /watch?v=Ou_8ITNR_Mo
+                  - text: AI Jargon Confusing you? A No-Nonsense guide to understand top AI terms
+              - group [ref=e322]:
+                - generic [ref=e323]: 4.6K views
+                - generic [ref=e324]: •
+                - generic "4 weeks ago" [ref=e325]
+            - button "More actions" [ref=e328]
+        - generic [ref=e337] [cursor=pointer]:
+          - link [ref=e338]:
+            - /url: /watch?v=iUvDxJYy0SQ
+            - generic [ref=e345]: 14:13
+          - generic [ref=e347]:
+            - generic [ref=e348]:
+              - heading "This simple Excel trick saves me hours on MIS reports 💡" [level=3] [ref=e349]:
+                - link "This simple Excel trick saves me hours on MIS reports 💡 14 minutes, 13 seconds" [ref=e350]:
+                  - /url: /watch?v=iUvDxJYy0SQ
+                  - text: This simple Excel trick saves me hours on MIS reports 💡
+              - group [ref=e353]:
+                - generic [ref=e354]: 15K views
+                - generic [ref=e355]: •
+                - generic "1 month ago" [ref=e356]
+            - button "More actions" [ref=e359]
+        - generic [ref=e368] [cursor=pointer]:
+          - link [ref=e369]:
+            - /url: /watch?v=_HUgZXjmhZ0
+            - generic [ref=e376]: 11:43
+          - generic [ref=e378]:
+            - generic [ref=e379]:
+              - heading "Here is why I think Excel skills are still relevant in the age of AI" [level=3] [ref=e380]:
+                - link "Here is why I think Excel skills are still relevant in the age of AI 11 minutes, 43 seconds" [ref=e381]:
+                  - /url: /watch?v=_HUgZXjmhZ0
+                  - text: Here is why I think Excel skills are still relevant in the age of AI
+              - group [ref=e384]:
+                - generic [ref=e385]: 8.1K views
+                - generic [ref=e386]: •
+                - generic "2 months ago" [ref=e387]
+            - button "More actions" [ref=e390]
+        - generic [ref=e399] [cursor=pointer]:
+          - link [ref=e400]:
+            - /url: /watch?v=eUkvTVQvOmw
+            - generic [ref=e407]: 11:57
+          - generic [ref=e409]:
+            - generic [ref=e410]:
+              - heading "How I easily deal with 100s of columns in Excel ~ PRO Trick💡" [level=3] [ref=e411]:
+                - link "How I easily deal with 100s of columns in Excel ~ PRO Trick💡 11 minutes, 57 seconds" [ref=e412]:
+                  - /url: /watch?v=eUkvTVQvOmw
+                  - text: How I easily deal with 100s of columns in Excel ~ PRO Trick💡
+              - group [ref=e415]:
+                - generic [ref=e416]: 109K views
+                - generic [ref=e417]: •
+                - generic "2 months ago" [ref=e418]
+            - button "More actions" [ref=e421]
+        - generic [ref=e430] [cursor=pointer]:
+          - link [ref=e431]:
+            - /url: /watch?v=oqvlcy5O4PI
+            - generic [ref=e438]: 8:08
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - heading "Excel Drop Down Lists that Auto-Expand with Your Data - Easy Trick 💡" [level=3] [ref=e442]:
+                - link "Excel Drop Down Lists that Auto-Expand with Your Data - Easy Trick 💡 8 minutes, 8 seconds" [ref=e443]:
+                  - /url: /watch?v=oqvlcy5O4PI
+                  - text: Excel Drop Down Lists that Auto-Expand with Your Data - Easy Trick 💡
+              - group [ref=e446]:
+                - generic [ref=e447]: 7.3K views
+                - generic [ref=e448]: •
+                - generic "2 months ago" [ref=e449]
+            - button "More actions" [ref=e452]
+        - generic [ref=e461] [cursor=pointer]:
+          - link [ref=e462]:
+            - /url: /watch?v=ODgvZq2KCIw
+            - generic [ref=e469]: 6:41
+          - generic [ref=e471]:
+            - generic [ref=e472]:
+              - heading "How to make a Thermometer Chart in Power BI ~ Easy Tutorial" [level=3] [ref=e473]:
+                - link "How to make a Thermometer Chart in Power BI ~ Easy Tutorial 6 minutes, 41 seconds" [ref=e474]:
+                  - /url: /watch?v=ODgvZq2KCIw
+                  - text: How to make a Thermometer Chart in Power BI ~ Easy Tutorial
+              - group [ref=e477]:
+                - generic [ref=e478]: 3.8K views
+                - generic [ref=e479]: •
+                - generic "3 months ago" [ref=e480]
+            - button "More actions" [ref=e483]
+        - generic [ref=e492] [cursor=pointer]:
+          - link [ref=e493]:
+            - /url: /watch?v=PP-5xO50YfA
+            - generic [ref=e500]: 8:35
+          - generic [ref=e502]:
+            - generic [ref=e503]:
+              - heading "How to install FREE SQL Server on Your Local Computer | Complete Walkthrough" [level=3] [ref=e504]:
+                - link "How to install FREE SQL Server on Your Local Computer | Complete Walkthrough 8 minutes, 35 seconds" [ref=e505]:
+                  - /url: /watch?v=PP-5xO50YfA
+                  - text: How to install FREE SQL Server on Your Local Computer | Complete Walkthrough
+              - group [ref=e508]:
+                - generic [ref=e509]: 17K views
+                - generic [ref=e510]: •
+                - generic "3 months ago" [ref=e511]
+            - button "More actions" [ref=e514]
+        - generic [ref=e523] [cursor=pointer]:
+          - link [ref=e524]:
+            - /url: /watch?v=0BY-6tJmz1g
+            - generic [ref=e531]: 22:17
+          - generic [ref=e533]:
+            - generic [ref=e534]:
+              - heading "How to ACTUALLY use AI + PYTHON to Analyze Data (real-time example)" [level=3] [ref=e535]:
+                - link "How to ACTUALLY use AI + PYTHON to Analyze Data (real-time example) 22 minutes" [ref=e536]:
+                  - /url: /watch?v=0BY-6tJmz1g
+                  - text: How to ACTUALLY use AI + PYTHON to Analyze Data (real-time example)
+              - group [ref=e539]:
+                - generic [ref=e540]: 20K views
+                - generic [ref=e541]: •
+                - generic "4 months ago" [ref=e542]
+            - button "More actions" [ref=e545]
+        - generic [ref=e554] [cursor=pointer]:
+          - link [ref=e555]:
+            - /url: /watch?v=FCAWIHlknQI
+            - generic [ref=e562]: 13:43
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - heading "How to use Power BI Visual Calculations - Easy Explanation [DAX Tricks]" [level=3] [ref=e566]:
+                - link "How to use Power BI Visual Calculations - Easy Explanation [DAX Tricks] 13 minutes, 43 seconds" [ref=e567]:
+                  - /url: /watch?v=FCAWIHlknQI
+                  - text: How to use Power BI Visual Calculations - Easy Explanation [DAX Tricks]
+              - group [ref=e570]:
+                - generic [ref=e571]: 8.6K views
+                - generic [ref=e572]: •
+                - generic "4 months ago" [ref=e573]
+            - button "More actions" [ref=e576]
+        - generic [ref=e585] [cursor=pointer]:
+          - link [ref=e586]:
+            - /url: /watch?v=Lb3vfuew7Gk&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e593]: 24:55
+          - generic [ref=e595]:
+            - generic [ref=e596]:
+              - heading "Test Your SQL Skills With These Real Interview Questions!" [level=3] [ref=e597]:
+                - link "Test Your SQL Skills With These Real Interview Questions! 24 minutes" [ref=e598]:
+                  - /url: /watch?v=Lb3vfuew7Gk&pp=0gcJCUELAYcqIYzv
+                  - text: Test Your SQL Skills With These Real Interview Questions!
+              - group [ref=e601]:
+                - generic [ref=e602]: 90K views
+                - generic [ref=e603]: •
+                - generic "6 months ago" [ref=e604]
+            - button "More actions" [ref=e607]
+        - generic [ref=e616] [cursor=pointer]:
+          - link [ref=e617]:
+            - /url: /watch?v=PQhSNaqMFoM&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e624]: 12:59
+          - generic [ref=e626]:
+            - generic [ref=e627]:
+              - heading "This Excel Trick Makes ChatGPT Obsolete" [level=3] [ref=e628]:
+                - link "This Excel Trick Makes ChatGPT Obsolete 12 minutes, 59 seconds" [ref=e629]:
+                  - /url: /watch?v=PQhSNaqMFoM&pp=0gcJCUELAYcqIYzv
+                  - text: This Excel Trick Makes ChatGPT Obsolete
+              - group [ref=e632]:
+                - generic [ref=e633]: 13K views
+                - generic [ref=e634]: •
+                - generic "6 months ago" [ref=e635]
+            - button "More actions" [ref=e638]
+        - generic [ref=e647] [cursor=pointer]:
+          - link [ref=e648]:
+            - /url: /watch?v=o8AzvvtUM3w
+            - generic [ref=e655]: 52:08
+          - generic [ref=e657]:
+            - generic [ref=e658]:
+              - heading "Learn MS Access and Build your First Database Today" [level=3] [ref=e659]:
+                - link "Learn MS Access and Build your First Database Today 52 minutes" [ref=e660]:
+                  - /url: /watch?v=o8AzvvtUM3w
+                  - text: Learn MS Access and Build your First Database Today
+              - group [ref=e663]:
+                - generic [ref=e664]: 29K views
+                - generic [ref=e665]: •
+                - generic "7 months ago" [ref=e666]
+            - button "More actions" [ref=e669]
+        - generic [ref=e678] [cursor=pointer]:
+          - link [ref=e679]:
+            - /url: /watch?v=l5qkg8gzY6E
+            - generic [ref=e686]: 29:50
+          - generic [ref=e688]:
+            - generic [ref=e689]:
+              - 'heading "The Ultimate Excel Dashboard: Visualize Data Like a Pro" [level=3] [ref=e690]':
+                - 'link "The Ultimate Excel Dashboard: Visualize Data Like a Pro 29 minutes" [ref=e691]':
+                  - /url: /watch?v=l5qkg8gzY6E
+                  - text: "The Ultimate Excel Dashboard: Visualize Data Like a Pro"
+              - group [ref=e694]:
+                - generic [ref=e695]: 170K views
+                - generic [ref=e696]: •
+                - generic "7 months ago" [ref=e697]
+            - button "More actions" [ref=e700]
+        - generic [ref=e709] [cursor=pointer]:
+          - link [ref=e710]:
+            - /url: /watch?v=l_PsLA28I4A
+            - generic [ref=e717]: 17:34
+          - generic [ref=e719]:
+            - generic [ref=e720]:
+              - heading "Learn Excel COPILOT in just 15 minutes and Work Smarter 🤯" [level=3] [ref=e721]:
+                - link "Learn Excel COPILOT in just 15 minutes and Work Smarter 🤯 17 minutes" [ref=e722]:
+                  - /url: /watch?v=l_PsLA28I4A
+                  - text: Learn Excel COPILOT in just 15 minutes and Work Smarter 🤯
+              - group [ref=e725]:
+                - generic [ref=e726]: 29K views
+                - generic [ref=e727]: •
+                - generic "8 months ago" [ref=e728]
+            - button "More actions" [ref=e731]
+        - generic [ref=e740] [cursor=pointer]:
+          - link [ref=e741]:
+            - /url: /watch?v=P2Ch6U98jrU
+            - generic [ref=e748]: 5:35
+          - generic [ref=e750]:
+            - generic [ref=e751]:
+              - heading "Create your first Power BI APP in 5 minutes!" [level=3] [ref=e752]:
+                - link "Create your first Power BI APP in 5 minutes! 5 minutes, 35 seconds" [ref=e753]:
+                  - /url: /watch?v=P2Ch6U98jrU
+                  - text: Create your first Power BI APP in 5 minutes!
+              - group [ref=e756]:
+                - generic [ref=e757]: 29K views
+                - generic [ref=e758]: •
+                - generic "8 months ago" [ref=e759]
+            - button "More actions" [ref=e762]
+        - generic [ref=e771] [cursor=pointer]:
+          - link [ref=e772]:
+            - /url: /watch?v=0W6zT_tNSpU
+            - generic [ref=e779]: 16:16
+          - generic [ref=e781]:
+            - generic [ref=e782]:
+              - heading "Learn Power BI Service in Just 15 Minutes" [level=3] [ref=e783]:
+                - link "Learn Power BI Service in Just 15 Minutes 16 minutes" [ref=e784]:
+                  - /url: /watch?v=0W6zT_tNSpU
+                  - text: Learn Power BI Service in Just 15 Minutes
+              - group [ref=e787]:
+                - generic [ref=e788]: 36K views
+                - generic [ref=e789]: •
+                - generic "9 months ago" [ref=e790]
+            - button "More actions" [ref=e793]
+        - generic [ref=e802] [cursor=pointer]:
+          - link [ref=e803]:
+            - /url: /watch?v=KfMbei8LAAY
+            - generic [ref=e810]: 12:25
+          - generic [ref=e812]:
+            - generic [ref=e813]:
+              - heading "3 Things I do in my new Job to Succeed as a Data Analyst" [level=3] [ref=e814]:
+                - link "3 Things I do in my new Job to Succeed as a Data Analyst 12 minutes, 25 seconds" [ref=e815]:
+                  - /url: /watch?v=KfMbei8LAAY
+                  - text: 3 Things I do in my new Job to Succeed as a Data Analyst
+              - group [ref=e818]:
+                - generic [ref=e819]: 12K views
+                - generic [ref=e820]: •
+                - generic "9 months ago" [ref=e821]
+            - button "More actions" [ref=e824]
+        - generic [ref=e833] [cursor=pointer]:
+          - link [ref=e834]:
+            - /url: /watch?v=_Jc2CUj9pbY
+            - generic [ref=e841]: 4:40
+          - generic [ref=e843]:
+            - generic [ref=e844]:
+              - heading "How to implement Dense Rank in Excel (easy formula)" [level=3] [ref=e845]:
+                - link "How to implement Dense Rank in Excel (easy formula) 4 minutes, 40 seconds" [ref=e846]:
+                  - /url: /watch?v=_Jc2CUj9pbY
+                  - text: How to implement Dense Rank in Excel (easy formula)
+              - group [ref=e849]:
+                - generic [ref=e850]: 9.6K views
+                - generic [ref=e851]: •
+                - generic "10 months ago" [ref=e852]
+            - button "More actions" [ref=e855]
+        - generic [ref=e864] [cursor=pointer]:
+          - link [ref=e865]:
+            - /url: /watch?v=yPTbywOkXIo
+            - generic [ref=e872]: 4:43
+          - generic [ref=e874]:
+            - generic [ref=e875]:
+              - heading "How to Self-Join Tables in Power Query [Step-by-step Tutorial]" [level=3] [ref=e876]:
+                - link "How to Self-Join Tables in Power Query [Step-by-step Tutorial] 4 minutes, 43 seconds" [ref=e877]:
+                  - /url: /watch?v=yPTbywOkXIo
+                  - text: How to Self-Join Tables in Power Query [Step-by-step Tutorial]
+              - group [ref=e880]:
+                - generic [ref=e881]: 11K views
+                - generic [ref=e882]: •
+                - generic "10 months ago" [ref=e883]
+            - button "More actions" [ref=e886]
+        - generic [ref=e895] [cursor=pointer]:
+          - link [ref=e896]:
+            - /url: /watch?v=f3NtHgZt2cE
+            - generic [ref=e903]: 13:20
+          - generic [ref=e905]:
+            - generic [ref=e906]:
+              - heading "Easy XLOOKUP Hacks You Need To Try in Excel!" [level=3] [ref=e907]:
+                - link "Easy XLOOKUP Hacks You Need To Try in Excel! 13 minutes, 20 seconds" [ref=e908]:
+                  - /url: /watch?v=f3NtHgZt2cE
+                  - text: Easy XLOOKUP Hacks You Need To Try in Excel!
+              - group [ref=e911]:
+                - generic [ref=e912]: 48K views
+                - generic [ref=e913]: •
+                - generic "11 months ago" [ref=e914]
+            - button "More actions" [ref=e917]
+        - generic [ref=e926] [cursor=pointer]:
+          - link [ref=e927]:
+            - /url: /watch?v=zX0P93OBOL0
+            - generic [ref=e934]: 20:22
+          - generic [ref=e936]:
+            - generic [ref=e937]:
+              - heading "Stop making boring column charts in Power BI - Do this instead 💡" [level=3] [ref=e938]:
+                - link "Stop making boring column charts in Power BI - Do this instead 💡 20 minutes" [ref=e939]:
+                  - /url: /watch?v=zX0P93OBOL0
+                  - text: Stop making boring column charts in Power BI - Do this instead 💡
+              - group [ref=e942]:
+                - generic [ref=e943]: 15K views
+                - generic [ref=e944]: •
+                - generic "11 months ago" [ref=e945]
+            - button "More actions" [ref=e948]
+        - generic [ref=e957] [cursor=pointer]:
+          - link [ref=e958]:
+            - /url: /watch?v=dlBuWllegRg
+            - generic [ref=e965]: 6:16
+          - generic [ref=e967]:
+            - generic [ref=e968]:
+              - heading "XLOOKUP in Excel | Step-by-Step Tutorial for Beginners (better than VLOOKUP)" [level=3] [ref=e969]:
+                - link "XLOOKUP in Excel | Step-by-Step Tutorial for Beginners (better than VLOOKUP) 6 minutes, 16 seconds" [ref=e970]:
+                  - /url: /watch?v=dlBuWllegRg
+                  - text: XLOOKUP in Excel | Step-by-Step Tutorial for Beginners (better than VLOOKUP)
+              - group [ref=e973]:
+                - generic [ref=e974]: 131K views
+                - generic [ref=e975]: •
+                - generic "11 months ago" [ref=e976]
+            - button "More actions" [ref=e979]
+        - generic [ref=e988] [cursor=pointer]:
+          - link [ref=e989]:
+            - /url: /watch?v=8rgLNBYQqmE
+            - generic [ref=e996]: 1:04:21
+          - generic [ref=e998]:
+            - generic [ref=e999]:
+              - heading "Make an AWESOME Employee Dashboard with Power BI (Adv. DAX)" [level=3] [ref=e1000]:
+                - link "Make an AWESOME Employee Dashboard with Power BI (Adv. DAX) 1 hour, 4 minutes" [ref=e1001]:
+                  - /url: /watch?v=8rgLNBYQqmE
+                  - text: Make an AWESOME Employee Dashboard with Power BI (Adv. DAX)
+              - group [ref=e1004]:
+                - generic [ref=e1005]: 30K views
+                - generic [ref=e1006]: •
+                - generic "1 year ago" [ref=e1007]
+            - button "More actions" [ref=e1010]
+        - generic [ref=e1019] [cursor=pointer]:
+          - link [ref=e1020]:
+            - /url: /watch?v=zQjAmU7RXYw&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1027]: 14:54
+          - generic [ref=e1029]:
+            - generic [ref=e1030]:
+              - heading "How I Use AI To Work Smarter Every Day as a \"Data Analyst\"" [level=3] [ref=e1031]:
+                - link "How I Use AI To Work Smarter Every Day as a \"Data Analyst\" 14 minutes, 54 seconds" [ref=e1032]:
+                  - /url: /watch?v=zQjAmU7RXYw&pp=0gcJCUELAYcqIYzv
+                  - text: How I Use AI To Work Smarter Every Day as a "Data Analyst"
+              - group [ref=e1035]:
+                - generic [ref=e1036]: 36K views
+                - generic [ref=e1037]: •
+                - generic "1 year ago" [ref=e1038]
+            - button "More actions" [ref=e1041]
+        - generic [ref=e1050] [cursor=pointer]:
+          - link [ref=e1051]:
+            - /url: /watch?v=o1WPhrvwjLQ
+            - generic [ref=e1058]: 29:55
+          - generic [ref=e1060]:
+            - generic [ref=e1061]:
+              - heading "Learn DAX ALL() Functions in Just 30 Minutes [POWER BI Essentials]" [level=3] [ref=e1062]:
+                - link "Learn DAX ALL() Functions in Just 30 Minutes [POWER BI Essentials] 29 minutes" [ref=e1063]:
+                  - /url: /watch?v=o1WPhrvwjLQ
+                  - text: Learn DAX ALL() Functions in Just 30 Minutes [POWER BI Essentials]
+              - group [ref=e1066]:
+                - generic [ref=e1067]: 17K views
+                - generic [ref=e1068]: •
+                - generic "1 year ago" [ref=e1069]
+            - button "More actions" [ref=e1072]
+        - generic [ref=e1081] [cursor=pointer]:
+          - link [ref=e1082]:
+            - /url: /watch?v=2qF1P5R_nFE
+            - generic [ref=e1089]: 30:04
+          - generic [ref=e1091]:
+            - generic [ref=e1092]:
+              - heading "Top 10 Excel Functions for Data Cleaning" [level=3] [ref=e1093]:
+                - link "Top 10 Excel Functions for Data Cleaning 30 minutes" [ref=e1094]:
+                  - /url: /watch?v=2qF1P5R_nFE
+                  - text: Top 10 Excel Functions for Data Cleaning
+              - group [ref=e1097]:
+                - generic [ref=e1098]: 38K views
+                - generic [ref=e1099]: •
+                - generic "1 year ago" [ref=e1100]
+            - button "More actions" [ref=e1103]
+        - generic [ref=e1112] [cursor=pointer]:
+          - link [ref=e1113]:
+            - /url: /watch?v=QOpwyx0omvY
+            - generic [ref=e1120]: 9:47
+          - generic [ref=e1122]:
+            - generic [ref=e1123]:
+              - heading "3 Excel Tricks That Look IMPRESSIVE But Take 30 Seconds" [level=3] [ref=e1124]:
+                - link "3 Excel Tricks That Look IMPRESSIVE But Take 30 Seconds 9 minutes, 47 seconds" [ref=e1125]:
+                  - /url: /watch?v=QOpwyx0omvY
+                  - text: 3 Excel Tricks That Look IMPRESSIVE But Take 30 Seconds
+              - group [ref=e1128]:
+                - generic [ref=e1129]: 28K views
+                - generic [ref=e1130]: •
+                - generic "1 year ago" [ref=e1131]
+            - button "More actions" [ref=e1134]

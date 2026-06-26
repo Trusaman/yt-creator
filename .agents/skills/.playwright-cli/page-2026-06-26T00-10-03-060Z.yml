@@ -1,0 +1,270 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: pivot table excel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /watch?v=sqFzDYlm9H0&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]:
+              - heading "Thành thạo Pivot table excel trong 17 phút 17 minutes" [level=3] [ref=e152]:
+                - link "Thành thạo Pivot table excel trong 17 phút 17 minutes" [ref=e153]:
+                  - /url: /watch?v=sqFzDYlm9H0&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Thành thạo Pivot table excel trong 17 phút
+              - generic [ref=e156]:
+                - generic [ref=e157]: 1.2M views
+                - generic [ref=e158]: •5 years ago
+            - generic [ref=e159]:
+              - link "Go to channel Gà Excel" [ref=e160]:
+                - /url: /@GaExcel
+              - generic [ref=e162]:
+                - link "Gà Excel" [ref=e166]:
+                  - /url: /@GaExcel
+                - img "Verified" [ref=e171]
+            - generic [ref=e173]:
+              - generic [ref=e174]: "Hướng dẫn học nhanh pivot table trong excel và thành thạo sau 17 phút --- Contact --- Email: excel.chicken@gmail.com ..."
+              - tooltip "tooltip"
+        - generic [ref=e176]:
+          - link [ref=e178] [cursor=pointer]:
+            - /url: /watch?v=dvbLrwD2SpA&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e180] [cursor=pointer]:
+            - generic [ref=e181]:
+              - heading "Pivot Table Excel | Step-by-Step Tutorial 8 minutes, 36 seconds" [level=3] [ref=e183]:
+                - link "Pivot Table Excel | Step-by-Step Tutorial 8 minutes, 36 seconds" [ref=e184]:
+                  - /url: /watch?v=dvbLrwD2SpA&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Pivot Table Excel | Step-by-Step Tutorial
+              - generic [ref=e187]:
+                - generic [ref=e188]: 1.5M views
+                - generic [ref=e189]: •1 year ago
+            - generic [ref=e190]:
+              - link "Go to channel Kevin Stratvert" [ref=e191]:
+                - /url: /@KevinStratvert
+              - generic [ref=e193]:
+                - link "Kevin Stratvert" [ref=e197]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e202]
+            - generic [ref=e204]:
+              - generic [ref=e205]: In this tutorial, I'll guide you step-by-step on how to create and use pivot tables, one of Excel's most powerful features for ...
+              - tooltip "tooltip"
+            - generic [ref=e207]:
+              - img "4K" [ref=e210]:
+                - generic [ref=e211]: 4K
+              - img "Closed captions" [ref=e214]:
+                - generic [ref=e215]: CC
+            - generic [ref=e218]:
+              - generic [ref=e219]:
+                - generic [ref=e223]: 16 chapters
+                - button "Introduction | Prepare Data for a Pivot Table | Insert a Table (Optional) | Insert a Pivot Table | Explore Pivot Table Fields | Analyze Sales Data with Pivot Tables | Summarize Values (Sum, Max, Count) | Sort and Organize Data | Add Region Data to Pivot Table | Use Filters to Analyze Specific Products | Show Values As | Change Column Headers | Adjust Look and Feel of Pivot Table | Create a Pivot Chart and Use Slicers | Refresh Pivot Table | Wrap Up" [ref=e224]
+              - button "More" [ref=e229]
+        - generic [ref=e236]:
+          - link [ref=e238] [cursor=pointer]:
+            - /url: /watch?v=kSNxzoe9RcM&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e240] [cursor=pointer]:
+            - generic [ref=e241]:
+              - heading "Excel Pivot Tables Tutorial 2 hours, 22 minutes" [level=3] [ref=e243]:
+                - link "Excel Pivot Tables Tutorial 2 hours, 22 minutes" [ref=e244]:
+                  - /url: /watch?v=kSNxzoe9RcM&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Excel Pivot Tables Tutorial
+              - generic [ref=e247]:
+                - generic [ref=e248]: 211K views
+                - generic [ref=e249]: •2 years ago
+            - generic [ref=e250]:
+              - link "Go to channel Learn Skills Daily" [ref=e251]:
+                - /url: /@learnskillsdaily
+              - generic [ref=e253]:
+                - link "Learn Skills Daily" [ref=e257]:
+                  - /url: /@learnskillsdaily
+                - img "Verified" [ref=e262]
+            - generic [ref=e264]:
+              - generic [ref=e265]: Excel Pivot Tables Tutorial Get Ad-Free Training by becoming a member today!
+              - tooltip "tooltip"
+            - generic [ref=e267]:
+              - img "Closed captions" [ref=e270]:
+                - generic [ref=e271]: CC
+              - img "Beginner" [ref=e274]:
+                - generic [ref=e275]: Beginner
+            - generic [ref=e278]:
+              - generic [ref=e279]:
+                - generic [ref=e283]: 27 chapters
+                - button "Start | Introduction | What are Pivot Tables? | Preparing Data for Analysis | Pivot Table Components | Building Pivot Tables to Show Different Values | Adding Fields to Pivot Tables | Using Built-In Filters | Filtering Data with Slicers | Displaying New Values from Data Sources | Inserting Pivot Charts | XLOOKUP | Joining Data Sets with XLOOKUP | Introduction to Advanced Pivot Tables | Inserting Pivot Tables from Tables | Calculated Fields | Using the Timeline Tool | Report Filter Pages | Pivot Table Layouts | Creating Pivot Table Designs | Adding Power Pivot Tabs to the Ribbon | Adding Tables to Power Pivot Data Model | Creating Table Relationships | Creating Columns with DAX Expressions | Displaying New Source Data in Power Pivot Tables | Data Mining with Flash Fill | Conclusion" [ref=e284]
+              - button "More" [ref=e289]
+        - generic [ref=e296]:
+          - link [ref=e298] [cursor=pointer]:
+            - /url: /watch?v=F9WgF1K_K2g&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e300] [cursor=pointer]:
+            - generic [ref=e301]:
+              - heading "Pivot Tables Explained in 3 Minutes 3 minutes, 13 seconds" [level=3] [ref=e303]:
+                - link "Pivot Tables Explained in 3 Minutes 3 minutes, 13 seconds" [ref=e304]:
+                  - /url: /watch?v=F9WgF1K_K2g&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Pivot Tables Explained in 3 Minutes
+              - generic [ref=e307]:
+                - generic [ref=e308]: 666K views
+                - generic [ref=e309]: •1 year ago
+            - generic [ref=e310]:
+              - link "Go to channel Excel Campus - Jon" [ref=e311]:
+                - /url: /@ExcelCampus
+              - generic [ref=e313]:
+                - link "Excel Campus - Jon" [ref=e317]:
+                  - /url: /@ExcelCampus
+                - img "Verified" [ref=e322]
+            - generic [ref=e324]:
+              - generic [ref=e325]: Got 3 minutes? That's all you need to learn Pivot Tables in Excel! Pivot Tables are an essential tool for data analysis, allowing you ...
+              - tooltip "tooltip"
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e333]: 3 chapters
+                - button "Introduction | How to Create a Pivot Table | Power Query" [ref=e334]
+              - button "More" [ref=e339]
+        - generic [ref=e346]:
+          - link [ref=e348] [cursor=pointer]:
+            - /url: /watch?v=02-5BsJxqzU&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e350] [cursor=pointer]:
+            - generic [ref=e351]:
+              - 'heading "Excel PivotTables (2026): Beginner to Advanced 3 hours, 25 minutes" [level=3] [ref=e353]':
+                - 'link "Excel PivotTables (2026): Beginner to Advanced 3 hours, 25 minutes" [ref=e354]':
+                  - /url: /watch?v=02-5BsJxqzU&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: "Excel PivotTables (2026): Beginner to Advanced"
+              - generic [ref=e357]:
+                - generic [ref=e358]: 565K views
+                - generic [ref=e359]: •3 years ago
+            - generic [ref=e360]:
+              - link "Go to channel Simon Sez IT" [ref=e361]:
+                - /url: /@SimonSezIT
+              - generic [ref=e362]:
+                - link "Simon Sez IT" [ref=e366]:
+                  - /url: /@SimonSezIT
+                - img "Verified" [ref=e371]
+            - generic [ref=e373]:
+              - text: Download the free course demo files to follow along ➡️ https://www.simonsezit.com/pivottables-webinar-bundle-demo-files/ ...
+              - tooltip "tooltip"
+            - generic [ref=e376]:
+              - generic [ref=e377]:
+                - generic [ref=e381]: Matching chapter
+                - button "0:00 Getting to Grips with Pivot Tables in Excel" [ref=e382]
+              - button "More" [ref=e387]
+        - generic [ref=e394]:
+          - link [ref=e396] [cursor=pointer]:
+            - /url: /watch?v=UsdedFoTA68&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e398] [cursor=pointer]:
+            - generic [ref=e399]:
+              - heading "Excel Pivot Table EXPLAINED in 10 Minutes (Productivity tips included!) 13 minutes, 22 seconds" [level=3] [ref=e401]:
+                - link "Excel Pivot Table EXPLAINED in 10 Minutes (Productivity tips included!) 13 minutes, 22 seconds" [ref=e402]:
+                  - /url: /watch?v=UsdedFoTA68&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Excel Pivot Table EXPLAINED in 10 Minutes (Productivity tips included!)
+              - generic [ref=e405]:
+                - generic [ref=e406]: 4.3M views
+                - generic [ref=e407]: •6 years ago
+            - generic [ref=e408]:
+              - link "Go to channel Leila Gharani" [ref=e409]:
+                - /url: /@LeilaGharani
+              - generic [ref=e410]:
+                - link "Leila Gharani" [ref=e414]:
+                  - /url: /@LeilaGharani
+                - img "Verified" [ref=e419]
+            - generic [ref=e421]:
+              - generic [ref=e422]: Unlock the power of Pivot Tables - transform your data into insights today! https://link.xelplus.com/yt-g-10minutes-pivottable ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e427]:
+              - generic [ref=e428]: CC
+            - generic [ref=e431]:
+              - generic [ref=e432]:
+                - generic [ref=e436]: 18 chapters
+                - button "How to Create Pivot Table in Excel? | Convert Data to Excel Tables | Create Pivot Table | Change aggregation in Pivot Table to average or count | Adjust number format in Pivot Table | Add filter to Pivot Table | Add column fields to Pivot Table | Removing Grand Totals and Sub Totals in Pivot Table | Update Pivot Table layout and design | How to bring back Pivot Table Fields dialog box | Update Pivot Table column header without errors (pivot table field name not valid) | Sort values in Pivot Table | Lock column width on Pivot Table refresh | Add Value as percentage of grand total in Pivot Table | Add Pivot Table Slicers to Filter Data | Connect Slicer to multiple Pivot Tables | Refresh Pivot Tables | Benefits of Pivot Tables" [ref=e437]
+              - button "More" [ref=e442]
+        - generic [ref=e449]:
+          - link [ref=e451] [cursor=pointer]:
+            - /url: /watch?v=7BQd_7ziKb0&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e453] [cursor=pointer]:
+            - generic [ref=e454]:
+              - heading "Thủ thuật Excel | 25 tuyệt chiêu Pivot Table trong excel cần phải biết 26 minutes" [level=3] [ref=e456]:
+                - link "Thủ thuật Excel | 25 tuyệt chiêu Pivot Table trong excel cần phải biết 26 minutes" [ref=e457]:
+                  - /url: /watch?v=7BQd_7ziKb0&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Thủ thuật Excel | 25 tuyệt chiêu Pivot Table trong excel cần phải biết
+              - generic [ref=e460]:
+                - generic [ref=e461]: 438K views
+                - generic [ref=e462]: •6 years ago
+            - generic [ref=e463]:
+              - link "Go to channel Gà Excel" [ref=e464]:
+                - /url: /@GaExcel
+              - generic [ref=e465]:
+                - link "Gà Excel" [ref=e469]:
+                  - /url: /@GaExcel
+                - img "Verified" [ref=e474]
+            - generic [ref=e476]:
+              - text: "Download tài liệu: https://drive.google.com/file/d/12TnY0RApu2Rq71MZhOGqi2Fa2hmjaQRC/view --- Contact --- Email: ..."
+              - tooltip "tooltip"
+            - generic [ref=e479]:
+              - generic [ref=e480]:
+                - generic [ref=e484]: 25 moments
+                - button "1 Sử dụng Table là nguồn dữ liệu cho Pivot | 2 Hiển thị chi tiết giá trị trong PivotTable | 3 Xóa dữ liệu nguồn | 4 Thay thế các ô trống | 5 Hiển thị các mục không có dữ liệu | 6 Nhóm các trường dữ liệu | 7 Nhóm các số thành từng khoảng | 8 Nhóm ngày vào các khoảng | 9 Tự động làm mới dữ liệu khi mở file | 10 Tự tạo bảng Pivot cho từng Mục của Bộ lọc | 11 Cho phép nhiều bộ lọc trên mỗi trường | 12 Sắp xếp các mục theo giá trị tương ứng | 13 Tạo một thứ tự sắp xếp tùy chỉnh | 14 Thay đổi Bố cục | 15 Lặp lại tất cả các nhãn hạng mục | 16 Tắt GETPIVOTDATA | 17 Ngăn chặn thay đổi độ rộng cột khi cập nhật | 18 Thêm trường được tính | 19 Tạo PivotChart | 20 Thêm một Slicer | 21 Thêm một Timeline | 22 Kết nối Slicer/Timeline tới nhiều PivotTable | 23 Lọc N hạng mục đầu | 24 Thêm nhiều phép tính tổng phụ | 25 Hiển thị giá trị tùy chỉnh" [ref=e485]
+              - button "More" [ref=e490]
+        - generic [ref=e497]:
+          - link [ref=e499] [cursor=pointer]:
+            - /url: /watch?v=MnPVfxOTvvk&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+          - generic [ref=e501] [cursor=pointer]:
+            - generic [ref=e502]:
+              - heading "Master Pivot Tables in 10 Minutes (Using Real Examples) 11 minutes, 33 seconds" [level=3] [ref=e504]:
+                - link "Master Pivot Tables in 10 Minutes (Using Real Examples) 11 minutes, 33 seconds" [ref=e505]:
+                  - /url: /watch?v=MnPVfxOTvvk&pp=ygURcGl2b3QgdGFibGUgZXhjZWw%3D
+                  - text: Master Pivot Tables in 10 Minutes (Using Real Examples)
+              - generic [ref=e508]:
+                - generic [ref=e509]: 696K views
+                - generic [ref=e510]: •3 years ago
+            - generic [ref=e511]:
+              - link "Go to channel Kenji Explains" [ref=e512]:
+                - /url: /@KenjiExplains
+              - generic [ref=e513]:
+                - link "Kenji Explains" [ref=e517]:
+                  - /url: /@KenjiExplains
+                - img "Verified" [ref=e522]
+            - generic [ref=e524]:
+              - generic [ref=e525]: "... Pivot Tables for Excel in just 10 minutes! Download FREE Excel Graph Templates from Hubspot: https://clickhubspot.com/kb5 ..."
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e530]:
+              - generic [ref=e531]: CC
+            - generic [ref=e534]:
+              - generic [ref=e535]:
+                - generic [ref=e539]: Matching chapter
+                - button "0:00 Data Analysis with Pivot Tables" [ref=e540]
+              - button "More" [ref=e545]

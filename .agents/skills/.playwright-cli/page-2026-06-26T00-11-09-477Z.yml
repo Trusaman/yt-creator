@@ -1,0 +1,332 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: MrExcel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@MrXL
+          - generic [ref=e150]:
+            - link "MrExcel.com @MrXL•169K subscribers If you use Excel 40 hours a week (and those are the weeks you are on vacation), welcome to the MrExcel channel. Home to 2400 ..." [ref=e151] [cursor=pointer]:
+              - /url: /@MrXL
+              - generic [ref=e152]:
+                - generic [ref=e156]: MrExcel.com
+                - generic [ref=e157]: "@MrXL•169K subscribers"
+                - generic [ref=e158]: If you use Excel 40 hours a week (and those are the weeks you are on vacation), welcome to the MrExcel channel. Home to 2400 ...
+            - link "Subscribe" [ref=e163] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMrExcel%26continue_action%3DQUFFLUhqbWlRVS1vRUt4M092NG1VdnhKLTdEZ21sN1BTQXxBQ3Jtc0ttWEFaRE4zTDJYV1prd3diM0NzWjNPbTNwRmxoM25ERHpmaVVKT2tMRmt6ejdFN2lnYXRPUUduMFpGdnhvUlJWTHRlMjdFTmRsWGZpeVhrTGI5MmRZR24xOGVwS05CUktucC1pYzdYN3p4R2ZMREs3TmFFcERiUVpDemVPY0dLMVY4c1Y1MWVrbDZQWTh6dHFlY2hUTEtRQm9VZW5ZVXU3SGtaT081TzZfdjBYYVY2TXZxRWtMRkRYZXE0U3BNbDZqMDJLa1c&hl=en
+              - generic [ref=e164]: Subscribe
+        - generic [ref=e169]:
+          - heading "Recent from MrExcel.com" [level=2] [ref=e172]:
+            - generic [ref=e174]: Recent from MrExcel.com
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e179]:
+                - link [ref=e181] [cursor=pointer]:
+                  - /url: /watch?v=YuRUjDhN2w4&pp=ygUHTXJFeGNlbA%3D%3D
+                - generic [ref=e183] [cursor=pointer]:
+                  - generic [ref=e184]:
+                    - heading "12 Newer Excel Formulas - June 2026 Members Only Webinar" [level=3] [ref=e186]:
+                      - link "12 Newer Excel Formulas - June 2026 Members Only Webinar" [ref=e187]:
+                        - /url: /watch?v=YuRUjDhN2w4&pp=ygUHTXJFeGNlbA%3D%3D
+                    - generic [ref=e190]:
+                      - generic [ref=e191]: No views
+                      - generic [ref=e192]: •1 day ago
+                  - generic [ref=e193]:
+                    - link "Go to channel MrExcel.com" [ref=e194]:
+                      - /url: /@MrXL
+                    - link "MrExcel.com" [ref=e200]:
+                      - /url: /@MrXL
+                  - generic [ref=e201]:
+                    - text: "My plan today is to cover these newer topics in Excel: TRIMRANGE REGEX… TRANSLATE and DETECTLANGUAGE Show ..."
+                    - tooltip "tooltip"
+                  - img "New" [ref=e206]:
+                    - generic [ref=e207]: New
+              - generic [ref=e209]:
+                - link [ref=e211] [cursor=pointer]:
+                  - /url: /watch?v=Ht2yMCLYHMI&pp=ygUHTXJFeGNlbA%3D%3D
+                - generic [ref=e213] [cursor=pointer]:
+                  - generic [ref=e214]:
+                    - heading "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739 1 minute, 40 seconds" [level=3] [ref=e216]:
+                      - link "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739 1 minute, 40 seconds" [ref=e217]:
+                        - /url: /watch?v=Ht2yMCLYHMI&pp=ygUHTXJFeGNlbA%3D%3D
+                        - text: Excel =COPILOT() Now Shows Web Sources or Python Code - 2739
+                    - generic [ref=e220]:
+                      - generic [ref=e221]: 717 views
+                      - generic [ref=e222]: •2 days ago
+                  - generic [ref=e223]:
+                    - link "Go to channel MrExcel.com" [ref=e224]:
+                      - /url: /@MrXL
+                    - link "MrExcel.com" [ref=e230]:
+                      - /url: /@MrXL
+                  - generic [ref=e231]:
+                    - text: "Microsoft Excel Insiders Beta just added a helpful new transparency feature for the =COPILOT function: an on-grid info card that ..."
+                    - tooltip "tooltip"
+                  - generic [ref=e233]:
+                    - img "New" [ref=e236]:
+                      - generic [ref=e237]: New
+                    - img "Closed captions" [ref=e240]:
+                      - generic [ref=e241]: CC
+                  - generic [ref=e244]:
+                    - generic [ref=e245]:
+                      - generic [ref=e249]: 7 chapters
+                      - 'button "New today: COPILOT() function provides Sources | COPILOT formula to get data from web | Click away and back to reveal on-grid UI | Clickable links with data source | COPILOT() to generate Python | The card shows the Python code | Copy to notepad" [ref=e250]'
+                    - button "More" [ref=e255]
+            - generic "+8 more" [ref=e262] [cursor=pointer]
+        - generic [ref=e264]:
+          - link [ref=e266] [cursor=pointer]:
+            - /url: /@MahmoudOsmanMrExcel
+          - generic [ref=e269]:
+            - 'link "Mahmoud Osman | MR Excel @MahmoudOsmanMrExcel•20.2K subscribers As a sales support specialist in insurance field, working on 3 functions : Operation, Cash and Customer service, Have a very ..." [ref=e270] [cursor=pointer]':
+              - /url: /@MahmoudOsmanMrExcel
+              - generic [ref=e271]:
+                - generic [ref=e275]: Mahmoud Osman | MR Excel
+                - generic [ref=e276]: "@MahmoudOsmanMrExcel•20.2K subscribers"
+                - generic [ref=e277]: "As a sales support specialist in insurance field, working on 3 functions : Operation, Cash and Customer service, Have a very ..."
+            - link "Subscribe" [ref=e282] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMrExcel%26continue_action%3DQUFFLUhqblM5aXdNdkhuU2oyOUtJTEpPRWpjZDBCM084QXxBQ3Jtc0tsM0JiUXhnUFNUVnppVDVuVThfQVVxZkQwY3ozU1JxNVNFUFN1eG5QMEp2Z180YlIwSWdPNkFRQndfY1otOUc0dWxYVXB6UjJnQk9BZlpBdjdPSnNvZjZKVlhQZ1RjM2xDSG5BQ09ROVJJWHpEaW1hc0tWM2lSdFQ0dnhsLTR1S3ZjTTZPdEd6dWpudjRtaU1vZDNhX2dWRGI5NVZfOHdPd19SSkpWNjdBTmlUWHpSLUpTenU2VFFFVk9MbHVkbGpRcDQtcUE&hl=en
+              - generic [ref=e283]: Subscribe
+        - generic [ref=e288]:
+          - link [ref=e290] [cursor=pointer]:
+            - /url: /watch?v=-cjWTVHA9fc&pp=ygUHTXJFeGNlbA%3D%3D
+          - generic [ref=e292] [cursor=pointer]:
+            - generic [ref=e293]:
+              - heading "Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking) 1 hour, 5 minutes" [level=3] [ref=e295]:
+                - link "Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking) 1 hour, 5 minutes" [ref=e296]:
+                  - /url: /watch?v=-cjWTVHA9fc&pp=ygUHTXJFeGNlbA%3D%3D
+                  - text: Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking)
+              - generic [ref=e299]:
+                - generic [ref=e300]: 445 views
+                - generic [ref=e301]: •2 months ago
+            - generic [ref=e302]:
+              - link "Go to channel MrExcel.com" [ref=e303]:
+                - /url: /@MrXL
+              - link "MrExcel.com" [ref=e308]:
+                - /url: /@MrXL
+            - generic [ref=e309]:
+              - text: Relax with this Excel ASMR video featuring rhythmic data entry using a mechanical keyboard (AJAZZ AK820). Each word is six ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e314]:
+              - generic [ref=e315]: CC
+            - generic [ref=e318]:
+              - generic [ref=e319]:
+                - generic [ref=e323]: 7 chapters
+                - button "Thanks | Kindly | Softly | Calmly | Slowly | Gently | Asleep" [ref=e324]
+              - button "More" [ref=e329]
+        - generic [ref=e335]:
+          - generic [ref=e338]:
+            - img [ref=e340]
+            - heading "Shorts" [level=2] [ref=e343]
+          - generic [ref=e345]:
+            - generic [ref=e348]:
+              - link [ref=e349] [cursor=pointer]:
+                - /url: /shorts/cZLSuQULnDE
+                - img [ref=e354]:
+                  - generic [ref=e355]: New
+              - generic [ref=e356] [cursor=pointer]:
+                - link "🔥 Excel EXACT Function | Case Sensitive Comparison in Excel" [ref=e357]:
+                  - /url: /shorts/cZLSuQULnDE
+                - generic [ref=e358]: 2.4K views
+              - button "More actions" [ref=e360] [cursor=pointer]
+            - generic [ref=e368]:
+              - link [ref=e369] [cursor=pointer]:
+                - /url: /shorts/Q01i3tdogaM
+              - generic [ref=e373] [cursor=pointer]:
+                - 'link "Free Excel Webinar March 20 2024 from MrExcel #ExcelWebinar #Free" [ref=e374]':
+                  - /url: /shorts/Q01i3tdogaM
+                - generic [ref=e375]: 2.1K views
+              - button "More actions" [ref=e377] [cursor=pointer]
+            - generic [ref=e385]:
+              - link [ref=e386] [cursor=pointer]:
+                - /url: /shorts/gY25RBGCTGQ
+              - generic [ref=e390] [cursor=pointer]:
+                - 'link "Excel Chart 2 in 1, #exceltips #exceltutorial #excel #mrexcel" [ref=e391]':
+                  - /url: /shorts/gY25RBGCTGQ
+                - generic [ref=e392]: 94 views
+              - button "More actions" [ref=e394] [cursor=pointer]
+            - generic [ref=e402]:
+              - link [ref=e403] [cursor=pointer]:
+                - /url: /shorts/QoPLTEF1ZlQ
+              - generic [ref=e407] [cursor=pointer]:
+                - 'link "Excel Column AutoFit, #exceltutorial #exceltips #excel #MrExcel" [ref=e408]':
+                  - /url: /shorts/QoPLTEF1ZlQ
+                - generic [ref=e409]: 64 views
+              - button "More actions" [ref=e411] [cursor=pointer]
+            - generic [ref=e419]:
+              - link [ref=e420] [cursor=pointer]:
+                - /url: /shorts/y9krueotiVo
+              - generic [ref=e424] [cursor=pointer]:
+                - 'link "How to track stock prices in Excel. 🤯 #excel #exceltutorial #msexcel #exceltips #mrexcel" [ref=e425]':
+                  - /url: /shorts/y9krueotiVo
+                - generic [ref=e426]: 66 views
+              - button "More actions" [ref=e428] [cursor=pointer]
+        - generic [ref=e435] [cursor=pointer]:
+          - link [ref=e436]:
+            - /url: /watch?v=Wc3dFyxrtAc&list=PLHrPHBbDHgT17ge2Q52VsFRBHq1moFAr6
+            - generic [ref=e448]: 79 episodes
+          - generic [ref=e451]:
+            - 'heading "Advanced Excel: Full Course with MrExcel" [level=3] [ref=e452]':
+              - 'link "Advanced Excel: Full Course with MrExcel" [ref=e453]':
+                - /url: /watch?v=Wc3dFyxrtAc&list=PLHrPHBbDHgT17ge2Q52VsFRBHq1moFAr6
+            - generic [ref=e455]:
+              - group [ref=e456]:
+                - link "MrExcel.com" [ref=e459]:
+                  - /url: /@MrXL
+                - generic [ref=e460]: •
+                - link "Podcast" [ref=e463]:
+                  - /url: /@MrXL
+              - group [ref=e464]
+              - group [ref=e465]:
+                - 'link "Excel Surveys Part 1: Surveys or Forms in Excel - Episode 2226 · 7:22" [ref=e467]':
+                  - /url: /watch?v=Wc3dFyxrtAc&list=PLHrPHBbDHgT17ge2Q52VsFRBHq1moFAr6
+              - group [ref=e468]:
+                - link "Excel - Merge Shapes in Excel - Episode 2055 · 5:54" [ref=e470]:
+                  - /url: /watch?v=jC1yilvYVJg&list=PLHrPHBbDHgT17ge2Q52VsFRBHq1moFAr6
+              - group [ref=e471]
+              - group [ref=e472]:
+                - link "View full podcast" [ref=e475]:
+                  - /url: /playlist?list=PLHrPHBbDHgT17ge2Q52VsFRBHq1moFAr6
+        - generic [ref=e477]:
+          - link [ref=e479] [cursor=pointer]:
+            - /url: /@mrexceldesigns
+          - generic [ref=e482]:
+            - link "MrExcel Designs @mrexceldesigns•8.21K subscribers Hie, I'm MrExcel, a Rural and Urban Planner by profession. Urban Planning & Building Design Services I specialize in residential ..." [ref=e483] [cursor=pointer]:
+              - /url: /@mrexceldesigns
+              - generic [ref=e484]:
+                - generic [ref=e488]: MrExcel Designs
+                - generic [ref=e489]: "@mrexceldesigns•8.21K subscribers"
+                - generic [ref=e490]: Hie, I'm MrExcel, a Rural and Urban Planner by profession. Urban Planning & Building Design Services I specialize in residential ...
+            - link "Subscribe" [ref=e495] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DMrExcel%26continue_action%3DQUFFLUhqbk1wd0FNbkkteTVlRVJfci1YZnBWVDlVMldlUXxBQ3Jtc0tuRlhLUy11bUhfemJTODc0VFdGN3hqWkZ4eldBc2cwcG9JNHJtM3JHS0E1eFMyakhHSDhWblJBQ2NuMjdVOFZ6bUItbWRfMk1wbUVDcEtsOW1YYm0yQkVrNl85RGRSTEMyV3pHX2JwY0c4ZjNQb1p0VHJFeDJvV3JCRm10ODRlbXhFUUZtc09neTV3aVY4RDdOMHdTM0RReUd4NkY2M19xYUVqaXJmWkx5MXdkd2thaThJNTF4cjEybk1CcE1SWnFYSy10OGs&hl=en
+              - generic [ref=e496]: Subscribe
+        - generic [ref=e500]:
+          - generic [ref=e503]:
+            - img [ref=e505]
+            - heading "Shorts" [level=2] [ref=e508]
+          - generic [ref=e509]:
+            - generic [ref=e510]:
+              - generic [ref=e513]:
+                - link [ref=e514] [cursor=pointer]:
+                  - /url: /shorts/1MLm2GcB0Rk
+                - generic [ref=e518] [cursor=pointer]:
+                  - link "Excel Number of Days To End of Year for Reaching a Goal" [ref=e519]:
+                    - /url: /shorts/1MLm2GcB0Rk
+                  - generic [ref=e520]: 2.9K views
+                - button "More actions" [ref=e522] [cursor=pointer]
+              - generic [ref=e530]:
+                - link [ref=e531] [cursor=pointer]:
+                  - /url: /shorts/GqputHNMhB4
+                - generic [ref=e535] [cursor=pointer]:
+                  - link "Excel - How to Make a Dropdown List in Excel (Fast & Easy!)" [ref=e536]:
+                    - /url: /shorts/GqputHNMhB4
+                  - generic [ref=e537]: 69K views
+                - button "More actions" [ref=e539] [cursor=pointer]
+              - generic [ref=e547]:
+                - link [ref=e548] [cursor=pointer]:
+                  - /url: /shorts/RdcK1YSGiaU
+                - generic [ref=e552] [cursor=pointer]:
+                  - link "Advanced Cell Format in Microsoft Excel | Excel Interview Question | Mr. Excel-lent" [ref=e553]:
+                    - /url: /shorts/RdcK1YSGiaU
+                  - generic [ref=e554]: 32 views
+                - button "More actions" [ref=e556] [cursor=pointer]
+              - generic [ref=e564]:
+                - link [ref=e565] [cursor=pointer]:
+                  - /url: /shorts/VtZKANFWnzo
+                - generic [ref=e569] [cursor=pointer]:
+                  - link "💡 Mr excel Fr👨‍⚕️\"Format axe\"👌" [ref=e570]:
+                    - /url: /shorts/VtZKANFWnzo
+                  - generic [ref=e571]: 354 views
+                - button "More actions" [ref=e573] [cursor=pointer]
+              - generic [ref=e581]:
+                - link [ref=e582] [cursor=pointer]:
+                  - /url: /shorts/hx4x0mRbkn4
+                  - img [ref=e587]:
+                    - generic [ref=e588]: New
+                - generic [ref=e589] [cursor=pointer]:
+                  - link "How To Highlight Selected Rows In Excel ‼️" [ref=e590]:
+                    - /url: /shorts/hx4x0mRbkn4
+                  - generic [ref=e591]: 27 views
+                - button "More actions" [ref=e593] [cursor=pointer]
+            - generic [ref=e599]:
+              - generic [ref=e602]:
+                - link [ref=e603] [cursor=pointer]:
+                  - /url: /shorts/N_RKEHKke8I
+                - generic [ref=e607] [cursor=pointer]:
+                  - link "👨‍⚕️💡✅ Mr excel Fr👍\"Tradiction\"👨‍⚕️👍" [ref=e608]:
+                    - /url: /shorts/N_RKEHKke8I
+                  - generic [ref=e609]: 114 views
+                - button "More actions" [ref=e611] [cursor=pointer]
+              - generic [ref=e619]:
+                - link [ref=e620] [cursor=pointer]:
+                  - /url: /shorts/7zO7UMWosNs
+                - generic [ref=e624] [cursor=pointer]:
+                  - 'link "Flash Fill | Excel Auto Fill #excel #mrexcel #flashfill #shorts #shots" [ref=e625]':
+                    - /url: /shorts/7zO7UMWosNs
+                  - generic [ref=e626]: 19 views
+                - button "More actions" [ref=e628] [cursor=pointer]
+              - generic [ref=e636]:
+                - link [ref=e637] [cursor=pointer]:
+                  - /url: /shorts/hA_-Pr4LnBw
+                - generic [ref=e641] [cursor=pointer]:
+                  - 'link "Use of Upper formula. #mrexcel #excelformula" [ref=e642]':
+                    - /url: /shorts/hA_-Pr4LnBw
+                  - generic [ref=e643]: 106 views
+                - button "More actions" [ref=e645] [cursor=pointer]
+              - generic [ref=e653]:
+                - link [ref=e654] [cursor=pointer]:
+                  - /url: /shorts/Q7MTZPvIgsY
+                - generic [ref=e658] [cursor=pointer]:
+                  - link "How to use SUM Formula in MS Excel | Mr. Excel-lent" [ref=e659]:
+                    - /url: /shorts/Q7MTZPvIgsY
+                  - generic [ref=e660]: 91 views
+                - button "More actions" [ref=e662] [cursor=pointer]
+              - generic [ref=e670]:
+                - link [ref=e671] [cursor=pointer]:
+                  - /url: /shorts/b7BLu47pRLA
+                - generic [ref=e675] [cursor=pointer]:
+                  - link "New Excel logo is dissing its Roots" [ref=e676]:
+                    - /url: /shorts/b7BLu47pRLA
+                  - generic [ref=e677]: 2.4K views
+                - button "More actions" [ref=e679] [cursor=pointer]
+          - button "Show more" [ref=e688] [cursor=pointer]:
+            - generic [ref=e689]: Show more

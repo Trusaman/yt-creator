@@ -1,0 +1,421 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: excel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e50]:
+        - button "Settings" [ref=e55] [cursor=pointer]
+        - link "Sign in" [ref=e59] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253Dexcel&hl=en&ec=65620
+          - generic [ref=e62]: Sign in
+  - navigation [ref=e66]
+  - main [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - tablist [ref=e76]:
+          - tab "All" [selected] [ref=e80] [cursor=pointer]:
+            - generic [ref=e82]: All
+          - tab "Shorts" [ref=e89] [cursor=pointer]:
+            - generic [ref=e91]: Shorts
+          - tab "Unwatched" [ref=e98] [cursor=pointer]:
+            - generic [ref=e100]: Unwatched
+          - tab "Watched" [ref=e107] [cursor=pointer]:
+            - generic [ref=e109]: Watched
+          - tab "Videos" [ref=e116] [cursor=pointer]:
+            - generic [ref=e118]: Videos
+          - tab "Recently uploaded" [ref=e125] [cursor=pointer]:
+            - generic [ref=e127]: Recently uploaded
+          - tab "Live" [ref=e134] [cursor=pointer]:
+            - generic [ref=e136]: Live
+        - generic [ref=e141]:
+          - button "Search filters" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e155]:
+        - generic [ref=e157] [cursor=pointer]:
+          - link [ref=e158]:
+            - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+            - generic [ref=e170]: 26 videos
+          - generic [ref=e173]:
+            - heading "Khóa học Excel từ cơ bản đến nâng cao (Full 26 Video)" [level=3] [ref=e174]:
+              - link "Khóa học Excel từ cơ bản đến nâng cao (Full 26 Video)" [ref=e175]:
+                - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+            - generic [ref=e177]:
+              - group [ref=e178]:
+                - link "Gà Excel" [ref=e181]:
+                  - /url: /@GaExcel
+                  - text: Gà Excel
+                  - img [ref=e184]
+                - generic [ref=e185]: •
+                - link "Playlist" [ref=e188]:
+                  - /url: /@GaExcel
+              - group [ref=e189]
+              - group [ref=e190]:
+                - link "Excel cơ bản đến nâng cao cho người mới bắt đầu | Bài 00 Excel là gì? Tại sao lại học Excel? · 8:06" [ref=e192]:
+                  - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+              - group [ref=e193]:
+                - link "Excel cơ bản đến nâng cao cho người mới bắt đầu | Bài 01 Các thao tác với Excel · 26:01" [ref=e195]:
+                  - /url: /watch?v=t-RLqZ-FZuo&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+              - group [ref=e196]
+              - group [ref=e197]:
+                - link "View full playlist" [ref=e200]:
+                  - /url: /playlist?list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+        - generic [ref=e202]:
+          - link [ref=e204] [cursor=pointer]:
+            - /url: /watch?v=qrbf9DtR3_c&pp=ygUFZXhjZWw%3D
+            - img [ref=e206]
+            - img [ref=e209]:
+              - generic [ref=e210]: 7:11:22
+            - generic:
+              - generic: Now playing
+              - generic:
+                - img
+          - generic [ref=e211] [cursor=pointer]:
+            - generic [ref=e212]:
+              - heading "Excel Data Analysis Full Course Tutorial (7+ Hours) 7 hours, 11 minutes" [level=3] [ref=e214]:
+                - link "Excel Data Analysis Full Course Tutorial (7+ Hours) 7 hours, 11 minutes" [ref=e215]:
+                  - /url: /watch?v=qrbf9DtR3_c&pp=ygUFZXhjZWw%3D
+                  - text: Excel Data Analysis Full Course Tutorial (7+ Hours)
+              - generic [ref=e218]:
+                - generic [ref=e219]: 2M views
+                - generic [ref=e220]: •2 years ago
+            - generic [ref=e221]:
+              - link "Go to channel Learn Skills Daily" [ref=e222]:
+                - /url: /@learnskillsdaily
+              - generic [ref=e224]:
+                - link "Learn Skills Daily" [ref=e228]:
+                  - /url: /@learnskillsdaily
+                - img "Verified" [ref=e233]
+            - generic [ref=e235]:
+              - generic [ref=e236]: Excel Data Analysis Full Course Tutorial (7+ Hours) Get Ad-Free Training by becoming a member today!
+              - tooltip "tooltip"
+            - generic [ref=e238]:
+              - img "Closed captions" [ref=e241]:
+                - generic [ref=e242]: CC
+              - img "Advanced" [ref=e245]:
+                - generic [ref=e246]: Advanced
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - generic [ref=e254]: 83 chapters
+                - button [ref=e255]
+              - button "More" [ref=e260]
+        - generic [ref=e267]:
+          - link [ref=e269] [cursor=pointer]:
+            - /url: /watch?v=LgXzzu68j7M&pp=ygUFZXhjZWw%3D
+            - img [ref=e271]
+            - img [ref=e274]:
+              - generic [ref=e275]: 16:17
+            - generic:
+              - generic: Now playing
+              - generic:
+                - img
+          - generic [ref=e276] [cursor=pointer]:
+            - generic [ref=e277]:
+              - heading "Excel Tutorial for Beginners 16 minutes" [level=3] [ref=e279]:
+                - link "Excel Tutorial for Beginners 16 minutes" [ref=e280]:
+                  - /url: /watch?v=LgXzzu68j7M&pp=ygUFZXhjZWw%3D
+                  - text: Excel Tutorial for Beginners
+              - generic [ref=e283]:
+                - generic [ref=e284]: 6.7M views
+                - generic [ref=e285]: •2 years ago
+            - generic [ref=e286]:
+              - link "Go to channel Kevin Stratvert" [ref=e287]:
+                - /url: /@KevinStratvert
+              - generic [ref=e289]:
+                - link "Kevin Stratvert" [ref=e293]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e298]
+            - generic [ref=e300]:
+              - generic [ref=e301]: "Learn Excel in just 2 hours: https://excel.kevinstratvert.com Are you looking to upskill your Excel game? Look no farther than this ..."
+              - tooltip "tooltip"
+            - generic [ref=e303]:
+              - img "4K" [ref=e306]:
+                - generic [ref=e307]: 4K
+              - img "Closed captions" [ref=e310]:
+                - generic [ref=e311]: CC
+            - generic [ref=e314]:
+              - generic [ref=e315]:
+                - generic [ref=e319]: 22 chapters
+                - button "Introduction | Get Excel | Start page | Cells, columns, and rows | Adjust zoom | Enter data | Format cells | Auto fit contents | Hide and unhide | Move columns and rows | Tables | Insert columns and rows | Conditional formatting | Status bar | Analyze data | Formulas | Functions | Sorting and filtering | Charts | Pivot tables | Collaborate with others | Wrap up" [ref=e320]
+              - button "More" [ref=e325]
+        - generic [ref=e332]:
+          - link [ref=e334] [cursor=pointer]:
+            - /url: /watch?v=pCJ15nGFgVg&pp=ygUFZXhjZWw%3D
+          - generic [ref=e336] [cursor=pointer]:
+            - generic [ref=e337]:
+              - heading "Excel for Data Analytics - Full Course for Beginners 10 hours, 59 minutes" [level=3] [ref=e339]:
+                - link "Excel for Data Analytics - Full Course for Beginners 10 hours, 59 minutes" [ref=e340]:
+                  - /url: /watch?v=pCJ15nGFgVg&pp=ygUFZXhjZWw%3D
+                  - text: Excel for Data Analytics - Full Course for Beginners
+              - generic [ref=e343]:
+                - generic [ref=e344]: 3M views
+                - generic [ref=e345]: •1 year ago
+            - generic [ref=e346]:
+              - link "Go to channel Luke Barousse" [ref=e347]:
+                - /url: /@LukeBarousse
+              - generic [ref=e349]:
+                - link "Luke Barousse" [ref=e353]:
+                  - /url: /@LukeBarousse
+                - img "Verified" [ref=e358]
+            - generic [ref=e360]:
+              - text: "FREE Course Files & Projects https://lukeb.co/excel_files Supporter Access: Problems, Certificate, & More ..."
+              - tooltip "tooltip"
+            - img "4K" [ref=e365]:
+              - generic [ref=e366]: 4K
+            - generic [ref=e369]:
+              - generic [ref=e370]:
+                - generic [ref=e374]: 42 chapters
+                - 'button "Welcome | What is Excel? | About Course | Excel Install | Worksheets | Workbooks | Ribbon | Formulas Intro | Function Intro | Logical Functions | Math Functions | Statistical Functions | Array Formulas | Lookup Function | Text Functions | Date and Time Functions | Charts Intro | Charts Advanced | Charts Statistics | Sparklines | Tables | Formatting | Collaboration | Project #1: Build Dashboard | Project #1: Share Projects | PivotTable Intro | PivotTable Advanced | PivotCharts | Analysis Add-ins | Data Tables | Analysis ToolPak | Power Query Intro | Power Query Editor | Advanced Transformations | Append vs Merge | M Language | Power Pivot Intro | Power Pivot Window | DAX Intro | DAX Advanced | Project #2: Share w/ Git & GitHub | Project #2: Document w/ README.md" [ref=e375]'
+              - button "More" [ref=e380]
+        - generic [ref=e387]:
+          - link [ref=e389] [cursor=pointer]:
+            - /url: /watch?v=wbJcJCkBcMg&pp=ygUFZXhjZWw%3D
+          - generic [ref=e391] [cursor=pointer]:
+            - generic [ref=e392]:
+              - heading "Excel for Beginners - The Complete Course 54 minutes" [level=3] [ref=e394]:
+                - link "Excel for Beginners - The Complete Course 54 minutes" [ref=e395]:
+                  - /url: /watch?v=wbJcJCkBcMg&pp=ygUFZXhjZWw%3D
+                  - text: Excel for Beginners - The Complete Course
+              - generic [ref=e398]:
+                - generic [ref=e399]: 16M views
+                - generic [ref=e400]: •3 years ago
+            - generic [ref=e401]:
+              - link "Go to channel Technology for Teachers and Students" [ref=e402]:
+                - /url: /@techteachersandstudents
+              - generic [ref=e403]:
+                - link "Technology for Teachers and Students" [ref=e407]:
+                  - /url: /@techteachersandstudents
+                - img "Verified" [ref=e412]
+            - generic [ref=e414]:
+              - generic [ref=e415]: This is the beginning Excel course that you've been waiting for! Learn everything you need to effectively use Excel by watching ...
+              - tooltip "tooltip"
+            - generic [ref=e418]:
+              - generic [ref=e419]:
+                - generic [ref=e423]: 8 chapters
+                - 'button "Intro | Creating Workbooks, The Anatomy of a Spreadsheet / Spreadsheet Terminology | Entering Cell Values and Data in Excel | Formulas | Functions: SUM, AVERAGE, MAX, MIN, COUNT | Formatting Numbers, Text, Cells, Rows, and Columns | Creating and Editing Charts | Print Options and Publishing Options" [ref=e424]'
+              - button "More" [ref=e429]
+        - generic [ref=e436]:
+          - link [ref=e438] [cursor=pointer]:
+            - /url: /watch?v=rro5t8eHXaY&pp=ygUFZXhjZWw%3D
+          - generic [ref=e440] [cursor=pointer]:
+            - generic [ref=e441]:
+              - heading "Excel Full Course Tutorial (4+ Hours) 4 hours, 28 minutes" [level=3] [ref=e443]:
+                - link "Excel Full Course Tutorial (4+ Hours) 4 hours, 28 minutes" [ref=e444]:
+                  - /url: /watch?v=rro5t8eHXaY&pp=ygUFZXhjZWw%3D
+                  - text: Excel Full Course Tutorial (4+ Hours)
+              - generic [ref=e447]:
+                - generic [ref=e448]: 1M views
+                - generic [ref=e449]: •2 years ago
+            - generic [ref=e450]:
+              - link "Go to channel Learn Skills Daily" [ref=e451]:
+                - /url: /@learnskillsdaily
+              - generic [ref=e452]:
+                - link "Learn Skills Daily" [ref=e456]:
+                  - /url: /@learnskillsdaily
+                - img "Verified" [ref=e461]
+            - generic [ref=e463]:
+              - generic [ref=e464]: Excel Full Course Tutorial (4+ Hours) Get Ad-Free Training by becoming a member today!
+              - tooltip "tooltip"
+            - generic [ref=e466]:
+              - img "Closed captions" [ref=e469]:
+                - generic [ref=e470]: CC
+              - img "Beginner" [ref=e473]:
+                - generic [ref=e474]: Beginner
+            - generic [ref=e477]:
+              - generic [ref=e478]:
+                - generic [ref=e482]: 61 chapters
+                - button [ref=e483]
+              - button "More" [ref=e488]
+        - generic [ref=e495]:
+          - link [ref=e497] [cursor=pointer]:
+            - /url: /watch?v=8EpM0Ysd9Z8&pp=ygUFZXhjZWw%3D
+          - generic [ref=e499] [cursor=pointer]:
+            - generic [ref=e500]:
+              - 'heading "Học excel cấp tốc: Làm chủ các hàm cơ bản trong trong Excel (full 60p) 53 minutes" [level=3] [ref=e502]':
+                - 'link "Học excel cấp tốc: Làm chủ các hàm cơ bản trong trong Excel (full 60p) 53 minutes" [ref=e503]':
+                  - /url: /watch?v=8EpM0Ysd9Z8&pp=ygUFZXhjZWw%3D
+                  - text: "Học excel cấp tốc: Làm chủ các hàm cơ bản trong trong Excel (full 60p)"
+              - generic [ref=e506]:
+                - generic [ref=e507]: 720K views
+                - generic [ref=e508]: •5 years ago
+            - generic [ref=e509]:
+              - link "Go to channel Excel Online" [ref=e510]:
+                - /url: /@ExcelOnlineSangNguyen
+              - link "Excel Online" [ref=e515]:
+                - /url: /@ExcelOnlineSangNguyen
+            - generic [ref=e516]:
+              - generic [ref=e517]: "Học Excel online mọi lúc, mọi nơi! Excel online hoàn toàn miễn phí! Các bạn đừng quên nhấn Like và Đăng ký tại: ..."
+              - tooltip "tooltip"
+            - generic [ref=e520]:
+              - generic [ref=e521]:
+                - generic [ref=e524]: Summary
+                - button
+                - text: ·
+              - button "More" [ref=e529]
+        - generic [ref=e536]:
+          - heading "Popular in Hanoi" [level=2] [ref=e539]:
+            - generic [ref=e541]: Popular in Hanoi
+          - generic [ref=e544]:
+            - generic [ref=e546]:
+              - link [ref=e548] [cursor=pointer]:
+                - /url: /watch?v=ST7SvyH4e2w&pp=ygUFZXhjZWw%3D
+              - generic [ref=e550] [cursor=pointer]:
+                - generic [ref=e551]:
+                  - heading "TOP 8 việc Excel hàng ngày SUMIFS chịu thua, SUMPRODUCT lo hết 24 minutes" [level=3] [ref=e553]:
+                    - link "TOP 8 việc Excel hàng ngày SUMIFS chịu thua, SUMPRODUCT lo hết 24 minutes" [ref=e554]:
+                      - /url: /watch?v=ST7SvyH4e2w&pp=ygUFZXhjZWw%3D
+                      - text: TOP 8 việc Excel hàng ngày SUMIFS chịu thua, SUMPRODUCT lo hết
+                  - generic [ref=e557]:
+                    - generic [ref=e558]: 15K views
+                    - generic [ref=e559]: •5 months ago
+                - generic [ref=e560]:
+                  - link "Go to channel Gà Excel" [ref=e561]:
+                    - /url: /@GaExcel
+                  - generic [ref=e562]:
+                    - link "Gà Excel" [ref=e566]:
+                      - /url: /@GaExcel
+                    - img "Verified" [ref=e571]
+                - generic [ref=e573]:
+                  - text: Hướng dẫn cách sử dụng hàm SUMPRODUCT để giải quyết top 8 công việc quan trọng mà hàm SUMIFS không làm được ...
+                  - tooltip "tooltip"
+                - generic [ref=e576]:
+                  - generic [ref=e577]:
+                    - generic [ref=e580]: Summary
+                    - button
+                    - text: ·
+                  - button "More" [ref=e585]
+            - generic [ref=e592]:
+              - link [ref=e594] [cursor=pointer]:
+                - /url: /watch?v=AgjR_Gxbm0Y&pp=ygUFZXhjZWw%3D
+              - generic [ref=e596] [cursor=pointer]:
+                - generic [ref=e597]:
+                  - heading "6 Must-Know IF Function Tricks in Excel (Extremely Useful) 21 minutes" [level=3] [ref=e599]:
+                    - link "6 Must-Know IF Function Tricks in Excel (Extremely Useful) 21 minutes" [ref=e600]:
+                      - /url: /watch?v=AgjR_Gxbm0Y&pp=ygUFZXhjZWw%3D
+                      - text: 6 Must-Know IF Function Tricks in Excel (Extremely Useful)
+                  - generic [ref=e603]:
+                    - generic [ref=e604]: 4.3K views
+                    - generic [ref=e605]: •3 weeks ago
+                - generic [ref=e606]:
+                  - link "Go to channel Gà Excel" [ref=e607]:
+                    - /url: /@GaExcel
+                  - generic [ref=e608]:
+                    - link "Gà Excel" [ref=e612]:
+                      - /url: /@GaExcel
+                    - img "Verified" [ref=e617]
+                - generic [ref=e619]:
+                  - text: This guide shows you 6 incredibly useful tricks for using the IF conditional function in Excel that you absolutely must know ...
+                  - tooltip "tooltip"
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - generic [ref=e626]: Summary
+                    - button
+                    - text: ·
+                  - button "More" [ref=e631]
+        - generic [ref=e638]:
+          - link [ref=e640] [cursor=pointer]:
+            - /url: /@GaExcel
+          - generic [ref=e643]:
+            - link "Gà Excel Verified @GaExcel•629K subscribers Cùng học Excel với Gà Excel channel Những bài giảng chi tiết, từ cơ bản đến nâng cao giúp bạn tự tin và thành công trong học ..." [ref=e644] [cursor=pointer]:
+              - /url: /@GaExcel
+              - generic [ref=e645]:
+                - generic [ref=e646]:
+                  - generic [ref=e649]: Gà Excel
+                  - img "Verified" [ref=e654]
+                - generic [ref=e656]: "@GaExcel•629K subscribers"
+                - generic [ref=e657]: Cùng học Excel với Gà Excel channel Những bài giảng chi tiết, từ cơ bản đến nâng cao giúp bạn tự tin và thành công trong học ...
+            - link "Subscribe" [ref=e662] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dexcel%26continue_action%3DQUFFLUhqbXc1MkZHM2plVDEyUHN2YnZtNUdVUmVaVFB3d3xBQ3Jtc0trbHJEZE5lbEdyYXl4YVktcXpSRVIySU8ycnpnSGxIS3NMTENVcE9iUG9ZVXZURExDNkluVzBRR2ZTeHZ2bXVlMnozR0wzVVBiRmpzcUVwdzk2TmU5Zk51azY5ZUdwYmo2Nno5MnhuSUU1b1RaTWdKbFVaMGktcExoUTNMWXBuaWdWY3EtQXZncWNKVVhEemJDT3VsMDlXMjZBWXF3aEduWG1mVXN3dmx3Z2tpTTRBQVRJMFBTNWRZaHFqOGp1RTRzZ3dPWGM&hl=en
+              - generic [ref=e663]: Subscribe
+        - generic [ref=e668]:
+          - link [ref=e670] [cursor=pointer]:
+            - /url: /watch?v=Vl0H-qTclOg&pp=ygUFZXhjZWw%3D
+          - generic [ref=e672] [cursor=pointer]:
+            - generic [ref=e673]:
+              - heading "Microsoft Excel Tutorial for Beginners - Full Course 2 hours, 26 minutes" [level=3] [ref=e675]:
+                - link "Microsoft Excel Tutorial for Beginners - Full Course 2 hours, 26 minutes" [ref=e676]:
+                  - /url: /watch?v=Vl0H-qTclOg&pp=ygUFZXhjZWw%3D
+                  - text: Microsoft Excel Tutorial for Beginners - Full Course
+              - generic [ref=e679]:
+                - generic [ref=e680]: 11M views
+                - generic [ref=e681]: •5 years ago
+            - generic [ref=e682]:
+              - link "Go to channel freeCodeCamp.org" [ref=e683]:
+                - /url: /@freecodecamp
+              - generic [ref=e684]:
+                - link "freeCodeCamp.org" [ref=e688]:
+                  - /url: /@freecodecamp
+                - img "Verified" [ref=e693]
+            - generic [ref=e695]:
+              - generic [ref=e696]: Lean how to use Microsoft Excel from the beginning by creating 6 real-world projects. Most of the content applies to Google ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e701]:
+              - generic [ref=e702]: CC
+            - generic [ref=e705]:
+              - generic [ref=e706]:
+                - generic [ref=e710]: 7 chapters
+                - button "Intro | Payroll | Gradebook | Decision Factors | Sales Database | Car Inventory | Problem Solving Templates" [ref=e711]
+              - button "More" [ref=e716]
+        - generic [ref=e722]:
+          - generic [ref=e725]:
+            - img [ref=e727]
+            - heading "Shorts" [level=2] [ref=e730]
+          - generic [ref=e732]:
+            - generic [ref=e735]:
+              - link [ref=e736] [cursor=pointer]:
+                - /url: /shorts/ZmjgWyLg1CI
+                - img [ref=e741]:
+                  - generic [ref=e742]: New
+              - generic [ref=e743] [cursor=pointer]:
+                - link "Three Formula Tips" [ref=e744]:
+                  - /url: /shorts/ZmjgWyLg1CI
+                - generic [ref=e745]: 1.6K views
+              - button "More actions" [ref=e747] [cursor=pointer]
+            - generic [ref=e755]:
+              - link [ref=e756] [cursor=pointer]:
+                - /url: /shorts/hUaSiWkw-pU
+              - generic [ref=e760] [cursor=pointer]:
+                - link "Excel Tips You NEVER Knew!" [ref=e761]:
+                  - /url: /shorts/hUaSiWkw-pU
+                - generic [ref=e762]: 1.1M views
+              - button "More actions" [ref=e764] [cursor=pointer]
+            - generic [ref=e772]:
+              - link [ref=e773] [cursor=pointer]:
+                - /url: /shorts/E7aOtxT9rVU
+              - generic [ref=e777] [cursor=pointer]:
+                - link "Excel Formula Hacks | Microsoft excel for beginners" [ref=e778]:
+                  - /url: /shorts/E7aOtxT9rVU
+                - generic [ref=e779]: 6.5M views
+              - button "More actions" [ref=e781] [cursor=pointer]
+            - generic [ref=e789]:
+              - link [ref=e790] [cursor=pointer]:
+                - /url: /shorts/FhMVsyQN76A
+              - generic [ref=e794] [cursor=pointer]:
+                - 'link "Excel speedrun world record #excel #speedrun #worldrecord #exceltips" [ref=e795]':
+                  - /url: /shorts/FhMVsyQN76A
+                - generic [ref=e796]: 68K views
+              - button "More actions" [ref=e798] [cursor=pointer]
+            - generic [ref=e806]:
+              - link [ref=e807] [cursor=pointer]:
+                - /url: /shorts/pRon4_m9O9w
+              - generic [ref=e811] [cursor=pointer]:
+                - link "3 Ways to Sum Data in Excel | Beginner to Advanced" [ref=e812]:
+                  - /url: /shorts/pRon4_m9O9w
+                - generic [ref=e813]: 2.1M views
+              - button "More actions" [ref=e815] [cursor=pointer]

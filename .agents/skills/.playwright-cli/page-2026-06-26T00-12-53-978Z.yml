@@ -1,0 +1,150 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - combobox [expanded] [ref=e18]: Curso de Excel Online
+            - button [ref=e20] [cursor=pointer]
+          - button "Search" [ref=e25] [cursor=pointer]
+  - navigation [ref=e32]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - tablist [ref=e42]:
+            - tab "All" [selected] [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: All
+            - tab "Shorts" [ref=e55] [cursor=pointer]:
+              - generic [ref=e57]: Shorts
+            - tab "Unwatched" [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: Unwatched
+            - tab "Watched" [ref=e73] [cursor=pointer]:
+              - generic [ref=e75]: Watched
+            - tab "Videos" [ref=e82] [cursor=pointer]:
+              - generic [ref=e84]: Videos
+            - tab "Recently uploaded" [ref=e91] [cursor=pointer]:
+              - generic [ref=e93]: Recently uploaded
+            - tab "Live" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]: Live
+          - button "Next" [ref=e110] [cursor=pointer]
+        - generic [ref=e117]:
+          - button "Search filters" [ref=e119] [cursor=pointer]:
+            - generic [ref=e120]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - link [ref=e135] [cursor=pointer]:
+            - /url: /@cursodeexcelonline
+          - generic [ref=e138]:
+            - link "Curso de Excel Online @cursodeexcelonline•861K subscribers Bem-vindo ao canal Curso de Excel Online Esse espaço é dedicado aos apaixonados por Excel e aqueles que querem aprender ..." [ref=e139] [cursor=pointer]:
+              - /url: /@cursodeexcelonline
+              - generic [ref=e140]:
+                - generic [ref=e144]: Curso de Excel Online
+                - generic [ref=e145]: "@cursodeexcelonline•861K subscribers"
+                - generic [ref=e146]: Bem-vindo ao canal Curso de Excel Online Esse espaço é dedicado aos apaixonados por Excel e aqueles que querem aprender ...
+            - link "Subscribe" [ref=e151] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DCurso%252Bde%252BExcel%252BOnline%26continue_action%3DQUFFLUhqbXlUdlpNT0VDR2ZGbW52aGw1M0xsWlZTbklVQXxBQ3Jtc0ttaXlySTlUWFlMa2tBeXMzVEVwVDRtMF8zRFphSFF4N1lOUko5NGdqemlvUml6ZHZtb2xyTURIVVJFZTRnd213NjQxM09KWDE3WHMtT1A5UGpTRE9tREl6ZkVvaEw5QlMyNWl4YmExSFV2d21OMi1mYkM0RWtNWHVfMVRzakRnRk1Mc0F0ZlVBYlNBUUt3Mk50V0lIeUtuTWpCZjdsRVh2UnlTQTNWTjhDMzBqTVozZG40QkQ5OGdKX3YwM0RMam5BdnRRako&hl=en
+              - generic [ref=e152]: Subscribe
+        - generic [ref=e157]:
+          - heading "Recent from Curso de Excel Online" [level=2] [ref=e160]:
+            - generic [ref=e162]: Recent from Curso de Excel Online
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - generic [ref=e167]:
+                - link [ref=e169] [cursor=pointer]:
+                  - /url: /watch?v=Eo-7RYKEspY&pp=ygUVQ3Vyc28gZGUgRXhjZWwgT25saW5l
+                - generic [ref=e171] [cursor=pointer]:
+                  - generic [ref=e172]:
+                    - heading "Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past 9 minutes, 58 seconds" [level=3] [ref=e174]:
+                      - link "Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past 9 minutes, 58 seconds" [ref=e175]:
+                        - /url: /watch?v=Eo-7RYKEspY&pp=ygUVQ3Vyc28gZGUgRXhjZWwgT25saW5l
+                        - text: Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past
+                    - generic [ref=e178]:
+                      - generic [ref=e179]: 1.6K views
+                      - generic [ref=e180]: •1 day ago
+                  - generic [ref=e181]:
+                    - link "Go to channel Curso de Excel Online" [ref=e182]:
+                      - /url: /@cursodeexcelonline
+                    - link "Curso de Excel Online" [ref=e187]:
+                      - /url: /@cursodeexcelonline
+                  - generic [ref=e188]:
+                    - text: 📌 Tired of manually updating your indicators at the beginning of each month? If you're still using static formulas that "break ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e193]:
+                    - generic [ref=e194]: New
+              - generic [ref=e196]:
+                - link [ref=e198] [cursor=pointer]:
+                  - /url: /watch?v=bYPONJ5OTKM&pp=ygUVQ3Vyc28gZGUgRXhjZWwgT25saW5l
+                - generic [ref=e200] [cursor=pointer]:
+                  - generic [ref=e201]:
+                    - 'heading "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado) 11 minutes, 38 seconds" [level=3] [ref=e203]':
+                      - 'link "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado) 11 minutes, 38 seconds" [ref=e204]':
+                        - /url: /watch?v=bYPONJ5OTKM&pp=ygUVQ3Vyc28gZGUgRXhjZWwgT25saW5l
+                        - text: "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado)"
+                    - generic [ref=e207]:
+                      - generic [ref=e208]: 1.6K views
+                      - generic [ref=e209]: •3 days ago
+                  - generic [ref=e210]:
+                    - link "Go to channel Curso de Excel Online" [ref=e211]:
+                      - /url: /@cursodeexcelonline
+                    - link "Curso de Excel Online" [ref=e216]:
+                      - /url: /@cursodeexcelonline
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: Você entrega dashboards que parecem planilhas bagunçadas, difíceis de ler e que ninguém sabe como interagir? A diferença ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e223]:
+                    - generic [ref=e224]: New
+                  - generic [ref=e227]:
+                    - generic [ref=e228]:
+                      - generic [ref=e232]: 13 chapters
+                      - 'button "Os 3 pilares fundamentais para criar Dashboards | Passo 1: Estruturação de dados da tabela | Como tratar e formatar dados brutos no Excel | Passo 2: Análise de dados com Tabela Dinâmica | Conheça o Curso de Excel Online | Usando Tabelas Dinâmicas recomendadas | Como inserir Segmentação de Dados (Filtros interativos) | Personalizando o visual da Segmentação de Dados | Passo 3: Visualização de dados e criação de Gráficos | Editando o design e elementos do Gráfico Dinâmico | Dica de Ouro: Como usar Temas para mudar o visual rápido | Truque para criar botões modernos no Dashboard | Resumo dos 3 passos para um Dashboard Profissional" [ref=e233]'
+                    - button "More" [ref=e238]
+            - generic "+8 more" [ref=e245] [cursor=pointer]
+        - generic [ref=e247]:
+          - link [ref=e249] [cursor=pointer]:
+            - /url: /@ExcelOnlineSangNguyen
+          - generic [ref=e252]:
+            - 'link "Excel Online @ExcelOnlineSangNguyen•21K subscribers Học Excel mọi lúc, mọi nơi và hoàn toàn miễn phí. Group FB: https://www.facebook.com/groups/832645700433036/ SĐT & Zalo: ..." [ref=e253] [cursor=pointer]':
+              - /url: /@ExcelOnlineSangNguyen
+              - generic [ref=e254]:
+                - generic [ref=e258]: Excel Online
+                - generic [ref=e259]: "@ExcelOnlineSangNguyen•21K subscribers"
+                - generic [ref=e260]: "Học Excel mọi lúc, mọi nơi và hoàn toàn miễn phí. Group FB: https://www.facebook.com/groups/832645700433036/ SĐT & Zalo: ..."
+            - link "Subscribe" [ref=e265] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DCurso%252Bde%252BExcel%252BOnline%26continue_action%3DQUFFLUhqbXA2clRZWjFZUUtHNjZ5dU1DYjZoek9QcWFwd3xBQ3Jtc0ttS0xLc3ZiTExNa05nSmZNbzk3cnN6SlpLWldvcjEwbm9pcG96eXMyVWRBLTJRTFhCaFFEa29pbVZmNEFMTlEzczF6d0dyTzFtWUpGWGJUREdrUnpmbGhRemlhaWIyNnJXYV93M3plaVBORjNFT2w1cm1UcURHZ0pGX0NfSzYzdXdkT1g0UlRoSDJLQmNWamRxTkh2MFZ1MFYzQUNEOVdYQ1I5cnNEbjh4LWN5QUxSWWljZnQzWmdmRzlTN1U4T0RUYVdzUVo&hl=en
+              - generic [ref=e266]: Subscribe
+        - generic [ref=e271] [cursor=pointer]:
+          - link [ref=e272]:
+            - /url: /watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY
+            - generic [ref=e284]: 10 lessons
+          - generic [ref=e287]:
+            - heading "Curso Excel Básico - Ninja do Excel" [level=3] [ref=e288]:
+              - link "Curso Excel Básico - Ninja do Excel" [ref=e289]:
+                - /url: /watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY
+            - generic [ref=e291]:
+              - group [ref=e292]:
+                - link "Grupo Ninja" [ref=e295]:
+                  - /url: /@gruponinja.oficial
+                - generic [ref=e296]: •
+                - link "Course" [ref=e299]:
+                  - /url: /@gruponinja.oficial
+              - group [ref=e300]
+              - group [ref=e301]:
+                - link "AULÃO DE EXCEL 2026 | Nível Básico 01 | Curso de Excel · 24:41" [ref=e303]:
+                  - /url: /watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY
+              - group [ref=e304]:
+                - link "AULÃO DE EXCEL 2024 | Nível Básico Aula 02 | CURSO DE EXCEL · 21:11" [ref=e306]:
+                  - /url: /watch?v=OHM4CJbea54&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY
+              - group [ref=e307]
+              - group [ref=e308]:
+                - link "View full course" [ref=e311]:
+                  - /url: /playlist?list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY

@@ -1,0 +1,296 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - button "Guide" [active] [ref=e9] [cursor=pointer]
+          - generic [ref=e11]:
+            - link "YouTube Home" [ref=e12] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e16]: VN
+          - button "Skip navigation" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]: Skip navigation
+        - generic [ref=e25]:
+          - search [ref=e26]:
+            - generic [ref=e28]:
+              - generic [ref=e29]:
+                - combobox "Search" [expanded] [ref=e31]: Blue Pecan Computer Training
+                - button "Clear search query" [ref=e33] [cursor=pointer]
+              - button "Search" [ref=e38] [cursor=pointer]
+          - generic [ref=e41]:
+            - button "Search with your voice" [ref=e43] [cursor=pointer]
+            - tooltip "tooltip"
+    - navigation [ref=e54]
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e59]:
+          - tablist [ref=e64]:
+            - tab "All" [selected] [ref=e68] [cursor=pointer]:
+              - generic [ref=e70]: All
+            - tab "Shorts" [ref=e77] [cursor=pointer]:
+              - generic [ref=e79]: Shorts
+            - tab "Unwatched" [ref=e86] [cursor=pointer]:
+              - generic [ref=e88]: Unwatched
+            - tab "Watched" [ref=e95] [cursor=pointer]:
+              - generic [ref=e97]: Watched
+            - tab "Videos" [ref=e104] [cursor=pointer]:
+              - generic [ref=e106]: Videos
+            - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+              - generic [ref=e115]: Recently uploaded
+            - tab "Live" [ref=e122] [cursor=pointer]:
+              - generic [ref=e124]: Live
+          - generic [ref=e129]:
+            - button "Search filters" [ref=e131] [cursor=pointer]:
+              - generic [ref=e132]: Filters
+            - tooltip "tooltip"
+        - generic [ref=e143]:
+          - generic [ref=e152] [cursor=pointer]:
+            - link [ref=e153]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYyZB1cM9aqmpCteSr7wPt9SD6AHshJf-hwHgrZLqvRWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABh6me5gKpAlpMP0ER48Q9qAMEyAMKqgS2Ak_QTQgZMInqy9jq_pVbwMKZVxs_PwN7fqclT_Y60Dl-WnQ8FAqP8z_mZ0K3f3WtPX1josnTGrCIz1eSTcQF90cJ1w_JnNO0mCr0AeOPBw1hZYs-ryEkXEy-dcEcIcOauLdvZk_7rDb4SnXYTLiIeI_gDVUTXcKy17ZSD1p-x-9tGThBAClP0-aVBWby-fhPVkTfiJI13eXWypHqjWgtVPy1ZpA5IwuE10KhW7pAISndntg74PQe3rm30koZzE4AAq3l4Tx-LEKj81J9lhavaU0D3s_53ZZSRdJCAt2R8Qt4-vlD0G8Tqo_ORoWT5HjMycXaPbFjT561zGc2v_8dY8VQ0AO5o3viOD7kP1w6gX1MidawI7DSpR5WykKSdTJ-Kx8tKYkKPNkn25Vrc7x-skIQRqsx_qyIBeXKnrxYkgUICBN42YmBmgGgBqEBgAfh1uGZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLSWZLbmt6Zi1tOHeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiY162rz6OVA2ABmgklaHR0cHM6Ly9sb3RyaW5oLm9udGhpaWVsdHMuY29tLnZuLzYya7EJG5p_L5106PvICRfICY8ByAnCAZgLAboLPwgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMHdml0cGVyYtALEqIMJCoKCgiV4rECjt-xAmoRCg9jb20udGl3LmFuZHJvaWR4AIgBANIMAhABmg0BEqoNAlZOyA0B0g2hAWh0dHBzOi8vbG90cmluaC5vbnRoaWllbHRzLmNvbS52bi82Mms_dXRtX3NvdXJjZT1vZmZfbWFzc19nZ2Fkc195dCZ1dG1fbWVkaXVtPWRlbWFuZCZ1dG1fY2FtcGFpZ249dmlkZW8mdXRtX2NvbnRlbnQ9SFlWNDUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzQ4NjUwMzQxuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF41uM00mPvO9uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI6eetq8-jlQMVV8mLAR036gAdEAEYASAAEgKdIvD_BwE&num=1&cid=CAASqwHkaEbaK7yjxasYo2EGCObAqimX7xe2rAo3cspbE2jDiZrzsd_L5bBMMpCxgJdXO3ML2ifEcXkYRXCFFZce-TkCYfQ2zOgu1OtE7tbHSYJn_vspYOwjCefAfU8L0IPMeJoToZ43DfmuBeiMvM7UzHyniVUa45mCeW78Z-RC_rzgmxOX98qUEcnG19LxB8G1j1IZMs1czQZUX90y-JjQVKlhllxcLkSsJp7xK-g&ad_cpn=%5BCPN%5D&sig=AOD64_39bfxoifr09Kt2DujdtMgnxYk3dA&ctype=110&video_id=IfKnkzf-m8w&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e158]
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - generic [ref=e166]:
+                  - link "Lịch Học Linh Động, Phù Hợp Với Người Bận Rộn, Học Phí Chỉ Từ 62k, Đăng Ký Học Ngay" [ref=e169]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYyZB1cM9aqmpCteSr7wPt9SD6AHshJf-hwHgrZLqvRWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABh6me5gKpAlpMP0ER48Q9qAMEyAMKqgS2Ak_QTQgZMInqy9jq_pVbwMKZVxs_PwN7fqclT_Y60Dl-WnQ8FAqP8z_mZ0K3f3WtPX1josnTGrCIz1eSTcQF90cJ1w_JnNO0mCr0AeOPBw1hZYs-ryEkXEy-dcEcIcOauLdvZk_7rDb4SnXYTLiIeI_gDVUTXcKy17ZSD1p-x-9tGThBAClP0-aVBWby-fhPVkTfiJI13eXWypHqjWgtVPy1ZpA5IwuE10KhW7pAISndntg74PQe3rm30koZzE4AAq3l4Tx-LEKj81J9lhavaU0D3s_53ZZSRdJCAt2R8Qt4-vlD0G8Tqo_ORoWT5HjMycXaPbFjT561zGc2v_8dY8VQ0AO5o3viOD7kP1w6gX1MidawI7DSpR5WykKSdTJ-Kx8tKYkKPNkn25Vrc7x-skIQRqsx_qyIBeXKnrxYkgUICBN42YmBmgGgBqEBgAfh1uGZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLSWZLbmt6Zi1tOHeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiY162rz6OVA2ABmgklaHR0cHM6Ly9sb3RyaW5oLm9udGhpaWVsdHMuY29tLnZuLzYya7EJG5p_L5106PvICRfICY8ByAnCAZgLAboLPwgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMHdml0cGVyYtALEqIMJCoKCgiV4rECjt-xAmoRCg9jb20udGl3LmFuZHJvaWR4AIgBANIMAhABmg0BEqoNAlZOyA0B0g2hAWh0dHBzOi8vbG90cmluaC5vbnRoaWllbHRzLmNvbS52bi82Mms_dXRtX3NvdXJjZT1vZmZfbWFzc19nZ2Fkc195dCZ1dG1fbWVkaXVtPWRlbWFuZCZ1dG1fY2FtcGFpZ249dmlkZW8mdXRtX2NvbnRlbnQ9SFlWNDUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzQ4NjUwMzQxuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF41uM00mPvO9uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI6eetq8-jlQMVV8mLAR036gAdEAEYASAAEgKdIvD_BwE&num=1&cid=CAASqwHkaEbaK7yjxasYo2EGCObAqimX7xe2rAo3cspbE2jDiZrzsd_L5bBMMpCxgJdXO3ML2ifEcXkYRXCFFZce-TkCYfQ2zOgu1OtE7tbHSYJn_vspYOwjCefAfU8L0IPMeJoToZ43DfmuBeiMvM7UzHyniVUa45mCeW78Z-RC_rzgmxOX98qUEcnG19LxB8G1j1IZMs1czQZUX90y-JjQVKlhllxcLkSsJp7xK-g&ad_cpn=%5BCPN%5D&sig=AOD64_39bfxoifr09Kt2DujdtMgnxYk3dA&ctype=110&video_id=IfKnkzf-m8w&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - link "Khóa Học Dành Riêng Cho Bạn Sắp Thi IELTS, Chỉ Từ 62K 1 Buổi, Học Với Thầy Tùng 9.0" [ref=e172]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYyZB1cM9aqmpCteSr7wPt9SD6AHshJf-hwHgrZLqvRWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABh6me5gKpAlpMP0ER48Q9qAMEyAMKqgS2Ak_QTQgZMInqy9jq_pVbwMKZVxs_PwN7fqclT_Y60Dl-WnQ8FAqP8z_mZ0K3f3WtPX1josnTGrCIz1eSTcQF90cJ1w_JnNO0mCr0AeOPBw1hZYs-ryEkXEy-dcEcIcOauLdvZk_7rDb4SnXYTLiIeI_gDVUTXcKy17ZSD1p-x-9tGThBAClP0-aVBWby-fhPVkTfiJI13eXWypHqjWgtVPy1ZpA5IwuE10KhW7pAISndntg74PQe3rm30koZzE4AAq3l4Tx-LEKj81J9lhavaU0D3s_53ZZSRdJCAt2R8Qt4-vlD0G8Tqo_ORoWT5HjMycXaPbFjT561zGc2v_8dY8VQ0AO5o3viOD7kP1w6gX1MidawI7DSpR5WykKSdTJ-Kx8tKYkKPNkn25Vrc7x-skIQRqsx_qyIBeXKnrxYkgUICBN42YmBmgGgBqEBgAfh1uGZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLSWZLbmt6Zi1tOHeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiY162rz6OVA2ABmgklaHR0cHM6Ly9sb3RyaW5oLm9udGhpaWVsdHMuY29tLnZuLzYya7EJG5p_L5106PvICRfICY8ByAnCAZgLAboLPwgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMHdml0cGVyYtALEqIMJCoKCgiV4rECjt-xAmoRCg9jb20udGl3LmFuZHJvaWR4AIgBANIMAhABmg0BEqoNAlZOyA0B0g2hAWh0dHBzOi8vbG90cmluaC5vbnRoaWllbHRzLmNvbS52bi82Mms_dXRtX3NvdXJjZT1vZmZfbWFzc19nZ2Fkc195dCZ1dG1fbWVkaXVtPWRlbWFuZCZ1dG1fY2FtcGFpZ249dmlkZW8mdXRtX2NvbnRlbnQ9SFlWNDUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzQ4NjUwMzQxuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF41uM00mPvO9uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI6eetq8-jlQMVV8mLAR036gAdEAEYASAAEgKdIvD_BwE&num=1&cid=CAASqwHkaEbaK7yjxasYo2EGCObAqimX7xe2rAo3cspbE2jDiZrzsd_L5bBMMpCxgJdXO3ML2ifEcXkYRXCFFZce-TkCYfQ2zOgu1OtE7tbHSYJn_vspYOwjCefAfU8L0IPMeJoToZ43DfmuBeiMvM7UzHyniVUa45mCeW78Z-RC_rzgmxOX98qUEcnG19LxB8G1j1IZMs1czQZUX90y-JjQVKlhllxcLkSsJp7xK-g&ad_cpn=%5BCPN%5D&sig=AOD64_39bfxoifr09Kt2DujdtMgnxYk3dA&ctype=110&video_id=IfKnkzf-m8w&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e173]:
+                    - button "The IELTS Workshop" [ref=e177]
+                    - generic [ref=e181]:
+                      - generic [ref=e182]: Sponsored
+                      - text: ·
+                    - generic [ref=e184]: The IELTS Workshop
+                - button "My Ad Center" [ref=e187]
+              - generic [ref=e195]:
+                - link "Watch" [ref=e198]:
+                  - /url: /watch?v=IfKnkzf-m8w
+                  - generic [ref=e199]: Watch
+                - link "Subscribe" [ref=e205]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYyZB1cM9aqmpCteSr7wPt9SD6AHshJf-hwHgrZLqvRWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABh6me5gKpAlpMP0ER48Q9qAMEyAMKqgS2Ak_QTQgZMInqy9jq_pVbwMKZVxs_PwN7fqclT_Y60Dl-WnQ8FAqP8z_mZ0K3f3WtPX1josnTGrCIz1eSTcQF90cJ1w_JnNO0mCr0AeOPBw1hZYs-ryEkXEy-dcEcIcOauLdvZk_7rDb4SnXYTLiIeI_gDVUTXcKy17ZSD1p-x-9tGThBAClP0-aVBWby-fhPVkTfiJI13eXWypHqjWgtVPy1ZpA5IwuE10KhW7pAISndntg74PQe3rm30koZzE4AAq3l4Tx-LEKj81J9lhavaU0D3s_53ZZSRdJCAt2R8Qt4-vlD0G8Tqo_ORoWT5HjMycXaPbFjT561zGc2v_8dY8VQ0AO5o3viOD7kP1w6gX1MidawI7DSpR5WykKSdTJ-Kx8tKYkKPNkn25Vrc7x-skIQRqsx_qyIBeXKnrxYkgUICBN42YmBmgGgBqEBgAfh1uGZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLSWZLbmt6Zi1tOHeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiY162rz6OVA2ABmgklaHR0cHM6Ly9sb3RyaW5oLm9udGhpaWVsdHMuY29tLnZuLzYya7EJG5p_L5106PvICRfICY8ByAnCAZgLAboLPwgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMHdml0cGVyYtALEqIMJCoKCgiV4rECjt-xAmoRCg9jb20udGl3LmFuZHJvaWR4AIgBANIMAhABmg0BEqoNAlZOyA0B0g2hAWh0dHBzOi8vbG90cmluaC5vbnRoaWllbHRzLmNvbS52bi82Mms_dXRtX3NvdXJjZT1vZmZfbWFzc19nZ2Fkc195dCZ1dG1fbWVkaXVtPWRlbWFuZCZ1dG1fY2FtcGFpZ249dmlkZW8mdXRtX2NvbnRlbnQ9SFlWNDUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzQ4NjUwMzQxuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF41uM00mPvO9uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI6eetq8-jlQMVV8mLAR036gAdEAEYASAAEgKdIvD_BwE&num=1&cid=CAASqwHkaEbaK7yjxasYo2EGCObAqimX7xe2rAo3cspbE2jDiZrzsd_L5bBMMpCxgJdXO3ML2ifEcXkYRXCFFZce-TkCYfQ2zOgu1OtE7tbHSYJn_vspYOwjCefAfU8L0IPMeJoToZ43DfmuBeiMvM7UzHyniVUa45mCeW78Z-RC_rzgmxOX98qUEcnG19LxB8G1j1IZMs1czQZUX90y-JjQVKlhllxcLkSsJp7xK-g&ad_cpn=%5BCPN%5D&sig=AOD64_39bfxoifr09Kt2DujdtMgnxYk3dA&ctype=110&video_id=IfKnkzf-m8w&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e206]: Subscribe
+          - generic [ref=e211] [cursor=pointer]:
+            - link [ref=e212]:
+              - /url: /watch?v=P9_xY3vo2EE&list=PLDD3779650ABA58A8
+              - generic [ref=e224]: 35 lessons
+            - generic [ref=e227]:
+              - heading "Basic Computer Training" [level=3] [ref=e228]:
+                - link "Basic Computer Training" [ref=e229]:
+                  - /url: /watch?v=P9_xY3vo2EE&list=PLDD3779650ABA58A8
+              - generic [ref=e231]:
+                - group [ref=e232]:
+                  - link "megangadotcom" [ref=e235]:
+                    - /url: /@megangadotcom
+                  - generic [ref=e236]: •
+                  - link "Course" [ref=e239]:
+                    - /url: /@megangadotcom
+                - group [ref=e240]
+                - group [ref=e241]:
+                  - link "Basic Computer Training - Your Computer A Basic Training Lesson · 6:04" [ref=e243]:
+                    - /url: /watch?v=P9_xY3vo2EE&list=PLDD3779650ABA58A8
+                - group [ref=e244]:
+                  - link "Computer lessons for seniors using your mouse seniors computer lesson · 5:58" [ref=e246]:
+                    - /url: /watch?v=Ipo9PP44YS0&list=PLDD3779650ABA58A8
+                - group [ref=e247]
+                - group [ref=e248]:
+                  - link "View full course" [ref=e251]:
+                    - /url: /playlist?list=PLDD3779650ABA58A8
+          - generic [ref=e252]:
+            - generic [ref=e255]:
+              - img [ref=e257]
+              - heading "Shorts" [level=2] [ref=e260]
+            - generic [ref=e262]:
+              - generic [ref=e265]:
+                - link [ref=e266] [cursor=pointer]:
+                  - /url: /shorts/tX-1f1tN-og
+                - generic [ref=e270] [cursor=pointer]:
+                  - 'link "Siemens Advance Excel Training #excel #education" [ref=e271]':
+                    - /url: /shorts/tX-1f1tN-og
+                  - generic [ref=e272]: 211 views
+                - button "More actions" [ref=e274] [cursor=pointer]
+              - generic [ref=e282]:
+                - link [ref=e283] [cursor=pointer]:
+                  - /url: /shorts/4nluz8Dma_s
+                - generic [ref=e287] [cursor=pointer]:
+                  - 'link "#computer #excel #training #computer" [ref=e288]':
+                    - /url: /shorts/4nluz8Dma_s
+                  - generic [ref=e289]: 268 views
+                - button "More actions" [ref=e291] [cursor=pointer]
+              - generic [ref=e299]:
+                - link [ref=e300] [cursor=pointer]:
+                  - /url: /shorts/LYusq5IEhco
+                - generic [ref=e304] [cursor=pointer]:
+                  - 'link "My First Excel Training Session in İnterloop Plant-2. #excel" [ref=e305]':
+                    - /url: /shorts/LYusq5IEhco
+                  - generic [ref=e306]: 212 views
+                - button "More actions" [ref=e308] [cursor=pointer]
+              - generic [ref=e316]:
+                - link [ref=e317] [cursor=pointer]:
+                  - /url: /shorts/nZGxT-LES0s
+                - generic [ref=e321] [cursor=pointer]:
+                  - link "Microsoft Excel Training" [ref=e322]:
+                    - /url: /shorts/nZGxT-LES0s
+                  - generic [ref=e323]: 5.1K views
+                - button "More actions" [ref=e325] [cursor=pointer]
+              - generic [ref=e333]:
+                - link [ref=e334] [cursor=pointer]:
+                  - /url: /shorts/wiPa8_X4O2M
+                - generic [ref=e338] [cursor=pointer]:
+                  - link "Excel Basics" [ref=e339]:
+                    - /url: /shorts/wiPa8_X4O2M
+                  - generic [ref=e340]: 42K views
+                - button "More actions" [ref=e342] [cursor=pointer]
+          - generic [ref=e349]:
+            - link [ref=e351] [cursor=pointer]:
+              - /url: /@successcomputertrainingcla8430
+            - generic [ref=e354]:
+              - link "Success Computer Training Class @successcomputertrainingcla8430•3.7K subscribers Minglabar (Hello), This channel is about Computer knowledge basics. I am still learning, if you have any suggestions or questions, ..." [ref=e355] [cursor=pointer]:
+                - /url: /@successcomputertrainingcla8430
+                - generic [ref=e356]:
+                  - generic [ref=e360]: Success Computer Training Class
+                  - generic [ref=e361]: "@successcomputertrainingcla8430•3.7K subscribers"
+                  - generic [ref=e362]: Minglabar (Hello), This channel is about Computer knowledge basics. I am still learning, if you have any suggestions or questions, ...
+              - link "Subscribe" [ref=e367] [cursor=pointer]:
+                - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DBlue%252BPecan%252BComputer%252BTraining%26continue_action%3DQUFFLUhqa3JXa2Y3dm5FaXR0Qm9MaVJLVnRzVGoyTTJKQXxBQ3Jtc0ttTl9PdzdJd2duVTkwRm9KLTNmMGV2Z1NnZ1R0NGgwc0x3ZHk3OW5EUDFCNXJBcEVqWW1ocmxVRFFZMkdDTnhxdXBFYXRXVjN3WjgxeHZwWXFySU5zblBPbFN0eG5qeGZxU3V4MWU5WjR0Q3pjd2VWTVljN0EzU09CUS1NeU1qOWpHc0ZDdlB5cGZoRHZoV0g2dlVWUUNTTUFrU3hqRnlHdEU2anZpaXBDUHpxRHBnQ2FxZzJUQklIUjNUY2VIOXdkNWVCTEo&hl=en
+                - generic [ref=e368]: Subscribe
+          - generic [ref=e373]:
+            - link [ref=e375] [cursor=pointer]:
+              - /url: /watch?v=QBP_iDQAAn4&pp=ygUcQmx1ZSBQZWNhbiBDb21wdXRlciBUcmFpbmluZw%3D%3D
+            - generic [ref=e377] [cursor=pointer]:
+              - generic [ref=e378]:
+                - heading "Microsoft Excel training class sample - short video 5 minutes, 18 seconds" [level=3] [ref=e380]:
+                  - link "Microsoft Excel training class sample - short video 5 minutes, 18 seconds" [ref=e381]:
+                    - /url: /watch?v=QBP_iDQAAn4&pp=ygUcQmx1ZSBQZWNhbiBDb21wdXRlciBUcmFpbmluZw%3D%3D
+                    - text: Microsoft Excel training class sample - short video
+                - generic [ref=e384]:
+                  - generic [ref=e385]: 71 views
+                  - generic [ref=e386]: •1 year ago
+              - generic [ref=e387]:
+                - link "Go to channel CTS Computer Training Chicago" [ref=e388]:
+                  - /url: /@CTScomputerTraining
+                - link "CTS Computer Training Chicago" [ref=e393]:
+                  - /url: /@CTScomputerTraining
+              - generic [ref=e394]:
+                - generic [ref=e395]: from Computer Training Source Inc., www.CTStraining.com.
+                - tooltip "tooltip"
+          - generic [ref=e397]:
+            - link [ref=e399] [cursor=pointer]:
+              - /url: /watch?v=Vl0H-qTclOg&pp=ygUcQmx1ZSBQZWNhbiBDb21wdXRlciBUcmFpbmluZw%3D%3D
+            - generic [ref=e401] [cursor=pointer]:
+              - generic [ref=e402]:
+                - heading "Microsoft Excel Tutorial for Beginners - Full Course 2 hours, 26 minutes" [level=3] [ref=e404]:
+                  - link "Microsoft Excel Tutorial for Beginners - Full Course 2 hours, 26 minutes" [ref=e405]:
+                    - /url: /watch?v=Vl0H-qTclOg&pp=ygUcQmx1ZSBQZWNhbiBDb21wdXRlciBUcmFpbmluZw%3D%3D
+                    - text: Microsoft Excel Tutorial for Beginners - Full Course
+                - generic [ref=e408]:
+                  - generic [ref=e409]: 11M views
+                  - generic [ref=e410]: •5 years ago
+              - generic [ref=e411]:
+                - link "Go to channel freeCodeCamp.org" [ref=e412]:
+                  - /url: /@freecodecamp
+                - generic [ref=e413]:
+                  - link "freeCodeCamp.org" [ref=e417]:
+                    - /url: /@freecodecamp
+                  - img "Verified" [ref=e422]
+              - generic [ref=e424]:
+                - generic [ref=e425]: Lean how to use Microsoft Excel from the beginning by creating 6 real-world projects. Most of the content applies to Google ...
+                - tooltip "tooltip"
+              - img "Closed captions" [ref=e430]:
+                - generic [ref=e431]: CC
+              - generic [ref=e434]:
+                - generic [ref=e435]:
+                  - generic [ref=e439]: 7 chapters
+                  - button "Intro | Payroll | Gradebook | Decision Factors | Sales Database | Car Inventory | Problem Solving Templates" [ref=e440]
+                - button "More" [ref=e445]
+          - generic [ref=e451]:
+            - generic [ref=e454]:
+              - img [ref=e456]
+              - heading "Shorts" [level=2] [ref=e459]
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - generic [ref=e464]:
+                  - link [ref=e465] [cursor=pointer]:
+                    - /url: /shorts/IAziqLvY3dE
+                  - generic [ref=e469] [cursor=pointer]:
+                    - link "Corporate MS Excel Training at BookMyShow" [ref=e470]:
+                      - /url: /shorts/IAziqLvY3dE
+                    - generic [ref=e471]: 287 views
+                  - button "More actions" [ref=e473] [cursor=pointer]
+                - generic [ref=e481]:
+                  - link [ref=e482] [cursor=pointer]:
+                    - /url: /shorts/LUPeOIYOU28
+                  - generic [ref=e486] [cursor=pointer]:
+                    - link "The EASY Way to Master Excel in 2024 Without Spending Hours" [ref=e487]:
+                      - /url: /shorts/LUPeOIYOU28
+                    - generic [ref=e488]: 2M views
+                  - button "More actions" [ref=e490] [cursor=pointer]
+                - generic [ref=e498]:
+                  - link [ref=e499] [cursor=pointer]:
+                    - /url: /shorts/0HlWEW3_wBM
+                  - generic [ref=e503] [cursor=pointer]:
+                    - 'link "Advance Excel Training for working professionals #excel365 #excelclasses #excel #datascience" [ref=e504]':
+                      - /url: /shorts/0HlWEW3_wBM
+                    - generic [ref=e505]: 43 views
+                  - button "More actions" [ref=e507] [cursor=pointer]
+                - generic [ref=e515]:
+                  - link [ref=e516] [cursor=pointer]:
+                    - /url: /shorts/YJu-H4FHhCw
+                  - generic [ref=e520] [cursor=pointer]:
+                    - link "best excel training institute" [ref=e521]:
+                      - /url: /shorts/YJu-H4FHhCw
+                    - generic [ref=e522]: 360 views
+                  - button "More actions" [ref=e524] [cursor=pointer]
+                - generic [ref=e532]:
+                  - link [ref=e533] [cursor=pointer]:
+                    - /url: /shorts/VbV-_sjaejQ
+                  - generic [ref=e537] [cursor=pointer]:
+                    - link "📊 Want to learn Excel and get a free certificate 🎓" [ref=e538]:
+                      - /url: /shorts/VbV-_sjaejQ
+                    - generic [ref=e539]: 2.7K views
+                  - button "More actions" [ref=e541] [cursor=pointer]
+              - generic [ref=e547]:
+                - generic [ref=e550]:
+                  - link [ref=e551] [cursor=pointer]:
+                    - /url: /shorts/yrr6Afh1lcU
+                  - generic [ref=e555] [cursor=pointer]:
+                    - 'link "Advanced Excel Student Review WP1#wp1 #webplanner1 #computer #training #institute" [ref=e556]':
+                      - /url: /shorts/yrr6Afh1lcU
+                    - generic [ref=e557]: 196 views
+                  - button "More actions" [ref=e559] [cursor=pointer]
+                - generic [ref=e567]:
+                  - link [ref=e568] [cursor=pointer]:
+                    - /url: /shorts/Ea7m1YUmd-A
+                  - generic [ref=e572] [cursor=pointer]:
+                    - link "Microsoft Excel Training Workshop" [ref=e573]:
+                      - /url: /shorts/Ea7m1YUmd-A
+                    - generic [ref=e574]: 53 views
+                  - button "More actions" [ref=e576] [cursor=pointer]
+                - generic [ref=e584]:
+                  - link [ref=e585] [cursor=pointer]:
+                    - /url: /shorts/OiW3XRq6ygQ
+                  - generic [ref=e589] [cursor=pointer]:
+                    - 'link "Excel Shortcut keys 🔥 part 2 #shorts #short #reels #excel #training #corporate #like" [ref=e590]':
+                      - /url: /shorts/OiW3XRq6ygQ
+                    - generic [ref=e591]: 28 views
+                  - button "More actions" [ref=e593] [cursor=pointer]
+                - generic [ref=e601]:
+                  - link [ref=e602] [cursor=pointer]:
+                    - /url: /shorts/q1o1aHhwG10
+                  - generic [ref=e606] [cursor=pointer]:
+                    - 'link "excel tricks||excel training #excel #shortsfeed #youtubeshorts" [ref=e607]':
+                      - /url: /shorts/q1o1aHhwG10
+                    - generic [ref=e608]: 581 views
+                  - button "More actions" [ref=e610] [cursor=pointer]
+                - generic [ref=e618]:
+                  - link [ref=e619] [cursor=pointer]:
+                    - /url: /shorts/krdhX3lpuBs
+                  - generic [ref=e623] [cursor=pointer]:
+                    - link "New Excel Book out now! 101 Ways to Master Excel Pivot Tables 📚" [ref=e624]:
+                      - /url: /shorts/krdhX3lpuBs
+                    - generic [ref=e625]: 23K views
+                  - button "More actions" [ref=e627] [cursor=pointer]
+            - button "Show more" [ref=e636] [cursor=pointer]:
+              - generic [ref=e637]: Show more
+  - generic [ref=e668]:
+    - link:
+      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYyZB1cM9aqmpCteSr7wPt9SD6AHshJf-hwHgrZLqvRWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABh6me5gKpAlpMP0ER48Q9qAMEyAMKqgS2Ak_QTQgZMInqy9jq_pVbwMKZVxs_PwN7fqclT_Y60Dl-WnQ8FAqP8z_mZ0K3f3WtPX1josnTGrCIz1eSTcQF90cJ1w_JnNO0mCr0AeOPBw1hZYs-ryEkXEy-dcEcIcOauLdvZk_7rDb4SnXYTLiIeI_gDVUTXcKy17ZSD1p-x-9tGThBAClP0-aVBWby-fhPVkTfiJI13eXWypHqjWgtVPy1ZpA5IwuE10KhW7pAISndntg74PQe3rm30koZzE4AAq3l4Tx-LEKj81J9lhavaU0D3s_53ZZSRdJCAt2R8Qt4-vlD0G8Tqo_ORoWT5HjMycXaPbFjT561zGc2v_8dY8VQ0AO5o3viOD7kP1w6gX1MidawI7DSpR5WykKSdTJ-Kx8tKYkKPNkn25Vrc7x-skIQRqsx_qyIBeXKnrxYkgUICBN42YmBmgGgBqEBgAfh1uGZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLSWZLbmt6Zi1tOHeoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiY162rz6OVA2ABmgklaHR0cHM6Ly9sb3RyaW5oLm9udGhpaWVsdHMuY29tLnZuLzYya7EJG5p_L5106PvICRfICY8ByAnCAZgLAboLPwgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMHdml0cGVyYtALEqIMJCoKCgiV4rECjt-xAmoRCg9jb20udGl3LmFuZHJvaWR4AIgBANIMAhABmg0BEqoNAlZOyA0B0g2hAWh0dHBzOi8vbG90cmluaC5vbnRoaWllbHRzLmNvbS52bi82Mms_dXRtX3NvdXJjZT1vZmZfbWFzc19nZ2Fkc195dCZ1dG1fbWVkaXVtPWRlbWFuZCZ1dG1fY2FtcGFpZ249dmlkZW8mdXRtX2NvbnRlbnQ9SFlWNDUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzQ4NjUwMzQxuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF41uM00mPvO9uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI6eetq8-jlQMVV8mLAR036gAdEAEYASAAEgKdIvD_BwE&num=1&cid=CAASqwHkaEbaK7yjxasYo2EGCObAqimX7xe2rAo3cspbE2jDiZrzsd_L5bBMMpCxgJdXO3ML2ifEcXkYRXCFFZce-TkCYfQ2zOgu1OtE7tbHSYJn_vspYOwjCefAfU8L0IPMeJoToZ43DfmuBeiMvM7UzHyniVUa45mCeW78Z-RC_rzgmxOX98qUEcnG19LxB8G1j1IZMs1czQZUX90y-JjQVKlhllxcLkSsJp7xK-g&ad_cpn=%5BCPN%5D&sig=AOD64_39bfxoifr09Kt2DujdtMgnxYk3dA&ctype=110&video_id=IfKnkzf-m8w&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D

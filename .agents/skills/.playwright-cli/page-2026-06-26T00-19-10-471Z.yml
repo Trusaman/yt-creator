@@ -1,0 +1,523 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540cogwheelLearning%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Cogwheel Learning" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@cogwheelLearning"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "6.01 thousand subscribers" [ref=e93]: 6.01K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 369 videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: Video tutorials about Excel Pivot Tables and Google sheets.
+          - button "Description. Video tutorials about Excel Pivot Tables and Google sheets....tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - generic [ref=e101]:
+          - button "Subscribe" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: Subscribe
+          - button "Join this channel" [ref=e111] [cursor=pointer]:
+            - generic [ref=e114]: Join
+          - link "Community" [ref=e120] [cursor=pointer]:
+            - /url: /@cogwheelLearning/community
+            - generic [ref=e123]: Community
+      - tablist [ref=e130]:
+        - tablist [ref=e134]:
+          - tab "Home" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Home
+          - tab "Videos" [selected] [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Videos
+          - tab "Shorts" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: Shorts
+          - tab "Courses" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Courses
+          - tab "Playlists" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Playlists
+          - tab "Posts" [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]: Posts
+          - button "Search" [ref=e150] [cursor=pointer]
+    - generic [ref=e157]:
+      - tablist [ref=e160]:
+        - tab "Latest" [selected] [ref=e163] [cursor=pointer]:
+          - generic [ref=e165]: Latest
+        - tab "Popular" [ref=e171] [cursor=pointer]:
+          - generic [ref=e173]: Popular
+        - tab "Oldest" [ref=e179] [cursor=pointer]:
+          - generic [ref=e181]: Oldest
+      - generic [ref=e185]:
+        - generic [ref=e189] [cursor=pointer]:
+          - link [ref=e190]:
+            - /url: /watch?v=uPIBS3w7BjM
+            - generic [ref=e197]: 0:50
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - 'heading "Excel Pivot Table: How to Show Exact Dates" [level=3] [ref=e201]':
+                - 'link "Excel Pivot Table: How to Show Exact Dates 50 seconds" [ref=e202]':
+                  - /url: /watch?v=uPIBS3w7BjM
+                  - text: "Excel Pivot Table: How to Show Exact Dates"
+              - group [ref=e205]:
+                - generic [ref=e206]: 69 views
+                - generic [ref=e207]: •
+                - generic "3 days ago" [ref=e208]
+            - button "More actions" [ref=e211]
+        - generic [ref=e220] [cursor=pointer]:
+          - link [ref=e221]:
+            - /url: /watch?v=gSYP3FhbvKA
+            - generic [ref=e228]: 1:00
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - 'heading "Excel Pivot Table: How to Rename Group" [level=3] [ref=e232]':
+                - 'link "Excel Pivot Table: How to Rename Group 1 minute" [ref=e233]':
+                  - /url: /watch?v=gSYP3FhbvKA
+                  - text: "Excel Pivot Table: How to Rename Group"
+              - group [ref=e236]:
+                - generic [ref=e237]: 77 views
+                - generic [ref=e238]: •
+                - generic "10 days ago" [ref=e239]
+            - button "More actions" [ref=e242]
+        - generic [ref=e251] [cursor=pointer]:
+          - link [ref=e252]:
+            - /url: /watch?v=69VNEXkUeys
+            - generic [ref=e259]: 1:30
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - 'heading "Excel Pivot Tables: How to Rename Empty Rows / Empty Columns | Hide Blank in Labels" [level=3] [ref=e263]':
+                - 'link "Excel Pivot Tables: How to Rename Empty Rows / Empty Columns | Hide Blank in Labels 1 minute, 30 seconds" [ref=e264]':
+                  - /url: /watch?v=69VNEXkUeys
+                  - text: "Excel Pivot Tables: How to Rename Empty Rows / Empty Columns | Hide Blank in Labels"
+              - group [ref=e267]:
+                - generic [ref=e268]: 160 views
+                - generic [ref=e269]: •
+                - generic "2 weeks ago" [ref=e270]
+            - button "More actions" [ref=e273]
+        - generic [ref=e282] [cursor=pointer]:
+          - link [ref=e283]:
+            - /url: /watch?v=SySmv1tLK3o
+            - generic [ref=e290]: 0:54
+          - generic [ref=e292]:
+            - generic [ref=e293]:
+              - 'heading "Excel Pivot Table: How to Rename Row Labels" [level=3] [ref=e294]':
+                - 'link "Excel Pivot Table: How to Rename Row Labels 54 seconds" [ref=e295]':
+                  - /url: /watch?v=SySmv1tLK3o
+                  - text: "Excel Pivot Table: How to Rename Row Labels"
+              - group [ref=e298]:
+                - generic [ref=e299]: 257 views
+                - generic [ref=e300]: •
+                - generic "3 weeks ago" [ref=e301]
+            - button "More actions" [ref=e304]
+        - generic [ref=e313] [cursor=pointer]:
+          - link [ref=e314]:
+            - /url: /watch?v=8_Ek9yRU8b0
+            - generic [ref=e321]: 0:46
+          - generic [ref=e323]:
+            - generic [ref=e324]:
+              - 'heading "Excel Pivot Table: How to Rename Grand Total" [level=3] [ref=e325]':
+                - 'link "Excel Pivot Table: How to Rename Grand Total 46 seconds" [ref=e326]':
+                  - /url: /watch?v=8_Ek9yRU8b0
+                  - text: "Excel Pivot Table: How to Rename Grand Total"
+              - group [ref=e329]:
+                - generic [ref=e330]: 131 views
+                - generic [ref=e331]: •
+                - generic "1 month ago" [ref=e332]
+            - button "More actions" [ref=e335]
+        - generic [ref=e344] [cursor=pointer]:
+          - link [ref=e345]:
+            - /url: /watch?v=dFjXPEjNk_Q
+            - generic [ref=e352]: 1:11
+          - generic [ref=e354]:
+            - generic [ref=e355]:
+              - 'heading "Excel Pivot Table: How to Rename Calculated Field" [level=3] [ref=e356]':
+                - 'link "Excel Pivot Table: How to Rename Calculated Field 1 minute, 11 seconds" [ref=e357]':
+                  - /url: /watch?v=dFjXPEjNk_Q
+                  - text: "Excel Pivot Table: How to Rename Calculated Field"
+              - group [ref=e360]:
+                - generic [ref=e361]: 149 views
+                - generic [ref=e362]: •
+                - generic "1 month ago" [ref=e363]
+            - button "More actions" [ref=e366]
+        - generic [ref=e375] [cursor=pointer]:
+          - link [ref=e376]:
+            - /url: /watch?v=09lSNbTBs8A&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e383]: 1:21
+          - generic [ref=e385]:
+            - generic [ref=e386]:
+              - 'heading "Google Sheet: Pivot Table Calculated Field Divide 2 Columns" [level=3] [ref=e387]':
+                - 'link "Google Sheet: Pivot Table Calculated Field Divide 2 Columns 1 minute, 21 seconds" [ref=e388]':
+                  - /url: /watch?v=09lSNbTBs8A&pp=0gcJCUELAYcqIYzv
+                  - text: "Google Sheet: Pivot Table Calculated Field Divide 2 Columns"
+              - group [ref=e391]:
+                - generic [ref=e392]: 312 views
+                - generic [ref=e393]: •
+                - generic "1 month ago" [ref=e394]
+            - button "More actions" [ref=e397]
+        - generic [ref=e406] [cursor=pointer]:
+          - link [ref=e407]:
+            - /url: /watch?v=vD5ID-CnplQ
+            - generic [ref=e414]: 1:34
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - 'heading "Google Sheets Pivot Table: How to Add a Top 10" [level=3] [ref=e418]':
+                - 'link "Google Sheets Pivot Table: How to Add a Top 10 1 minute, 34 seconds" [ref=e419]':
+                  - /url: /watch?v=vD5ID-CnplQ
+                  - text: "Google Sheets Pivot Table: How to Add a Top 10"
+              - group [ref=e422]:
+                - generic [ref=e423]: 332 views
+                - generic [ref=e424]: •
+                - generic "1 month ago" [ref=e425]
+            - button "More actions" [ref=e428]
+        - generic [ref=e437] [cursor=pointer]:
+          - link [ref=e438]:
+            - /url: /watch?v=4CAhTdQk-mA
+            - generic [ref=e445]: 1:04
+          - generic [ref=e447]:
+            - generic [ref=e448]:
+              - heading "How to Move a Sheet Position in Excel" [level=3] [ref=e449]:
+                - link "How to Move a Sheet Position in Excel 1 minute, 4 seconds" [ref=e450]:
+                  - /url: /watch?v=4CAhTdQk-mA
+                  - text: How to Move a Sheet Position in Excel
+              - group [ref=e453]:
+                - generic [ref=e454]: 152 views
+                - generic [ref=e455]: •
+                - generic "1 month ago" [ref=e456]
+            - button "More actions" [ref=e459]
+        - generic [ref=e468] [cursor=pointer]:
+          - link [ref=e469]:
+            - /url: /watch?v=y5iYhyDcCJA
+            - generic [ref=e476]: 1:07
+          - generic [ref=e478]:
+            - generic [ref=e479]:
+              - 'heading "Excel Pivot Table: How to Create a Pivot Table on Filtered Data" [level=3] [ref=e480]':
+                - 'link "Excel Pivot Table: How to Create a Pivot Table on Filtered Data 1 minute, 7 seconds" [ref=e481]':
+                  - /url: /watch?v=y5iYhyDcCJA
+                  - text: "Excel Pivot Table: How to Create a Pivot Table on Filtered Data"
+              - group [ref=e484]:
+                - generic [ref=e485]: 290 views
+                - generic [ref=e486]: •
+                - generic "2 months ago" [ref=e487]
+            - button "More actions" [ref=e490]
+        - generic [ref=e499] [cursor=pointer]:
+          - link [ref=e500]:
+            - /url: /watch?v=0azS0BKNRh0
+            - generic [ref=e507]: 1:35
+          - generic [ref=e509]:
+            - generic [ref=e510]:
+              - heading "Excel Pivot Table How to Filter Date Only Showing Month" [level=3] [ref=e511]:
+                - link "Excel Pivot Table How to Filter Date Only Showing Month 1 minute, 35 seconds" [ref=e512]:
+                  - /url: /watch?v=0azS0BKNRh0
+                  - text: Excel Pivot Table How to Filter Date Only Showing Month
+              - group [ref=e515]:
+                - generic [ref=e516]: 716 views
+                - generic [ref=e517]: •
+                - generic "2 months ago" [ref=e518]
+            - button "More actions" [ref=e521]
+        - generic [ref=e530] [cursor=pointer]:
+          - link [ref=e531]:
+            - /url: /watch?v=sLVKCd6FaFs
+            - generic [ref=e538]: 1:52
+          - generic [ref=e540]:
+            - generic [ref=e541]:
+              - 'heading "Excel Pivot Table: How to Add a Before Today Date Filter" [level=3] [ref=e542]':
+                - 'link "Excel Pivot Table: How to Add a Before Today Date Filter 1 minute, 52 seconds" [ref=e543]':
+                  - /url: /watch?v=sLVKCd6FaFs
+                  - text: "Excel Pivot Table: How to Add a Before Today Date Filter"
+              - group [ref=e546]:
+                - generic [ref=e547]: 282 views
+                - generic [ref=e548]: •
+                - generic "2 months ago" [ref=e549]
+            - button "More actions" [ref=e552]
+        - generic [ref=e561] [cursor=pointer]:
+          - link [ref=e562]:
+            - /url: /watch?v=XjnT3b_3R7M
+            - generic [ref=e569]: 1:22
+          - generic [ref=e571]:
+            - generic [ref=e572]:
+              - 'heading "Excel Pivot Table: How to Duplicate or Make Copies of Your Pivot Table" [level=3] [ref=e573]':
+                - 'link "Excel Pivot Table: How to Duplicate or Make Copies of Your Pivot Table 1 minute, 22 seconds" [ref=e574]':
+                  - /url: /watch?v=XjnT3b_3R7M
+                  - text: "Excel Pivot Table: How to Duplicate or Make Copies of Your Pivot Table"
+              - group [ref=e577]:
+                - generic [ref=e578]: 331 views
+                - generic [ref=e579]: •
+                - generic "2 months ago" [ref=e580]
+            - button "More actions" [ref=e583]
+        - generic [ref=e592] [cursor=pointer]:
+          - link [ref=e593]:
+            - /url: /watch?v=4sGihTQGrvI
+            - generic [ref=e600]: 0:55
+          - generic [ref=e602]:
+            - generic [ref=e603]:
+              - heading "How to Hide Multiple Columns at Once in Excel" [level=3] [ref=e604]:
+                - link "How to Hide Multiple Columns at Once in Excel 55 seconds" [ref=e605]:
+                  - /url: /watch?v=4sGihTQGrvI
+                  - text: How to Hide Multiple Columns at Once in Excel
+              - group [ref=e608]:
+                - generic [ref=e609]: 261 views
+                - generic [ref=e610]: •
+                - generic "3 months ago" [ref=e611]
+            - button "More actions" [ref=e614]
+        - generic [ref=e623] [cursor=pointer]:
+          - link [ref=e624]:
+            - /url: /watch?v=93_aHHBxN1w
+            - generic [ref=e631]: 0:52
+          - generic [ref=e633]:
+            - generic [ref=e634]:
+              - heading "How to Quickly Navigate Tabs in Excel" [level=3] [ref=e635]:
+                - link "How to Quickly Navigate Tabs in Excel 52 seconds" [ref=e636]:
+                  - /url: /watch?v=93_aHHBxN1w
+                  - text: How to Quickly Navigate Tabs in Excel
+              - group [ref=e639]:
+                - generic [ref=e640]: 229 views
+                - generic [ref=e641]: •
+                - generic "3 months ago" [ref=e642]
+            - button "More actions" [ref=e645]
+        - generic [ref=e654] [cursor=pointer]:
+          - link [ref=e655]:
+            - /url: /watch?v=m-MCvbj80to
+            - generic [ref=e662]: 0:44
+          - generic [ref=e664]:
+            - generic [ref=e665]:
+              - heading "How to Unhide a Sheet in Excel" [level=3] [ref=e666]:
+                - link "How to Unhide a Sheet in Excel 44 seconds" [ref=e667]:
+                  - /url: /watch?v=m-MCvbj80to
+                  - text: How to Unhide a Sheet in Excel
+              - group [ref=e670]:
+                - generic [ref=e671]: 386 views
+                - generic [ref=e672]: •
+                - generic "3 months ago" [ref=e673]
+            - button "More actions" [ref=e676]
+        - generic [ref=e685] [cursor=pointer]:
+          - link [ref=e686]:
+            - /url: /watch?v=rUwPwZLhz90
+            - generic [ref=e693]: 1:13
+          - generic [ref=e695]:
+            - generic [ref=e696]:
+              - 'heading "Excel Pivot Table: How to Fix Pivot Table Report Cannot Overlap Another Pivot Error" [level=3] [ref=e697]':
+                - 'link "Excel Pivot Table: How to Fix Pivot Table Report Cannot Overlap Another Pivot Error 1 minute, 13 seconds" [ref=e698]':
+                  - /url: /watch?v=rUwPwZLhz90
+                  - text: "Excel Pivot Table: How to Fix Pivot Table Report Cannot Overlap Another Pivot Error"
+              - group [ref=e701]:
+                - generic [ref=e702]: 1.2K views
+                - generic [ref=e703]: •
+                - generic "3 months ago" [ref=e704]
+            - button "More actions" [ref=e707]
+        - generic [ref=e716] [cursor=pointer]:
+          - link [ref=e717]:
+            - /url: /watch?v=4hPWCDd45z4
+            - generic [ref=e724]: 1:13
+          - generic [ref=e726]:
+            - generic [ref=e727]:
+              - 'heading "Excel Pivot Table: How to Create a Pivot Table From Another Sheet" [level=3] [ref=e728]':
+                - 'link "Excel Pivot Table: How to Create a Pivot Table From Another Sheet 1 minute, 13 seconds" [ref=e729]':
+                  - /url: /watch?v=4hPWCDd45z4
+                  - text: "Excel Pivot Table: How to Create a Pivot Table From Another Sheet"
+              - group [ref=e732]:
+                - generic [ref=e733]: 485 views
+                - generic [ref=e734]: •
+                - generic "4 months ago" [ref=e735]
+            - button "More actions" [ref=e738]
+        - generic [ref=e747] [cursor=pointer]:
+          - link [ref=e748]:
+            - /url: /watch?v=3Zni9rpS3VU
+            - generic [ref=e755]: 1:17
+          - generic [ref=e757]:
+            - generic [ref=e758]:
+              - 'heading "Excel Pivot Table: How to Fix Field Name Already Exists Error" [level=3] [ref=e759]':
+                - 'link "Excel Pivot Table: How to Fix Field Name Already Exists Error 1 minute, 17 seconds" [ref=e760]':
+                  - /url: /watch?v=3Zni9rpS3VU
+                  - text: "Excel Pivot Table: How to Fix Field Name Already Exists Error"
+              - group [ref=e763]:
+                - generic [ref=e764]: 290 views
+                - generic [ref=e765]: •
+                - generic "4 months ago" [ref=e766]
+            - button "More actions" [ref=e769]
+        - generic [ref=e778] [cursor=pointer]:
+          - link [ref=e779]:
+            - /url: /watch?v=gVsIdSIpwhw
+            - generic [ref=e786]: 1:39
+          - generic [ref=e788]:
+            - generic [ref=e789]:
+              - 'heading "Excel Pivot Table: How to Create a Pivot Table and Chart" [level=3] [ref=e790]':
+                - 'link "Excel Pivot Table: How to Create a Pivot Table and Chart 1 minute, 39 seconds" [ref=e791]':
+                  - /url: /watch?v=gVsIdSIpwhw
+                  - text: "Excel Pivot Table: How to Create a Pivot Table and Chart"
+              - group [ref=e794]:
+                - generic [ref=e795]: 222 views
+                - generic [ref=e796]: •
+                - generic "4 months ago" [ref=e797]
+            - button "More actions" [ref=e800]
+        - generic [ref=e809] [cursor=pointer]:
+          - link [ref=e810]:
+            - /url: /watch?v=wIfjmoZwAso&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e817]: 1:17
+          - generic [ref=e819]:
+            - generic [ref=e820]:
+              - 'heading "Excel Pivot Table: How to Show Both Count and Percentage" [level=3] [ref=e821]':
+                - 'link "Excel Pivot Table: How to Show Both Count and Percentage 1 minute, 17 seconds" [ref=e822]':
+                  - /url: /watch?v=wIfjmoZwAso&pp=0gcJCUELAYcqIYzv
+                  - text: "Excel Pivot Table: How to Show Both Count and Percentage"
+              - group [ref=e825]:
+                - generic [ref=e826]: 1K views
+                - generic [ref=e827]: •
+                - generic "4 months ago" [ref=e828]
+            - button "More actions" [ref=e831]
+        - generic [ref=e840] [cursor=pointer]:
+          - link [ref=e841]:
+            - /url: /watch?v=ha9mZWgiGFY
+            - generic [ref=e848]: 1:03
+          - generic [ref=e850]:
+            - generic [ref=e851]:
+              - heading "How to Hide Multiple Rows at Once in Excel" [level=3] [ref=e852]:
+                - link "How to Hide Multiple Rows at Once in Excel 1 minute, 3 seconds" [ref=e853]:
+                  - /url: /watch?v=ha9mZWgiGFY
+                  - text: How to Hide Multiple Rows at Once in Excel
+              - group [ref=e856]:
+                - generic [ref=e857]: 447 views
+                - generic [ref=e858]: •
+                - generic "4 months ago" [ref=e859]
+            - button "More actions" [ref=e862]
+        - generic [ref=e871] [cursor=pointer]:
+          - link [ref=e872]:
+            - /url: /watch?v=p1X1JoKTO1E&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e879]: 1:17
+          - generic [ref=e881]:
+            - generic [ref=e882]:
+              - 'heading "Excel Pivot Table: How to Count How Many Times a Value Occurs" [level=3] [ref=e883]':
+                - 'link "Excel Pivot Table: How to Count How Many Times a Value Occurs 1 minute, 17 seconds" [ref=e884]':
+                  - /url: /watch?v=p1X1JoKTO1E&pp=0gcJCUELAYcqIYzv
+                  - text: "Excel Pivot Table: How to Count How Many Times a Value Occurs"
+              - group [ref=e887]:
+                - generic [ref=e888]: 2.8K views
+                - generic [ref=e889]: •
+                - generic "5 months ago" [ref=e890]
+            - button "More actions" [ref=e893]
+        - generic [ref=e902] [cursor=pointer]:
+          - link [ref=e903]:
+            - /url: /watch?v=944eVxeyWdw
+            - generic [ref=e910]: 0:45
+          - generic [ref=e912]:
+            - generic [ref=e913]:
+              - heading "How to Hide Multiple Sheets at Once in Excel" [level=3] [ref=e914]:
+                - link "How to Hide Multiple Sheets at Once in Excel 45 seconds" [ref=e915]:
+                  - /url: /watch?v=944eVxeyWdw
+                  - text: How to Hide Multiple Sheets at Once in Excel
+              - group [ref=e918]:
+                - generic [ref=e919]: 385 views
+                - generic [ref=e920]: •
+                - generic "5 months ago" [ref=e921]
+            - button "More actions" [ref=e924]
+        - generic [ref=e933] [cursor=pointer]:
+          - link [ref=e934]:
+            - /url: /watch?v=KPzBnxQ-AaI
+            - generic [ref=e941]: 1:02
+          - generic [ref=e943]:
+            - generic [ref=e944]:
+              - heading "How To Duplicate a Sheet in Excel" [level=3] [ref=e945]:
+                - link "How To Duplicate a Sheet in Excel 1 minute, 2 seconds" [ref=e946]:
+                  - /url: /watch?v=KPzBnxQ-AaI
+                  - text: How To Duplicate a Sheet in Excel
+              - group [ref=e949]:
+                - generic [ref=e950]: 783 views
+                - generic [ref=e951]: •
+                - generic "5 months ago" [ref=e952]
+            - button "More actions" [ref=e955]
+        - generic [ref=e964] [cursor=pointer]:
+          - link [ref=e965]:
+            - /url: /watch?v=Joxgh1BONKA
+            - generic [ref=e972]: 0:45
+          - generic [ref=e974]:
+            - generic [ref=e975]:
+              - heading "Excel Pivot Tables How to Fill or Replace Blank Cells" [level=3] [ref=e976]:
+                - link "Excel Pivot Tables How to Fill or Replace Blank Cells 45 seconds" [ref=e977]:
+                  - /url: /watch?v=Joxgh1BONKA
+                  - text: Excel Pivot Tables How to Fill or Replace Blank Cells
+              - group [ref=e980]:
+                - generic [ref=e981]: 861 views
+                - generic [ref=e982]: •
+                - generic "6 months ago" [ref=e983]
+            - button "More actions" [ref=e986]
+        - generic [ref=e995] [cursor=pointer]:
+          - link [ref=e996]:
+            - /url: /watch?v=0gJxPg2lyjE&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1003]: 1:09
+          - generic [ref=e1005]:
+            - generic [ref=e1006]:
+              - 'heading "Excel Pivot Table: How to group Columns, Rows and Fields" [level=3] [ref=e1007]':
+                - 'link "Excel Pivot Table: How to group Columns, Rows and Fields 1 minute, 9 seconds" [ref=e1008]':
+                  - /url: /watch?v=0gJxPg2lyjE&pp=0gcJCUELAYcqIYzv
+                  - text: "Excel Pivot Table: How to group Columns, Rows and Fields"
+              - group [ref=e1011]:
+                - generic [ref=e1012]: 825 views
+                - generic [ref=e1013]: •
+                - generic "6 months ago" [ref=e1014]
+            - button "More actions" [ref=e1017]
+        - generic [ref=e1026] [cursor=pointer]:
+          - link [ref=e1027]:
+            - /url: /watch?v=r3z0L06wfMc
+            - generic [ref=e1034]: 0:54
+          - generic [ref=e1036]:
+            - generic [ref=e1037]:
+              - heading "Excel Pivot Tables How to Make Format Stick on Refresh" [level=3] [ref=e1038]:
+                - link "Excel Pivot Tables How to Make Format Stick on Refresh 54 seconds" [ref=e1039]:
+                  - /url: /watch?v=r3z0L06wfMc
+                  - text: Excel Pivot Tables How to Make Format Stick on Refresh
+              - group [ref=e1042]:
+                - generic [ref=e1043]: 414 views
+                - generic [ref=e1044]: •
+                - generic "6 months ago" [ref=e1045]
+            - button "More actions" [ref=e1048]
+        - generic [ref=e1057] [cursor=pointer]:
+          - link [ref=e1058]:
+            - /url: /watch?v=MZv2TC2COSM
+            - generic [ref=e1065]: 0:49
+          - generic [ref=e1067]:
+            - generic [ref=e1068]:
+              - 'heading "Excel Pivot Table: How to Delete Group Field" [level=3] [ref=e1069]':
+                - 'link "Excel Pivot Table: How to Delete Group Field 49 seconds" [ref=e1070]':
+                  - /url: /watch?v=MZv2TC2COSM
+                  - text: "Excel Pivot Table: How to Delete Group Field"
+              - group [ref=e1073]:
+                - generic [ref=e1074]: 358 views
+                - generic [ref=e1075]: •
+                - generic "6 months ago" [ref=e1076]
+            - button "More actions" [ref=e1079]
+        - generic [ref=e1088] [cursor=pointer]:
+          - link [ref=e1089]:
+            - /url: /watch?v=tDbaWbuz0Iw
+            - generic [ref=e1096]: 0:55
+          - generic [ref=e1098]:
+            - generic [ref=e1099]:
+              - heading "Excel Pivot Table How to Turn Off GETPIVOTDATA" [level=3] [ref=e1100]:
+                - link "Excel Pivot Table How to Turn Off GETPIVOTDATA 55 seconds" [ref=e1101]:
+                  - /url: /watch?v=tDbaWbuz0Iw
+                  - text: Excel Pivot Table How to Turn Off GETPIVOTDATA
+              - group [ref=e1104]:
+                - generic [ref=e1105]: 406 views
+                - generic [ref=e1106]: •
+                - generic "7 months ago" [ref=e1107]
+            - button "More actions" [ref=e1110]

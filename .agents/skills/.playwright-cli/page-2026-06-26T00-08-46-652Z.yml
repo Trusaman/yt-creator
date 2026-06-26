@@ -1,0 +1,269 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - button "Guide" [active] [ref=e9] [cursor=pointer]
+          - generic [ref=e11]:
+            - link "YouTube Home" [ref=e12] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e16]: VN
+          - button "Skip navigation" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]: Skip navigation
+        - generic [ref=e25]:
+          - search [ref=e26]:
+            - generic [ref=e28]:
+              - generic [ref=e29]:
+                - combobox "Search" [expanded] [ref=e31]: excel
+                - button "Clear search query" [ref=e33] [cursor=pointer]
+              - button "Search" [ref=e38] [cursor=pointer]
+          - generic [ref=e41]:
+            - button "Search with your voice" [ref=e43] [cursor=pointer]
+            - tooltip "tooltip"
+        - generic [ref=e50]:
+          - button "Settings" [ref=e55] [cursor=pointer]
+          - link "Sign in" [ref=e59] [cursor=pointer]:
+            - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253Dexcel&hl=en&ec=65620
+            - generic [ref=e62]: Sign in
+    - navigation [ref=e66]
+    - main [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e71]:
+          - tablist [ref=e76]:
+            - tab "All" [selected] [ref=e80] [cursor=pointer]:
+              - generic [ref=e82]: All
+            - tab "Shorts" [ref=e89] [cursor=pointer]:
+              - generic [ref=e91]: Shorts
+            - tab "Unwatched" [ref=e98] [cursor=pointer]:
+              - generic [ref=e100]: Unwatched
+            - tab "Watched" [ref=e107] [cursor=pointer]:
+              - generic [ref=e109]: Watched
+            - tab "Videos" [ref=e116] [cursor=pointer]:
+              - generic [ref=e118]: Videos
+            - tab "Recently uploaded" [ref=e125] [cursor=pointer]:
+              - generic [ref=e127]: Recently uploaded
+            - tab "Live" [ref=e134] [cursor=pointer]:
+              - generic [ref=e136]: Live
+          - generic [ref=e141]:
+            - button "Search filters" [ref=e143] [cursor=pointer]:
+              - generic [ref=e144]: Filters
+            - tooltip "tooltip"
+        - generic [ref=e155]:
+          - generic [ref=e164] [cursor=pointer]:
+            - link [ref=e165]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdBxcC8M9at6XFpKqvcAPrqnJ4QLu8fPyhwGAnrqWrBWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABi-KKoAGoAwTIAwqqBLgCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatmBlYoshJmiizGinjvVmByn9dexssRwXtpKrS5QKmMG6Cfjierf3XkbQqH5Nu137mHfmsoq6VirmxlMJTqgy22mJ9vHJglMUXVALAwQfXaQYhDa0ImNUiY7EySD31mz9Lv9eLaTArHUcbB3LqiAWepY3lVpIFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkblctM2QzMmFrqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY6LWQy86jlQNgAZoJQWh0dHBzOi8vd3d3LmFkb2JlLmNvbS92bl9lbi9lZHVjYXRpb24vc3R1ZGVudHMvY3JlYXRpdmVjbG91ZC5odG1ssQkeM7aUd0dB8sgJF8gJjwHICcIByAmXAroLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMJdml0cGV6YWFh0AsS4AsBogw7KgoKCI7fsQKV4rECYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAZoNARKqDQJWTsgNAdINwQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlucVdONVZhb0FvdUE4T0FDc0FLZjFMM29BMEE3RUpmbnVnSHpzTGhyWWd4ZVVTMGFIRDBhSzdMZjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JFV3RtUUx3ZXF6UUdZQzNxN1I2X2s1bXpZSV9VU1VmSDBTU01ZOThCV0hRdDJqRTNKSlRWSE1ZdWMzYW5kRFl5ejNuU0lpeVZvWHZBd3FBO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL3ZuX2VuL2VkdWNhdGlvbi9zdHVkZW50cy9jcmVhdGl2ZWNsb3VkLmh0bWw_c2RpZD1DWlk3MU1aUyZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBOyq_AiuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYASAAEgK77PD_BwE&num=1&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2v9OLCPSFdGVZPaL_L5Hvb0Iycyw&ctype=110&video_id=ldnW-3d32ak&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e170]
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - generic [ref=e178]:
+                  - link "Explore your creative universe with the Adobe Creative Cloud Pro." [ref=e181]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdBxcC8M9at6XFpKqvcAPrqnJ4QLu8fPyhwGAnrqWrBWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABi-KKoAGoAwTIAwqqBLgCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatmBlYoshJmiizGinjvVmByn9dexssRwXtpKrS5QKmMG6Cfjierf3XkbQqH5Nu137mHfmsoq6VirmxlMJTqgy22mJ9vHJglMUXVALAwQfXaQYhDa0ImNUiY7EySD31mz9Lv9eLaTArHUcbB3LqiAWepY3lVpIFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkblctM2QzMmFrqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY6LWQy86jlQNgAZoJQWh0dHBzOi8vd3d3LmFkb2JlLmNvbS92bl9lbi9lZHVjYXRpb24vc3R1ZGVudHMvY3JlYXRpdmVjbG91ZC5odG1ssQkeM7aUd0dB8sgJF8gJjwHICcIByAmXAroLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMJdml0cGV6YWFh0AsS4AsBogw7KgoKCI7fsQKV4rECYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAZoNARKqDQJWTsgNAdINwQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlucVdONVZhb0FvdUE4T0FDc0FLZjFMM29BMEE3RUpmbnVnSHpzTGhyWWd4ZVVTMGFIRDBhSzdMZjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JFV3RtUUx3ZXF6UUdZQzNxN1I2X2s1bXpZSV9VU1VmSDBTU01ZOThCV0hRdDJqRTNKSlRWSE1ZdWMzYW5kRFl5ejNuU0lpeVZvWHZBd3FBO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL3ZuX2VuL2VkdWNhdGlvbi9zdHVkZW50cy9jcmVhdGl2ZWNsb3VkLmh0bWw_c2RpZD1DWlk3MU1aUyZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBOyq_AiuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYASAAEgK77PD_BwE&num=1&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2v9OLCPSFdGVZPaL_L5Hvb0Iycyw&ctype=110&video_id=ldnW-3d32ak&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - link "Follow your imagination anywhere - make videos, animations, and more." [ref=e184]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdBxcC8M9at6XFpKqvcAPrqnJ4QLu8fPyhwGAnrqWrBWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABi-KKoAGoAwTIAwqqBLgCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatmBlYoshJmiizGinjvVmByn9dexssRwXtpKrS5QKmMG6Cfjierf3XkbQqH5Nu137mHfmsoq6VirmxlMJTqgy22mJ9vHJglMUXVALAwQfXaQYhDa0ImNUiY7EySD31mz9Lv9eLaTArHUcbB3LqiAWepY3lVpIFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkblctM2QzMmFrqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY6LWQy86jlQNgAZoJQWh0dHBzOi8vd3d3LmFkb2JlLmNvbS92bl9lbi9lZHVjYXRpb24vc3R1ZGVudHMvY3JlYXRpdmVjbG91ZC5odG1ssQkeM7aUd0dB8sgJF8gJjwHICcIByAmXAroLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMJdml0cGV6YWFh0AsS4AsBogw7KgoKCI7fsQKV4rECYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAZoNARKqDQJWTsgNAdINwQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlucVdONVZhb0FvdUE4T0FDc0FLZjFMM29BMEE3RUpmbnVnSHpzTGhyWWd4ZVVTMGFIRDBhSzdMZjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JFV3RtUUx3ZXF6UUdZQzNxN1I2X2s1bXpZSV9VU1VmSDBTU01ZOThCV0hRdDJqRTNKSlRWSE1ZdWMzYW5kRFl5ejNuU0lpeVZvWHZBd3FBO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL3ZuX2VuL2VkdWNhdGlvbi9zdHVkZW50cy9jcmVhdGl2ZWNsb3VkLmh0bWw_c2RpZD1DWlk3MU1aUyZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBOyq_AiuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYASAAEgK77PD_BwE&num=1&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2v9OLCPSFdGVZPaL_L5Hvb0Iycyw&ctype=110&video_id=ldnW-3d32ak&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e185]:
+                    - button "Adobe Creative Cloud Media" [ref=e189]
+                    - generic [ref=e193]:
+                      - generic [ref=e194]: Sponsored
+                      - text: ·
+                    - generic [ref=e196]: adobe.com
+                - button "My Ad Center" [ref=e199]
+              - generic [ref=e207]:
+                - link "Watch" [ref=e210]:
+                  - /url: /watch?v=ldnW-3d32ak
+                  - generic [ref=e211]: Watch
+                - link "Learn more" [ref=e217]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdBxcC8M9at6XFpKqvcAPrqnJ4QLu8fPyhwGAnrqWrBWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABi-KKoAGoAwTIAwqqBLgCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatmBlYoshJmiizGinjvVmByn9dexssRwXtpKrS5QKmMG6Cfjierf3XkbQqH5Nu137mHfmsoq6VirmxlMJTqgy22mJ9vHJglMUXVALAwQfXaQYhDa0ImNUiY7EySD31mz9Lv9eLaTArHUcbB3LqiAWepY3lVpIFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkblctM2QzMmFrqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY6LWQy86jlQNgAZoJQWh0dHBzOi8vd3d3LmFkb2JlLmNvbS92bl9lbi9lZHVjYXRpb24vc3R1ZGVudHMvY3JlYXRpdmVjbG91ZC5odG1ssQkeM7aUd0dB8sgJF8gJjwHICcIByAmXAroLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMJdml0cGV6YWFh0AsS4AsBogw7KgoKCI7fsQKV4rECYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAZoNARKqDQJWTsgNAdINwQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlucVdONVZhb0FvdUE4T0FDc0FLZjFMM29BMEE3RUpmbnVnSHpzTGhyWWd4ZVVTMGFIRDBhSzdMZjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JFV3RtUUx3ZXF6UUdZQzNxN1I2X2s1bXpZSV9VU1VmSDBTU01ZOThCV0hRdDJqRTNKSlRWSE1ZdWMzYW5kRFl5ejNuU0lpeVZvWHZBd3FBO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL3ZuX2VuL2VkdWNhdGlvbi9zdHVkZW50cy9jcmVhdGl2ZWNsb3VkLmh0bWw_c2RpZD1DWlk3MU1aUyZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBOyq_AiuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYASAAEgK77PD_BwE&num=1&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2v9OLCPSFdGVZPaL_L5Hvb0Iycyw&ctype=110&video_id=ldnW-3d32ak&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e218]: Learn more
+          - generic [ref=e223]:
+            - link [ref=e225] [cursor=pointer]:
+              - /url: /watch?v=pCJ15nGFgVg&pp=ygUFZXhjZWw%3D
+              - img [ref=e227]
+              - img [ref=e230]:
+                - generic [ref=e231]: 10:59:43
+              - generic:
+                - generic: Now playing
+                - generic:
+                  - img
+            - generic [ref=e232] [cursor=pointer]:
+              - generic [ref=e233]:
+                - heading "Excel for Data Analytics - Full Course for Beginners 10 hours, 59 minutes" [level=3] [ref=e235]:
+                  - link "Excel for Data Analytics - Full Course for Beginners 10 hours, 59 minutes" [ref=e236]:
+                    - /url: /watch?v=pCJ15nGFgVg&pp=ygUFZXhjZWw%3D
+                    - text: Excel for Data Analytics - Full Course for Beginners
+                - generic [ref=e239]:
+                  - generic [ref=e240]: 3M views
+                  - generic [ref=e241]: •1 year ago
+              - generic [ref=e242]:
+                - link "Go to channel Luke Barousse" [ref=e243]:
+                  - /url: /@LukeBarousse
+                - generic [ref=e245]:
+                  - link "Luke Barousse" [ref=e249]:
+                    - /url: /@LukeBarousse
+                  - img "Verified" [ref=e254]
+              - generic [ref=e256]:
+                - text: "FREE Course Files & Projects https://lukeb.co/excel_files Supporter Access: Problems, Certificate, & More ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e261]:
+                - generic [ref=e262]: 4K
+              - generic [ref=e265]:
+                - generic [ref=e266]:
+                  - generic [ref=e270]: 42 chapters
+                  - 'button "Welcome | What is Excel? | About Course | Excel Install | Worksheets | Workbooks | Ribbon | Formulas Intro | Function Intro | Logical Functions | Math Functions | Statistical Functions | Array Formulas | Lookup Function | Text Functions | Date and Time Functions | Charts Intro | Charts Advanced | Charts Statistics | Sparklines | Tables | Formatting | Collaboration | Project #1: Build Dashboard | Project #1: Share Projects | PivotTable Intro | PivotTable Advanced | PivotCharts | Analysis Add-ins | Data Tables | Analysis ToolPak | Power Query Intro | Power Query Editor | Advanced Transformations | Append vs Merge | M Language | Power Pivot Intro | Power Pivot Window | DAX Intro | DAX Advanced | Project #2: Share w/ Git & GitHub | Project #2: Document w/ README.md" [ref=e271]'
+                - button "More" [ref=e276]
+          - generic [ref=e283]:
+            - link [ref=e285] [cursor=pointer]:
+              - /url: /watch?v=rro5t8eHXaY&pp=ygUFZXhjZWw%3D
+              - img [ref=e287]
+              - img [ref=e290]:
+                - generic [ref=e291]: 4:28:38
+              - generic:
+                - generic: Now playing
+                - generic:
+                  - img
+            - generic [ref=e292] [cursor=pointer]:
+              - generic [ref=e293]:
+                - heading "Excel Full Course Tutorial (4+ Hours) 4 hours, 28 minutes" [level=3] [ref=e295]:
+                  - link "Excel Full Course Tutorial (4+ Hours) 4 hours, 28 minutes" [ref=e296]:
+                    - /url: /watch?v=rro5t8eHXaY&pp=ygUFZXhjZWw%3D
+                    - text: Excel Full Course Tutorial (4+ Hours)
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 1M views
+                  - generic [ref=e301]: •2 years ago
+              - generic [ref=e302]:
+                - link "Go to channel Learn Skills Daily" [ref=e303]:
+                  - /url: /@learnskillsdaily
+                - generic [ref=e305]:
+                  - link "Learn Skills Daily" [ref=e309]:
+                    - /url: /@learnskillsdaily
+                  - img "Verified" [ref=e314]
+              - generic [ref=e316]:
+                - generic [ref=e317]: Excel Full Course Tutorial (4+ Hours) Get Ad-Free Training by becoming a member today!
+                - tooltip "tooltip"
+              - generic [ref=e319]:
+                - img "Closed captions" [ref=e322]:
+                  - generic [ref=e323]: CC
+                - img "Beginner" [ref=e326]:
+                  - generic [ref=e327]: Beginner
+              - generic [ref=e330]:
+                - generic [ref=e331]:
+                  - generic [ref=e335]: 61 chapters
+                  - button [ref=e336]
+                - button "More" [ref=e341]
+          - generic [ref=e355] [cursor=pointer]:
+            - link [ref=e356]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4STEC8M9at6XFpKqvcAPrqnJ4QLZqfy5hwGbuIWRxRSwkB8QAiAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABvq--tgKpAlpMP0ER48Q9qAMEyAMKqgSgAk_QOOe17O5MNKWeqaKEemwANX_meBNlkYOGuMOU1txmAQ5pr0mhc0FZztUiDYhVcES3M8WYtukMxW9Nihbp0Fcnt1gtpatmBBhVOoNZ_XHEO2JcXkm_HZOfSRYq35fTUWRrkN2TUUeXU3I45JBs3yy8YYHKU3efNzRLnq_S1drgHSDghOMaRgW9lgbxeAZk54q1P9QyVxIKM7MX-TZQgv0OzlL8C3v5urO3KHvoqmw48zRgFbNHTO_ZLEfFkSqur6p3cUatqeiGdoS2rYAZwzwKmFIesE2KQaVD4zmyo27zxKf9VlMLLaLxlqHKz4asDdXE_UkhhdtoPTiC0ub5JtFE4d8rayVIdyvAtsFA9GzasCQ-elLtK_Ev0FPeqoxosYgFkPyVp1WSBQgIE3jl6LjfAaAGoQGAB6rQwckBkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAttbFJkaFEyeldjUagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWOi1kMvOo5UDYAGaCURodHRwczovL2dpYWNhdGxvaS52bi9jaHVvbmctdHJpbmgtYmktbWF0LWRhdS10dS1oYW5nLWhvYS1wcm9uZXcteW91L7EJxftmE0UEiB3ICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMJdml0cGV6YWFh0AsSogwnKgoKCI7fsQKV4rECahQKEmNvbS5nY2wubmV3dHJhZGluZ3gAiAEA0gwCEAGaDQESqg0CVk7IDQHSDZIBaHR0cHM6Ly9naWFjYXRsb2kudm4vY2h1b25nLXRyaW5oLWJpLW1hdC1kYXUtdHUtaGFuZy1ob2EtcHJvbmV3LXlvdS8_bGVhZHNvdXJjZT0yJnV0bV9zb3VyY2U9UHJvLVAtTUJMLVRIQiZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4OTkxNjI2NDC4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXCwFiEPUBt-G6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAiAAEgJcffD_BwE&num=2&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_0aTtOl0bsiQDnbHRCTLa7ydhIzEw&ctype=110&video_id=mlRdhQ2zWcQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e361]
+            - generic [ref=e367]:
+              - generic [ref=e368]:
+                - generic [ref=e369]:
+                  - link "Bí mật Đầu tư Hàng hoá giúp bạn thành lập thói quen và chiến lược giao dịch đúng đắn" [ref=e372]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4STEC8M9at6XFpKqvcAPrqnJ4QLZqfy5hwGbuIWRxRSwkB8QAiAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABvq--tgKpAlpMP0ER48Q9qAMEyAMKqgSgAk_QOOe17O5MNKWeqaKEemwANX_meBNlkYOGuMOU1txmAQ5pr0mhc0FZztUiDYhVcES3M8WYtukMxW9Nihbp0Fcnt1gtpatmBBhVOoNZ_XHEO2JcXkm_HZOfSRYq35fTUWRrkN2TUUeXU3I45JBs3yy8YYHKU3efNzRLnq_S1drgHSDghOMaRgW9lgbxeAZk54q1P9QyVxIKM7MX-TZQgv0OzlL8C3v5urO3KHvoqmw48zRgFbNHTO_ZLEfFkSqur6p3cUatqeiGdoS2rYAZwzwKmFIesE2KQaVD4zmyo27zxKf9VlMLLaLxlqHKz4asDdXE_UkhhdtoPTiC0ub5JtFE4d8rayVIdyvAtsFA9GzasCQ-elLtK_Ev0FPeqoxosYgFkPyVp1WSBQgIE3jl6LjfAaAGoQGAB6rQwckBkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAttbFJkaFEyeldjUagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWOi1kMvOo5UDYAGaCURodHRwczovL2dpYWNhdGxvaS52bi9jaHVvbmctdHJpbmgtYmktbWF0LWRhdS10dS1oYW5nLWhvYS1wcm9uZXcteW91L7EJxftmE0UEiB3ICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMJdml0cGV6YWFh0AsSogwnKgoKCI7fsQKV4rECahQKEmNvbS5nY2wubmV3dHJhZGluZ3gAiAEA0gwCEAGaDQESqg0CVk7IDQHSDZIBaHR0cHM6Ly9naWFjYXRsb2kudm4vY2h1b25nLXRyaW5oLWJpLW1hdC1kYXUtdHUtaGFuZy1ob2EtcHJvbmV3LXlvdS8_bGVhZHNvdXJjZT0yJnV0bV9zb3VyY2U9UHJvLVAtTUJMLVRIQiZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4OTkxNjI2NDC4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXCwFiEPUBt-G6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAiAAEgJcffD_BwE&num=2&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_0aTtOl0bsiQDnbHRCTLa7ydhIzEw&ctype=110&video_id=mlRdhQ2zWcQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - link "Bí mật Đầu tư Hàng hoá giúp bạn thành lập thói quen và chiến lược giao dịch đúng đắn" [ref=e375]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4STEC8M9at6XFpKqvcAPrqnJ4QLZqfy5hwGbuIWRxRSwkB8QAiAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABvq--tgKpAlpMP0ER48Q9qAMEyAMKqgSgAk_QOOe17O5MNKWeqaKEemwANX_meBNlkYOGuMOU1txmAQ5pr0mhc0FZztUiDYhVcES3M8WYtukMxW9Nihbp0Fcnt1gtpatmBBhVOoNZ_XHEO2JcXkm_HZOfSRYq35fTUWRrkN2TUUeXU3I45JBs3yy8YYHKU3efNzRLnq_S1drgHSDghOMaRgW9lgbxeAZk54q1P9QyVxIKM7MX-TZQgv0OzlL8C3v5urO3KHvoqmw48zRgFbNHTO_ZLEfFkSqur6p3cUatqeiGdoS2rYAZwzwKmFIesE2KQaVD4zmyo27zxKf9VlMLLaLxlqHKz4asDdXE_UkhhdtoPTiC0ub5JtFE4d8rayVIdyvAtsFA9GzasCQ-elLtK_Ev0FPeqoxosYgFkPyVp1WSBQgIE3jl6LjfAaAGoQGAB6rQwckBkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAttbFJkaFEyeldjUagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWOi1kMvOo5UDYAGaCURodHRwczovL2dpYWNhdGxvaS52bi9jaHVvbmctdHJpbmgtYmktbWF0LWRhdS10dS1oYW5nLWhvYS1wcm9uZXcteW91L7EJxftmE0UEiB3ICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMJdml0cGV6YWFh0AsSogwnKgoKCI7fsQKV4rECahQKEmNvbS5nY2wubmV3dHJhZGluZ3gAiAEA0gwCEAGaDQESqg0CVk7IDQHSDZIBaHR0cHM6Ly9naWFjYXRsb2kudm4vY2h1b25nLXRyaW5oLWJpLW1hdC1kYXUtdHUtaGFuZy1ob2EtcHJvbmV3LXlvdS8_bGVhZHNvdXJjZT0yJnV0bV9zb3VyY2U9UHJvLVAtTUJMLVRIQiZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4OTkxNjI2NDC4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXCwFiEPUBt-G6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAiAAEgJcffD_BwE&num=2&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_0aTtOl0bsiQDnbHRCTLa7ydhIzEw&ctype=110&video_id=mlRdhQ2zWcQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e376]:
+                    - button "Gia Cát Lợi" [ref=e380]
+                    - generic [ref=e384]:
+                      - generic [ref=e385]: Sponsored
+                      - text: ·
+                    - generic [ref=e387]: Gia Cát Lợi
+                - button "My Ad Center" [ref=e390]
+              - generic [ref=e398]:
+                - link "Watch" [ref=e401]:
+                  - /url: /watch?v=mlRdhQ2zWcQ
+                  - generic [ref=e402]: Watch
+                - link "Subscribe" [ref=e408]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4STEC8M9at6XFpKqvcAPrqnJ4QLZqfy5hwGbuIWRxRSwkB8QAiAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABvq--tgKpAlpMP0ER48Q9qAMEyAMKqgSgAk_QOOe17O5MNKWeqaKEemwANX_meBNlkYOGuMOU1txmAQ5pr0mhc0FZztUiDYhVcES3M8WYtukMxW9Nihbp0Fcnt1gtpatmBBhVOoNZ_XHEO2JcXkm_HZOfSRYq35fTUWRrkN2TUUeXU3I45JBs3yy8YYHKU3efNzRLnq_S1drgHSDghOMaRgW9lgbxeAZk54q1P9QyVxIKM7MX-TZQgv0OzlL8C3v5urO3KHvoqmw48zRgFbNHTO_ZLEfFkSqur6p3cUatqeiGdoS2rYAZwzwKmFIesE2KQaVD4zmyo27zxKf9VlMLLaLxlqHKz4asDdXE_UkhhdtoPTiC0ub5JtFE4d8rayVIdyvAtsFA9GzasCQ-elLtK_Ev0FPeqoxosYgFkPyVp1WSBQgIE3jl6LjfAaAGoQGAB6rQwckBkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB9XOG6gHvtmxAqgHq8UbqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAttbFJkaFEyeldjUagIAdIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWOi1kMvOo5UDYAGaCURodHRwczovL2dpYWNhdGxvaS52bi9jaHVvbmctdHJpbmgtYmktbWF0LWRhdS10dS1oYW5nLWhvYS1wcm9uZXcteW91L7EJxftmE0UEiB3ICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMJdml0cGV6YWFh0AsSogwnKgoKCI7fsQKV4rECahQKEmNvbS5nY2wubmV3dHJhZGluZ3gAiAEA0gwCEAGaDQESqg0CVk7IDQHSDZIBaHR0cHM6Ly9naWFjYXRsb2kudm4vY2h1b25nLXRyaW5oLWJpLW1hdC1kYXUtdHUtaGFuZy1ob2EtcHJvbmV3LXlvdS8_bGVhZHNvdXJjZT0yJnV0bV9zb3VyY2U9UHJvLVAtTUJMLVRIQiZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4OTkxNjI2NDC4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXCwFiEPUBt-G6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAiAAEgJcffD_BwE&num=2&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_0aTtOl0bsiQDnbHRCTLa7ydhIzEw&ctype=110&video_id=mlRdhQ2zWcQ&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e409]: Subscribe
+          - generic [ref=e414] [cursor=pointer]:
+            - link [ref=e415]:
+              - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+              - generic [ref=e427]: 26 videos
+            - generic [ref=e430]:
+              - heading "Khóa học Excel từ cơ bản đến nâng cao (Full 26 Video)" [level=3] [ref=e431]:
+                - link "Khóa học Excel từ cơ bản đến nâng cao (Full 26 Video)" [ref=e432]:
+                  - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+              - generic [ref=e434]:
+                - group [ref=e435]:
+                  - link "Gà Excel" [ref=e438]:
+                    - /url: /@GaExcel
+                    - text: Gà Excel
+                    - img [ref=e441]
+                  - generic [ref=e442]: •
+                  - link "Playlist" [ref=e445]:
+                    - /url: /@GaExcel
+                - group [ref=e446]
+                - group [ref=e447]:
+                  - link "Excel cơ bản đến nâng cao cho người mới bắt đầu | Bài 00 Excel là gì? Tại sao lại học Excel? · 8:06" [ref=e449]:
+                    - /url: /watch?v=LC19SdKG4_c&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+                - group [ref=e450]:
+                  - link "Excel cơ bản đến nâng cao cho người mới bắt đầu | Bài 01 Các thao tác với Excel · 26:01" [ref=e452]:
+                    - /url: /watch?v=t-RLqZ-FZuo&list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+                - group [ref=e453]
+                - group [ref=e454]:
+                  - link "View full playlist" [ref=e457]:
+                    - /url: /playlist?list=PLApuTT4CRzA9XAywWsReLBID1UYrPCwWB
+          - generic [ref=e459]:
+            - link [ref=e461] [cursor=pointer]:
+              - /url: /watch?v=qrbf9DtR3_c&pp=ygUFZXhjZWw%3D
+            - generic [ref=e463] [cursor=pointer]:
+              - generic [ref=e464]:
+                - heading "Excel Data Analysis Full Course Tutorial (7+ Hours) 7 hours, 11 minutes" [level=3] [ref=e466]:
+                  - link "Excel Data Analysis Full Course Tutorial (7+ Hours) 7 hours, 11 minutes" [ref=e467]:
+                    - /url: /watch?v=qrbf9DtR3_c&pp=ygUFZXhjZWw%3D
+                    - text: Excel Data Analysis Full Course Tutorial (7+ Hours)
+                - generic [ref=e470]:
+                  - generic [ref=e471]: 2M views
+                  - generic [ref=e472]: •2 years ago
+              - generic [ref=e473]:
+                - link "Go to channel Learn Skills Daily" [ref=e474]:
+                  - /url: /@learnskillsdaily
+                - generic [ref=e475]:
+                  - link "Learn Skills Daily" [ref=e479]:
+                    - /url: /@learnskillsdaily
+                  - img "Verified" [ref=e484]
+              - generic [ref=e486]:
+                - generic [ref=e487]: Excel Data Analysis Full Course Tutorial (7+ Hours) Get Ad-Free Training by becoming a member today!
+                - tooltip "tooltip"
+              - generic [ref=e489]:
+                - img "Closed captions" [ref=e492]:
+                  - generic [ref=e493]: CC
+                - img "Advanced" [ref=e496]:
+                  - generic [ref=e497]: Advanced
+              - generic [ref=e500]:
+                - generic [ref=e501]:
+                  - generic [ref=e505]: 83 chapters
+                  - button [ref=e506]
+                - button "More" [ref=e511]
+          - generic [ref=e525] [cursor=pointer]:
+            - link [ref=e526]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-296C8M9at6XFpKqvcAPrqnJ4QLfh4v9hwGivImPrBWwkB8QAyAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgvnmowKoAwTIAwqqBJwCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatgBnDPAoiUuK5RYrh58He1ZMZ2KBkuBQOi_gdMiyLPnWrEuZERfilSJX-0wGcHxBbFDpyB6-bdPd2nuqjOehGxHoF9wptlOeR2dMRevYdnyuIBZe8rJlVkgUICBN4qbOm-gGgBqEBgAf7mL7ZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLUVF6c0t3MGFwRzCoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjotZDLzqOVA2ABmgkiaHR0cHM6Ly9jbGlja3VwLmNvbS9scC9nZXQtc3RhcnRlZLEJ0V28ydVkaOHICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIJugMJdml0cGV6YWFh0AsSogxHKgoKCI7fsQKV4rECYhQKEmNvbS5jbGlja3VwLm1vYmlsZWoeChxjby5tYW5nb3RlY2hub2xvZ2llcy5jbGlja3VweACIAQDSDAIQAZoNARKqDQJWTsgNAdINhwRodHRwczovL2NsaWNrdXAuY29tL2xwL2dldC1zdGFydGVkP3V0bV9zb3VyY2U9eW91dHViZSZ1dG1fbWVkaXVtPWNwbSZ1dG1fY2FtcGFpZ249eXRfY3BtX2FwYWNfbm5jX3Byb190cmlhbF9hbGwtZGV2aWNlc190cm9hc19scF94X2FsbC1kZXBhcnRtZW50c194X2FsbC1jdXN0b20tY29tYmluYXRpb25zJnV0bV9jb250ZW50PWFwYWNfY3MtYXBwc19ydmFfYWxsLWluZHVzdHJpZXNfYWxsLWZlYXR1cmVzX2FsbC11c2UtY2FzZXNfcHJvamVjdC1tYW5hZ2VtZW50JnV0bV90ZXJtPWFmLXZpZGVvX3MtZWdjX2xlbi0zMHNlY19hci0xNng5X2N0YS1jcmVhdGV3b3Jrc3BhY2VfaWNwLWFsbF9wLWV2ZXJ5dGhpbmdhcHBfbHAtaHAtcGFpZF90di14X2FzLXByb2R1Y3RkZW1vX3N0LWh1bWFuX2gtbXl3b3JraXNlYXN5X2ktQ2hyaXNfQUQtMTkzNDEtRWFzeUJlY2F1c2VDbGlja1VwX2F2LXYxX2N2LXYxLWNvbnN1bWVycGF5b2ZmX2QtMjAyNS0wMy0xOCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4NzAxNzExNTm4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXmJOvJO1fgq66FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAyAAEgIKj_D_BwE&num=3&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2yzf2H2Ei_q_4LzVhxJa5Bj8tLTQ&ctype=110&video_id=QQzsKw0apG0&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - button [ref=e531]
+            - generic [ref=e537]:
+              - generic [ref=e538]:
+                - generic [ref=e539]:
+                  - link "Work is Broken. We Fixed It. One App for All Your Projects, Knowledge, and Conversations" [ref=e542]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-296C8M9at6XFpKqvcAPrqnJ4QLfh4v9hwGivImPrBWwkB8QAyAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgvnmowKoAwTIAwqqBJwCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatgBnDPAoiUuK5RYrh58He1ZMZ2KBkuBQOi_gdMiyLPnWrEuZERfilSJX-0wGcHxBbFDpyB6-bdPd2nuqjOehGxHoF9wptlOeR2dMRevYdnyuIBZe8rJlVkgUICBN4qbOm-gGgBqEBgAf7mL7ZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLUVF6c0t3MGFwRzCoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjotZDLzqOVA2ABmgkiaHR0cHM6Ly9jbGlja3VwLmNvbS9scC9nZXQtc3RhcnRlZLEJ0V28ydVkaOHICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIJugMJdml0cGV6YWFh0AsSogxHKgoKCI7fsQKV4rECYhQKEmNvbS5jbGlja3VwLm1vYmlsZWoeChxjby5tYW5nb3RlY2hub2xvZ2llcy5jbGlja3VweACIAQDSDAIQAZoNARKqDQJWTsgNAdINhwRodHRwczovL2NsaWNrdXAuY29tL2xwL2dldC1zdGFydGVkP3V0bV9zb3VyY2U9eW91dHViZSZ1dG1fbWVkaXVtPWNwbSZ1dG1fY2FtcGFpZ249eXRfY3BtX2FwYWNfbm5jX3Byb190cmlhbF9hbGwtZGV2aWNlc190cm9hc19scF94X2FsbC1kZXBhcnRtZW50c194X2FsbC1jdXN0b20tY29tYmluYXRpb25zJnV0bV9jb250ZW50PWFwYWNfY3MtYXBwc19ydmFfYWxsLWluZHVzdHJpZXNfYWxsLWZlYXR1cmVzX2FsbC11c2UtY2FzZXNfcHJvamVjdC1tYW5hZ2VtZW50JnV0bV90ZXJtPWFmLXZpZGVvX3MtZWdjX2xlbi0zMHNlY19hci0xNng5X2N0YS1jcmVhdGV3b3Jrc3BhY2VfaWNwLWFsbF9wLWV2ZXJ5dGhpbmdhcHBfbHAtaHAtcGFpZF90di14X2FzLXByb2R1Y3RkZW1vX3N0LWh1bWFuX2gtbXl3b3JraXNlYXN5X2ktQ2hyaXNfQUQtMTkzNDEtRWFzeUJlY2F1c2VDbGlja1VwX2F2LXYxX2N2LXYxLWNvbnN1bWVycGF5b2ZmX2QtMjAyNS0wMy0xOCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4NzAxNzExNTm4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXmJOvJO1fgq66FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAyAAEgIKj_D_BwE&num=3&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2yzf2H2Ei_q_4LzVhxJa5Bj8tLTQ&ctype=110&video_id=QQzsKw0apG0&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - 'link "Simplify work with ClickUp: Fewer tools, faster workflows, and more productivity" [ref=e545]':
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-296C8M9at6XFpKqvcAPrqnJ4QLfh4v9hwGivImPrBWwkB8QAyAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgvnmowKoAwTIAwqqBJwCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatgBnDPAoiUuK5RYrh58He1ZMZ2KBkuBQOi_gdMiyLPnWrEuZERfilSJX-0wGcHxBbFDpyB6-bdPd2nuqjOehGxHoF9wptlOeR2dMRevYdnyuIBZe8rJlVkgUICBN4qbOm-gGgBqEBgAf7mL7ZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLUVF6c0t3MGFwRzCoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjotZDLzqOVA2ABmgkiaHR0cHM6Ly9jbGlja3VwLmNvbS9scC9nZXQtc3RhcnRlZLEJ0V28ydVkaOHICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIJugMJdml0cGV6YWFh0AsSogxHKgoKCI7fsQKV4rECYhQKEmNvbS5jbGlja3VwLm1vYmlsZWoeChxjby5tYW5nb3RlY2hub2xvZ2llcy5jbGlja3VweACIAQDSDAIQAZoNARKqDQJWTsgNAdINhwRodHRwczovL2NsaWNrdXAuY29tL2xwL2dldC1zdGFydGVkP3V0bV9zb3VyY2U9eW91dHViZSZ1dG1fbWVkaXVtPWNwbSZ1dG1fY2FtcGFpZ249eXRfY3BtX2FwYWNfbm5jX3Byb190cmlhbF9hbGwtZGV2aWNlc190cm9hc19scF94X2FsbC1kZXBhcnRtZW50c194X2FsbC1jdXN0b20tY29tYmluYXRpb25zJnV0bV9jb250ZW50PWFwYWNfY3MtYXBwc19ydmFfYWxsLWluZHVzdHJpZXNfYWxsLWZlYXR1cmVzX2FsbC11c2UtY2FzZXNfcHJvamVjdC1tYW5hZ2VtZW50JnV0bV90ZXJtPWFmLXZpZGVvX3MtZWdjX2xlbi0zMHNlY19hci0xNng5X2N0YS1jcmVhdGV3b3Jrc3BhY2VfaWNwLWFsbF9wLWV2ZXJ5dGhpbmdhcHBfbHAtaHAtcGFpZF90di14X2FzLXByb2R1Y3RkZW1vX3N0LWh1bWFuX2gtbXl3b3JraXNlYXN5X2ktQ2hyaXNfQUQtMTkzNDEtRWFzeUJlY2F1c2VDbGlja1VwX2F2LXYxX2N2LXYxLWNvbnN1bWVycGF5b2ZmX2QtMjAyNS0wMy0xOCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4NzAxNzExNTm4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXmJOvJO1fgq66FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAyAAEgIKj_D_BwE&num=3&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2yzf2H2Ei_q_4LzVhxJa5Bj8tLTQ&ctype=110&video_id=QQzsKw0apG0&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e546]:
+                    - button "ClickUp" [ref=e550]
+                    - generic [ref=e554]:
+                      - generic [ref=e555]: Sponsored
+                      - text: ·
+                    - generic [ref=e557]: ClickUp
+                - button "My Ad Center" [ref=e560]
+              - generic [ref=e568]:
+                - link "Watch" [ref=e571]:
+                  - /url: /watch?v=QQzsKw0apG0
+                  - generic [ref=e572]: Watch
+                - link "Visit site" [ref=e578]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-296C8M9at6XFpKqvcAPrqnJ4QLfh4v9hwGivImPrBWwkB8QAyAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgvnmowKoAwTIAwqqBJwCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatgBnDPAoiUuK5RYrh58He1ZMZ2KBkuBQOi_gdMiyLPnWrEuZERfilSJX-0wGcHxBbFDpyB6-bdPd2nuqjOehGxHoF9wptlOeR2dMRevYdnyuIBZe8rJlVkgUICBN4qbOm-gGgBqEBgAf7mL7ZAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLUVF6c0t3MGFwRzCoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjotZDLzqOVA2ABmgkiaHR0cHM6Ly9jbGlja3VwLmNvbS9scC9nZXQtc3RhcnRlZLEJ0V28ydVkaOHICRfICY8ByAnCAZgLAboLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIJugMJdml0cGV6YWFh0AsSogxHKgoKCI7fsQKV4rECYhQKEmNvbS5jbGlja3VwLm1vYmlsZWoeChxjby5tYW5nb3RlY2hub2xvZ2llcy5jbGlja3VweACIAQDSDAIQAZoNARKqDQJWTsgNAdINhwRodHRwczovL2NsaWNrdXAuY29tL2xwL2dldC1zdGFydGVkP3V0bV9zb3VyY2U9eW91dHViZSZ1dG1fbWVkaXVtPWNwbSZ1dG1fY2FtcGFpZ249eXRfY3BtX2FwYWNfbm5jX3Byb190cmlhbF9hbGwtZGV2aWNlc190cm9hc19scF94X2FsbC1kZXBhcnRtZW50c194X2FsbC1jdXN0b20tY29tYmluYXRpb25zJnV0bV9jb250ZW50PWFwYWNfY3MtYXBwc19ydmFfYWxsLWluZHVzdHJpZXNfYWxsLWZlYXR1cmVzX2FsbC11c2UtY2FzZXNfcHJvamVjdC1tYW5hZ2VtZW50JnV0bV90ZXJtPWFmLXZpZGVvX3MtZWdjX2xlbi0zMHNlY19hci0xNng5X2N0YS1jcmVhdGV3b3Jrc3BhY2VfaWNwLWFsbF9wLWV2ZXJ5dGhpbmdhcHBfbHAtaHAtcGFpZF90di14X2FzLXByb2R1Y3RkZW1vX3N0LWh1bWFuX2gtbXl3b3JraXNlYXN5X2ktQ2hyaXNfQUQtMTkzNDEtRWFzeUJlY2F1c2VDbGlja1VwX2F2LXYxX2N2LXYxLWNvbnN1bWVycGF5b2ZmX2QtMjAyNS0wMy0xOCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI4NzAxNzExNTm4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXmJOvJO1fgq66FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYAyAAEgIKj_D_BwE&num=3&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2yzf2H2Ei_q_4LzVhxJa5Bj8tLTQ&ctype=110&video_id=QQzsKw0apG0&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e579]: Visit site
+  - generic [ref=e608]:
+    - link:
+      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdBxcC8M9at6XFpKqvcAPrqnJ4QLu8fPyhwGAnrqWrBWwkB8QASAAYMGt-g2CARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABi-KKoAGoAwTIAwqqBLgCT9A457Xs7kw0pZ6pooR6bAA1f-Z4E2WRg4a4w5TW3GYBDmmvSaFzQVnO1SINiFVwRLczxZi26QzFb02KFunQVye3WC2lq2YEGFU6g1n9ccQ7YlxeSb8dk59JFirfl9NRZGuQ3ZNRR5dTcjjkkGzfLLxhgcpTd583NEuer9LV2uAdIOCE4xpGBb2WBvF4BmTnirU_1DJXEgozsxf5NlCC_Q7OUvwLe_m6s7coe-iqbDjzNGAVs0dM79ksR8WRKq6vqndxRq2p6IZ2hLatmBlYoshJmiizGinjvVmByn9dexssRwXtpKrS5QKmMG6Cfjierf3XkbQqH5Nu137mHfmsoq6VirmxlMJTqgy22mJ9vHJglMUXVALAwQfXaQYhDa0ImNUiY7EySD31mz9Lv9eLaTArHUcbB3LqiAWepY3lVpIFCAgTeIuA8OACoAahAYAH3Z313wKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkblctM2QzMmFrqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY6LWQy86jlQNgAZoJQWh0dHBzOi8vd3d3LmFkb2JlLmNvbS92bl9lbi9lZHVjYXRpb24vc3R1ZGVudHMvY3JlYXRpdmVjbG91ZC5odG1ssQkeM7aUd0dB8sgJF8gJjwHICcIByAmXAroLQQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEDgAIBiAIFugMJdml0cGV6YWFh0AsS4AsBogw7KgoKCI7fsQKV4rECYhAKDmNvbS5hZG9iZS5wb3N0ahYKFGNvbS5hZG9iZS5zcGFyay5wb3N0eACIAQDSDAIQAZoNARKqDQJWTsgNAdINwQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjk3Mjk1Mi4yNzkzODJCSURNQU5BR0VSX0RGQVNJVEUvQjI2MTI2MjAwLjMxNzEzOTQ1OTtkY190cmtfYWlkPTUwOTk2Mjg3MztkY190cmtfY2lkPTE1OTk0MzMxNztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlucVdONVZhb0FvdUE4T0FDc0FLZjFMM29BMEE3RUpmbnVnSHpzTGhyWWd4ZVVTMGFIRDBhSzdMZjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JFV3RtUUx3ZXF6UUdZQzNxN1I2X2s1bXpZSV9VU1VmSDBTU01ZOThCV0hRdDJqRTNKSlRWSE1ZdWMzYW5kRFl5ejNuU0lpeVZvWHZBd3FBO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuYWRvYmUuY29tL3ZuX2VuL2VkdWNhdGlvbi9zdHVkZW50cy9jcmVhdGl2ZWNsb3VkLmh0bWw_c2RpZD1DWlk3MU1aUyZtdj1zb2NpYWwmbXYyPXBhaWRzb2MmZ2FkX3NvdXJjZT0ysBOyq_AiuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpF1e_wgIaPhjwuhcGKAAwADgB0BgB8BgB&gclid=EAIaIQobChMInsmQy86jlQMVElUPAh2uVDIsEAEYASAAEgK77PD_BwE&num=1&cid=CAASqwHkaIxfkIjJc9tQokjDYQfsfvnXN5pBnvjOGLFQsdp4b7RU91gaOGxCCj_PBReW0D1jIvNsCiQhrxs8RTXVAj_-Z_6qfJPHTQ1glWrzUw9NJ8T3EkK3LoG_VwzNmUdH-ocpmcDnpA3zwddmcyJCGGcZlmtsNituHEZroAOzFU-yramAg8De4O48i7FmDlDV5mfkiWPdYDpwhPBubXkOnv2jp5dKmOkpa3qfiJI&ad_cpn=%5BCPN%5D&sig=AOD64_2v9OLCPSFdGVZPaL_L5Hvb0Iycyw&ctype=110&video_id=ldnW-3d32ak&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+      - generic [ref=e609] [cursor=pointer]:
+        - generic:
+          - generic:
+            - generic:
+              - img

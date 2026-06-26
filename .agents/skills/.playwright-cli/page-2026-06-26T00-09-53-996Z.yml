@@ -1,0 +1,214 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: power query excel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145] [cursor=pointer]:
+          - link [ref=e146]:
+            - /url: /watch?v=SYcgtSWx7Ws&list=PLApuTT4CRzA9ssR-Lw7ttCOihVZbQKuBM
+            - generic [ref=e158]: 22 videos
+          - generic [ref=e161]:
+            - heading "Power Query Trong Excel" [level=3] [ref=e162]:
+              - link "Power Query Trong Excel" [ref=e163]:
+                - /url: /watch?v=SYcgtSWx7Ws&list=PLApuTT4CRzA9ssR-Lw7ttCOihVZbQKuBM
+            - generic [ref=e165]:
+              - group [ref=e166]:
+                - link "Gà Excel" [ref=e169]:
+                  - /url: /@GaExcel
+                  - text: Gà Excel
+                  - img [ref=e172]
+                - generic [ref=e173]: •
+                - link "Playlist" [ref=e176]:
+                  - /url: /@GaExcel
+              - group [ref=e177]
+              - group [ref=e178]:
+                - link "Copy dữ liệu tự động từ nhiều file vào 1 file sử dụng Power Query trong Excel · 19:51" [ref=e180]:
+                  - /url: /watch?v=SYcgtSWx7Ws&list=PLApuTT4CRzA9ssR-Lw7ttCOihVZbQKuBM
+              - group [ref=e181]:
+                - link "Tự học Power Query cho người mới bắt đầu (FULL 18 phút) · 18:11" [ref=e183]:
+                  - /url: /watch?v=LzkQlCPEUPY&list=PLApuTT4CRzA9ssR-Lw7ttCOihVZbQKuBM
+              - group [ref=e184]
+              - group [ref=e185]:
+                - link "View full playlist" [ref=e188]:
+                  - /url: /playlist?list=PLApuTT4CRzA9ssR-Lw7ttCOihVZbQKuBM
+        - generic [ref=e190]:
+          - link [ref=e192] [cursor=pointer]:
+            - /url: /watch?v=LzkQlCPEUPY&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+          - generic [ref=e194] [cursor=pointer]:
+            - generic [ref=e195]:
+              - heading "Tự học Power Query cho người mới bắt đầu (FULL 18 phút) 18 minutes" [level=3] [ref=e197]:
+                - link "Tự học Power Query cho người mới bắt đầu (FULL 18 phút) 18 minutes" [ref=e198]:
+                  - /url: /watch?v=LzkQlCPEUPY&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+                  - text: Tự học Power Query cho người mới bắt đầu (FULL 18 phút)
+              - generic [ref=e201]:
+                - generic [ref=e202]: 277K views
+                - generic [ref=e203]: •5 years ago
+            - generic [ref=e204]:
+              - link "Go to channel Gà Excel" [ref=e205]:
+                - /url: /@GaExcel
+              - generic [ref=e207]:
+                - link "Gà Excel" [ref=e211]:
+                  - /url: /@GaExcel
+                - img "Verified" [ref=e216]
+            - generic [ref=e218]:
+              - generic [ref=e219]: "Hướng dẫn sử dụng power query và làm 1 ví dụ demo cho người mới bắt đầu --- Contact --- Email: excel.chicken@gmail.com ..."
+              - tooltip "tooltip"
+            - generic [ref=e222]:
+              - generic [ref=e223]:
+                - generic [ref=e226]: Summary
+                - button
+                - text: ·
+              - button "More" [ref=e231]
+        - generic [ref=e238]:
+          - link [ref=e240] [cursor=pointer]:
+            - /url: /watch?v=0aeZX1l4JT4&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+          - generic [ref=e242] [cursor=pointer]:
+            - generic [ref=e243]:
+              - heading "How to use Microsoft Power Query 16 minutes" [level=3] [ref=e245]:
+                - link "How to use Microsoft Power Query 16 minutes" [ref=e246]:
+                  - /url: /watch?v=0aeZX1l4JT4&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+                  - text: How to use Microsoft Power Query
+              - generic [ref=e249]:
+                - generic [ref=e250]: 3.2M views
+                - generic [ref=e251]: •5 years ago
+            - generic [ref=e252]:
+              - link "Go to channel Kevin Stratvert" [ref=e253]:
+                - /url: /@KevinStratvert
+              - generic [ref=e255]:
+                - link "Kevin Stratvert" [ref=e259]:
+                  - /url: /@KevinStratvert
+                - img "Verified" [ref=e264]
+            - generic [ref=e266]:
+              - generic [ref=e267]: "Learn Excel in just 2 hours: https://kevinstratvert.thinkific.com In this step-by-step tutorial, learn how you can use Microsoft Power ..."
+              - tooltip "tooltip"
+            - generic [ref=e269]:
+              - img "4K" [ref=e272]:
+                - generic [ref=e273]: 4K
+              - img "Closed captions" [ref=e276]:
+                - generic [ref=e277]: CC
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e285]: 13 chapters
+                - button "Introduction | Sample data | How to get Power Query | Get data | Combine data | Main Power Query interface | Transform data | Applied steps | Close & Load | Data imported into Excel | Insert pivot table & chart | Importing additional data | Wrap up" [ref=e286]
+              - button "More" [ref=e291]
+        - generic [ref=e298]:
+          - link [ref=e300] [cursor=pointer]:
+            - /url: /watch?v=BrLQmJ1Vqk4&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+          - generic [ref=e302] [cursor=pointer]:
+            - generic [ref=e303]:
+              - 'heading "Stop Cleaning Data by Hand: Inside Power Query, Beginner to Automated 1 hour, 49 minutes" [level=3] [ref=e305]':
+                - 'link "Stop Cleaning Data by Hand: Inside Power Query, Beginner to Automated 1 hour, 49 minutes" [ref=e306]':
+                  - /url: /watch?v=BrLQmJ1Vqk4&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+                  - text: "Stop Cleaning Data by Hand: Inside Power Query, Beginner to Automated"
+              - generic [ref=e309]:
+                - generic [ref=e310]: 988K views
+                - generic [ref=e311]: •6 years ago
+            - generic [ref=e312]:
+              - link "Go to channel Simon Sez IT" [ref=e313]:
+                - /url: /@SimonSezIT
+              - generic [ref=e315]:
+                - link "Simon Sez IT" [ref=e319]:
+                  - /url: /@SimonSezIT
+                - img "Verified" [ref=e324]
+            - generic [ref=e326]:
+              - text: Download the demo files and follow along here ...
+              - tooltip "tooltip"
+            - generic [ref=e329]:
+              - generic [ref=e330]:
+                - generic [ref=e334]: 16 chapters
+                - button "Welcome and Overview | What is Power Query | What is Power Pivot | Exploring the Power Query Editor | Common Power Query Transformations | Editing an Existing Query | Import Multiple Files from a Folder | Connect to Data in Another Excel Workbook | Checking the Location of your Query's Source | Unpivoting Columns | Combine Data from Multiple Tables with Merge Queries | Use Merge Queries to Compare Two Tables | Stack Data into One Table with Append Queries | Duplicating and Referencing Queries | Grouping and Aggregating Data | Conditional Columns in Power Query" [ref=e335]
+              - button "More" [ref=e340]
+        - generic [ref=e347]:
+          - link [ref=e349] [cursor=pointer]:
+            - /url: /watch?v=jBEFaDCXB34&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+          - generic [ref=e351] [cursor=pointer]:
+            - generic [ref=e352]:
+              - heading "Power Query Full Course (Beginner to Advanced) | 5 Hours 4 hours, 44 minutes" [level=3] [ref=e354]:
+                - link "Power Query Full Course (Beginner to Advanced) | 5 Hours 4 hours, 44 minutes" [ref=e355]:
+                  - /url: /watch?v=jBEFaDCXB34&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+                  - text: Power Query Full Course (Beginner to Advanced) | 5 Hours
+              - generic [ref=e358]:
+                - generic [ref=e359]: 216K views
+                - generic [ref=e360]: •5 years ago
+            - generic [ref=e361]:
+              - link "Go to channel AAA Excel’s Power" [ref=e362]:
+                - /url: /@AAAExcel
+              - link "AAA Excel’s Power" [ref=e367]:
+                - /url: /@AAAExcel
+            - generic [ref=e368]:
+              - text: "0:00 Intro ------------------------------------------------------------------------- 3:27 PQB01: Introduction \"Get & Transform\" Automate Data ..."
+              - tooltip "tooltip"
+            - generic [ref=e371]:
+              - generic [ref=e372]:
+                - generic [ref=e376]: 18 chapters
+                - button [ref=e377]
+              - button "More" [ref=e382]
+        - generic [ref=e389]:
+          - link [ref=e391] [cursor=pointer]:
+            - /url: /watch?v=x7mzOYEn0XA&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+          - generic [ref=e393] [cursor=pointer]:
+            - generic [ref=e394]:
+              - heading "Learn to Automate Everything with Power Query in Excel (Download Files) 27 minutes" [level=3] [ref=e396]:
+                - link "Learn to Automate Everything with Power Query in Excel (Download Files) 27 minutes" [ref=e397]:
+                  - /url: /watch?v=x7mzOYEn0XA&pp=ygURcG93ZXIgcXVlcnkgZXhjZWw%3D
+                  - text: Learn to Automate Everything with Power Query in Excel (Download Files)
+              - generic [ref=e400]:
+                - generic [ref=e401]: 713K views
+                - generic [ref=e402]: •11 months ago
+            - generic [ref=e403]:
+              - link "Go to channel Leila Gharani" [ref=e404]:
+                - /url: /@LeilaGharani
+              - generic [ref=e405]:
+                - link "Leila Gharani" [ref=e409]:
+                  - /url: /@LeilaGharani
+                - img "Verified" [ref=e414]
+            - generic [ref=e416]:
+              - generic [ref=e417]: Join our bestselling Power Query course https://www.xelplus.com/course/excel-power-query/ Download the sample files and ...
+              - tooltip "tooltip"
+            - img "Closed captions" [ref=e422]:
+              - generic [ref=e423]: CC
+            - generic [ref=e426]:
+              - generic [ref=e427]:
+                - generic [ref=e431]: 16 chapters
+                - 'button "Why you need Power Query to save time | Cleaning messy data: Removing blanks and double headers | Where to find Power Query in Excel (Get & Transform) | Connecting to external Excel workbooks | Navigating the Power Query Editor and Applied Steps | How to remove top rows and promote headers | Using the Column Quality tool for data auditing | Removing blank rows and filling down empty cells | Formatting data: Replacing values and changing case | Performing calculations within Power Query | Loading cleaned data back into Excel | How to automatically refresh your data | Combining multiple CSV files from a folder | Adding quarter numbers and extension filters | Unpivoting reports into proper data sets | Creating and refreshing Pivot Tables from queries" [ref=e432]'
+              - button "More" [ref=e437]

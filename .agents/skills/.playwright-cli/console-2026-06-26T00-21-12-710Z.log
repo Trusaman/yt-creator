@@ -1,0 +1,6 @@
+[     446ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://support.microsoft.com/en-us/excel/media/excel-xlookup-03.jpg:0
+[     450ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://support.microsoft.com/en-us/excel/media/excel-xlookup-04.jpg:0
+[     916ms] [LOG] true @ https://login.live.com/Me.htm?v=3:0
+[     916ms] [LOG] Storage access: true @ https://login.live.com/Me.htm?v=3:0
+[     987ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://support.microsoft.com/signin-oidc:0
+[     987ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://support.microsoft.com/signin-oidc:0

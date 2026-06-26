@@ -1,0 +1,536 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic:
+          - button [disabled]:
+            - img
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e16]:
+        - button "Log in with QR code" [ref=e19] [cursor=pointer]:
+          - img [ref=e20]
+        - generic [ref=e23]:
+          - textbox "Email or phone" [ref=e26]
+          - textbox "Password" [ref=e29]
+          - button "Log in" [ref=e32] [cursor=pointer]:
+            - generic [ref=e36]: Log in
+          - link "Forgotten account?" [ref=e39] [cursor=pointer]:
+            - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - generic [ref=e43]:
+    - generic [ref=e46]:
+      - link [ref=e47] [cursor=pointer]:
+        - /url: /watch/
+        - heading [level=1] [ref=e49]:
+          - generic [ref=e50]: Video
+      - tablist [ref=e56]:
+        - button [ref=e59] [cursor=pointer]:
+          - generic [ref=e62]: More
+        - tab [ref=e63] [cursor=pointer]:
+          - generic [ref=e65]: Home
+        - tab [ref=e66] [cursor=pointer]:
+          - generic [ref=e68]: Live
+        - tab [ref=e69] [cursor=pointer]:
+          - generic [ref=e71]: Reels
+        - tab [ref=e72] [cursor=pointer]:
+          - generic [ref=e74]: Explore
+      - generic [ref=e81]:
+        - generic:
+          - img
+        - combobox [ref=e82]
+    - generic [ref=e83]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - group [ref=e100]:
+            - generic [ref=e101]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button
+                - generic: 0:01 / 0:34
+              - generic:
+                - generic:
+                  - slider
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button
+              - generic [ref=e103] [cursor=pointer]:
+                - generic [ref=e105]:
+                  - slider
+                - button [ref=e109]:
+                  - img [ref=e110]
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - generic [ref=e119]: "2026 me Excel nahi aata to promotion bhool jao [Excel roadmap for beginners, Microsoft Excel complete guide, Excel skills for corporate jobs, Excel practice website free, learn Excel from zero, Excel formulas and functions beginners, Excel tutorial Hindi, office productivity skills, HR finance marketing Excel, Excel learning path 2026, spreadsheet skills for jobs, Excel training for students] #microsoftexcel #igreach #explore #feed"
+              - button [ref=e121] [cursor=pointer]
+            - generic [ref=e126]:
+              - generic [ref=e128]:
+                - button [ref=e129] [cursor=pointer]:
+                  - generic [ref=e134]: Like
+                - button [ref=e135] [cursor=pointer]:
+                  - generic [ref=e140]: Comment
+                - button [ref=e141] [cursor=pointer]:
+                  - generic [ref=e146]: Share
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - toolbar [ref=e150]:
+                    - button [ref=e155] [cursor=pointer]
+                  - button [ref=e156] [cursor=pointer]:
+                    - generic [ref=e158]: "16"
+                - generic [ref=e160]: ·
+                - button [ref=e164] [cursor=pointer]:
+                  - generic [ref=e165]: 6 comments
+                - generic [ref=e167]: ·
+                - generic [ref=e171]: 3.2K views
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - link [ref=e178] [cursor=pointer]:
+                - /url: /stories/107304522396950/UzpfSVNDOjEzMzg2ODEyMTUxNDMyNTg=/?view_single=false&__tn__=%3C%3C
+                - img [ref=e180]
+              - generic [ref=e186]:
+                - heading [level=2] [ref=e190]:
+                  - link [ref=e195] [cursor=pointer]:
+                    - /url: https://www.facebook.com/TheExcelFormulaFun?__tn__=-UC
+                    - generic [ref=e196]: Excel Formula Fun
+                - generic [ref=e199]:
+                  - link [ref=e203] [cursor=pointer]:
+                    - /url: https://www.facebook.com/reel/27359982570362232/?__tn__=%2CO
+                    - text: 9 June at 00:52
+                  - generic [ref=e205]: ·
+                  - img [ref=e210]
+              - generic [ref=e216]:
+                - button [ref=e220] [cursor=pointer]:
+                  - generic [ref=e224]: Follow
+                - button [ref=e225] [cursor=pointer]
+            - generic [ref=e227]:
+              - generic [ref=e231]: 2026 me Excel nahi aata to promotion bhool jao…
+              - button [ref=e234] [cursor=pointer]: See more
+          - generic [ref=e236]:
+            - heading [level=2] [ref=e237]: Comments
+            - button [ref=e241] [cursor=pointer]:
+              - generic [ref=e242]:
+                - text: Most relevant
+                - img [ref=e245]
+            - generic [ref=e250]: "\"Most relevant\" is selected, so some comments may have been filtered out."
+      - main [ref=e253]:
+        - generic [ref=e256]:
+          - generic [ref=e258]:
+            - generic [ref=e265]:
+              - heading [level=2] [ref=e272]:
+                - generic [ref=e274]: Related reels
+              - generic [ref=e276]:
+                - generic:
+                  - button [disabled]:
+                    - img
+                - region [ref=e277]:
+                  - generic [ref=e279]:
+                    - link [ref=e281] [cursor=pointer]:
+                      - /url: /reel/1178633504415537/?s=ifu
+                      - generic [ref=e289]:
+                        - generic [ref=e293]: Excel Formula Fun
+                        - generic [ref=e296]:
+                          - img [ref=e298]
+                          - generic [ref=e302]: 83K
+                    - link [ref=e304] [cursor=pointer]:
+                      - /url: /reel/1121516820117368/?s=ifu
+                      - generic [ref=e312]:
+                        - generic [ref=e316]: Excel Formula Fun
+                        - generic [ref=e319]:
+                          - img [ref=e321]
+                          - generic [ref=e325]: 5.9K
+                    - link [ref=e327] [cursor=pointer]:
+                      - /url: /reel/1349041563245451/?s=ifu
+                      - generic [ref=e335]:
+                        - generic [ref=e339]: Excel Formula Fun
+                        - generic [ref=e342]:
+                          - img [ref=e344]
+                          - generic [ref=e348]: 7.7K
+                    - link [ref=e350] [cursor=pointer]:
+                      - /url: /reel/1960386398150489/?s=ifu
+                      - generic [ref=e358]:
+                        - generic [ref=e362]: Excel Formula Fun
+                        - generic [ref=e365]:
+                          - img [ref=e367]
+                          - generic [ref=e371]: 6.9K
+                    - link [ref=e373] [cursor=pointer]:
+                      - /url: /reel/1570978157264715/?s=ifu
+                      - generic [ref=e381]:
+                        - generic [ref=e385]: Excel Formula Fun
+                        - generic [ref=e388]:
+                          - img [ref=e390]
+                          - generic [ref=e394]: 4.3K
+                    - link [ref=e396] [cursor=pointer]:
+                      - /url: /reel/1122880089459702/?s=ifu
+                      - generic [ref=e404]:
+                        - generic [ref=e408]: Excel Formula Fun
+                        - generic [ref=e411]:
+                          - img [ref=e413]
+                          - generic [ref=e417]: 11K
+                    - link [ref=e419] [cursor=pointer]:
+                      - /url: /reel/1303880721040834/?s=ifu
+                      - generic [ref=e427]:
+                        - generic [ref=e431]: Excel Formula Fun
+                        - generic [ref=e434]:
+                          - img [ref=e436]
+                          - generic [ref=e440]: 4.7K
+                    - link [ref=e442] [cursor=pointer]:
+                      - /url: /reel/1579979676311913/?s=ifu
+                      - generic [ref=e450]:
+                        - generic [ref=e454]: Excel Formula Fun
+                        - generic [ref=e457]:
+                          - img [ref=e459]
+                          - generic [ref=e463]: 11K
+                    - link [ref=e465] [cursor=pointer]:
+                      - /url: /reel/648031264776796/?s=ifu
+                      - generic [ref=e473]:
+                        - generic [ref=e477]: Excel Formula Fun
+                        - generic [ref=e480]:
+                          - img [ref=e482]
+                          - generic [ref=e486]: 804K
+                    - link [ref=e488] [cursor=pointer]:
+                      - /url: /reel/1459159658688866/?s=ifu
+                      - generic [ref=e496]:
+                        - generic [ref=e500]: Excel Formula Fun
+                        - generic [ref=e503]:
+                          - img [ref=e505]
+                          - generic [ref=e509]: 894K
+                    - link [ref=e511] [cursor=pointer]:
+                      - /url: /reel/1096119449390854/?s=ifu
+                      - generic [ref=e519]:
+                        - generic [ref=e523]: Excel Formula Fun
+                        - generic [ref=e526]:
+                          - img [ref=e528]
+                          - generic [ref=e532]: 2.4K
+                    - link [ref=e534] [cursor=pointer]:
+                      - /url: /reel/2030136234482612/?s=ifu
+                      - generic [ref=e542]:
+                        - generic [ref=e546]: Excel Formula Fun
+                        - generic [ref=e549]:
+                          - img [ref=e551]
+                          - generic [ref=e555]: 8.5K
+                - button [ref=e558] [cursor=pointer]:
+                  - img [ref=e559]
+            - generic [ref=e562]:
+              - heading [level=2] [ref=e566]:
+                - generic [ref=e568]: Related videos
+              - list [ref=e571]:
+                - listitem [ref=e572]:
+                  - generic [ref=e576]:
+                    - link [ref=e577] [cursor=pointer]:
+                      - /url: /100093522072118/videos/1327314942278261/?__so__=permalink&__cft__[0]=AZbxPveryLUJidoilzZ4CsMZc2ktLoxBXx8JCHXRFIwPqjDTcVZSbXW8zFC-GLkQYgVmMAFTfsXIbGMwP_EqUivVKAFPlLUFV2mD0v0Ehl6k4TWB33NkoVee6D1dNkmGX5WdIYD5UsKI8M1-vPpPuEF2NJO-XxcbRyhX-FkooG-Iaw
+                      - generic [ref=e578]:
+                        - img [ref=e584]
+                        - generic:
+                          - generic: 0:18
+                    - generic [ref=e587]:
+                      - link [ref=e589] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZbxPveryLUJidoilzZ4CsMZc2ktLoxBXx8JCHXRFIwPqjDTcVZSbXW8zFC-GLkQYgVmMAFTfsXIbGMwP_EqUivVKAFPlLUFV2mD0v0Ehl6k4TWB33NkoVee6D1dNkmGX5WdIYD5UsKI8M1-vPpPuEF2NJO-XxcbRyhX-FkooG-Iaw
+                        - img [ref=e591]
+                      - generic [ref=e598]:
+                        - link [ref=e602] [cursor=pointer]:
+                          - /url: /100093522072118/videos/1327314942278261/?__so__=permalink&__cft__[0]=AZbxPveryLUJidoilzZ4CsMZc2ktLoxBXx8JCHXRFIwPqjDTcVZSbXW8zFC-GLkQYgVmMAFTfsXIbGMwP_EqUivVKAFPlLUFV2mD0v0Ehl6k4TWB33NkoVee6D1dNkmGX5WdIYD5UsKI8M1-vPpPuEF2NJO-XxcbRyhX-FkooG-Iaw
+                          - generic [ref=e605]: All Excel formulas in just 1 PDF
+                        - generic [ref=e608]:
+                          - link [ref=e610] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZbxPveryLUJidoilzZ4CsMZc2ktLoxBXx8JCHXRFIwPqjDTcVZSbXW8zFC-GLkQYgVmMAFTfsXIbGMwP_EqUivVKAFPlLUFV2mD0v0Ehl6k4TWB33NkoVee6D1dNkmGX5WdIYD5UsKI8M1-vPpPuEF2NJO-XxcbRyhX-FkooG-Iaw&__cft__[1]=AZbxPveryLUJidoilzZ4CsMZc2ktLoxBXx8JCHXRFIwPqjDTcVZSbXW8zFC-GLkQYgVmMAFTfsXIbGMwP_EqUivVKAFPlLUFV2mD0v0Ehl6k4TWB33NkoVee6D1dNkmGX5WdIYD5UsKI8M1-vPpPuEF2NJO-XxcbRyhX-FkooG-Iaw
+                            - text: Excel Formula Fun
+                          - generic [ref=e611]:
+                            - generic [ref=e612]: 2.6K views
+                            - generic [ref=e614]: ·
+                            - generic [ref=e616]: 1h ago
+                - listitem [ref=e617]:
+                  - generic [ref=e621]:
+                    - link [ref=e622] [cursor=pointer]:
+                      - /url: /100093522072118/videos/1376120304408628/?__so__=permalink&__cft__[0]=AZYp0FlC9WzOhudCGXFY7c5CExFeaDvk2s9vV8dmoJERaKc0oISieGBAgc_LFlSazUfpdOSPZXP0uAzKPW8_BR10qOf4dEeSuCvlGFMhz_sI-OHP60_Bw72d7hOQ0gFLREYGBftYsZJTHmK565DHF0dXYGLfv9HIphN1wTt1t9TFSg
+                      - generic [ref=e623]:
+                        - img [ref=e629]
+                        - generic:
+                          - generic: 0:10
+                    - generic [ref=e632]:
+                      - link [ref=e634] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZYp0FlC9WzOhudCGXFY7c5CExFeaDvk2s9vV8dmoJERaKc0oISieGBAgc_LFlSazUfpdOSPZXP0uAzKPW8_BR10qOf4dEeSuCvlGFMhz_sI-OHP60_Bw72d7hOQ0gFLREYGBftYsZJTHmK565DHF0dXYGLfv9HIphN1wTt1t9TFSg
+                        - img [ref=e636]
+                      - generic [ref=e643]:
+                        - link [ref=e647] [cursor=pointer]:
+                          - /url: /100093522072118/videos/1376120304408628/?__so__=permalink&__cft__[0]=AZYp0FlC9WzOhudCGXFY7c5CExFeaDvk2s9vV8dmoJERaKc0oISieGBAgc_LFlSazUfpdOSPZXP0uAzKPW8_BR10qOf4dEeSuCvlGFMhz_sI-OHP60_Bw72d7hOQ0gFLREYGBftYsZJTHmK565DHF0dXYGLfv9HIphN1wTt1t9TFSg
+                          - generic [ref=e650]: "@excel_formula_fun . . . . #viralreel #fypシ❤️💞❤️ #explorepage #relatable #trending"
+                        - generic [ref=e653]:
+                          - link [ref=e655] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZYp0FlC9WzOhudCGXFY7c5CExFeaDvk2s9vV8dmoJERaKc0oISieGBAgc_LFlSazUfpdOSPZXP0uAzKPW8_BR10qOf4dEeSuCvlGFMhz_sI-OHP60_Bw72d7hOQ0gFLREYGBftYsZJTHmK565DHF0dXYGLfv9HIphN1wTt1t9TFSg&__cft__[1]=AZYp0FlC9WzOhudCGXFY7c5CExFeaDvk2s9vV8dmoJERaKc0oISieGBAgc_LFlSazUfpdOSPZXP0uAzKPW8_BR10qOf4dEeSuCvlGFMhz_sI-OHP60_Bw72d7hOQ0gFLREYGBftYsZJTHmK565DHF0dXYGLfv9HIphN1wTt1t9TFSg
+                            - text: Excel Formula Fun
+                          - generic [ref=e656]:
+                            - generic [ref=e657]: 3.5K views
+                            - generic [ref=e659]: ·
+                            - generic [ref=e661]: 9h ago
+                - listitem [ref=e662]:
+                  - generic [ref=e666]:
+                    - link [ref=e667] [cursor=pointer]:
+                      - /url: /100093522072118/videos/948825268215141/?__so__=permalink&__cft__[0]=AZajO-eFxOnhEblxCGmODs2OxQ01UHFJgHscYAC5O_mbt5KPCLtNFgGgiGJzusHeA_iifzpkRWorK6Oqm-W8nhDsy04p2D87NTPVeekEqusa4zXoPsY11uzcn8_N1SpzT8HBOLefiBCxu4ZpXtvWzFo4CIf1nSIO-fm9lX6WpOVcLg
+                      - generic [ref=e668]:
+                        - img [ref=e674]
+                        - generic:
+                          - generic: 0:19
+                    - generic [ref=e677]:
+                      - link [ref=e679] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZajO-eFxOnhEblxCGmODs2OxQ01UHFJgHscYAC5O_mbt5KPCLtNFgGgiGJzusHeA_iifzpkRWorK6Oqm-W8nhDsy04p2D87NTPVeekEqusa4zXoPsY11uzcn8_N1SpzT8HBOLefiBCxu4ZpXtvWzFo4CIf1nSIO-fm9lX6WpOVcLg
+                        - img [ref=e681]
+                      - generic [ref=e688]:
+                        - link [ref=e692] [cursor=pointer]:
+                          - /url: /100093522072118/videos/948825268215141/?__so__=permalink&__cft__[0]=AZajO-eFxOnhEblxCGmODs2OxQ01UHFJgHscYAC5O_mbt5KPCLtNFgGgiGJzusHeA_iifzpkRWorK6Oqm-W8nhDsy04p2D87NTPVeekEqusa4zXoPsY11uzcn8_N1SpzT8HBOLefiBCxu4ZpXtvWzFo4CIf1nSIO-fm9lX6WpOVcLg
+                          - generic [ref=e695]: "#🇯🇵 Japan is transforming footsteps into electricity ⚡ By using piezoelectric tiles, each step produces a small amount of energy. In high-traffic areas like Shibuya Station, millions of steps combine to power LED lights and digital displays—an innovative move toward smarter, more sustainable cities."
+                        - generic [ref=e698]:
+                          - link [ref=e700] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZajO-eFxOnhEblxCGmODs2OxQ01UHFJgHscYAC5O_mbt5KPCLtNFgGgiGJzusHeA_iifzpkRWorK6Oqm-W8nhDsy04p2D87NTPVeekEqusa4zXoPsY11uzcn8_N1SpzT8HBOLefiBCxu4ZpXtvWzFo4CIf1nSIO-fm9lX6WpOVcLg&__cft__[1]=AZajO-eFxOnhEblxCGmODs2OxQ01UHFJgHscYAC5O_mbt5KPCLtNFgGgiGJzusHeA_iifzpkRWorK6Oqm-W8nhDsy04p2D87NTPVeekEqusa4zXoPsY11uzcn8_N1SpzT8HBOLefiBCxu4ZpXtvWzFo4CIf1nSIO-fm9lX6WpOVcLg
+                            - text: Excel Formula Fun
+                          - generic [ref=e701]:
+                            - generic [ref=e702]: 45.4K views
+                            - generic [ref=e704]: ·
+                            - generic [ref=e706]: 12h ago
+                - listitem [ref=e707]:
+                  - generic [ref=e711]:
+                    - link [ref=e712] [cursor=pointer]:
+                      - /url: /100093522072118/videos/1395474729308117/?__so__=permalink&__cft__[0]=AZbqfDxCDB74anedsdwgYngx7eN6Iwzsrtc_k-NSODYAILmzhg-aq8lAVFKg-gOzXIvQOLabtSBU6NfjgxAC9Pie937ewBF2qcXe2V568-Mpi6by0OQzOKZwJjHrHsVoYTyYHGeDxicy6HR63G5qtgWqYUodrfcinucoGztDyTTZrQ
+                      - generic [ref=e713]:
+                        - img [ref=e719]
+                        - generic:
+                          - generic: 0:48
+                    - generic [ref=e722]:
+                      - link [ref=e724] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZbqfDxCDB74anedsdwgYngx7eN6Iwzsrtc_k-NSODYAILmzhg-aq8lAVFKg-gOzXIvQOLabtSBU6NfjgxAC9Pie937ewBF2qcXe2V568-Mpi6by0OQzOKZwJjHrHsVoYTyYHGeDxicy6HR63G5qtgWqYUodrfcinucoGztDyTTZrQ
+                        - img [ref=e726]
+                      - generic [ref=e733]:
+                        - link [ref=e737] [cursor=pointer]:
+                          - /url: /100093522072118/videos/1395474729308117/?__so__=permalink&__cft__[0]=AZbqfDxCDB74anedsdwgYngx7eN6Iwzsrtc_k-NSODYAILmzhg-aq8lAVFKg-gOzXIvQOLabtSBU6NfjgxAC9Pie937ewBF2qcXe2V568-Mpi6by0OQzOKZwJjHrHsVoYTyYHGeDxicy6HR63G5qtgWqYUodrfcinucoGztDyTTZrQ
+                          - generic [ref=e740]: "HOW TO AUTO ADJUST COLUMNS IN EXCEL? 🤔 . . . #excel #excelhacks #exceltips #excel_formula_fun"
+                        - generic [ref=e743]:
+                          - link [ref=e745] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZbqfDxCDB74anedsdwgYngx7eN6Iwzsrtc_k-NSODYAILmzhg-aq8lAVFKg-gOzXIvQOLabtSBU6NfjgxAC9Pie937ewBF2qcXe2V568-Mpi6by0OQzOKZwJjHrHsVoYTyYHGeDxicy6HR63G5qtgWqYUodrfcinucoGztDyTTZrQ&__cft__[1]=AZbqfDxCDB74anedsdwgYngx7eN6Iwzsrtc_k-NSODYAILmzhg-aq8lAVFKg-gOzXIvQOLabtSBU6NfjgxAC9Pie937ewBF2qcXe2V568-Mpi6by0OQzOKZwJjHrHsVoYTyYHGeDxicy6HR63G5qtgWqYUodrfcinucoGztDyTTZrQ
+                            - text: Excel Formula Fun
+                          - generic [ref=e746]:
+                            - generic [ref=e747]: 48.9K views
+                            - generic [ref=e749]: ·
+                            - generic [ref=e751]: 13h ago
+                - listitem [ref=e752]:
+                  - generic [ref=e756]:
+                    - link [ref=e757] [cursor=pointer]:
+                      - /url: /100093522072118/videos/978473744817298/?__so__=permalink&__cft__[0]=AZZxjV96JM8Mk3sQkwr7yXSisUTVqf1C9eSy7d9OHHjAIs-PLi9l8QHMKR86H_u6nobii9J1hITcIkEz04JodgQuSPpllxlyro0praTB3vvUpR7zxKc-40q895Hy1FH6yLX_-jIF8bSVpYyguHjhZtNNfWDvajacuytT6aQgx202zg
+                      - generic [ref=e758]:
+                        - img [ref=e764]
+                        - generic:
+                          - generic: 0:15
+                    - generic [ref=e767]:
+                      - link [ref=e769] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZZxjV96JM8Mk3sQkwr7yXSisUTVqf1C9eSy7d9OHHjAIs-PLi9l8QHMKR86H_u6nobii9J1hITcIkEz04JodgQuSPpllxlyro0praTB3vvUpR7zxKc-40q895Hy1FH6yLX_-jIF8bSVpYyguHjhZtNNfWDvajacuytT6aQgx202zg
+                        - img [ref=e771]
+                      - generic [ref=e778]:
+                        - link [ref=e782] [cursor=pointer]:
+                          - /url: /100093522072118/videos/978473744817298/?__so__=permalink&__cft__[0]=AZZxjV96JM8Mk3sQkwr7yXSisUTVqf1C9eSy7d9OHHjAIs-PLi9l8QHMKR86H_u6nobii9J1hITcIkEz04JodgQuSPpllxlyro0praTB3vvUpR7zxKc-40q895Hy1FH6yLX_-jIF8bSVpYyguHjhZtNNfWDvajacuytT6aQgx202zg
+                          - generic [ref=e785]: 📘 All Excel Formulas in 1 PDF Sheet ✔️ 475+ Formulas ✔️ Basic to Advanced ✔️ Save Time ✔️ Learn Faster 💬 Comment “FORMULA” to get your copy! 🚀
+                        - generic [ref=e788]:
+                          - link [ref=e790] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZZxjV96JM8Mk3sQkwr7yXSisUTVqf1C9eSy7d9OHHjAIs-PLi9l8QHMKR86H_u6nobii9J1hITcIkEz04JodgQuSPpllxlyro0praTB3vvUpR7zxKc-40q895Hy1FH6yLX_-jIF8bSVpYyguHjhZtNNfWDvajacuytT6aQgx202zg&__cft__[1]=AZZxjV96JM8Mk3sQkwr7yXSisUTVqf1C9eSy7d9OHHjAIs-PLi9l8QHMKR86H_u6nobii9J1hITcIkEz04JodgQuSPpllxlyro0praTB3vvUpR7zxKc-40q895Hy1FH6yLX_-jIF8bSVpYyguHjhZtNNfWDvajacuytT6aQgx202zg
+                            - text: Excel Formula Fun
+                          - generic [ref=e791]:
+                            - generic [ref=e792]: 2.8K views
+                            - generic [ref=e794]: ·
+                            - generic [ref=e796]: 19h ago
+                - listitem [ref=e797]:
+                  - generic [ref=e801]:
+                    - link [ref=e802] [cursor=pointer]:
+                      - /url: /100093522072118/videos/1559455215705560/?__so__=permalink&__cft__[0]=AZZ_Ra-4SVWp3Zoq08DfW65G71BIH1egJ6XwNBhjWbqPoowqOzk0jEEDfkwT1JN-FTQYfjaDTgmVmqnfYqQ38_ziPdDOjzTeaPBmAkHoG2u3z_iQzePho0BG4o1iohv_mH8tBLbqvkb6ZQdgQAVgYh1YJmLqoB6Ssy8POlRD7Ik5kA
+                      - generic [ref=e803]:
+                        - img [ref=e809]
+                        - generic:
+                          - generic: 0:15
+                    - generic [ref=e812]:
+                      - link [ref=e814] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZZ_Ra-4SVWp3Zoq08DfW65G71BIH1egJ6XwNBhjWbqPoowqOzk0jEEDfkwT1JN-FTQYfjaDTgmVmqnfYqQ38_ziPdDOjzTeaPBmAkHoG2u3z_iQzePho0BG4o1iohv_mH8tBLbqvkb6ZQdgQAVgYh1YJmLqoB6Ssy8POlRD7Ik5kA
+                        - img [ref=e816]
+                      - generic [ref=e823]:
+                        - link [ref=e827] [cursor=pointer]:
+                          - /url: /100093522072118/videos/1559455215705560/?__so__=permalink&__cft__[0]=AZZ_Ra-4SVWp3Zoq08DfW65G71BIH1egJ6XwNBhjWbqPoowqOzk0jEEDfkwT1JN-FTQYfjaDTgmVmqnfYqQ38_ziPdDOjzTeaPBmAkHoG2u3z_iQzePho0BG4o1iohv_mH8tBLbqvkb6ZQdgQAVgYh1YJmLqoB6Ssy8POlRD7Ik5kA
+                          - generic [ref=e830]: 📘 All Excel Formulas in 1 PDF Sheet ✔️ 475+ Formulas ✔️ Basic to Advanced ✔️ Save Time ✔️ Learn Faster 💬 Comment “FORMULA” to get your copy! 🚀
+                        - generic [ref=e833]:
+                          - link [ref=e835] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZZ_Ra-4SVWp3Zoq08DfW65G71BIH1egJ6XwNBhjWbqPoowqOzk0jEEDfkwT1JN-FTQYfjaDTgmVmqnfYqQ38_ziPdDOjzTeaPBmAkHoG2u3z_iQzePho0BG4o1iohv_mH8tBLbqvkb6ZQdgQAVgYh1YJmLqoB6Ssy8POlRD7Ik5kA&__cft__[1]=AZZ_Ra-4SVWp3Zoq08DfW65G71BIH1egJ6XwNBhjWbqPoowqOzk0jEEDfkwT1JN-FTQYfjaDTgmVmqnfYqQ38_ziPdDOjzTeaPBmAkHoG2u3z_iQzePho0BG4o1iohv_mH8tBLbqvkb6ZQdgQAVgYh1YJmLqoB6Ssy8POlRD7Ik5kA
+                            - text: Excel Formula Fun
+                          - generic [ref=e836]:
+                            - generic [ref=e837]: 1.9K views
+                            - generic [ref=e839]: ·
+                            - generic [ref=e841]: 19h ago
+                - listitem [ref=e842]:
+                  - generic [ref=e846]:
+                    - link [ref=e847] [cursor=pointer]:
+                      - /url: /100093522072118/videos/1723351438976317/?__so__=permalink&__cft__[0]=AZYmWwjaEu5rNvlVh82KOSnJ7xG7TPOGR4fKt29EoB_m19l9EPVO8qCwYe2_941CYB8Irfc2JITjVuR_sRfm1vndjMb136L1xrz8Ap9MpqiAEZnOxBa5P9Qhb9gNwafgyiVwKk_ktUbJ2foi2DxgUe2uN_dlrSTtNh89Gfk6gigpvQ
+                      - generic [ref=e848]:
+                        - img [ref=e854]
+                        - generic:
+                          - generic: 0:31
+                    - generic [ref=e857]:
+                      - link [ref=e859] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZYmWwjaEu5rNvlVh82KOSnJ7xG7TPOGR4fKt29EoB_m19l9EPVO8qCwYe2_941CYB8Irfc2JITjVuR_sRfm1vndjMb136L1xrz8Ap9MpqiAEZnOxBa5P9Qhb9gNwafgyiVwKk_ktUbJ2foi2DxgUe2uN_dlrSTtNh89Gfk6gigpvQ
+                        - img [ref=e861]
+                      - generic [ref=e868]:
+                        - link [ref=e872] [cursor=pointer]:
+                          - /url: /100093522072118/videos/1723351438976317/?__so__=permalink&__cft__[0]=AZYmWwjaEu5rNvlVh82KOSnJ7xG7TPOGR4fKt29EoB_m19l9EPVO8qCwYe2_941CYB8Irfc2JITjVuR_sRfm1vndjMb136L1xrz8Ap9MpqiAEZnOxBa5P9Qhb9gNwafgyiVwKk_ktUbJ2foi2DxgUe2uN_dlrSTtNh89Gfk6gigpvQ
+                          - generic [ref=e875]: "HOW TO USE VLOOKUP FUNCTION IN EXCEL? 🤔 . . . #excel #excelhacks #exceltips #excel_formula_fun"
+                        - generic [ref=e878]:
+                          - link [ref=e880] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZYmWwjaEu5rNvlVh82KOSnJ7xG7TPOGR4fKt29EoB_m19l9EPVO8qCwYe2_941CYB8Irfc2JITjVuR_sRfm1vndjMb136L1xrz8Ap9MpqiAEZnOxBa5P9Qhb9gNwafgyiVwKk_ktUbJ2foi2DxgUe2uN_dlrSTtNh89Gfk6gigpvQ&__cft__[1]=AZYmWwjaEu5rNvlVh82KOSnJ7xG7TPOGR4fKt29EoB_m19l9EPVO8qCwYe2_941CYB8Irfc2JITjVuR_sRfm1vndjMb136L1xrz8Ap9MpqiAEZnOxBa5P9Qhb9gNwafgyiVwKk_ktUbJ2foi2DxgUe2uN_dlrSTtNh89Gfk6gigpvQ
+                            - text: Excel Formula Fun
+                          - generic [ref=e881]:
+                            - generic [ref=e882]: 3.1K views
+                            - generic [ref=e884]: ·
+                            - generic [ref=e886]: 20h ago
+                - listitem [ref=e887]:
+                  - generic [ref=e891]:
+                    - link [ref=e892] [cursor=pointer]:
+                      - /url: /100093522072118/videos/2104088960545571/?__so__=permalink&__cft__[0]=AZZliL46a03CdVpJ2vmWyCgOHDK-SfJS97qu6DfHA9KSsIKph-GPr_sm_uKV5Bbp2syQ5p6K-JMNb7Q6H4fghwcdwMGTqF8YenMbK-DNxWRvmkVx871-W9-ha-v82G_k91DLdvvAdNFxeWQrI77WU1YRmZxhDQ2YYf-xy8Om0FNZVw
+                      - generic [ref=e893]:
+                        - img [ref=e899]
+                        - generic:
+                          - generic: 0:15
+                    - generic [ref=e902]:
+                      - link [ref=e904] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZZliL46a03CdVpJ2vmWyCgOHDK-SfJS97qu6DfHA9KSsIKph-GPr_sm_uKV5Bbp2syQ5p6K-JMNb7Q6H4fghwcdwMGTqF8YenMbK-DNxWRvmkVx871-W9-ha-v82G_k91DLdvvAdNFxeWQrI77WU1YRmZxhDQ2YYf-xy8Om0FNZVw
+                        - img [ref=e906]
+                      - generic [ref=e913]:
+                        - link [ref=e917] [cursor=pointer]:
+                          - /url: /100093522072118/videos/2104088960545571/?__so__=permalink&__cft__[0]=AZZliL46a03CdVpJ2vmWyCgOHDK-SfJS97qu6DfHA9KSsIKph-GPr_sm_uKV5Bbp2syQ5p6K-JMNb7Q6H4fghwcdwMGTqF8YenMbK-DNxWRvmkVx871-W9-ha-v82G_k91DLdvvAdNFxeWQrI77WU1YRmZxhDQ2YYf-xy8Om0FNZVw
+                          - generic [ref=e920]: All 475+ Formulas in this Excel
+                        - generic [ref=e923]:
+                          - link [ref=e925] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZZliL46a03CdVpJ2vmWyCgOHDK-SfJS97qu6DfHA9KSsIKph-GPr_sm_uKV5Bbp2syQ5p6K-JMNb7Q6H4fghwcdwMGTqF8YenMbK-DNxWRvmkVx871-W9-ha-v82G_k91DLdvvAdNFxeWQrI77WU1YRmZxhDQ2YYf-xy8Om0FNZVw&__cft__[1]=AZZliL46a03CdVpJ2vmWyCgOHDK-SfJS97qu6DfHA9KSsIKph-GPr_sm_uKV5Bbp2syQ5p6K-JMNb7Q6H4fghwcdwMGTqF8YenMbK-DNxWRvmkVx871-W9-ha-v82G_k91DLdvvAdNFxeWQrI77WU1YRmZxhDQ2YYf-xy8Om0FNZVw
+                            - text: Excel Formula Fun
+                          - generic [ref=e926]:
+                            - generic [ref=e927]: 2.1K views
+                            - generic [ref=e929]: ·
+                            - generic [ref=e931]: 1d ago
+                - listitem [ref=e932]:
+                  - generic [ref=e936]:
+                    - link [ref=e937] [cursor=pointer]:
+                      - /url: /100093522072118/videos/2004805763477958/?__so__=permalink&__cft__[0]=AZbZujTrqep6rTKiYQiYlKjLPuVHXQbXYdVQQJqh7XohSC0_3Kif4bFHyJT70UMe_VbprBwvXDjy8YtH7Yq88bbiE2j0GjhmULsynVnRHFZyg3qny0NHQpzBH1jX3gVYpohIJE0-trbO1agAP8mR3DInR4jcnD8M-q-MuDy62RkplA
+                      - generic [ref=e938]:
+                        - img [ref=e944]
+                        - generic:
+                          - generic: 0:29
+                    - generic [ref=e947]:
+                      - link [ref=e949] [cursor=pointer]:
+                        - /url: /watch/100093522072118/?__cft__[0]=AZbZujTrqep6rTKiYQiYlKjLPuVHXQbXYdVQQJqh7XohSC0_3Kif4bFHyJT70UMe_VbprBwvXDjy8YtH7Yq88bbiE2j0GjhmULsynVnRHFZyg3qny0NHQpzBH1jX3gVYpohIJE0-trbO1agAP8mR3DInR4jcnD8M-q-MuDy62RkplA
+                        - img [ref=e951]
+                      - generic [ref=e958]:
+                        - link [ref=e962] [cursor=pointer]:
+                          - /url: /100093522072118/videos/2004805763477958/?__so__=permalink&__cft__[0]=AZbZujTrqep6rTKiYQiYlKjLPuVHXQbXYdVQQJqh7XohSC0_3Kif4bFHyJT70UMe_VbprBwvXDjy8YtH7Yq88bbiE2j0GjhmULsynVnRHFZyg3qny0NHQpzBH1jX3gVYpohIJE0-trbO1agAP8mR3DInR4jcnD8M-q-MuDy62RkplA
+                          - generic [ref=e965]: Power of Microsoft Excel 💪👀
+                        - generic [ref=e968]:
+                          - link [ref=e970] [cursor=pointer]:
+                            - /url: /watch/100093522072118/?__cft__[0]=AZbZujTrqep6rTKiYQiYlKjLPuVHXQbXYdVQQJqh7XohSC0_3Kif4bFHyJT70UMe_VbprBwvXDjy8YtH7Yq88bbiE2j0GjhmULsynVnRHFZyg3qny0NHQpzBH1jX3gVYpohIJE0-trbO1agAP8mR3DInR4jcnD8M-q-MuDy62RkplA&__cft__[1]=AZbZujTrqep6rTKiYQiYlKjLPuVHXQbXYdVQQJqh7XohSC0_3Kif4bFHyJT70UMe_VbprBwvXDjy8YtH7Yq88bbiE2j0GjhmULsynVnRHFZyg3qny0NHQpzBH1jX3gVYpohIJE0-trbO1agAP8mR3DInR4jcnD8M-q-MuDy62RkplA
+                            - text: Excel Formula Fun
+                          - generic [ref=e971]:
+                            - generic [ref=e972]: 26.2K views
+                            - generic [ref=e974]: ·
+                            - generic [ref=e976]: 1d ago
+                - listitem [ref=e977]
+                - listitem [ref=e978]
+                - listitem [ref=e979]
+            - generic [ref=e982]:
+              - link [ref=e985] [cursor=pointer]:
+                - /url: /pages/category/
+                - generic [ref=e986]: Pages
+              - link [ref=e991] [cursor=pointer]:
+                - /url: /pages/category/person/
+                - generic [ref=e992]: Public figure
+              - link [ref=e997] [cursor=pointer]:
+                - /url: /pages/category/video-creator/
+                - generic [ref=e998]: Reel creator
+              - link [ref=e1003] [cursor=pointer]:
+                - /url: https://www.facebook.com/TheExcelFormulaFun/
+                - generic [ref=e1004]: Excel Formula Fun
+              - link [ref=e1009] [cursor=pointer]:
+                - /url: /TheExcelFormulaFun/videos/
+                - generic [ref=e1010]: Videos
+            - button [ref=e1017] [cursor=pointer]:
+              - generic [ref=e1019]: View transcript
+          - generic [ref=e1023]:
+            - list [ref=e1026]:
+              - listitem [ref=e1027]:
+                - link [ref=e1028] [cursor=pointer]:
+                  - /url: /watch/
+                  - generic [ref=e1033]: Home
+              - listitem [ref=e1034]:
+                - link [ref=e1035] [cursor=pointer]:
+                  - /url: /watch/live/?ref=watch
+                  - generic [ref=e1040]: Live
+              - listitem [ref=e1041]:
+                - link [ref=e1042] [cursor=pointer]:
+                  - /url: /watch/topic/
+                  - generic [ref=e1047]: Explore
+              - listitem [ref=e1048]
+            - contentinfo [ref=e1050]:
+              - list [ref=e1052]:
+                - listitem [ref=e1053]:
+                  - link [ref=e1054] [cursor=pointer]:
+                    - /url: /privacy/policy/?entry_point=comet_dropdown
+                    - text: Privacy
+                  - generic [ref=e1055]: ·
+                - listitem [ref=e1057]:
+                  - link [ref=e1058] [cursor=pointer]:
+                    - /url: /policies?ref=pf
+                    - text: Terms
+                  - generic [ref=e1059]: ·
+                - listitem [ref=e1061]:
+                  - link [ref=e1062] [cursor=pointer]:
+                    - /url: /business/
+                    - text: Advertising
+                  - generic [ref=e1063]: ·
+                - listitem [ref=e1065]:
+                  - link [ref=e1066] [cursor=pointer]:
+                    - /url: /help/568137493302217
+                    - text: Ad choices
+                    - img [ref=e1068]
+                  - generic [ref=e1071]: ·
+                - listitem [ref=e1073]:
+                  - link [ref=e1074] [cursor=pointer]:
+                    - /url: /policies/cookies/
+                    - text: Cookies
+                  - generic [ref=e1075]: ·
+                - listitem [ref=e1077]:
+                  - button [ref=e1078] [cursor=pointer]: More
+  - dialog [ref=e1087]:
+    - button "Close" [ref=e1089] [cursor=pointer]
+    - generic [ref=e1095]:
+      - generic [ref=e1096]:
+        - generic [ref=e1099]: See more on Facebook
+        - generic [ref=e1104]:
+          - generic: Email address or phone number
+          - textbox "Email address or phone number" [active] [ref=e1105]
+        - generic [ref=e1110]:
+          - generic: Password
+          - textbox "Password" [ref=e1111]
+        - button "Log in to Facebook" [ref=e1113] [cursor=pointer]:
+          - generic [ref=e1116]: Log in
+        - link "Forgotten password?" [ref=e1118] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+          - generic [ref=e1119]: Forgotten password?
+        - generic [ref=e1125]: or
+        - button "Create new account" [ref=e1129] [cursor=pointer]:
+          - generic [ref=e1132]: Create new account
+      - generic [ref=e1139]:
+        - generic [ref=e1140]: Scan the QR code and confirm that the codes match to log in.
+        - generic [ref=e1142]: OJW-CZV-NTGZ

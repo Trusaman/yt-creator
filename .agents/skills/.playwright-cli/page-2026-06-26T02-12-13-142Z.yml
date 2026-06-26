@@ -1,0 +1,286 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - link "Threads" [ref=e7] [cursor=pointer]:
+      - /url: /
+      - img "Threads" [ref=e9]
+    - generic [ref=e11]:
+      - link "Home" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img "Home" [ref=e17]
+      - link "Search" [ref=e20] [cursor=pointer]:
+        - /url: /search
+        - img "Search" [ref=e24]
+      - button "Create" [ref=e27] [cursor=pointer]:
+        - img "Create" [ref=e31]
+      - button "Notifications" [ref=e34] [cursor=pointer]:
+        - img "Notifications" [ref=e38]
+      - button "Profile" [ref=e41] [cursor=pointer]:
+        - img "Profile" [ref=e45]
+    - generic [ref=e48]:
+      - button "Pin" [ref=e50] [cursor=pointer]:
+        - img "Pin" [ref=e54]
+      - button "More More" [ref=e56] [cursor=pointer]:
+        - generic [ref=e57]:
+          - img "More" [ref=e59]
+          - img "More" [ref=e63]
+  - generic [ref=e72]:
+    - generic [ref=e74]:
+      - generic [ref=e82]:
+        - button "Back" [ref=e85] [cursor=pointer]:
+          - img "Back" [ref=e89]
+        - link "Column title" [ref=e92] [cursor=pointer]:
+          - /url: /@thecheatsheets
+          - heading "thecheatsheets" [level=1] [ref=e93]:
+            - generic [ref=e94]: thecheatsheets
+      - region "Column body" [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - heading "CheatSheets" [level=1] [ref=e102]
+                - generic [ref=e106]: thecheatsheets
+              - button "thecheatsheets's profile picture Verified" [ref=e108] [cursor=pointer]:
+                - img "thecheatsheets's profile picture" [ref=e111]
+                - img "Verified" [ref=e113]
+            - generic [ref=e118]: Learn Excel Fast 📊 Beginner tips • Pro shortcuts • Templates 🎥 Daily Excel tutorials ⬇️ Free resources & Excel classes
+            - link "linktr.ee/CheatSheets" [ref=e123] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=http%3A%2F%2Flinktr.ee%2FCheatSheets&e=AUCg24akwEM6GDXruCa0vTQSHW8C--W1LiJPBXSYdELi7t_8wQ6eK2SR7Dade01F-hDSVY9PKR68lB3FhJWFS0lyELnti_cm
+              - generic [ref=e125]: linktr.ee/CheatSheets
+            - generic [ref=e128]:
+              - link "excel" [ref=e129] [cursor=pointer]:
+                - /url: /search?q=excel&serp_type=tags&tag_id=18403193071029985
+                - generic [ref=e132]: excel
+              - link "exceltips" [ref=e133] [cursor=pointer]:
+                - /url: /search?q=exceltips&serp_type=tags&tag_id=18370923418079641
+                - generic [ref=e136]: exceltips
+              - link "googlesheets" [ref=e137] [cursor=pointer]:
+                - /url: /search?q=googlesheets&serp_type=tags&tag_id=18414950671000825
+                - generic [ref=e140]: googlesheets
+              - link "spreadsheets" [ref=e141] [cursor=pointer]:
+                - /url: /search?q=spreadsheets&serp_type=tags&tag_id=18421752181032686
+                - generic [ref=e144]: spreadsheets
+              - link "tutorials" [ref=e145] [cursor=pointer]:
+                - /url: /search?q=tutorials&serp_type=tags&tag_id=18395184277065297
+                - generic [ref=e148]: tutorials
+              - link "GoogleSheetsTips" [ref=e149] [cursor=pointer]:
+                - /url: /search?q=googlesheetstips&serp_type=tags&tag_id=18436255219004182
+                - generic [ref=e152]: GoogleSheetsTips
+              - link "Microsoft" [ref=e153] [cursor=pointer]:
+                - /url: /search?q=microsoft&serp_type=tags&tag_id=18397493983061272
+                - generic [ref=e156]: Microsoft
+            - generic [ref=e157]:
+              - link "1.9M followers" [ref=e159] [cursor=pointer]:
+                - /url: /login
+                - generic [ref=e161]: 1.9M followers
+              - generic [ref=e162]:
+                - link "Instagram" [ref=e163] [cursor=pointer]:
+                  - /url: https://l.threads.com/?u=https%3A%2F%2Fwww.instagram.com%2Fthecheatsheets%2F&e=AUAFFA7Mndz_YcRbEHKmOGWtjXrtT1SJyqpGF_0s89Elrggl6UzwzO_Mi_Yp3AXbdSjaSi_ErxZfTshQgw4aBAAGtBesT1sgz86MpKb5LMxGL-YVaoWEvatDJ8g
+                  - img "Instagram" [ref=e165]
+                - button "More" [ref=e168] [cursor=pointer]:
+                  - img "More" [ref=e170]
+          - generic [ref=e176]:
+            - link "Follow" [ref=e177] [cursor=pointer]:
+              - /url: /login?interaction_source=FOLLOW&show_choice_screen=false
+              - generic [ref=e178]: Follow
+            - link "Mention" [ref=e179] [cursor=pointer]:
+              - /url: /login?interaction_source=OTHER&show_choice_screen=false
+              - generic [ref=e180]: Mention
+          - generic [ref=e181]:
+            - link "Threads" [ref=e184] [cursor=pointer]:
+              - /url: /@thecheatsheets
+              - generic [ref=e187]: Threads
+            - link "Replies" [ref=e191] [cursor=pointer]:
+              - /url: /@thecheatsheets/replies
+              - generic [ref=e194]: Replies
+            - link "Media" [ref=e197] [cursor=pointer]:
+              - /url: /@thecheatsheets/media
+              - generic [ref=e200]: Media
+            - link "Reposts" [ref=e203] [cursor=pointer]:
+              - /url: /@thecheatsheets/reposts
+              - generic [ref=e206]: Reposts
+          - generic [ref=e208]:
+            - generic [ref=e214] [cursor=pointer]:
+              - link "thecheatsheets's profile picture" [ref=e217]:
+                - /url: /@thecheatsheets
+                - img "thecheatsheets's profile picture" [ref=e219]
+              - generic [ref=e221]:
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - link "thecheatsheets" [ref=e227]:
+                      - /url: /@thecheatsheets
+                      - generic [ref=e229]: thecheatsheets
+                    - img "Verified" [ref=e231]
+                  - link "13 hours ago" [ref=e236]:
+                    - /url: /@thecheatsheets/post/DaAoDmaiKqA
+                    - time [ref=e237]:
+                      - generic "13 hours ago" [ref=e239]: 13h
+                - button "More" [ref=e242]:
+                  - img "More" [ref=e244]
+              - generic [ref=e249]:
+                - generic [ref=e250]:
+                  - generic [ref=e252]: How to Split Apart Inconsistent Data in Excel‼️
+                  - generic [ref=e254]: Comment “CHEATSHEET26” and we’ll send you our 2026 Excel Shortcuts Cheat Sheet!
+                  - generic [ref=e256]: ❤️ and follow for daily tips! 🗂️ save for future reference! 👯 share with a friend!
+                  - generic [ref=e258]: "#work #excel #study #career #learn"
+                - generic [ref=e267]:
+                  - button "Like 12" [ref=e269]:
+                    - generic [ref=e271]:
+                      - img "Like" [ref=e272]
+                      - generic [ref=e276]: "12"
+                  - button "Comment" [ref=e278]:
+                    - img "Comment" [ref=e281]
+                  - button "Repost" [ref=e284]:
+                    - img "Repost" [ref=e287]
+                  - button "Share" [ref=e291]:
+                    - img "Share" [ref=e294]
+            - generic [ref=e302] [cursor=pointer]:
+              - link "thecheatsheets's profile picture" [ref=e305]:
+                - /url: /@thecheatsheets
+                - img "thecheatsheets's profile picture" [ref=e307]
+              - generic [ref=e309]:
+                - generic [ref=e310]:
+                  - generic [ref=e311]:
+                    - link "thecheatsheets" [ref=e315]:
+                      - /url: /@thecheatsheets
+                      - generic [ref=e317]: thecheatsheets
+                    - img "Verified" [ref=e319]
+                  - link "a day ago" [ref=e324]:
+                    - /url: /@thecheatsheets/post/DZ-DU7mDga_
+                    - time [ref=e325]:
+                      - generic "a day ago" [ref=e327]: 1d
+                - button "More" [ref=e330]:
+                  - img "More" [ref=e332]
+              - generic [ref=e337]:
+                - generic [ref=e338]:
+                  - generic [ref=e340]: How to bypass the non-alphabetic sorting limitations‼️
+                  - generic [ref=e342]: Comment “CHEATSHEET26” and we’ll send you our 2026 Excel Shortcuts Cheat Sheet!
+                  - generic [ref=e344]: ❤️ and follow for daily tips! 🗂️ save for future reference! 👯 share with a friend!
+                  - generic [ref=e346]: "#work #excel #study #career #learn"
+                - generic [ref=e355]:
+                  - button "Like 9" [ref=e357]:
+                    - generic [ref=e359]:
+                      - img "Like" [ref=e360]
+                      - generic [ref=e364]: "9"
+                  - button "Comment 1" [ref=e366]:
+                    - generic [ref=e368]:
+                      - img "Comment" [ref=e369]
+                      - generic [ref=e373]: "1"
+                  - button "Repost" [ref=e375]:
+                    - img "Repost" [ref=e378]
+                  - button "Share 2" [ref=e382]:
+                    - generic [ref=e384]:
+                      - img "Share" [ref=e385]
+                      - generic [ref=e390]: "2"
+            - generic [ref=e396] [cursor=pointer]:
+              - link "thecheatsheets's profile picture" [ref=e399]:
+                - /url: /@thecheatsheets
+                - img "thecheatsheets's profile picture" [ref=e401]
+              - generic [ref=e403]:
+                - generic [ref=e404]:
+                  - generic [ref=e405]:
+                    - link "thecheatsheets" [ref=e409]:
+                      - /url: /@thecheatsheets
+                      - generic [ref=e411]: thecheatsheets
+                    - img "Verified" [ref=e413]
+                  - link "2 days ago" [ref=e418]:
+                    - /url: /@thecheatsheets/post/DZ7eZRGjFTQ
+                    - time [ref=e419]:
+                      - generic "2 days ago" [ref=e421]: 2d
+                - button "More" [ref=e424]:
+                  - img "More" [ref=e426]
+              - generic [ref=e431]:
+                - generic [ref=e432]:
+                  - generic [ref=e434]: How to create a summarized version of your data with just one function!
+                  - generic [ref=e436]: Comment “CHEATSHEET26” and we’ll send you our 2026 Excel Shortcuts Cheat Sheet!
+                  - generic [ref=e438]: ❤️ and follow for daily tips! 🗂️ save for future reference! 👯 share with a friend!
+                  - generic [ref=e440]: "#work #excel #study #career #learn"
+                - generic [ref=e449]:
+                  - button "Like 23" [ref=e451]:
+                    - generic [ref=e453]:
+                      - img "Like" [ref=e454]
+                      - generic [ref=e458]: "23"
+                  - button "Comment" [ref=e460]:
+                    - img "Comment" [ref=e463]
+                  - button "Repost 3" [ref=e466]:
+                    - generic [ref=e468]:
+                      - img "Repost" [ref=e469]
+                      - generic [ref=e474]: "3"
+                  - button "Share 5" [ref=e476]:
+                    - generic [ref=e478]:
+                      - img "Share" [ref=e479]
+                      - generic [ref=e484]: "5"
+            - generic [ref=e490] [cursor=pointer]:
+              - link "thecheatsheets's profile picture" [ref=e493]:
+                - /url: /@thecheatsheets
+                - img "thecheatsheets's profile picture" [ref=e495]
+              - generic [ref=e497]:
+                - generic [ref=e498]:
+                  - generic [ref=e499]:
+                    - link "thecheatsheets" [ref=e503]:
+                      - /url: /@thecheatsheets
+                      - generic [ref=e505]: thecheatsheets
+                    - img "Verified" [ref=e507]
+                  - link "3 days ago" [ref=e512]:
+                    - /url: /@thecheatsheets/post/DZ45nufDfVE
+                    - time [ref=e513]:
+                      - generic "3 days ago" [ref=e515]: 3d
+                - button "More" [ref=e518]:
+                  - img "More" [ref=e520]
+              - generic [ref=e525]:
+                - generic [ref=e526]:
+                  - generic [ref=e528]: How to put focus on the active cell at all times 🔍
+                  - generic [ref=e530]: Comment “CHEATSHEET26” and we’ll send you our 2026 Excel Shortcuts Cheat Sheet!
+                  - generic [ref=e532]: ❤️ and follow for daily tips! 🗂️ save for future reference! 👯 share with a friend!
+                  - generic [ref=e534]: "#work #excel #study #career #learn"
+                - generic [ref=e543]:
+                  - button "Like 13" [ref=e545]:
+                    - generic [ref=e547]:
+                      - img "Like" [ref=e548]
+                      - generic [ref=e552]: "13"
+                  - button "Comment 1" [ref=e554]:
+                    - generic [ref=e556]:
+                      - img "Comment" [ref=e557]
+                      - generic [ref=e561]: "1"
+                  - button "Repost 1" [ref=e563]:
+                    - generic [ref=e565]:
+                      - img "Repost" [ref=e566]
+                      - generic [ref=e571]: "1"
+                  - button "Share 6" [ref=e573]:
+                    - generic [ref=e575]:
+                      - img "Share" [ref=e576]
+                      - generic [ref=e581]: "6"
+            - status "Loading..." [ref=e585]:
+              - img "Loading..." [ref=e586]
+          - generic [ref=e596]:
+            - generic [ref=e597]: Log in to see more from thecheatsheets.
+            - link "Log in" [ref=e599] [cursor=pointer]:
+              - /url: /login?show_choice_screen=false
+              - generic [ref=e600]: Log in
+    - generic [ref=e601]:
+      - generic [ref=e602]:
+        - generic [ref=e603]: Log in or sign up for Threads
+        - generic [ref=e604]: See what people are talking about and join the conversation.
+        - button "Instagram Loading... Loading..." [ref=e605] [cursor=pointer]:
+          - generic [ref=e606]:
+            - img "Instagram" [ref=e607]
+            - generic [ref=e609]:
+              - status "Loading..." [ref=e610]
+              - status "Loading..." [ref=e611]
+        - link "Log in with username instead" [ref=e613] [cursor=pointer]:
+          - /url: /login?show_choice_screen=false
+      - contentinfo [ref=e614]:
+        - list [ref=e615]:
+          - listitem [ref=e616]:
+            - generic [ref=e617]: © 2026
+          - listitem [ref=e618]:
+            - link "Threads Terms" [ref=e620] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F769983657850450&e=AUAFFA7Mndz_YcRbEHKmOGWtjXrtT1SJyqpGF_0s89Elrggl6UzwzO_Mi_Yp3AXbdSjaSi_ErxZfTshQgw4aBAAGtBesT1sgz86MpKb5LMxGL-YVaoWEvatDJ8g
+          - listitem [ref=e621]:
+            - link "Privacy Policy" [ref=e623] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F515230437301944&e=AUAFFA7Mndz_YcRbEHKmOGWtjXrtT1SJyqpGF_0s89Elrggl6UzwzO_Mi_Yp3AXbdSjaSi_ErxZfTshQgw4aBAAGtBesT1sgz86MpKb5LMxGL-YVaoWEvatDJ8g
+          - listitem [ref=e624]:
+            - link "Cookies Policy" [ref=e626] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F1896641480634370%2F&e=AUAFFA7Mndz_YcRbEHKmOGWtjXrtT1SJyqpGF_0s89Elrggl6UzwzO_Mi_Yp3AXbdSjaSi_ErxZfTshQgw4aBAAGtBesT1sgz86MpKb5LMxGL-YVaoWEvatDJ8g
+          - listitem [ref=e627]:
+            - button "Report a problem" [ref=e628] [cursor=pointer]:
+              - generic [ref=e629]: Report a problem

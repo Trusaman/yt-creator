@@ -1,0 +1,133 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - link "Threads" [ref=e7] [cursor=pointer]:
+      - /url: /
+      - img "Threads" [ref=e9]
+    - generic [ref=e11]:
+      - link "Home" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img "Home" [ref=e17]
+      - link "Search" [ref=e20] [cursor=pointer]:
+        - /url: /search
+        - img "Search" [ref=e24]
+      - button "Create" [ref=e27] [cursor=pointer]:
+        - img "Create" [ref=e31]
+      - button "Notifications" [ref=e34] [cursor=pointer]:
+        - img "Notifications" [ref=e38]
+      - button "Profile" [ref=e41] [cursor=pointer]:
+        - img "Profile" [ref=e45]
+    - generic [ref=e48]:
+      - button "Pin" [ref=e50] [cursor=pointer]:
+        - img "Pin" [ref=e54]
+      - button "More More" [ref=e56] [cursor=pointer]:
+        - generic [ref=e57]:
+          - img "More" [ref=e59]
+          - img "More" [ref=e63]
+  - generic [ref=e72]:
+    - generic [ref=e74]:
+      - generic [ref=e82]:
+        - button "Back" [ref=e85] [cursor=pointer]:
+          - img "Back" [ref=e89]
+        - link "Column title" [ref=e92] [cursor=pointer]:
+          - /url: /@datachampp/post/DZ-OYAaASqw/top-most-excel-formuals-in-learn-now-follow-datachampp-for-excel-tips-and/
+          - heading "Thread" [level=1] [ref=e93]:
+            - generic [ref=e94]: Thread
+          - generic [ref=e97]: 119 views
+      - region "Column body" [ref=e100]:
+        - generic [ref=e102]:
+          - generic [ref=e105] [cursor=pointer]:
+            - link "datachampp's profile picture" [ref=e108]:
+              - /url: /@datachampp
+              - img "datachampp's profile picture" [ref=e110]
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - link "datachampp" [ref=e118]:
+                  - /url: /@datachampp
+                  - generic [ref=e120]: datachampp
+                - link "a day ago" [ref=e124]:
+                  - /url: /@datachampp/post/DZ-OYAaASqw
+                  - time [ref=e125]:
+                    - generic "a day ago" [ref=e127]: 1d
+              - button "More" [ref=e130]:
+                - img "More" [ref=e132]
+            - generic [ref=e137]:
+              - generic [ref=e140]:
+                - text: Top Most Excel Formuals in 2026 Learn Now!! . . . . . . . . . . Follow
+                - link "@datachampp" [ref=e144]:
+                  - /url: /@datachampp
+                  - generic [ref=e145]: "@datachampp"
+                - text: "for Excel tips and tricks. #datachampp #vlookup #cheatsheet #excelfunctions #excelformulas excelformulas excel msexcel microsoftexcel exceltipsandtricks excelhacks exceltricks excelkeyboardshortcuts excelshortcutkeys Googlesheets spreadsheets tallyprime learnexcel excel2024 MS Excel | Excel | MS Word | Excel Tips | Excel Functions | Excel Formulas | Excel Cheatsheet | Excel Hacks"
+              - link [ref=e148]:
+                - /url: /@datachampp/post/DZ-OYAaASqw/media
+              - generic [ref=e154]:
+                - button "Like 6" [ref=e156]:
+                  - generic [ref=e158]:
+                    - img "Like" [ref=e159]
+                    - generic [ref=e163]: "6"
+                - button "Comment" [ref=e165]:
+                  - img "Comment" [ref=e168]
+                - button "Repost" [ref=e171]:
+                  - img "Repost" [ref=e174]
+                - button "Share 1" [ref=e178]:
+                  - generic [ref=e180]:
+                    - img "Share" [ref=e181]
+                    - generic [ref=e186]: "1"
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - status "Loading..." [ref=e191]
+              - generic [ref=e192]:
+                - status "Loading..." [ref=e194]
+                - status "Loading..." [ref=e196]
+                - status "Loading..." [ref=e198]
+            - generic [ref=e199]:
+              - status "Loading..." [ref=e201]
+              - generic [ref=e202]:
+                - status "Loading..." [ref=e204]
+                - status "Loading..." [ref=e206]
+                - status "Loading..." [ref=e208]
+            - generic [ref=e209]:
+              - status "Loading..." [ref=e211]
+              - generic [ref=e212]:
+                - status "Loading..." [ref=e214]
+                - status "Loading..." [ref=e216]
+                - status "Loading..." [ref=e218]
+            - generic [ref=e219]:
+              - status "Loading..." [ref=e221]
+              - generic [ref=e222]:
+                - status "Loading..." [ref=e224]
+                - status "Loading..." [ref=e226]
+                - status "Loading..." [ref=e228]
+            - generic [ref=e229]:
+              - status "Loading..." [ref=e231]
+              - generic [ref=e232]:
+                - status "Loading..." [ref=e234]
+                - status "Loading..." [ref=e236]
+                - status "Loading..." [ref=e238]
+    - generic [ref=e239]:
+      - generic [ref=e240]:
+        - generic [ref=e241]: Log in or sign up for Threads
+        - generic [ref=e242]: See what people are talking about and join the conversation.
+        - button "Instagram Loading... Loading..." [ref=e243] [cursor=pointer]:
+          - generic [ref=e244]:
+            - img "Instagram" [ref=e245]
+            - generic [ref=e247]:
+              - status "Loading..." [ref=e248]
+              - status "Loading..." [ref=e249]
+        - link "Log in with username instead" [ref=e251] [cursor=pointer]:
+          - /url: /login?show_choice_screen=false
+      - contentinfo [ref=e252]:
+        - list [ref=e253]:
+          - listitem [ref=e254]:
+            - generic [ref=e255]: © 2026
+          - listitem [ref=e256]:
+            - link "Threads Terms" [ref=e258] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F769983657850450&e=AUD_tkcRbuTKfYJQBTa-v5XYZzyA7syCUdpDZjODJCehLpqILKO7YIITSfxi8uREQceuaA57KaqYvLiSS4AzfNVJ_clBPVG2w8L92XubVZdBy3IPV9Nah-IPvhY
+          - listitem [ref=e259]:
+            - link "Privacy Policy" [ref=e261] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F515230437301944&e=AUD_tkcRbuTKfYJQBTa-v5XYZzyA7syCUdpDZjODJCehLpqILKO7YIITSfxi8uREQceuaA57KaqYvLiSS4AzfNVJ_clBPVG2w8L92XubVZdBy3IPV9Nah-IPvhY
+          - listitem [ref=e262]:
+            - link "Cookies Policy" [ref=e264] [cursor=pointer]:
+              - /url: https://l.threads.com/?u=https%3A%2F%2Fhelp.instagram.com%2F1896641480634370%2F&e=AUD_tkcRbuTKfYJQBTa-v5XYZzyA7syCUdpDZjODJCehLpqILKO7YIITSfxi8uREQceuaA57KaqYvLiSS4AzfNVJ_clBPVG2w8L92XubVZdBy3IPV9Nah-IPvhY
+          - listitem [ref=e265]:
+            - button "Report a problem" [ref=e266] [cursor=pointer]:
+              - generic [ref=e267]: Report a problem

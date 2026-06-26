@@ -1,0 +1,521 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540ExcelOffTheGrid%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Excel Off The Grid" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@ExcelOffTheGrid"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "71 thousand subscribers" [ref=e93]: 71K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 231 videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: Excel Off The Grid will show you how to work smarter, not harder with Microsoft Excel.
+          - button "Description. Excel Off The Grid will show you how to work smarter, not ha...tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - link "exceloffthegrid.com" [ref=e105] [cursor=pointer]:
+          - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbVNkZTFzWkV4RE1ualk5M0lVcVVzTURZaEZ0UXxBQ3Jtc0tteklFLUtHckgydTRCVDQ5SVlyUXNnX2Rjc2E5ZFdVSjlvU1lodHliRzBpYlNpcnZIQ0RNSzY3RUNsWUNLUENodGNmMlpEUVpLcThPR3ZmbmdFMXpiSVIzVGl6MWR3b1QzdURxdHNJb3VDUmVFUDNoOA&q=https%3A%2F%2Fexceloffthegrid.com
+          - img [ref=e107]
+          - text: exceloffthegrid.com
+        - button "Subscribe" [ref=e111] [cursor=pointer]:
+          - generic [ref=e112]: Subscribe
+      - tablist [ref=e119]:
+        - tablist [ref=e123]:
+          - tab "Home" [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]: Home
+          - tab "Videos" [selected] [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: Videos
+          - tab "Shorts" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: Shorts
+          - tab "Courses" [ref=e130] [cursor=pointer]:
+            - generic [ref=e131]: Courses
+          - tab "Playlists" [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: Playlists
+          - tab "Posts" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]: Posts
+          - button "Search" [ref=e139] [cursor=pointer]
+    - generic [ref=e146]:
+      - tablist [ref=e149]:
+        - tab "Latest" [selected] [ref=e152] [cursor=pointer]:
+          - generic [ref=e154]: Latest
+        - tab "Popular" [ref=e160] [cursor=pointer]:
+          - generic [ref=e162]: Popular
+        - tab "Oldest" [ref=e168] [cursor=pointer]:
+          - generic [ref=e170]: Oldest
+      - generic [ref=e174]:
+        - generic [ref=e178] [cursor=pointer]:
+          - link [ref=e179]:
+            - /url: /watch?v=Xlqbf_x_QWs
+            - generic [ref=e186]: 10:28
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - heading "How to Keep Manual Changes with Power Query... It's Easy When You Know How!" [level=3] [ref=e190]:
+                - link "How to Keep Manual Changes with Power Query... It's Easy When You Know How! 10 minutes, 28 seconds" [ref=e191]:
+                  - /url: /watch?v=Xlqbf_x_QWs
+                  - text: How to Keep Manual Changes with Power Query... It's Easy When You Know How!
+              - group [ref=e194]:
+                - generic [ref=e195]: 3.7K views
+                - generic [ref=e196]: •
+                - generic "15 hours ago" [ref=e197]
+            - button "More actions" [ref=e200]
+        - generic [ref=e209] [cursor=pointer]:
+          - link [ref=e210]:
+            - /url: /watch?v=667VmSyaOdo
+            - generic [ref=e217]: 14:13
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - heading "The Best Lookup Function Nobody Talks About... FILTER" [level=3] [ref=e221]:
+                - link "The Best Lookup Function Nobody Talks About... FILTER 14 minutes, 13 seconds" [ref=e222]:
+                  - /url: /watch?v=667VmSyaOdo
+                  - text: The Best Lookup Function Nobody Talks About... FILTER
+              - group [ref=e225]:
+                - generic [ref=e226]: 11K views
+                - generic [ref=e227]: •
+                - generic "7 days ago" [ref=e228]
+            - button "More actions" [ref=e231]
+        - generic [ref=e240] [cursor=pointer]:
+          - link [ref=e241]:
+            - /url: /watch?v=qJQnhcduO6g
+            - generic [ref=e248]: 6:30
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - heading "The SECRET Power Query Fix You've Been Waiting For" [level=3] [ref=e252]:
+                - link "The SECRET Power Query Fix You've Been Waiting For 6 minutes, 30 seconds" [ref=e253]:
+                  - /url: /watch?v=qJQnhcduO6g
+                  - text: The SECRET Power Query Fix You've Been Waiting For
+              - group [ref=e256]:
+                - generic [ref=e257]: 21K views
+                - generic [ref=e258]: •
+                - generic "2 weeks ago" [ref=e259]
+            - button "More actions" [ref=e262]
+        - generic [ref=e271] [cursor=pointer]:
+          - link [ref=e272]:
+            - /url: /watch?v=O8BDhgQGf5Y
+            - generic [ref=e279]: 11:48
+          - generic [ref=e281]:
+            - generic [ref=e282]:
+              - heading "One Column Change Destroys Everything... Unless You Do This!" [level=3] [ref=e283]:
+                - link "One Column Change Destroys Everything... Unless You Do This! 11 minutes, 48 seconds" [ref=e284]:
+                  - /url: /watch?v=O8BDhgQGf5Y
+                  - text: One Column Change Destroys Everything... Unless You Do This!
+              - group [ref=e287]:
+                - generic [ref=e288]: 10K views
+                - generic [ref=e289]: •
+                - generic "3 weeks ago" [ref=e290]
+            - button "More actions" [ref=e293]
+        - generic [ref=e302] [cursor=pointer]:
+          - link [ref=e303]:
+            - /url: /watch?v=WUP8vl9Y7kk&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e310]: 7:20
+          - generic [ref=e312]:
+            - generic [ref=e313]:
+              - heading "Make Formatting Move With Dynamic Arrays - NEW Spill Manager for Excel" [level=3] [ref=e314]:
+                - link "Make Formatting Move With Dynamic Arrays - NEW Spill Manager for Excel 7 minutes, 20 seconds" [ref=e315]:
+                  - /url: /watch?v=WUP8vl9Y7kk&pp=0gcJCUELAYcqIYzv
+                  - text: Make Formatting Move With Dynamic Arrays - NEW Spill Manager for Excel
+              - group [ref=e318]:
+                - generic [ref=e319]: 11K views
+                - generic [ref=e320]: •
+                - generic "4 weeks ago" [ref=e321]
+            - button "More actions" [ref=e324]
+        - generic [ref=e333] [cursor=pointer]:
+          - link [ref=e334]:
+            - /url: /watch?v=7JACO0tv9Ak
+            - generic [ref=e341]: 11:15
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - heading "The Colon Character Does More Than You Think - Advanced Excel Trick" [level=3] [ref=e345]:
+                - link "The Colon Character Does More Than You Think - Advanced Excel Trick 11 minutes, 15 seconds" [ref=e346]:
+                  - /url: /watch?v=7JACO0tv9Ak
+                  - text: The Colon Character Does More Than You Think - Advanced Excel Trick
+              - group [ref=e349]:
+                - generic [ref=e350]: 17K views
+                - generic [ref=e351]: •
+                - generic "1 month ago" [ref=e352]
+            - button "More actions" [ref=e355]
+        - generic [ref=e364] [cursor=pointer]:
+          - link [ref=e365]:
+            - /url: /watch?v=Uqujl5R1_Bo
+            - generic [ref=e372]: 11:01
+          - generic [ref=e374]:
+            - generic [ref=e375]:
+              - heading "Merge & Split PDFs For Free - Using Tools You Already Have" [level=3] [ref=e376]:
+                - link "Merge & Split PDFs For Free - Using Tools You Already Have 11 minutes, 1 second" [ref=e377]:
+                  - /url: /watch?v=Uqujl5R1_Bo
+                  - text: Merge & Split PDFs For Free - Using Tools You Already Have
+              - group [ref=e380]:
+                - generic [ref=e381]: 11K views
+                - generic [ref=e382]: •
+                - generic "1 month ago" [ref=e383]
+            - button "More actions" [ref=e386]
+        - generic [ref=e395] [cursor=pointer]:
+          - link [ref=e396]:
+            - /url: /watch?v=Yn7p33cXHjg
+            - generic [ref=e403]: 10:58
+          - generic [ref=e405]:
+            - generic [ref=e406]:
+              - 'heading "ONE CLICK: Convert Merged Cells to Center Across Selection Across the Entire Workbook" [level=3] [ref=e407]':
+                - 'link "ONE CLICK: Convert Merged Cells to Center Across Selection Across the Entire Workbook 10 minutes, 58 seconds" [ref=e408]':
+                  - /url: /watch?v=Yn7p33cXHjg
+                  - text: "ONE CLICK: Convert Merged Cells to Center Across Selection Across the Entire Workbook"
+              - group [ref=e411]:
+                - generic [ref=e412]: 6.6K views
+                - generic [ref=e413]: •
+                - generic "1 month ago" [ref=e414]
+            - button "More actions" [ref=e417]
+        - generic [ref=e426] [cursor=pointer]:
+          - link [ref=e427]:
+            - /url: /watch?v=pSyGK8GHO4c
+            - generic [ref=e434]: 11:38
+          - generic [ref=e436]:
+            - generic [ref=e437]:
+              - heading "Power Query Secrets - Simple tweaks is all it takes." [level=3] [ref=e438]:
+                - link "Power Query Secrets - Simple tweaks is all it takes. 11 minutes, 38 seconds" [ref=e439]:
+                  - /url: /watch?v=pSyGK8GHO4c
+                  - text: Power Query Secrets - Simple tweaks is all it takes.
+              - group [ref=e442]:
+                - generic [ref=e443]: 22K views
+                - generic [ref=e444]: •
+                - generic "1 month ago" [ref=e445]
+            - button "More actions" [ref=e448]
+        - generic [ref=e457] [cursor=pointer]:
+          - link [ref=e458]:
+            - /url: /watch?v=60ETXukoo5g
+            - generic [ref=e465]: 10:56
+          - generic [ref=e467]:
+            - generic [ref=e468]:
+              - heading "Unpivot Multiple Header Rows in Excel (Faster Method)" [level=3] [ref=e469]:
+                - link "Unpivot Multiple Header Rows in Excel (Faster Method) 10 minutes, 56 seconds" [ref=e470]:
+                  - /url: /watch?v=60ETXukoo5g
+                  - text: Unpivot Multiple Header Rows in Excel (Faster Method)
+              - group [ref=e473]:
+                - generic [ref=e474]: 11K views
+                - generic [ref=e475]: •
+                - generic "2 months ago" [ref=e476]
+            - button "More actions" [ref=e479]
+        - generic [ref=e488] [cursor=pointer]:
+          - link [ref=e489]:
+            - /url: /watch?v=FkijZAjsvz0
+            - generic [ref=e496]: 5:52
+          - generic [ref=e498]:
+            - generic [ref=e499]:
+              - heading "HELP! Power Query Didn't Refresh... Or Did It?" [level=3] [ref=e500]:
+                - link "HELP! Power Query Didn't Refresh... Or Did It? 5 minutes, 52 seconds" [ref=e501]:
+                  - /url: /watch?v=FkijZAjsvz0
+                  - text: HELP! Power Query Didn't Refresh... Or Did It?
+              - group [ref=e504]:
+                - generic [ref=e505]: 5.3K views
+                - generic [ref=e506]: •
+                - generic "2 months ago" [ref=e507]
+            - button "More actions" [ref=e510]
+        - generic [ref=e519] [cursor=pointer]:
+          - link [ref=e520]:
+            - /url: /watch?v=adLmIrGN7kM
+            - generic [ref=e527]: 21:23
+          - generic [ref=e529]:
+            - generic [ref=e530]:
+              - heading "The Zero Click Dream - Make Excel Do Your Work While You Sleep" [level=3] [ref=e531]:
+                - link "The Zero Click Dream - Make Excel Do Your Work While You Sleep 21 minutes" [ref=e532]:
+                  - /url: /watch?v=adLmIrGN7kM
+                  - text: The Zero Click Dream - Make Excel Do Your Work While You Sleep
+              - group [ref=e535]:
+                - generic [ref=e536]: 8.2K views
+                - generic [ref=e537]: •
+                - generic "2 months ago" [ref=e538]
+            - button "More actions" [ref=e541]
+        - generic [ref=e550] [cursor=pointer]:
+          - link [ref=e551]:
+            - /url: /watch?v=8oBwuWvnj6U&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e558]: 12:45
+          - generic [ref=e560]:
+            - generic [ref=e561]:
+              - heading "Built Your Own Tools with Office Scripts to Automate Excel Tasks" [level=3] [ref=e562]:
+                - link "Built Your Own Tools with Office Scripts to Automate Excel Tasks 12 minutes, 45 seconds" [ref=e563]:
+                  - /url: /watch?v=8oBwuWvnj6U&pp=0gcJCUELAYcqIYzv
+                  - text: Built Your Own Tools with Office Scripts to Automate Excel Tasks
+              - group [ref=e566]:
+                - generic [ref=e567]: 6.8K views
+                - generic [ref=e568]: •
+                - generic "2 months ago" [ref=e569]
+            - button "More actions" [ref=e572]
+        - generic [ref=e581] [cursor=pointer]:
+          - link [ref=e582]:
+            - /url: /watch?v=FlbF_Ysgb-o
+            - generic [ref=e589]: 13:52
+          - generic [ref=e591]:
+            - generic [ref=e592]:
+              - heading "Automate Excel with Loops in Office Scripts" [level=3] [ref=e593]:
+                - link "Automate Excel with Loops in Office Scripts 13 minutes, 52 seconds" [ref=e594]:
+                  - /url: /watch?v=FlbF_Ysgb-o
+                  - text: Automate Excel with Loops in Office Scripts
+              - group [ref=e597]:
+                - generic [ref=e598]: 9.2K views
+                - generic [ref=e599]: •
+                - generic "2 months ago" [ref=e600]
+            - button "More actions" [ref=e603]
+        - generic [ref=e612] [cursor=pointer]:
+          - link [ref=e613]:
+            - /url: /watch?v=NTw45lh-Mlw
+            - generic [ref=e620]: 12:21
+          - generic [ref=e622]:
+            - generic [ref=e623]:
+              - heading "Automate Excel with Office Scripts - Start Here" [level=3] [ref=e624]:
+                - link "Automate Excel with Office Scripts - Start Here 12 minutes, 21 seconds" [ref=e625]:
+                  - /url: /watch?v=NTw45lh-Mlw
+                  - text: Automate Excel with Office Scripts - Start Here
+              - group [ref=e628]:
+                - generic [ref=e629]: 18K views
+                - generic [ref=e630]: •
+                - generic "3 months ago" [ref=e631]
+            - button "More actions" [ref=e634]
+        - generic [ref=e643] [cursor=pointer]:
+          - link [ref=e644]:
+            - /url: /watch?v=DLfd0B61DB4
+            - generic [ref=e651]: 13:03
+          - generic [ref=e653]:
+            - generic [ref=e654]:
+              - 'heading "Drop‑Down Lists From Tables: Stop Using INDIRECT (Do This Instead)" [level=3] [ref=e655]':
+                - 'link "Drop‑Down Lists From Tables: Stop Using INDIRECT (Do This Instead) 13 minutes, 3 seconds" [ref=e656]':
+                  - /url: /watch?v=DLfd0B61DB4
+                  - text: "Drop‑Down Lists From Tables: Stop Using INDIRECT (Do This Instead)"
+              - group [ref=e659]:
+                - generic [ref=e660]: 20K views
+                - generic [ref=e661]: •
+                - generic "3 months ago" [ref=e662]
+            - button "More actions" [ref=e665]
+        - generic [ref=e674] [cursor=pointer]:
+          - link [ref=e675]:
+            - /url: /watch?v=IC8PGq-u2ws
+            - generic [ref=e682]: 7:11
+          - generic [ref=e684]:
+            - generic [ref=e685]:
+              - heading "Table Structured References Aren’t Hard — You’re Using Them Wrong" [level=3] [ref=e686]:
+                - link "Table Structured References Aren’t Hard — You’re Using Them Wrong 7 minutes, 11 seconds" [ref=e687]:
+                  - /url: /watch?v=IC8PGq-u2ws
+                  - text: Table Structured References Aren’t Hard — You’re Using Them Wrong
+              - group [ref=e690]:
+                - generic [ref=e691]: 14K views
+                - generic [ref=e692]: •
+                - generic "3 months ago" [ref=e693]
+            - button "More actions" [ref=e696]
+        - generic [ref=e705] [cursor=pointer]:
+          - link [ref=e706]:
+            - /url: /watch?v=v450OPVq2bY
+            - generic [ref=e713]: 14:39
+          - generic [ref=e715]:
+            - generic [ref=e716]:
+              - 'heading "Excel Trick: Get the Address Behind a Hyperlink" [level=3] [ref=e717]':
+                - 'link "Excel Trick: Get the Address Behind a Hyperlink 14 minutes, 39 seconds" [ref=e718]':
+                  - /url: /watch?v=v450OPVq2bY
+                  - text: "Excel Trick: Get the Address Behind a Hyperlink"
+              - group [ref=e721]:
+                - generic [ref=e722]: 6.7K views
+                - generic [ref=e723]: •
+                - generic "3 months ago" [ref=e724]
+            - button "More actions" [ref=e727]
+        - generic [ref=e736] [cursor=pointer]:
+          - link [ref=e737]:
+            - /url: /watch?v=sDEKOMKJ7uM
+            - generic [ref=e744]: 18:25
+          - generic [ref=e746]:
+            - generic [ref=e747]:
+              - heading "Excel Checkboxes... More Powerful Than You Think" [level=3] [ref=e748]:
+                - link "Excel Checkboxes... More Powerful Than You Think 18 minutes" [ref=e749]:
+                  - /url: /watch?v=sDEKOMKJ7uM
+                  - text: Excel Checkboxes... More Powerful Than You Think
+              - group [ref=e752]:
+                - generic [ref=e753]: 26K views
+                - generic [ref=e754]: •
+                - generic "4 months ago" [ref=e755]
+            - button "More actions" [ref=e758]
+        - generic [ref=e767] [cursor=pointer]:
+          - link [ref=e768]:
+            - /url: /watch?v=BnUSD01x_-Y&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e775]: 10:28
+          - generic [ref=e777]:
+            - generic [ref=e778]:
+              - heading "One Excel Report. Infinite Views. Here’s How." [level=3] [ref=e779]:
+                - link "One Excel Report. Infinite Views. Here’s How. 10 minutes, 28 seconds" [ref=e780]:
+                  - /url: /watch?v=BnUSD01x_-Y&pp=0gcJCUELAYcqIYzv
+                  - text: One Excel Report. Infinite Views. Here’s How.
+              - group [ref=e783]:
+                - generic [ref=e784]: 33K views
+                - generic [ref=e785]: •
+                - generic "4 months ago" [ref=e786]
+            - button "More actions" [ref=e789]
+        - generic [ref=e798] [cursor=pointer]:
+          - link [ref=e799]:
+            - /url: /watch?v=wat3vgzcpQg
+            - generic [ref=e806]: 20:54
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - 'heading "Formulas vs PivotTables vs Power Pivot: Which You Should Use (and When)?" [level=3] [ref=e810]':
+                - 'link "Formulas vs PivotTables vs Power Pivot: Which You Should Use (and When)? 20 minutes" [ref=e811]':
+                  - /url: /watch?v=wat3vgzcpQg
+                  - text: "Formulas vs PivotTables vs Power Pivot: Which You Should Use (and When)?"
+              - group [ref=e814]:
+                - generic [ref=e815]: 11K views
+                - generic [ref=e816]: •
+                - generic "4 months ago" [ref=e817]
+            - button "More actions" [ref=e820]
+        - generic [ref=e829] [cursor=pointer]:
+          - link [ref=e830]:
+            - /url: /watch?v=vXinZ7ldPbk
+            - generic [ref=e837]: 8:49
+          - generic [ref=e839]:
+            - generic [ref=e840]:
+              - heading "Put Excel into easy mode by implementing First Normal Form." [level=3] [ref=e841]:
+                - link "Put Excel into easy mode by implementing First Normal Form. 8 minutes, 49 seconds" [ref=e842]:
+                  - /url: /watch?v=vXinZ7ldPbk
+                  - text: Put Excel into easy mode by implementing First Normal Form.
+              - group [ref=e845]:
+                - generic [ref=e846]: 12K views
+                - generic [ref=e847]: •
+                - generic "4 months ago" [ref=e848]
+            - button "More actions" [ref=e851]
+        - generic [ref=e860] [cursor=pointer]:
+          - link [ref=e861]:
+            - /url: /watch?v=4L7993wmlZk
+            - generic [ref=e868]: 13:43
+          - generic [ref=e870]:
+            - generic [ref=e871]:
+              - heading "Fix your slow Power Query refresh from SharePoint (700% faster)" [level=3] [ref=e872]:
+                - link "Fix your slow Power Query refresh from SharePoint (700% faster) 13 minutes, 43 seconds" [ref=e873]:
+                  - /url: /watch?v=4L7993wmlZk
+                  - text: Fix your slow Power Query refresh from SharePoint (700% faster)
+              - group [ref=e876]:
+                - generic [ref=e877]: 24K views
+                - generic [ref=e878]: •
+                - generic "5 months ago" [ref=e879]
+            - button "More actions" [ref=e882]
+        - generic [ref=e891] [cursor=pointer]:
+          - link [ref=e892]:
+            - /url: /watch?v=FoW0iDGy7ag
+            - generic [ref=e899]: 13:59
+          - generic [ref=e901]:
+            - generic [ref=e902]:
+              - heading "These 5 Custom Column Tricks Make Power Query Easier" [level=3] [ref=e903]:
+                - link "These 5 Custom Column Tricks Make Power Query Easier 13 minutes, 59 seconds" [ref=e904]:
+                  - /url: /watch?v=FoW0iDGy7ag
+                  - text: These 5 Custom Column Tricks Make Power Query Easier
+              - group [ref=e907]:
+                - generic [ref=e908]: 16K views
+                - generic [ref=e909]: •
+                - generic "5 months ago" [ref=e910]
+            - button "More actions" [ref=e913]
+        - generic [ref=e922] [cursor=pointer]:
+          - link [ref=e923]:
+            - /url: /watch?v=hRuJ7X2x-mc
+            - generic [ref=e930]: 16:00
+          - generic [ref=e932]:
+            - generic [ref=e933]:
+              - heading "Excel's GROUPBY Function Has Hidden Features That Nobody Knows" [level=3] [ref=e934]:
+                - link "Excel's GROUPBY Function Has Hidden Features That Nobody Knows 16 minutes" [ref=e935]:
+                  - /url: /watch?v=hRuJ7X2x-mc
+                  - text: Excel's GROUPBY Function Has Hidden Features That Nobody Knows
+              - group [ref=e938]:
+                - generic [ref=e939]: 21K views
+                - generic [ref=e940]: •
+                - generic "5 months ago" [ref=e941]
+            - button "More actions" [ref=e944]
+        - generic [ref=e953] [cursor=pointer]:
+          - link [ref=e954]:
+            - /url: /watch?v=2Ux_dZj7hQY
+            - generic [ref=e961]: 30:06
+          - generic [ref=e963]:
+            - generic [ref=e964]:
+              - heading "Do This with Excel to Actually Save Time in 2026" [level=3] [ref=e965]:
+                - link "Do This with Excel to Actually Save Time in 2026 30 minutes" [ref=e966]:
+                  - /url: /watch?v=2Ux_dZj7hQY
+                  - text: Do This with Excel to Actually Save Time in 2026
+              - group [ref=e969]:
+                - generic [ref=e970]: 39K views
+                - generic [ref=e971]: •
+                - generic "5 months ago" [ref=e972]
+            - button "More actions" [ref=e975]
+        - generic [ref=e984] [cursor=pointer]:
+          - link [ref=e985]:
+            - /url: /watch?v=hAhk4RxNv9c
+            - generic [ref=e992]: 15:09
+          - generic [ref=e994]:
+            - generic [ref=e995]:
+              - heading "10 Best New Excel Features of 2025" [level=3] [ref=e996]:
+                - link "10 Best New Excel Features of 2025 15 minutes" [ref=e997]:
+                  - /url: /watch?v=hAhk4RxNv9c
+                  - text: 10 Best New Excel Features of 2025
+              - group [ref=e1000]:
+                - generic [ref=e1001]: 32K views
+                - generic [ref=e1002]: •
+                - generic "6 months ago" [ref=e1003]
+            - button "More actions" [ref=e1006]
+        - generic [ref=e1015] [cursor=pointer]:
+          - link [ref=e1016]:
+            - /url: /watch?v=xEWoAiqBn4Q
+            - generic [ref=e1023]: 11:59
+          - generic [ref=e1025]:
+            - generic [ref=e1026]:
+              - heading "Excel Functions That Behave Like Values - This Is Mind Blowing 🤯" [level=3] [ref=e1027]:
+                - link "Excel Functions That Behave Like Values - This Is Mind Blowing 🤯 11 minutes, 59 seconds" [ref=e1028]:
+                  - /url: /watch?v=xEWoAiqBn4Q
+                  - text: Excel Functions That Behave Like Values - This Is Mind Blowing 🤯
+              - group [ref=e1031]:
+                - generic [ref=e1032]: 22K views
+                - generic [ref=e1033]: •
+                - generic "6 months ago" [ref=e1034]
+            - button "More actions" [ref=e1037]
+        - generic [ref=e1046] [cursor=pointer]:
+          - link [ref=e1047]:
+            - /url: /watch?v=ZFJsFlGJ5d8
+            - generic [ref=e1054]: 11:41
+          - generic [ref=e1056]:
+            - generic [ref=e1057]:
+              - heading "VLOOKUP vs XLOOKUP in Excel - Which Is Best?" [level=3] [ref=e1058]:
+                - link "VLOOKUP vs XLOOKUP in Excel - Which Is Best? 11 minutes, 41 seconds" [ref=e1059]:
+                  - /url: /watch?v=ZFJsFlGJ5d8
+                  - text: VLOOKUP vs XLOOKUP in Excel - Which Is Best?
+              - group [ref=e1062]:
+                - generic [ref=e1063]: 8.9K views
+                - generic [ref=e1064]: •
+                - generic "6 months ago" [ref=e1065]
+            - button "More actions" [ref=e1068]
+        - generic [ref=e1077] [cursor=pointer]:
+          - link [ref=e1078]:
+            - /url: /watch?v=u7aw7T0MJgQ
+            - generic [ref=e1085]: 16:45
+          - generic [ref=e1087]:
+            - generic [ref=e1088]:
+              - 'heading "FILTER + Wildcards in Excel: The NEW and BETTER Techniques" [level=3] [ref=e1089]':
+                - 'link "FILTER + Wildcards in Excel: The NEW and BETTER Techniques 16 minutes" [ref=e1090]':
+                  - /url: /watch?v=u7aw7T0MJgQ
+                  - text: "FILTER + Wildcards in Excel: The NEW and BETTER Techniques"
+              - group [ref=e1093]:
+                - generic [ref=e1094]: 19K views
+                - generic [ref=e1095]: •
+                - generic "6 months ago" [ref=e1096]
+            - button "More actions" [ref=e1099]

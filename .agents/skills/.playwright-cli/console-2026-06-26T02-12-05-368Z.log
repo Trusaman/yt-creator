@@ -1,0 +1,25 @@
+[    2227ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:246
+[    2227ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy-paste something here to enable a Threads feature or "hack" someone's account, it is a scam and will give them access to your Threads account. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:246
+[    2227ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:246
+[    2227ms] [LOG] 
+%c  @ https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:246
+[    2464ms] [ERROR] ErrorUtils caught an error:
+
+Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. {column: 28932, clientTime: 1782439927, componentStackFrames: Array(53), extra: Object, guardList: Array(1)} @ https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:79
+[    2464ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at mr (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:28932)
+    at Hl (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:80708)
+    at os (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:89454)
+    at Rd (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:141480)
+    at Sd (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:141452)
+    at vd (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:141307)
+    at id (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:136473)
+    at Jr (https://static.cdninstagram.com/rsrc.php/v4ik1l4/yG/l/en_US-j/WKDV4WbiVnvYzIG4AjkGvJlBK6n6_KCaAa1z2zrhgC5ngXdYivvCwsHF6Fl_w1X_ixoCgAfznH4e9P1HIUYBqZ4h.js:306:35869)
+    at Object.applyWithGuard (https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:80:10303)
+    at e (https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:80:11000)
+    at MessagePort.N (https://static.cdninstagram.com/rsrc.php/v4/yo/r/46yzCmYzaYV.js:236:1878)

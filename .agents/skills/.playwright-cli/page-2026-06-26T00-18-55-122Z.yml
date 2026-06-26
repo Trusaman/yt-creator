@@ -1,0 +1,103 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - combobox [expanded] [ref=e18]
+          - button "Search" [ref=e19] [cursor=pointer]
+  - navigation [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e35]:
+      - generic [ref=e51]:
+        - heading "Melissa de Korte" [level=1] [ref=e53]
+        - generic [ref=e54]:
+          - group [ref=e55]:
+            - generic [ref=e56]: "@melissa_de_korte"
+          - generic [ref=e57]: •
+          - group [ref=e58]:
+            - generic "591 subscribers" [ref=e59]
+            - generic [ref=e60]: •
+            - generic [ref=e61]: 10 videos
+        - generic [ref=e63] [cursor=pointer]:
+          - generic [ref=e64]: Hi I’m Melissa de Korte, and this channel is here to help you learn Power Query without fear.
+          - button "Description. Hi I’m Melissa de Korte, and this channel is here to help ...tap for more." [ref=e65]:
+            - generic [ref=e66]: ...more
+        - generic [ref=e68]:
+          - link "LinkedIn" [ref=e71] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbGdsNkJMNlB2c2loZWRmZm9tQTVWUGxKT2RyQXxBQ3Jtc0tuZDAxUXFWUWxzRFV4Tk42YnYzU2w2N3VzRXI3SGxiSmlRc0l0WVVyanhJX1FYSGRra2Nxa3Y4RzUzQlRFMTdyQTF5MHVnQVEtM2g3LTFnRmlucDV3aGFMQjBDaS11bHAzQWpkQk9mX2pfVG9Zb0dERQ&q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmelissa-de-korte%2F
+            - img [ref=e73]
+            - text: LinkedIn
+          - button "and 3 more links" [ref=e76] [cursor=pointer]
+        - button "Subscribe" [ref=e80] [cursor=pointer]:
+          - generic [ref=e81]: Subscribe
+      - tablist [ref=e88]:
+        - button [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]:
+            - img
+        - tablist [ref=e94]:
+          - tab "Home" [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: Home
+          - tab "Videos" [selected] [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: Videos
+          - tab "Shorts" [ref=e99] [cursor=pointer]:
+            - generic [ref=e100]: Shorts
+          - tab "Playlists" [ref=e101] [cursor=pointer]:
+            - generic [ref=e102]: Playlists
+          - button "Search" [ref=e106] [cursor=pointer]
+        - button [ref=e110] [cursor=pointer]:
+          - generic [ref=e111]:
+            - img
+    - generic [ref=e115]:
+      - generic [ref=e119] [cursor=pointer]:
+        - link [ref=e120]:
+          - /url: /watch?v=qWnGpQJdQ3Q
+          - generic [ref=e127]: 1:13
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - heading "Split Column with List.Zip - Based on Character Positions in Power Query." [level=3] [ref=e131]:
+              - link "Split Column with List.Zip - Based on Character Positions in Power Query. 1 minute, 13 seconds" [ref=e132]:
+                - /url: /watch?v=qWnGpQJdQ3Q
+                - text: Split Column with List.Zip - Based on Character Positions in Power Query.
+            - group [ref=e135]:
+              - generic [ref=e136]: 32 views
+              - generic [ref=e137]: •
+              - generic "9 hours ago" [ref=e138]
+          - button "More actions" [ref=e141]
+      - generic [ref=e150] [cursor=pointer]:
+        - link [ref=e151]:
+          - /url: /watch?v=2BeL2F8avEY
+          - generic [ref=e158]: 1:06
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - heading "Text Wrangling with List.Zip - Replace Masked Characters in Power Query." [level=3] [ref=e162]:
+              - link "Text Wrangling with List.Zip - Replace Masked Characters in Power Query. 1 minute, 6 seconds" [ref=e163]:
+                - /url: /watch?v=2BeL2F8avEY
+                - text: Text Wrangling with List.Zip - Replace Masked Characters in Power Query.
+            - group [ref=e166]:
+              - generic [ref=e167]: 227 views
+              - generic [ref=e168]: •
+              - generic "7 days ago" [ref=e169]
+          - button "More actions" [ref=e172]
+      - generic [ref=e181] [cursor=pointer]:
+        - link [ref=e182]:
+          - /url: /watch?v=Ei5uDoyBNV0
+          - generic [ref=e189]: 8:23
+        - generic [ref=e191]:
+          - generic [ref=e192]:
+            - heading "List.Zip in Power Query. What It Does and What Can Go Wrong." [level=3] [ref=e193]:
+              - link "List.Zip in Power Query. What It Does and What Can Go Wrong. 8 minutes, 23 seconds" [ref=e194]:
+                - /url: /watch?v=Ei5uDoyBNV0
+                - text: List.Zip in Power Query. What It Does and What Can Go Wrong.
+            - group [ref=e197]:
+              - generic [ref=e198]: 473 views
+              - generic [ref=e199]: •
+              - generic "10 days ago" [ref=e200]
+          - button "More actions" [ref=e203]

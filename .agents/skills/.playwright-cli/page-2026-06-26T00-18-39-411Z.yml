@@ -1,0 +1,527 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540contextures%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Contextures Inc." [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@contextures"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "64.2 thousand subscribers" [ref=e93]: 64.2K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 529 videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]: 💡 Master new Microsoft Excel skills - watch these short videos, with clear and simple step-by-step instructions.
+          - button "Description. 💡 Master new Microsoft Excel skills - watch these short v...tap for more." [ref=e99]:
+            - generic [ref=e100]: ...more
+        - generic [ref=e102]:
+          - link "contextures.com" [ref=e105] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqblpuUzcwaEVPaUExNnJIdTJ3eUNmbkxKZkk0Z3xBQ3Jtc0tteUhkVDlmQzR4UnNUQ3ljS04zdGpQYlRRVE5mOXlOcmVCMDJ5T2FsSGhoeGhRWHU3RXlEQW1zU0VRUDVodmxCU1dIZnFfcEVjUGlQX3ZVNWo1RkU0NTBtemtJZlg4TlNhc1NhSDNzT0k4MjN4UUhVcw&q=https%3A%2F%2Fwww.contextures.com
+            - img [ref=e107]
+            - text: contextures.com
+          - button "and 3 more links" [ref=e110] [cursor=pointer]
+        - button "Subscribe" [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]: Subscribe
+      - tablist [ref=e122]:
+        - button [ref=e123] [cursor=pointer]:
+          - generic [ref=e124]:
+            - img
+        - tablist [ref=e128]:
+          - tab "Home" [ref=e129] [cursor=pointer]:
+            - generic [ref=e130]: Home
+          - tab "Videos" [selected] [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Videos
+          - tab "Courses" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: Courses
+          - tab "Playlists" [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: Playlists
+          - tab "Posts" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: Posts
+          - button "Search" [ref=e142] [cursor=pointer]
+        - button [ref=e146] [cursor=pointer]:
+          - generic [ref=e147]:
+            - img
+    - generic [ref=e150]:
+      - tablist [ref=e153]:
+        - tab "Latest" [selected] [ref=e156] [cursor=pointer]:
+          - generic [ref=e158]: Latest
+        - tab "Popular" [ref=e164] [cursor=pointer]:
+          - generic [ref=e166]: Popular
+        - tab "Oldest" [ref=e172] [cursor=pointer]:
+          - generic [ref=e174]: Oldest
+      - generic [ref=e178]:
+        - generic [ref=e182] [cursor=pointer]:
+          - link [ref=e183]:
+            - /url: /watch?v=KBY5cRmA-_E
+            - generic [ref=e190]: 1:30
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - heading "Make a Quick Custom Tab for Your Excel Macros - Demo" [level=3] [ref=e194]:
+                - link "Make a Quick Custom Tab for Your Excel Macros - Demo 1 minute, 30 seconds" [ref=e195]:
+                  - /url: /watch?v=KBY5cRmA-_E
+                  - text: Make a Quick Custom Tab for Your Excel Macros - Demo
+              - group [ref=e198]:
+                - generic [ref=e199]: 232 views
+                - generic [ref=e200]: •
+                - generic "1 month ago" [ref=e201]
+            - button "More actions" [ref=e204]
+        - generic [ref=e213] [cursor=pointer]:
+          - link [ref=e214]:
+            - /url: /watch?v=nsQ-Qt8ENkI
+            - generic [ref=e221]: 3:45
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - heading "Create Drop Down List in Excel with Multiple Selections" [level=3] [ref=e225]:
+                - link "Create Drop Down List in Excel with Multiple Selections 3 minutes, 45 seconds" [ref=e226]:
+                  - /url: /watch?v=nsQ-Qt8ENkI
+                  - text: Create Drop Down List in Excel with Multiple Selections
+              - group [ref=e229]:
+                - generic [ref=e230]: 2.2K views
+                - generic [ref=e231]: •
+                - generic "2 months ago" [ref=e232]
+            - button "More actions" [ref=e235]
+        - generic [ref=e244] [cursor=pointer]:
+          - link [ref=e245]:
+            - /url: /watch?v=s9IjYuFLVsU
+            - generic [ref=e252]: 2:24
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - heading "Show Excel Pivot Table Grand Total at Top with this Trick" [level=3] [ref=e256]:
+                - link "Show Excel Pivot Table Grand Total at Top with this Trick 2 minutes, 24 seconds" [ref=e257]:
+                  - /url: /watch?v=s9IjYuFLVsU
+                  - text: Show Excel Pivot Table Grand Total at Top with this Trick
+              - group [ref=e260]:
+                - generic [ref=e261]: 2.3K views
+                - generic [ref=e262]: •
+                - generic "4 months ago" [ref=e263]
+            - button "More actions" [ref=e266]
+        - generic [ref=e275] [cursor=pointer]:
+          - link [ref=e276]:
+            - /url: /watch?v=ngDDzgnWad8
+            - generic [ref=e283]: 1:51
+          - generic [ref=e285]:
+            - generic [ref=e286]:
+              - heading "Excel Formulas - Text String Character Limit and Workaround" [level=3] [ref=e287]:
+                - link "Excel Formulas - Text String Character Limit and Workaround 1 minute, 51 seconds" [ref=e288]:
+                  - /url: /watch?v=ngDDzgnWad8
+                  - text: Excel Formulas - Text String Character Limit and Workaround
+              - group [ref=e291]:
+                - generic [ref=e292]: 667 views
+                - generic [ref=e293]: •
+                - generic "5 months ago" [ref=e294]
+            - button "More actions" [ref=e297]
+        - generic [ref=e306] [cursor=pointer]:
+          - link [ref=e307]:
+            - /url: /watch?v=UmMUZ9BdmdQ&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e314]: 2:58
+          - generic [ref=e316]:
+            - generic [ref=e317]:
+              - heading "Excel Calendar Shows Daily Meetings & Events" [level=3] [ref=e318]:
+                - link "Excel Calendar Shows Daily Meetings & Events 2 minutes, 58 seconds" [ref=e319]:
+                  - /url: /watch?v=UmMUZ9BdmdQ&pp=0gcJCUELAYcqIYzv
+                  - text: Excel Calendar Shows Daily Meetings & Events
+              - group [ref=e322]:
+                - generic [ref=e323]: 377 views
+                - generic [ref=e324]: •
+                - generic "6 months ago" [ref=e325]
+            - button "More actions" [ref=e328]
+        - generic [ref=e337] [cursor=pointer]:
+          - link [ref=e338]:
+            - /url: /watch?v=hYDMGNXE2wQ
+            - generic [ref=e345]: 1:25
+          - generic [ref=e347]:
+            - generic [ref=e348]:
+              - heading "Excel Pivot Table Does Not Count Blanks - Easy Fix!" [level=3] [ref=e349]:
+                - link "Excel Pivot Table Does Not Count Blanks - Easy Fix! 1 minute, 25 seconds" [ref=e350]:
+                  - /url: /watch?v=hYDMGNXE2wQ
+                  - text: Excel Pivot Table Does Not Count Blanks - Easy Fix!
+              - group [ref=e353]:
+                - generic [ref=e354]: 1.3K views
+                - generic [ref=e355]: •
+                - generic "6 months ago" [ref=e356]
+            - button "More actions" [ref=e359]
+        - generic [ref=e368] [cursor=pointer]:
+          - link [ref=e369]:
+            - /url: /watch?v=D9Zl-gXDWWM
+            - generic [ref=e376]: 6:22
+          - generic [ref=e378]:
+            - generic [ref=e379]:
+              - heading "Excel UserForm With Comboboxes Part 10 - Finish the Workbook" [level=3] [ref=e380]:
+                - link "Excel UserForm With Comboboxes Part 10 - Finish the Workbook 6 minutes, 22 seconds" [ref=e381]:
+                  - /url: /watch?v=D9Zl-gXDWWM
+                  - text: Excel UserForm With Comboboxes Part 10 - Finish the Workbook
+              - group [ref=e384]:
+                - generic [ref=e385]: 285 views
+                - generic [ref=e386]: •
+                - generic "8 months ago" [ref=e387]
+            - button "More actions" [ref=e390]
+        - generic [ref=e399] [cursor=pointer]:
+          - link [ref=e400]:
+            - /url: /watch?v=-AqQ1vLigrc
+            - generic [ref=e407]: 2:06
+          - generic [ref=e409]:
+            - generic [ref=e410]:
+              - heading "Excel UserForm With Comboboxes Part 9 - Create a Pivot Table" [level=3] [ref=e411]:
+                - link "Excel UserForm With Comboboxes Part 9 - Create a Pivot Table 2 minutes, 6 seconds" [ref=e412]:
+                  - /url: /watch?v=-AqQ1vLigrc
+                  - text: Excel UserForm With Comboboxes Part 9 - Create a Pivot Table
+              - group [ref=e415]:
+                - generic [ref=e416]: 152 views
+                - generic [ref=e417]: •
+                - generic "8 months ago" [ref=e418]
+            - button "More actions" [ref=e421]
+        - generic [ref=e430] [cursor=pointer]:
+          - link [ref=e431]:
+            - /url: /watch?v=5WOhvysyX4o
+            - generic [ref=e438]: 4:58
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - heading "Excel UserForm With Comboboxes Part 8 - Test the UserForm" [level=3] [ref=e442]:
+                - link "Excel UserForm With Comboboxes Part 8 - Test the UserForm 4 minutes, 58 seconds" [ref=e443]:
+                  - /url: /watch?v=5WOhvysyX4o
+                  - text: Excel UserForm With Comboboxes Part 8 - Test the UserForm
+              - group [ref=e446]:
+                - generic [ref=e447]: 209 views
+                - generic [ref=e448]: •
+                - generic "8 months ago" [ref=e449]
+            - button "More actions" [ref=e452]
+        - generic [ref=e461] [cursor=pointer]:
+          - link [ref=e462]:
+            - /url: /watch?v=g9gNUVQynvM
+            - generic [ref=e469]: 2:33
+          - generic [ref=e471]:
+            - generic [ref=e472]:
+              - heading "Excel UserForm With Comboboxes Part 7 - Create Dependent ComboBoxes" [level=3] [ref=e473]:
+                - link "Excel UserForm With Comboboxes Part 7 - Create Dependent ComboBoxes 2 minutes, 33 seconds" [ref=e474]:
+                  - /url: /watch?v=g9gNUVQynvM
+                  - text: Excel UserForm With Comboboxes Part 7 - Create Dependent ComboBoxes
+              - group [ref=e477]:
+                - generic [ref=e478]: 234 views
+                - generic [ref=e479]: •
+                - generic "8 months ago" [ref=e480]
+            - button "More actions" [ref=e483]
+        - generic [ref=e492] [cursor=pointer]:
+          - link [ref=e493]:
+            - /url: /watch?v=wxZGecCWe7E
+            - generic [ref=e500]: 6:00
+          - generic [ref=e502]:
+            - generic [ref=e503]:
+              - heading "Excel UserForm With Comboboxes Part 6 - Add Buttons to the UserForm" [level=3] [ref=e504]:
+                - link "Excel UserForm With Comboboxes Part 6 - Add Buttons to the UserForm 6 minutes" [ref=e505]:
+                  - /url: /watch?v=wxZGecCWe7E
+                  - text: Excel UserForm With Comboboxes Part 6 - Add Buttons to the UserForm
+              - group [ref=e508]:
+                - generic [ref=e509]: 184 views
+                - generic [ref=e510]: •
+                - generic "8 months ago" [ref=e511]
+            - button "More actions" [ref=e514]
+        - generic [ref=e523] [cursor=pointer]:
+          - link [ref=e524]:
+            - /url: /watch?v=YBYaT5raang&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e531]: 2:59
+          - generic [ref=e533]:
+            - generic [ref=e534]:
+              - heading "Excel UserForm With Comboboxes Part 5 - Add Two Textboxes" [level=3] [ref=e535]:
+                - link "Excel UserForm With Comboboxes Part 5 - Add Two Textboxes 2 minutes, 59 seconds" [ref=e536]:
+                  - /url: /watch?v=YBYaT5raang&pp=0gcJCUELAYcqIYzv
+                  - text: Excel UserForm With Comboboxes Part 5 - Add Two Textboxes
+              - group [ref=e539]:
+                - generic [ref=e540]: 181 views
+                - generic [ref=e541]: •
+                - generic "8 months ago" [ref=e542]
+            - button "More actions" [ref=e545]
+        - generic [ref=e554] [cursor=pointer]:
+          - link [ref=e555]:
+            - /url: /watch?v=jZCepnvlKAc
+            - generic [ref=e562]: 2:44
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - heading "Excel UserForm With Comboboxes Part 4 - Add Two More ComboBoxes" [level=3] [ref=e566]:
+                - link "Excel UserForm With Comboboxes Part 4 - Add Two More ComboBoxes 2 minutes, 44 seconds" [ref=e567]:
+                  - /url: /watch?v=jZCepnvlKAc
+                  - text: Excel UserForm With Comboboxes Part 4 - Add Two More ComboBoxes
+              - group [ref=e570]:
+                - generic [ref=e571]: 169 views
+                - generic [ref=e572]: •
+                - generic "8 months ago" [ref=e573]
+            - button "More actions" [ref=e576]
+        - generic [ref=e585] [cursor=pointer]:
+          - link [ref=e586]:
+            - /url: /watch?v=MHzMm1CHCBw
+            - generic [ref=e593]: 2:47
+          - generic [ref=e595]:
+            - generic [ref=e596]:
+              - heading "Excel UserForm With Comboboxes Part 3 - Add a Combobox to the UserForm" [level=3] [ref=e597]:
+                - link "Excel UserForm With Comboboxes Part 3 - Add a Combobox to the UserForm 2 minutes, 47 seconds" [ref=e598]:
+                  - /url: /watch?v=MHzMm1CHCBw
+                  - text: Excel UserForm With Comboboxes Part 3 - Add a Combobox to the UserForm
+              - group [ref=e601]:
+                - generic [ref=e602]: 338 views
+                - generic [ref=e603]: •
+                - generic "8 months ago" [ref=e604]
+            - button "More actions" [ref=e607]
+        - generic [ref=e616] [cursor=pointer]:
+          - link [ref=e617]:
+            - /url: /watch?v=2arReGlAz7w&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e624]: 2:47
+          - generic [ref=e626]:
+            - generic [ref=e627]:
+              - heading "Excel UserForm With Comboboxes Part 2 - Create the UserForm" [level=3] [ref=e628]:
+                - link "Excel UserForm With Comboboxes Part 2 - Create the UserForm 2 minutes, 47 seconds" [ref=e629]:
+                  - /url: /watch?v=2arReGlAz7w&pp=0gcJCUELAYcqIYzv
+                  - text: Excel UserForm With Comboboxes Part 2 - Create the UserForm
+              - group [ref=e632]:
+                - generic [ref=e633]: 224 views
+                - generic [ref=e634]: •
+                - generic "8 months ago" [ref=e635]
+            - button "More actions" [ref=e638]
+        - generic [ref=e647] [cursor=pointer]:
+          - link [ref=e648]:
+            - /url: /watch?v=377hxvBm8lE
+            - generic [ref=e655]: 7:54
+          - generic [ref=e657]:
+            - generic [ref=e658]:
+              - heading "Excel UserForm With Comboboxes Part 1 - Set Up the Workbook" [level=3] [ref=e659]:
+                - link "Excel UserForm With Comboboxes Part 1 - Set Up the Workbook 7 minutes, 54 seconds" [ref=e660]:
+                  - /url: /watch?v=377hxvBm8lE
+                  - text: Excel UserForm With Comboboxes Part 1 - Set Up the Workbook
+              - group [ref=e663]:
+                - generic [ref=e664]: 435 views
+                - generic [ref=e665]: •
+                - generic "8 months ago" [ref=e666]
+            - button "More actions" [ref=e669]
+        - generic [ref=e678] [cursor=pointer]:
+          - link [ref=e679]:
+            - /url: /watch?v=bCJCo1JPExs
+            - generic [ref=e686]: 2:25
+          - generic [ref=e688]:
+            - generic [ref=e689]:
+              - heading "Excel UserForm With Comboboxes - Demo" [level=3] [ref=e690]:
+                - link "Excel UserForm With Comboboxes - Demo 2 minutes, 25 seconds" [ref=e691]:
+                  - /url: /watch?v=bCJCo1JPExs
+                  - text: Excel UserForm With Comboboxes - Demo
+              - group [ref=e694]:
+                - generic [ref=e695]: 10K views
+                - generic [ref=e696]: •
+                - generic "8 months ago" [ref=e697]
+            - button "More actions" [ref=e700]
+        - generic [ref=e709] [cursor=pointer]:
+          - link [ref=e710]:
+            - /url: /watch?v=nq7kw_-b0_Y
+            - generic [ref=e717]: 2:52
+          - generic [ref=e719]:
+            - generic [ref=e720]:
+              - heading "Show Top 3 Visible Items in Excel Filtered List - Not Top 3 Overall" [level=3] [ref=e721]:
+                - link "Show Top 3 Visible Items in Excel Filtered List - Not Top 3 Overall 2 minutes, 52 seconds" [ref=e722]:
+                  - /url: /watch?v=nq7kw_-b0_Y
+                  - text: Show Top 3 Visible Items in Excel Filtered List - Not Top 3 Overall
+              - group [ref=e725]:
+                - generic [ref=e726]: 367 views
+                - generic [ref=e727]: •
+                - generic "8 months ago" [ref=e728]
+            - button "More actions" [ref=e731]
+        - generic [ref=e740] [cursor=pointer]:
+          - link [ref=e741]:
+            - /url: /watch?v=Rw4yM4bnkm8
+            - generic [ref=e748]: 1:04
+          - generic [ref=e750]:
+            - generic [ref=e751]:
+              - heading "Quick Weekday Date Lists with Excel AutoFill" [level=3] [ref=e752]:
+                - link "Quick Weekday Date Lists with Excel AutoFill 1 minute, 4 seconds" [ref=e753]:
+                  - /url: /watch?v=Rw4yM4bnkm8
+                  - text: Quick Weekday Date Lists with Excel AutoFill
+              - group [ref=e756]:
+                - generic [ref=e757]: 909 views
+                - generic [ref=e758]: •
+                - generic "9 months ago" [ref=e759]
+            - button "More actions" [ref=e762]
+        - generic [ref=e771] [cursor=pointer]:
+          - link [ref=e772]:
+            - /url: /watch?v=0qVpxhsD3uU
+            - generic [ref=e779]: 1:46
+          - generic [ref=e781]:
+            - generic [ref=e782]:
+              - heading "Customize Excel Pivot Table Field List - Size, Location, Layout" [level=3] [ref=e783]:
+                - link "Customize Excel Pivot Table Field List - Size, Location, Layout 1 minute, 46 seconds" [ref=e784]:
+                  - /url: /watch?v=0qVpxhsD3uU
+                  - text: Customize Excel Pivot Table Field List - Size, Location, Layout
+              - group [ref=e787]:
+                - generic [ref=e788]: 1.6K views
+                - generic [ref=e789]: •
+                - generic "9 months ago" [ref=e790]
+            - button "More actions" [ref=e793]
+        - generic [ref=e802] [cursor=pointer]:
+          - link [ref=e803]:
+            - /url: /watch?v=FubFZrL5iWE
+            - generic [ref=e810]: 0:18
+          - generic [ref=e812]:
+            - generic [ref=e813]:
+              - heading "Copy Data from Website List into Excel" [level=3] [ref=e814]:
+                - link "Copy Data from Website List into Excel 18 seconds" [ref=e815]:
+                  - /url: /watch?v=FubFZrL5iWE
+                  - text: Copy Data from Website List into Excel
+              - group [ref=e818]:
+                - generic [ref=e819]: 377 views
+                - generic [ref=e820]: •
+                - generic "9 months ago" [ref=e821]
+            - button "More actions" [ref=e824]
+        - generic [ref=e833] [cursor=pointer]:
+          - link [ref=e834]:
+            - /url: /watch?v=2juIYc-ur1o&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e841]: 1:37
+          - generic [ref=e843]:
+            - generic [ref=e844]:
+              - heading "Stop Number Signs for Excel Narrow Columns - Quick Fix" [level=3] [ref=e845]:
+                - link "Stop Number Signs for Excel Narrow Columns - Quick Fix 1 minute, 37 seconds" [ref=e846]:
+                  - /url: /watch?v=2juIYc-ur1o&pp=0gcJCUELAYcqIYzv
+                  - text: Stop Number Signs for Excel Narrow Columns - Quick Fix
+              - group [ref=e849]:
+                - generic [ref=e850]: 924 views
+                - generic [ref=e851]: •
+                - generic "1 year ago" [ref=e852]
+            - button "More actions" [ref=e855]
+        - generic [ref=e864] [cursor=pointer]:
+          - link [ref=e865]:
+            - /url: /watch?v=OL8rKXQt1X4
+            - generic [ref=e872]: 4:40
+          - generic [ref=e874]:
+            - generic [ref=e875]:
+              - heading "Excel Icon Sets - Quick Data Visualization - Tips & Examples" [level=3] [ref=e876]:
+                - link "Excel Icon Sets - Quick Data Visualization - Tips & Examples 4 minutes, 40 seconds" [ref=e877]:
+                  - /url: /watch?v=OL8rKXQt1X4
+                  - text: Excel Icon Sets - Quick Data Visualization - Tips & Examples
+              - group [ref=e880]:
+                - generic [ref=e881]: 1.1K views
+                - generic [ref=e882]: •
+                - generic "1 year ago" [ref=e883]
+            - button "More actions" [ref=e886]
+        - generic [ref=e895] [cursor=pointer]:
+          - link [ref=e896]:
+            - /url: /watch?v=BtYJ-xcTIVc
+            - generic [ref=e903]: 3:05
+          - generic [ref=e905]:
+            - generic [ref=e906]:
+              - heading "Excel Treasure Hunt Game Demo - Formulas, Formatting, Fun!" [level=3] [ref=e907]:
+                - link "Excel Treasure Hunt Game Demo - Formulas, Formatting, Fun! 3 minutes, 5 seconds" [ref=e908]:
+                  - /url: /watch?v=BtYJ-xcTIVc
+                  - text: Excel Treasure Hunt Game Demo - Formulas, Formatting, Fun!
+              - group [ref=e911]:
+                - generic [ref=e912]: 657 views
+                - generic [ref=e913]: •
+                - generic "1 year ago" [ref=e914]
+            - button "More actions" [ref=e917]
+        - generic [ref=e926] [cursor=pointer]:
+          - link [ref=e927]:
+            - /url: /watch?v=keA1Qw4YGnM
+            - generic [ref=e934]: 2:29
+          - generic [ref=e936]:
+            - generic [ref=e937]:
+              - heading "Highlight Low / High Numbers in Excel List" [level=3] [ref=e938]:
+                - link "Highlight Low / High Numbers in Excel List 2 minutes, 29 seconds" [ref=e939]:
+                  - /url: /watch?v=keA1Qw4YGnM
+                  - text: Highlight Low / High Numbers in Excel List
+              - group [ref=e942]:
+                - generic [ref=e943]: 394 views
+                - generic [ref=e944]: •
+                - generic "1 year ago" [ref=e945]
+            - button "More actions" [ref=e948]
+        - generic [ref=e957] [cursor=pointer]:
+          - link [ref=e958]:
+            - /url: /watch?v=1ND3-kjH6B4&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e965]: 2:46
+          - generic [ref=e967]:
+            - generic [ref=e968]:
+              - heading "Copy Excel Macro Code to Different Workbook Step-by-Step" [level=3] [ref=e969]:
+                - link "Copy Excel Macro Code to Different Workbook Step-by-Step 2 minutes, 46 seconds" [ref=e970]:
+                  - /url: /watch?v=1ND3-kjH6B4&pp=0gcJCUELAYcqIYzv
+                  - text: Copy Excel Macro Code to Different Workbook Step-by-Step
+              - group [ref=e973]:
+                - generic [ref=e974]: 689 views
+                - generic [ref=e975]: •
+                - generic "1 year ago" [ref=e976]
+            - button "More actions" [ref=e979]
+        - generic [ref=e988] [cursor=pointer]:
+          - link [ref=e989]:
+            - /url: /watch?v=cRprD6C9Bm0
+            - generic [ref=e996]: 6:46
+          - generic [ref=e998]:
+            - generic [ref=e999]:
+              - heading "Advanced PIVOTBY Formulas - Custom Headers-Totals-Sorting" [level=3] [ref=e1000]:
+                - link "Advanced PIVOTBY Formulas - Custom Headers-Totals-Sorting 6 minutes, 46 seconds" [ref=e1001]:
+                  - /url: /watch?v=cRprD6C9Bm0
+                  - text: Advanced PIVOTBY Formulas - Custom Headers-Totals-Sorting
+              - group [ref=e1004]:
+                - generic [ref=e1005]: 1.3K views
+                - generic [ref=e1006]: •
+                - generic "1 year ago" [ref=e1007]
+            - button "More actions" [ref=e1010]
+        - generic [ref=e1019] [cursor=pointer]:
+          - link [ref=e1020]:
+            - /url: /watch?v=BDfAbpIQKuY
+            - generic [ref=e1027]: 1:16
+          - generic [ref=e1029]:
+            - generic [ref=e1030]:
+              - heading "Quick Excel Pivot Filters - Hide / Show Specific Items" [level=3] [ref=e1031]:
+                - link "Quick Excel Pivot Filters - Hide / Show Specific Items 1 minute, 16 seconds" [ref=e1032]:
+                  - /url: /watch?v=BDfAbpIQKuY
+                  - text: Quick Excel Pivot Filters - Hide / Show Specific Items
+              - group [ref=e1035]:
+                - generic [ref=e1036]: 912 views
+                - generic [ref=e1037]: •
+                - generic "1 year ago" [ref=e1038]
+            - button "More actions" [ref=e1041]
+        - generic [ref=e1050] [cursor=pointer]:
+          - link [ref=e1051]:
+            - /url: /watch?v=X04ZST0lfrg
+            - generic [ref=e1058]: 5:22
+          - generic [ref=e1060]:
+            - generic [ref=e1061]:
+              - heading "Quick Summary with Excel PIVOTBY Function 4 Examples" [level=3] [ref=e1062]:
+                - link "Quick Summary with Excel PIVOTBY Function 4 Examples 5 minutes, 22 seconds" [ref=e1063]:
+                  - /url: /watch?v=X04ZST0lfrg
+                  - text: Quick Summary with Excel PIVOTBY Function 4 Examples
+              - group [ref=e1066]:
+                - generic [ref=e1067]: 896 views
+                - generic [ref=e1068]: •
+                - generic "1 year ago" [ref=e1069]
+            - button "More actions" [ref=e1072]
+        - generic [ref=e1081] [cursor=pointer]:
+          - link [ref=e1082]:
+            - /url: /watch?v=Zb3fvNVpabM
+            - generic [ref=e1089]: 5:32
+          - generic [ref=e1091]:
+            - generic [ref=e1092]:
+              - heading "Quick Excel Survey Form with Checkboxes" [level=3] [ref=e1093]:
+                - link "Quick Excel Survey Form with Checkboxes 5 minutes, 32 seconds" [ref=e1094]:
+                  - /url: /watch?v=Zb3fvNVpabM
+                  - text: Quick Excel Survey Form with Checkboxes
+              - group [ref=e1097]:
+                - generic [ref=e1098]: 856 views
+                - generic [ref=e1099]: •
+                - generic "1 year ago" [ref=e1100]
+            - button "More actions" [ref=e1103]

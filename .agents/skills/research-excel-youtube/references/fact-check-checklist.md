@@ -16,6 +16,7 @@ Use this file before stating that an Excel feature, formula, or workflow works i
    - Excel for Mac
    - Excel for Windows
 5. If a feature appears only in subscription builds or a subset of platforms, say so plainly.
+6. Validate every final citation URL in a real browser session using Playwright or equivalent browser automation before including it in the answer.
 
 ## High-Risk Claim Types
 
@@ -34,6 +35,12 @@ Always verify these directly from official documentation:
 2. Official YouTube channel or creator page for channel or video facts
 3. The video itself
 4. Secondary sites used only to supplement or triangulate
+
+## URL Integrity Rules
+
+- Treat a fact as incompletely sourced if its supporting URL was not validated in browser automation.
+- Use canonical platform URLs in the final answer whenever possible.
+- Exclude dead, redirected, placeholder, or identity-ambiguous URLs even if the underlying fact is otherwise likely true.
 
 ## Claim Writing Rules
 

@@ -1,0 +1,353 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: Technology for Teachers and Students Excel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@techteachersandstudents
+          - generic [ref=e150]:
+            - link "Technology for Teachers and Students Verified @techteachersandstudents•1.92M subscribers I'm an educator and educational technology enthusiast. The videos on this channel will help you learn how to use a wide range of ..." [ref=e151] [cursor=pointer]:
+              - /url: /@techteachersandstudents
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e156]: Technology for Teachers and Students
+                  - img "Verified" [ref=e161]
+                - generic [ref=e163]: "@techteachersandstudents•1.92M subscribers"
+                - generic [ref=e164]: I'm an educator and educational technology enthusiast. The videos on this channel will help you learn how to use a wide range of ...
+            - link "Subscribe" [ref=e169] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DTechnology%252Bfor%252BTeachers%252Band%252BStudents%252BExcel%26continue_action%3DQUFFLUhqazFvUDNsdWdUTW9PX0lra1ZBdFVPU0RSdHVpZ3xBQ3Jtc0ttc01ZamhiRU8wc1ZPbnpEVExYS3pFUUxVRzBaYkhqdjFBcW9jQXZ3VjF3MzNDdW9ycElFRjFaVGgxOUhwVE9DN3B0bFItNFNDMWtsREd2LXFFU2xPY1U3aUF2ZmFtNU9OaGdFWUtCM2djdEhnczA2bG5vbW9pMi11bFVTNzNKTGt0eFJTekgyWGRJTTlhcmx1OU53bEZjNXFVSVM0OWMyYWYxLWJqVHl2M3hSNUVJZnNJbFlGRW0zaTdQamZUVG1maFRMLUY&hl=en
+              - generic [ref=e170]: Subscribe
+        - generic [ref=e175] [cursor=pointer]:
+          - link [ref=e176]:
+            - /url: /watch?v=rwbho0CgEAE&list=PL_iwD7O7FG7jzLQIYm6-9Gx3hvXVUG7C5
+            - generic [ref=e188]: 355 videos
+          - generic [ref=e191]:
+            - heading "Excel" [level=3] [ref=e192]:
+              - link "Excel" [ref=e193]:
+                - /url: /watch?v=rwbho0CgEAE&list=PL_iwD7O7FG7jzLQIYm6-9Gx3hvXVUG7C5
+            - generic [ref=e195]:
+              - group [ref=e196]:
+                - link "Technology for Teachers and Students" [ref=e199]:
+                  - /url: /@techteachersandstudents
+                  - text: Technology for Teachers and Students
+                  - img [ref=e202]
+                - generic [ref=e203]: •
+                - link "Playlist" [ref=e206]:
+                  - /url: /@techteachersandstudents
+                - generic [ref=e207]: •
+                - generic [ref=e208]: Updated 3 days ago
+              - group [ref=e209]
+              - group [ref=e210]:
+                - link "The Beginner's Guide to Excel - Excel Basics Tutorial · 21:47" [ref=e212]:
+                  - /url: /watch?v=rwbho0CgEAE&list=PL_iwD7O7FG7jzLQIYm6-9Gx3hvXVUG7C5
+              - group [ref=e213]:
+                - link "Intermediate Excel Skills, Tips, and Tricks Tutorial · 20:18" [ref=e215]:
+                  - /url: /watch?v=lxq_46nY43g&list=PL_iwD7O7FG7jzLQIYm6-9Gx3hvXVUG7C5&pp=0gcJCcsE0aJEHMZM
+              - group [ref=e216]
+              - group [ref=e217]:
+                - link "View full playlist" [ref=e220]:
+                  - /url: /playlist?list=PL_iwD7O7FG7jzLQIYm6-9Gx3hvXVUG7C5
+        - generic [ref=e222] [cursor=pointer]:
+          - link [ref=e223]:
+            - /url: /watch?v=wbJcJCkBcMg&list=PL_iwD7O7FG7i6PCpD7cSoW3AkvSgS0Vgj
+            - generic [ref=e235]: 225 videos
+          - generic [ref=e238]:
+            - heading "Excel for Beginners" [level=3] [ref=e239]:
+              - link "Excel for Beginners" [ref=e240]:
+                - /url: /watch?v=wbJcJCkBcMg&list=PL_iwD7O7FG7i6PCpD7cSoW3AkvSgS0Vgj
+            - generic [ref=e242]:
+              - group [ref=e243]:
+                - link "Technology for Teachers and Students" [ref=e246]:
+                  - /url: /@techteachersandstudents
+                  - text: Technology for Teachers and Students
+                  - img [ref=e249]
+                - generic [ref=e250]: •
+                - link "Playlist" [ref=e253]:
+                  - /url: /@techteachersandstudents
+                - generic [ref=e254]: •
+                - generic [ref=e255]: Updated 3 days ago
+              - group [ref=e256]
+              - group [ref=e257]:
+                - link "Excel for Beginners - The Complete Course · 54:55" [ref=e259]:
+                  - /url: /watch?v=wbJcJCkBcMg&list=PL_iwD7O7FG7i6PCpD7cSoW3AkvSgS0Vgj
+              - group [ref=e260]:
+                - link "The Beginner's Guide to Excel - Excel Basics Tutorial · 21:47" [ref=e262]:
+                  - /url: /watch?v=rwbho0CgEAE&list=PL_iwD7O7FG7i6PCpD7cSoW3AkvSgS0Vgj
+              - group [ref=e263]
+              - group [ref=e264]:
+                - link "View full playlist" [ref=e267]:
+                  - /url: /playlist?list=PL_iwD7O7FG7i6PCpD7cSoW3AkvSgS0Vgj
+        - generic [ref=e268]:
+          - generic [ref=e271]:
+            - img [ref=e273]
+            - heading "Shorts" [level=2] [ref=e276]
+          - generic [ref=e278]:
+            - generic [ref=e281]:
+              - link [ref=e282] [cursor=pointer]:
+                - /url: /shorts/M1O7XeFWdJA
+              - generic [ref=e286] [cursor=pointer]:
+                - link "Speed Up Your Excel Formula Entry!" [ref=e287]:
+                  - /url: /shorts/M1O7XeFWdJA
+                - generic [ref=e288]: 9.2K views
+              - button "More actions" [ref=e290] [cursor=pointer]
+            - generic [ref=e298]:
+              - link [ref=e299] [cursor=pointer]:
+                - /url: /shorts/0nMmnpbHmS8
+                - img [ref=e304]:
+                  - generic [ref=e305]: New
+              - generic [ref=e306] [cursor=pointer]:
+                - 'link "Why Every Student Should Learn Excel | Data Analytics #shorts" [ref=e307]':
+                  - /url: /shorts/0nMmnpbHmS8
+                - generic [ref=e308]: 183 views
+              - button "More actions" [ref=e310] [cursor=pointer]
+            - generic [ref=e318]:
+              - link [ref=e319] [cursor=pointer]:
+                - /url: /shorts/jvePgTNUbnU
+              - generic [ref=e323] [cursor=pointer]:
+                - 'link "Excel tutorial: Averaging made easy #shorts #microsoftoffice #exceltutorials #exceltech #exceltips" [ref=e324]':
+                  - /url: /shorts/jvePgTNUbnU
+                - generic [ref=e325]: 11K views
+              - button "More actions" [ref=e327] [cursor=pointer]
+            - generic [ref=e335]:
+              - link [ref=e336] [cursor=pointer]:
+                - /url: /shorts/FN8SAqlF4Xg
+                - img [ref=e341]:
+                  - generic [ref=e342]: New
+              - generic [ref=e343] [cursor=pointer]:
+                - 'link "📊 Make Your Data Instantly Visual with This Excel Hack ⚡ #shortsvideo #shorts #viralshort" [ref=e344]':
+                  - /url: /shorts/FN8SAqlF4Xg
+                - generic [ref=e345]: 28 views
+              - button "More actions" [ref=e347] [cursor=pointer]
+            - generic [ref=e355]:
+              - link [ref=e356] [cursor=pointer]:
+                - /url: /shorts/C5LrYcBDVdQ
+              - generic [ref=e360] [cursor=pointer]:
+                - link "50 Free Tech Tools for Teachers 💻 Game Based Tools Section" [ref=e361]:
+                  - /url: /shorts/C5LrYcBDVdQ
+                - generic [ref=e362]: 55K views
+              - button "More actions" [ref=e364] [cursor=pointer]
+        - generic [ref=e371]:
+          - link [ref=e373] [cursor=pointer]:
+            - /url: /watch?v=wbJcJCkBcMg&pp=ygUqVGVjaG5vbG9neSBmb3IgVGVhY2hlcnMgYW5kIFN0dWRlbnRzIEV4Y2Vs
+          - generic [ref=e375] [cursor=pointer]:
+            - generic [ref=e376]:
+              - heading "Excel for Beginners - The Complete Course 54 minutes" [level=3] [ref=e378]:
+                - link "Excel for Beginners - The Complete Course 54 minutes" [ref=e379]:
+                  - /url: /watch?v=wbJcJCkBcMg&pp=ygUqVGVjaG5vbG9neSBmb3IgVGVhY2hlcnMgYW5kIFN0dWRlbnRzIEV4Y2Vs
+                  - text: Excel for Beginners - The Complete Course
+              - generic [ref=e382]:
+                - generic [ref=e383]: 16M views
+                - generic [ref=e384]: •3 years ago
+            - generic [ref=e385]:
+              - link "Go to channel Technology for Teachers and Students" [ref=e386]:
+                - /url: /@techteachersandstudents
+              - generic [ref=e387]:
+                - link "Technology for Teachers and Students" [ref=e391]:
+                  - /url: /@techteachersandstudents
+                - img "Verified" [ref=e396]
+            - generic [ref=e398]:
+              - generic [ref=e399]: This is the beginning Excel course that you've been waiting for! Learn everything you need to effectively use Excel by watching ...
+              - tooltip "tooltip"
+            - generic [ref=e402]:
+              - generic [ref=e403]:
+                - generic [ref=e407]: 8 chapters
+                - 'button "Intro | Creating Workbooks, The Anatomy of a Spreadsheet / Spreadsheet Terminology | Entering Cell Values and Data in Excel | Formulas | Functions: SUM, AVERAGE, MAX, MIN, COUNT | Formatting Numbers, Text, Cells, Rows, and Columns | Creating and Editing Charts | Print Options and Publishing Options" [ref=e408]'
+              - button "More" [ref=e413]
+        - generic [ref=e420] [cursor=pointer]:
+          - link [ref=e421]:
+            - /url: /watch?v=91I70Xdjglc&list=PL_iwD7O7FG7gbPdddsrBZhD6uM_WLAu0B&pp=0gcJCe4COCosWNin
+            - generic [ref=e433]: 22 videos
+          - generic [ref=e436]:
+            - heading "Advanced Excel" [level=3] [ref=e437]:
+              - link "Advanced Excel" [ref=e438]:
+                - /url: /watch?v=91I70Xdjglc&list=PL_iwD7O7FG7gbPdddsrBZhD6uM_WLAu0B&pp=0gcJCe4COCosWNin
+            - generic [ref=e440]:
+              - group [ref=e441]:
+                - link "Technology for Teachers and Students" [ref=e444]:
+                  - /url: /@techteachersandstudents
+                  - text: Technology for Teachers and Students
+                  - img [ref=e447]
+                - generic [ref=e448]: •
+                - link "Playlist" [ref=e451]:
+                  - /url: /@techteachersandstudents
+              - group [ref=e452]
+              - group [ref=e453]:
+                - link "Excel WhatIf Analysis with Scenario Manager and Goal Seek · 8:25" [ref=e455]:
+                  - /url: /watch?v=91I70Xdjglc&list=PL_iwD7O7FG7gbPdddsrBZhD6uM_WLAu0B&pp=0gcJCcsE0aJEHMZM
+              - group [ref=e456]:
+                - link "Dealing with Duplicates in Excel and Finding Unique Data · 7:43" [ref=e458]:
+                  - /url: /watch?v=Yu1JE2LuLl4&list=PL_iwD7O7FG7gbPdddsrBZhD6uM_WLAu0B
+              - group [ref=e459]
+              - group [ref=e460]:
+                - link "View full playlist" [ref=e463]:
+                  - /url: /playlist?list=PL_iwD7O7FG7gbPdddsrBZhD6uM_WLAu0B
+        - generic [ref=e465] [cursor=pointer]:
+          - link [ref=e466]:
+            - /url: /watch?v=lxq_46nY43g&list=PL_iwD7O7FG7jliMf1QaYMMPn9Q603gFic&pp=0gcJCe4COCosWNin
+            - generic [ref=e478]: 131 lessons
+          - generic [ref=e481]:
+            - heading "Intermediate Excel" [level=3] [ref=e482]:
+              - link "Intermediate Excel" [ref=e483]:
+                - /url: /watch?v=lxq_46nY43g&list=PL_iwD7O7FG7jliMf1QaYMMPn9Q603gFic&pp=0gcJCe4COCosWNin
+            - generic [ref=e485]:
+              - group [ref=e486]:
+                - link "Technology for Teachers and Students" [ref=e489]:
+                  - /url: /@techteachersandstudents
+                  - text: Technology for Teachers and Students
+                  - img [ref=e492]
+                - generic [ref=e493]: •
+                - link "Course" [ref=e496]:
+                  - /url: /@techteachersandstudents
+              - group [ref=e497]
+              - group [ref=e498]:
+                - link "Intermediate Excel Skills, Tips, and Tricks Tutorial · 20:18" [ref=e500]:
+                  - /url: /watch?v=lxq_46nY43g&list=PL_iwD7O7FG7jliMf1QaYMMPn9Q603gFic
+              - group [ref=e501]:
+                - link "Excel Tutorial - Using the Split Option to See Your Data · 4:38" [ref=e503]:
+                  - /url: /watch?v=D83H0HHvfMI&list=PL_iwD7O7FG7jliMf1QaYMMPn9Q603gFic
+              - group [ref=e504]
+              - group [ref=e505]:
+                - link "View full course" [ref=e508]:
+                  - /url: /playlist?list=PL_iwD7O7FG7jliMf1QaYMMPn9Q603gFic
+        - generic [ref=e509]:
+          - generic [ref=e512]:
+            - img [ref=e514]
+            - heading "Shorts" [level=2] [ref=e517]
+          - generic [ref=e518]:
+            - generic [ref=e519]:
+              - generic [ref=e522]:
+                - link [ref=e523] [cursor=pointer]:
+                  - /url: /shorts/4qnbIDkfh9o
+                  - img [ref=e528]:
+                    - generic [ref=e529]: New
+                - generic [ref=e530] [cursor=pointer]:
+                  - 'link "✅Excel Data Creation in Python #python #pythonforbeginners #python programming #dataanalytics" [ref=e531]':
+                    - /url: /shorts/4qnbIDkfh9o
+                  - generic [ref=e532]: 11K views
+                - button "More actions" [ref=e534] [cursor=pointer]
+              - generic [ref=e542]:
+                - link [ref=e543] [cursor=pointer]:
+                  - /url: /shorts/Eivq5921KBI
+                  - img [ref=e548]:
+                    - generic [ref=e549]: New
+                - generic [ref=e550] [cursor=pointer]:
+                  - link "🔥 MASTER Excel Strikethrough in Seconds | Apply Strikethrough to \"Young, Joe\" | Excel Exam Tutorial" [ref=e551]:
+                    - /url: /shorts/Eivq5921KBI
+                  - generic [ref=e552]: 3 views
+                - button "More actions" [ref=e554] [cursor=pointer]
+              - generic [ref=e562]:
+                - link [ref=e563] [cursor=pointer]:
+                  - /url: /shorts/KvduhwwXvPI
+                - generic [ref=e567] [cursor=pointer]:
+                  - 'link "Excel Hack: Center Text Across Multiple Cells -Easy Trick #shorts #exceltips #exceltutorials #excel" [ref=e568]':
+                    - /url: /shorts/KvduhwwXvPI
+                  - generic [ref=e569]: 12K views
+                - button "More actions" [ref=e571] [cursor=pointer]
+              - generic [ref=e579]:
+                - link [ref=e580] [cursor=pointer]:
+                  - /url: /shorts/eIT2OOrikWw
+                  - img [ref=e585]:
+                    - generic [ref=e586]: New
+                - generic [ref=e587] [cursor=pointer]:
+                  - 'link "Excel Tricks You NEED to Know! Part 1 #advancedexcel #analyticslab #analysisskills #excel" [ref=e588]':
+                    - /url: /shorts/eIT2OOrikWw
+                  - generic [ref=e589]: 58 views
+                - button "More actions" [ref=e591] [cursor=pointer]
+              - generic [ref=e599]:
+                - link [ref=e600] [cursor=pointer]:
+                  - /url: /shorts/e-I1YlB7jHk
+                - generic [ref=e604] [cursor=pointer]:
+                  - link "5 Tricks to Become an Excel Wizard" [ref=e605]:
+                    - /url: /shorts/e-I1YlB7jHk
+                  - generic [ref=e606]: 931K views
+                - button "More actions" [ref=e608] [cursor=pointer]
+            - generic [ref=e614]:
+              - generic [ref=e617]:
+                - link [ref=e618] [cursor=pointer]:
+                  - /url: /shorts/Pbj-WmLSNyg
+                  - img [ref=e623]:
+                    - generic [ref=e624]: New
+                - generic [ref=e625] [cursor=pointer]:
+                  - link "The Ultimate Excel 1st, 2nd & 3rd Trick 😱🔥" [ref=e626]:
+                    - /url: /shorts/Pbj-WmLSNyg
+                  - generic [ref=e627]: 983 views
+                - button "More actions" [ref=e629] [cursor=pointer]
+              - generic [ref=e637]:
+                - link [ref=e638] [cursor=pointer]:
+                  - /url: /shorts/BlPI7iG8o3Q
+                - generic [ref=e642] [cursor=pointer]:
+                  - link "Learn How to Instantly Grade Student Assignments in Excel!" [ref=e643]:
+                    - /url: /shorts/BlPI7iG8o3Q
+                  - generic [ref=e644]: 259K views
+                - button "More actions" [ref=e646] [cursor=pointer]
+              - generic [ref=e654]:
+                - link [ref=e655] [cursor=pointer]:
+                  - /url: /shorts/DFLuxEMht60
+                - generic [ref=e659] [cursor=pointer]:
+                  - 'link "Excel Basics: How to Enter Data into Excel Cells! | Dec 2024 | Day 1, Video 4🔡 #excel #exceltutorial" [ref=e660]':
+                    - /url: /shorts/DFLuxEMht60
+                  - generic [ref=e661]: 2.1M views
+                - button "More actions" [ref=e663] [cursor=pointer]
+              - generic [ref=e671]:
+                - link [ref=e672] [cursor=pointer]:
+                  - /url: /shorts/xjZVbK5NHaA
+                  - img [ref=e677]:
+                    - generic [ref=e678]: New
+                - generic [ref=e679] [cursor=pointer]:
+                  - link "Data entry made easy! Master Ctrl + 1 and boost your Excel productivity. 💯📊" [ref=e680]:
+                    - /url: /shorts/xjZVbK5NHaA
+                  - generic [ref=e681]: 498 views
+                - button "More actions" [ref=e683] [cursor=pointer]
+              - generic [ref=e691]:
+                - link [ref=e692] [cursor=pointer]:
+                  - /url: /shorts/cRyg4oYhNS4
+                  - img [ref=e697]:
+                    - generic [ref=e698]: New
+                - generic [ref=e699] [cursor=pointer]:
+                  - 'link "Struggling with Tally & Excel? Master accounting fast with Core Institute! 📊🚀#ExcelTraining #PowerBI" [ref=e700]':
+                    - /url: /shorts/cRyg4oYhNS4
+                  - generic [ref=e701]: 14 views
+                - button "More actions" [ref=e703] [cursor=pointer]
+          - button "Show more" [ref=e712] [cursor=pointer]:
+            - generic [ref=e713]: Show more

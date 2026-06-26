@@ -1,0 +1,581 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: javascript:void(0)
+    - banner [ref=e7]:
+      - generic [ref=e9]:
+        - text:  
+        - link "Microsoft" [ref=e10] [cursor=pointer]:
+          - /url: https://www.microsoft.com
+          - img [ref=e11]
+          - generic [ref=e12]: Microsoft
+        - text:  
+        - link "Support" [ref=e14] [cursor=pointer]:
+          - /url: https://support.microsoft.com/en-us
+          - generic [ref=e15]: Support
+        - navigation "Contextual menu" [ref=e16]:
+          - list [ref=e17]:
+            - listitem [ref=e18]:
+              - link "Microsoft 365" [ref=e19] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365?ocid=cmmttvzgpuy
+            - listitem [ref=e20]:
+              - link "Office" [ref=e21] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365/microsoft-office?ocid=cmml7tr0rib
+            - listitem [ref=e22]:
+              - button "Products " [ref=e24] [cursor=pointer]
+            - listitem [ref=e25]:
+              - button "Devices " [ref=e27] [cursor=pointer]
+            - listitem [ref=e28]:
+              - link "Account & billing" [ref=e29] [cursor=pointer]:
+                - /url: https://support.microsoft.com/accounts-billing/
+            - listitem [ref=e30]:
+              - button "Resources " [ref=e32] [cursor=pointer]
+            - text: 
+            - listitem [ref=e33]:
+              - link "Buy Microsoft 365" [ref=e34] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=849747
+        - generic [ref=e35]:
+          - navigation "All Microsoft menu" [ref=e37]:
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - generic [ref=e40]:
+                  - button "All Microsoft " [ref=e41] [cursor=pointer]
+                  - text: 
+          - search [ref=e42]:
+            - button "Search for help" [disabled] [ref=e43]: 
+          - link "Sign in to your account" [ref=e46] [cursor=pointer]:
+            - /url: https://support.microsoft.com/en-us/authentication/signin?ru=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fexcel%2Fabout-power-query-in-excel
+            - generic [ref=e47]: Sign in to your account
+  - main [ref=e53]:
+    - heading "About Power Query in Excel" [level=1] [ref=e54]
+    - region "L_AppliesTo_RoleDescription" [ref=e55]:
+      - group [ref=e57]:
+        - generic "Applies To" [ref=e58] [cursor=pointer]
+        - text: ", , , ,"
+    - generic [ref=e59]:
+      - paragraph [ref=e60]:
+        - text: With Power Query (known as Get & Transform in Excel), you can import or connect to external data, and then
+        - emphasis [ref=e61]: shape
+        - text: that data, for example remove a column, change a data type, or merge tables, in ways that meet your needs. Then, you can load your query into Excel to create charts and reports. Periodically, you can refresh the data to make it up to date. Power Query is available on three Excel applications, Excel for Windows, Excel for Mac and Excel for the Web. For a summary of all Power Query help topics, see
+        - link "Power Query for Excel Help." [ref=e62] [cursor=pointer]:
+          - /url: power-query-for-excel-help
+      - generic [ref=e63]:
+        - paragraph [ref=e64]: Note
+        - paragraph [ref=e65]:
+          - text: Power Query in Excel for Windows uses the .NET framework, but it requires version 4.7.2 or later. If needed,
+          - link "download the latest .NET Framework" [ref=e66] [cursor=pointer]:
+            - /url: https://go.microsoft.com/fwlink/?LinkId=528259
+          - text: (select the recommended version and then download the runtime).
+      - generic [ref=e67]:
+        - paragraph [ref=e68]: Note
+        - paragraph [ref=e69]:
+          - text: Power Query in Excel for Windows uses Microsoft Edge WebView2 run-time.
+          - link "Download Microsoft Edge WebView2" [ref=e70] [cursor=pointer]:
+            - /url: https://developer.microsoft.com/microsoft-edge/webview2/consumer/?form=MA13LH
+          - link "." [ref=e71] [cursor=pointer]:
+            - /url: https://developer.microsoft.com/microsoft-edge/webview2/consumer/?form=MA13LH
+      - heading "Modern Get Data dialog" [level=2] [ref=e72]
+      - generic [ref=e73]:
+        - paragraph [ref=e74]: Note
+        - paragraph [ref=e75]:
+          - text: This feature is available in Excel (introduced in version 2510) for Windows and has evolved to include additional data source discovery options. Access it via the
+          - strong [ref=e76]: Data
+          - text: tab >
+          - strong [ref=e77]: Get Data
+          - text: .
+      - paragraph [ref=e78]:
+        - text: The modern Get Data dialog is a new feature in Power Query for Excel for Windows that enhances the way you discover and connect to data sources. This dialog provides an intuitive and streamlined interface, making it easier to find and connect to the data you need. For more information, see
+        - link "Modern Get Data Dialog in Excel for Windows" [ref=e79] [cursor=pointer]:
+          - /url: modern-get-data-dialog-in-excel-for-windows
+      - heading "OneLake catalog in Excel" [level=2] [ref=e80]
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: Note
+        - paragraph [ref=e83]: This feature is now generally available in Excel for Windows as part of the Modern Get Data dialog. Currently, Lakehouse and Warehouse data sources are supported, with additional data source support planned for future releases.
+      - paragraph [ref=e84]: The OneLake catalog integration in Excel allows you to browse, manage, and connect to data artifacts from Fabric's OneLake catalog directly within the Modern Get Data dialog. With OneLake catalog you can easily find and connect to high-quality, endorsed, recommended and recently opened Fabric data artifacts, such as Lakehouses and Warehouses.
+      - paragraph [ref=e85]:
+        - img "Focused image of OLC." [ref=e87]
+      - paragraph [ref=e88]: "To use the OneLake catalog in Excel, follow these steps:"
+      - list [ref=e89]:
+        - listitem [ref=e90]:
+          - text: In Excel, go to the
+          - strong [ref=e91]: Data
+          - text: tab on the ribbon.
+        - listitem [ref=e92]:
+          - text: Click on
+          - strong [ref=e93]: Get Data > Get Data (Preview)
+          - text: to open the Modern Get Data dialog.
+        - listitem [ref=e94]:
+          - text: Browse through the available data artifacts under the
+          - strong [ref=e95]: OneLake catalog
+          - text: section in the
+          - strong [ref=e96]: Home
+          - text: tab.
+        - listitem [ref=e97]:
+          - text: To find more data artifacts, navigate to the
+          - strong [ref=e98]: OneLake catalog
+          - text: tab within the dialog.
+        - listitem [ref=e99]: Select the desired data artifact and follow the prompts to connect and load the data into Excel.
+      - paragraph [ref=e100]:
+        - text: For more information, see
+        - link "OneLake catalog overview." [ref=e101] [cursor=pointer]:
+          - /url: https://learn.microsoft.com/fabric/governance/onelake-catalog-overview
+      - heading "The four phases of Power Query" [level=2] [ref=e102]
+      - paragraph [ref=e103]: There are four phases to using Power Query.
+      - paragraph [ref=e104]:
+        - img "Power Query common steps" [ref=e106]
+      - list [ref=e107]:
+        - listitem [ref=e108]:
+          - strong [ref=e109]: Connect
+          - text: Make connections to data in the cloud, on a service, or locally
+        - listitem [ref=e110]:
+          - strong [ref=e111]: Transform
+          - text: Shape data to meet your needs, while the original source remains unchanged
+        - listitem [ref=e112]:
+          - strong [ref=e113]: Combine
+          - text: Integrate data from multiple sources to get a unique view into the data
+        - listitem [ref=e114]:
+          - strong [ref=e115]: Load
+          - text: Complete your query and load it into a worksheet or Data Model and periodically refresh it.
+      - paragraph [ref=e116]: The following sections explore each phase in more detail.
+      - heading "Connect" [level=2] [ref=e117]
+      - paragraph [ref=e118]: You can use Power Query to import to a single data source, such as an Excel workbook, or to multiple databases, feeds, or services scattered across the cloud. Data sources include data from the Web, files, databases, Azure, or even Excel tables in the current workbook. With Power Query, you can then bring all those data sources together using your own unique transformations and combinations to uncover insights you otherwise wouldn't have seen.
+      - paragraph [ref=e119]:
+        - text: Once imported, you can refresh the data to bring in additions, changes, and deletes from the external data source. For more information, see
+        - link "Refresh an external data connection in Excel" [ref=e120] [cursor=pointer]:
+          - /url: refresh-an-external-data-connection-in-excel
+        - text: .
+      - paragraph [ref=e121]:
+        - img "Import commands in the user interface" [ref=e123]
+      - heading "Transform" [level=2] [ref=e124]
+      - paragraph [ref=e125]: Transforming data means modifying it in some way to meet your data analysis requirements. For example, you can remove a column, change a data type, or filter rows. Each of these operations is a data transformation. This process of applying transformations (and combining) to one or more sets of data is also called shaping data.
+      - paragraph [ref=e126]: Think of it this way. A vase starts as a lump of clay that one shapes into something practical and beautiful. Data is the same. It needs shaping into a table that is suitable for your needs and that enables attractive reports and dashboards.
+      - paragraph [ref=e127]:
+        - text: Power Query uses a dedicated window called the Power Query Editor to facilitate and display data transformations. You can open the Power Query Editor by selecting
+        - strong [ref=e128]: Launch Query Editor
+        - text: from the
+        - strong [ref=e129]: Get Data
+        - text: command in the
+        - strong [ref=e130]: Get & Transform Data
+        - text: group, but it also opens when you connect to a data source, create a new query, or load a query.
+      - paragraph [ref=e131]:
+        - img "Query settings user interface" [ref=e133]
+      - paragraph [ref=e134]:
+        - text: The Power Query Editor keeps track of everything you do with the data by recording and labelling each transformation, or step, that you apply to the data. Whether the transformation is a data connection, a column removal, a merge, or a data type change, you can view and modify each transformation in the
+        - strong [ref=e135]: APPLIED STEPS
+        - text: section of the
+        - strong [ref=e136]: Query Settings
+        - text: pane.
+      - paragraph [ref=e137]:
+        - text: There are many transformations you can make from the user interface. Each transformation is recorded as a step in the background. You can even modify and write your own steps using the
+        - link "Power Query M Language" [ref=e138] [cursor=pointer]:
+          - /url: https://docs.microsoft.com/powerquery-m/power-query-m-function-reference
+        - text: in the Advanced Editor.
+      - paragraph [ref=e139]: All the transformations you apply to your data connections collectively constitute a query, which is a new representation of the original (and unchanged) data source. When you refresh a query, each step runs automatically. Queries replace the need to manually connect and shape data in Excel.
+      - heading "Combine" [level=2] [ref=e140]
+      - paragraph [ref=e141]: You can combine multiple queries in your Excel workbook by appending or merging them. The Append and Merge operations are performed on any query with a tabular shape and are independent of the data sources that the data comes from.
+      - paragraph [ref=e142]:
+        - strong [ref=e143]: Append
+        - text: "An append operation creates a new query that contains all rows from a first query followed by all rows from a second query. You can perform two types of append operations:"
+      - list [ref=e144]:
+        - listitem [ref=e145]:
+          - strong [ref=e146]: Intermediate Append
+          - text: Creates a new query for each append operation.
+        - listitem [ref=e147]:
+          - strong [ref=e148]: Inline Append
+          - text: Appends data to your existing query until you reach a final result.
+      - paragraph [ref=e149]:
+        - img "Append queries concept" [ref=e151]
+      - paragraph [ref=e152]:
+        - strong [ref=e153]: Merge
+        - text: A merge operation creates a new query from two existing queries. This one query contains all columns from a primary table, with one column serving as a navigation link to a related table. The related table contains all rows that match each row from a common column value in the primary table. Furthermore, you can expand or add columns from a related table into a primary table.
+      - paragraph [ref=e154]:
+        - img "Merge queries concept" [ref=e156]
+      - heading "Load" [level=2] [ref=e157]
+      - paragraph [ref=e158]: "There are two main ways to load queries into your workbook:"
+      - list [ref=e159]:
+        - listitem [ref=e160]:
+          - text: From the Power Query Editor, you can use the
+          - strong [ref=e161]: Close and Load
+          - text: commands in the
+          - strong [ref=e162]: Close
+          - text: group on the
+          - strong [ref=e163]: Home
+          - text: tab.
+        - listitem [ref=e164]:
+          - text: From the Excel Workbook Queries pane (Select
+          - strong [ref=e165]: Queries & Connections
+          - text: ), you can right-click a query and select
+          - strong [ref=e166]: Load To
+          - text: .
+      - paragraph [ref=e167]:
+        - text: You can also fine-tune your load options by using the
+        - strong [ref=e168]: Query Options
+        - text: dialog box (Select
+        - strong [ref=e169]: File
+        - text: ">"
+        - strong [ref=e170]: Options and settings
+        - text: ">"
+        - strong [ref=e171]: Query Options
+        - text: ) to select how you want to view your data and where you want to load the data, either in a worksheet or a
+        - link "Data Model" [ref=e172] [cursor=pointer]:
+          - /url: create-a-data-model-in-excel
+        - text: (which is a relational data source of multiple tables that reside in a workbook).
+      - heading "Application support for Power Query in Excel" [level=2] [ref=e173]
+      - paragraph [ref=e174]:
+        - text: For over ten years, Power Query has been supported on Excel for Windows. Now, Excel is broadening Power Query support on Excel for Mac and adding support to Excel for the Web. This means we are making Power Query available on three major platforms and demonstrates the popularity and functionality of Power Query among Excel customers. Watch for future announcements on the
+        - link "Microsoft 365 roadmap" [ref=e175] [cursor=pointer]:
+          - /url: https://www.microsoft.com/microsoft-365/roadmap?filters=
+        - text: and
+        - link "What's new in Excel for Microsoft 365." [ref=e176] [cursor=pointer]:
+          - /url: /en-us/topic/5fdb9208-ff33-45b6-9e08-1f5cdb3a6c73
+      - paragraph [ref=e177]: In 2025, Excel for the Web gained the ability to refresh Power Query queries from authenticated data sources, expanding the capabilities available to cloud-based users.
+      - heading "A history of Power Query in Excel" [level=2] [ref=e178]
+      - paragraph [ref=e179]: The integration of Get & Transform Data (now called Power Query), into Excel has gone through a number of changes over the years.
+      - paragraph [ref=e180]:
+        - strong [ref=e181]: Excel 2010 and 2013 for Windows
+      - paragraph [ref=e182]:
+        - text: "In Excel 2010 for Windows, we first introduced Power Query and it was available as a free add-in that could be downloaded from here:"
+        - link "Download the Power Query add-in." [ref=e183] [cursor=pointer]:
+          - /url: https://www.microsoft.com/download/details.aspx?id=39379
+        - text: Once enabled, Power Query functionality was available from the
+        - strong [ref=e184]: Power Query
+        - text: tab on the ribbon.
+      - paragraph [ref=e185]:
+        - img "Excel 2013 Power Query Ribbon" [ref=e187]
+      - paragraph [ref=e188]:
+        - strong [ref=e189]: Microsoft 365
+      - paragraph [ref=e190]:
+        - text: We updated Power Query to be the primary experience in Excel for importing and cleaning data. You can access the Power Query data import wizards and tools from the
+        - strong [ref=e191]: Get & Transform Data
+        - text: group on the
+        - strong [ref=e192]: Data
+        - text: tab of the Excel ribbon.
+      - paragraph [ref=e193]:
+        - img "Excel 2016 Power Query Ribbon" [ref=e195]
+      - paragraph [ref=e196]:
+        - text: This experience included enhanced data import functionality, rearranged commands on the
+        - strong [ref=e197]: Data
+        - text: tab, a new
+        - strong [ref=e198]: Queries & Connection
+        - text: side pane, and the continuing ability to shape data in powerful ways by sorting, changing data types, splitting columns, aggregating the data, and so on.
+      - paragraph [ref=e199]:
+        - text: This new experience also replaced the older, legacy data import wizards under the
+        - strong [ref=e200]: Data
+        - text: command in the
+        - strong [ref=e201]: Get External Data
+        - text: group. However, they can still be accessed from the
+        - strong [ref=e202]: Excel Options
+        - text: dialog box (Select
+        - strong [ref=e203]: File
+        - text: ">"
+        - strong [ref=e204]: Options
+        - text: ">"
+        - strong [ref=e205]: Data
+        - text: ">"
+        - strong [ref=e206]: Show legacy data import wizards)
+        - text: .
+      - paragraph [ref=e207]:
+        - strong [ref=e208]: Excel 2016 and 2019 for Windows
+      - paragraph [ref=e209]: We added the same Get & Transform Data experience based on the Power Query technology as that of Microsoft 365.
+      - paragraph [ref=e210]:
+        - strong [ref=e211]: Excel for Microsoft 365 for Mac
+      - paragraph [ref=e212]: In 2019 we started the journey to support Power Query in Excel for Mac. Since then, we added the ability to refresh Power Query queries from TXT, CSV, XLSX, JSON and XML files. We have also added the ability to refresh data from SQL server and from tables & ranges in the current workbook.
+      - paragraph [ref=e213]: In October of 2019, we added the ability to refresh existing Power Query queries and to use VBA to create and edit new queries.
+      - paragraph [ref=e214]: In January of 2021, we added support for the refresh of Power Query queries from OData and SharePoint sources.
+      - paragraph [ref=e215]:
+        - text: For more information, see
+        - link "Use Power Query in Excel for Mac." [ref=e216] [cursor=pointer]:
+          - /url: import-and-shape-data-in-excel-for-mac-power-query
+      - paragraph [ref=e217]:
+        - strong [ref=e218]: Note
+        - text: There is no support for Power Query on Excel 2016 and Excel 2019 for Mac.
+      - paragraph [ref=e219]:
+        - strong [ref=e220]: Data Catalog deprecation
+      - paragraph [ref=e221]: "With the Data Catalog, you could view your shared queries, and then select them to load, edit, or otherwise use in the current workbook. This feature was gradually deprecated:"
+      - list [ref=e222]:
+        - listitem [ref=e223]: On August 1st, 2018, we stopped onboarding new customers to the Data Catalog.
+        - listitem [ref=e224]: On December 3rd, 2018, users couldn't share new or updated queries in the Data Catalog.
+        - listitem [ref=e225]:
+          - text: On March 4th, 2019, the Data Catalog stopped working. After this date, we recommended downloading your shared queries so you could continue using them outside the Data Catalog, by using the
+          - strong [ref=e226]: Open
+          - text: option from the
+          - strong [ref=e227]: My Data Catalog Queries
+          - text: task pane.
+      - paragraph [ref=e228]:
+        - strong [ref=e229]: Power Query add-in deprecation
+      - paragraph [ref=e230]: Early in the summer of 2019, we officially deprecated the Power Query add-in which is required for Excel 2010 and 2013 for Windows. As a courtesy, you may still use the add-in, but this may change at a later date.
+      - paragraph [ref=e231]:
+        - strong [ref=e232]: Facebook data connector retired
+      - paragraph [ref=e233]: Import and refresh of data from Facebook in Excel stopped working in April, 2020. Any Facebook connections created before that date no longer work. We recommend revising or removing any existing Power Query queries that use the Facebook connector as soon as possible to avoid unexpected results.
+      - paragraph [ref=e234]:
+        - strong [ref=e235]: Excel for Windows critical updates
+      - paragraph [ref=e236]: "From June 2023, Power Query in Excel for Windows requires the following components:"
+      - list [ref=e237]:
+        - listitem [ref=e238]:
+          - text: Power Query in Excel for Windows uses the .NET framework, but it requires version 4.7.2 or later. For more information, see
+          - link "Update the .NET Framework" [ref=e239] [cursor=pointer]:
+            - /url: /en-us/office/update-the-net-framework-e76bbcc4-7db7-4549-9483-2de393c0423f
+          - text: .
+        - listitem [ref=e240]:
+          - text: Power Query in Excel for Windows requires WebView2 Runtime to continue supporting the data Web connector (Get Data from Web). For more information, see
+          - link "Download the WebView2 Runtime." [ref=e241] [cursor=pointer]:
+            - /url: https://developer.microsoft.com/microsoft-edge/webview2/#download-section
+  - generic [ref=e248]:
+    - region "L_Feedback_RoleDescription" [ref=e250]:
+      - heading "Was this information helpful?" [level=2] [ref=e251]
+      - group "Was this information helpful?" [ref=e252]:
+        - button "Yes" [ref=e253] [cursor=pointer]
+        - button "No" [ref=e254] [cursor=pointer]
+    - text: 
+  - contentinfo [ref=e258]:
+    - navigation "Footer Resource links" [ref=e259]:
+      - generic:
+        - generic [ref=e260]:
+          - heading "What's new" [level=2] [ref=e261]
+          - list [ref=e262]:
+            - listitem [ref=e263]:
+              - link "Surface Pro What's new" [ref=e264] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-pro
+                - text: Surface Pro
+            - listitem [ref=e265]:
+              - link "Surface Laptop What's new" [ref=e266] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-laptop
+                - text: Surface Laptop
+            - listitem [ref=e267]:
+              - link "Surface Laptop Ultra What's new" [ref=e268] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra
+                - text: Surface Laptop Ultra
+            - listitem [ref=e269]:
+              - link "Surface RTX Spark Dev Box What's new" [ref=e270] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox
+                - text: Surface RTX Spark Dev Box
+            - listitem [ref=e271]:
+              - link "Copilot for organizations What's new" [ref=e272] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations
+                - text: Copilot for organizations
+            - listitem [ref=e273]:
+              - link "Copilot for personal use What's new" [ref=e274] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj
+                - text: Copilot for personal use
+            - listitem [ref=e275]:
+              - link "Explore Microsoft products What's new" [ref=e276] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-products-and-apps
+                - text: Explore Microsoft products
+            - listitem [ref=e277]:
+              - link "Windows 11 apps What's new" [ref=e278] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps
+                - text: Windows 11 apps
+        - generic [ref=e279]:
+          - heading "Microsoft Store" [level=2] [ref=e280]
+          - list [ref=e281]:
+            - listitem [ref=e282]:
+              - link "Account profile Microsoft Store" [ref=e283] [cursor=pointer]:
+                - /url: https://account.microsoft.com/
+                - text: Account profile
+            - listitem [ref=e284]:
+              - link "Download Center Microsoft Store" [ref=e285] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/download
+                - text: Download Center
+            - listitem [ref=e286]:
+              - link "Microsoft Store support Microsoft Store" [ref=e287] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2139749
+                - text: Microsoft Store support
+            - listitem [ref=e288]:
+              - link "Returns Microsoft Store" [ref=e289] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/returns
+                - text: Returns
+            - listitem [ref=e290]:
+              - link "Order tracking Microsoft Store" [ref=e291] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/order-tracking
+                - text: Order tracking
+            - listitem [ref=e292]:
+              - link "Certified Refurbished Microsoft Store" [ref=e293] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/certified-refurbished-products
+                - text: Certified Refurbished
+            - listitem [ref=e294]:
+              - link "Microsoft Store Promise Microsoft Store" [ref=e295] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store_7102020
+                - text: Microsoft Store Promise
+            - listitem [ref=e296]:
+              - link "Flexible Payments Microsoft Store" [ref=e297] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc
+                - text: Flexible Payments
+        - generic [ref=e298]:
+          - heading "Education" [level=2] [ref=e299]
+          - list [ref=e300]:
+            - listitem [ref=e301]:
+              - link "Microsoft in education Education" [ref=e302] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education
+                - text: Microsoft in education
+            - listitem [ref=e303]:
+              - link "Devices for education Education" [ref=e304] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/devices/overview
+                - text: Devices for education
+            - listitem [ref=e305]:
+              - link "Microsoft Teams for Education Education" [ref=e306] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/teams
+                - text: Microsoft Teams for Education
+            - listitem [ref=e307]:
+              - link "Microsoft 365 Education Education" [ref=e308] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/microsoft-365
+                - text: Microsoft 365 Education
+            - listitem [ref=e309]:
+              - link "How to buy for your school Education" [ref=e310] [cursor=pointer]:
+                - /url: https://www.microsoft.com/education/how-to-buy
+                - text: How to buy for your school
+            - listitem [ref=e311]:
+              - link "Educator training and development Education" [ref=e312] [cursor=pointer]:
+                - /url: https://education.microsoft.com/
+                - text: Educator training and development
+            - listitem [ref=e313]:
+              - link "Deals for students and parents Education" [ref=e314] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/education
+                - text: Deals for students and parents
+            - listitem [ref=e315]:
+              - link "AI for education Education" [ref=e316] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/ai-in-education
+                - text: AI for education
+      - generic:
+        - generic [ref=e317]:
+          - heading "Business" [level=2] [ref=e318]
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - link "Microsoft AI Business" [ref=e321] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI
+                - text: Microsoft AI
+            - listitem [ref=e322]:
+              - link "Microsoft Security Business" [ref=e323] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/security
+                - text: Microsoft Security
+            - listitem [ref=e324]:
+              - link "Dynamics 365 Business" [ref=e325] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/dynamics-365
+                - text: Dynamics 365
+            - listitem [ref=e326]:
+              - link "Microsoft 365 Business" [ref=e327] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365/business
+                - text: Microsoft 365
+            - listitem [ref=e328]:
+              - link "Microsoft Power Platform Business" [ref=e329] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/power-platform
+                - text: Microsoft Power Platform
+            - listitem [ref=e330]:
+              - link "Microsoft Teams Business" [ref=e331] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
+                - text: Microsoft Teams
+            - listitem [ref=e332]:
+              - link "Microsoft 365 Copilot Business" [ref=e333] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot
+                - text: Microsoft 365 Copilot
+            - listitem [ref=e334]:
+              - link "Small Business Business" [ref=e335] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore
+                - text: Small Business
+        - generic [ref=e336]:
+          - heading "Developer & IT" [level=2] [ref=e337]
+          - list [ref=e338]:
+            - listitem [ref=e339]:
+              - link "Azure Developer & IT" [ref=e340] [cursor=pointer]:
+                - /url: https://azure.microsoft.com/en-us/
+                - text: Azure
+            - listitem [ref=e341]:
+              - link "Microsoft Developer Developer & IT" [ref=e342] [cursor=pointer]:
+                - /url: https://developer.microsoft.com/en-us/
+                - text: Microsoft Developer
+            - listitem [ref=e343]:
+              - link "Microsoft Learn Developer & IT" [ref=e344] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/
+                - text: Microsoft Learn
+            - listitem [ref=e345]:
+              - link "Support for AI marketplace apps Developer & IT" [ref=e346] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98
+                - text: Support for AI marketplace apps
+            - listitem [ref=e347]:
+              - link "Microsoft Tech Community Developer & IT" [ref=e348] [cursor=pointer]:
+                - /url: https://techcommunity.microsoft.com/
+                - text: Microsoft Tech Community
+            - listitem [ref=e349]:
+              - link "Microsoft Marketplace Developer & IT" [ref=e350] [cursor=pointer]:
+                - /url: https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98
+                - text: Microsoft Marketplace
+            - listitem [ref=e351]:
+              - link "Software companies Developer & IT" [ref=e352] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98
+                - text: Software companies
+            - listitem [ref=e353]:
+              - link "Visual Studio Developer & IT" [ref=e354] [cursor=pointer]:
+                - /url: https://visualstudio.microsoft.com/
+                - text: Visual Studio
+        - generic [ref=e355]:
+          - heading "Company" [level=2] [ref=e356]
+          - list [ref=e357]:
+            - listitem [ref=e358]:
+              - link "Careers Company" [ref=e359] [cursor=pointer]:
+                - /url: https://careers.microsoft.com/
+                - text: Careers
+            - listitem [ref=e360]:
+              - link "About Microsoft Company" [ref=e361] [cursor=pointer]:
+                - /url: https://www.microsoft.com/about
+                - text: About Microsoft
+            - listitem [ref=e362]:
+              - link "Company news Company" [ref=e363] [cursor=pointer]:
+                - /url: https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews
+                - text: Company news
+            - listitem [ref=e364]:
+              - link "Privacy at Microsoft Company" [ref=e365] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy
+                - text: Privacy at Microsoft
+            - listitem [ref=e366]:
+              - link "Investors Company" [ref=e367] [cursor=pointer]:
+                - /url: https://www.microsoft.com/investor/default.aspx
+                - text: Investors
+            - listitem [ref=e368]:
+              - link "Diversity and inclusion Company" [ref=e369] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity
+                - text: Diversity and inclusion
+            - listitem [ref=e370]:
+              - link "Accessibility Company" [ref=e371] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/accessibility
+                - text: Accessibility
+            - listitem [ref=e372]:
+              - link "Sustainability Company" [ref=e373] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability
+                - text: Sustainability
+    - generic [ref=e374]:
+      - link "Content Language Selector. Currently set to English (United States)" [ref=e375] [cursor=pointer]:
+        - /url: https://support.microsoft.com/en-us/worldwide
+        - text:  English (United States)
+      - link "Your Privacy Choices Opt-Out Icon Your Privacy Choices" [ref=e376] [cursor=pointer]:
+        - /url: https://aka.ms/yourcaliforniaprivacychoices
+        - img "Your Privacy Choices Opt-Out Icon" [ref=e377]
+        - generic [ref=e382]: Your Privacy Choices
+      - link "Consumer Health Privacy" [ref=e383] [cursor=pointer]:
+        - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+        - generic [ref=e384]: Consumer Health Privacy
+      - navigation "Microsoft corporate links":
+        - list [ref=e385]:
+          - listitem [ref=e386]:
+            - link "Sitemap" [ref=e387] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/sitemap1.aspx
+          - listitem [ref=e388]:
+            - link "Contact Microsoft" [ref=e389] [cursor=pointer]:
+              - /url: https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=undefined
+          - listitem [ref=e390]:
+            - link "Privacy" [ref=e391] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+          - listitem [ref=e392]:
+            - link "Terms of use" [ref=e393] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkID=206977
+          - listitem [ref=e394]:
+            - link "Trademarks" [ref=e395] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196228
+          - listitem [ref=e396]:
+            - link "Safety & eco" [ref=e397] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196227
+          - listitem [ref=e398]:
+            - link "Recycling" [ref=e399] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/legal/compliance/recycling
+          - listitem [ref=e400]:
+            - link "About our ads" [ref=e401] [cursor=pointer]:
+              - /url: https://choice.microsoft.com
+          - listitem [ref=e402]: © Microsoft 2026

@@ -1,0 +1,117 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e15]:
+          - combobox [expanded] [ref=e18]
+          - button "Search" [ref=e19] [cursor=pointer]
+  - navigation [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e35]:
+      - generic [ref=e51]:
+        - heading "Computergaga" [level=1] [ref=e53]
+        - generic [ref=e54]:
+          - group [ref=e55]:
+            - generic [ref=e56]: "@Computergaga"
+          - generic [ref=e57]: •
+          - group [ref=e58]:
+            - generic "128 thousand subscribers" [ref=e59]: 128K subscribers
+            - generic [ref=e60]: •
+            - generic [ref=e61]: 925 videos
+        - generic [ref=e63] [cursor=pointer]:
+          - generic [ref=e64]: Welcome to my channel where you can expect videos on Excel tips and formulas to help you in your day to day work.
+          - button "Description. Welcome to my channel where you can expect videos on Excel t...tap for more." [ref=e65]:
+            - generic [ref=e66]: ...more
+        - generic [ref=e68]:
+          - link "computergaga.com" [ref=e71] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbjZtbkRZT2p6bkgzY2E3Rl9JRjlBdDNLX0Q0UXxBQ3Jtc0tsVkRWOGxqRVFXbzhHMkE4ODZCSkJ1SVowcF9CaXZsNzluMHVMa1NfNTBRdk9nbXozRExXeDQ4VG94S2NlaW5kQVJkRlYzTGlOT2ppUU1nLXNpYkdvY1pCckgzY2lNM1Y2anZ5UUE2OS1GdldLai16OA&q=https%3A%2F%2Fwww.computergaga.com
+            - img [ref=e73]
+            - text: computergaga.com
+          - button "and 4 more links" [ref=e76] [cursor=pointer]
+        - button "Subscribe" [ref=e80] [cursor=pointer]:
+          - generic [ref=e81]: Subscribe
+      - tablist [ref=e88]:
+        - button [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]:
+            - img
+        - tablist [ref=e94]:
+          - tab "Home" [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: Home
+          - tab "Videos" [selected] [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: Videos
+          - tab "Shorts" [ref=e99] [cursor=pointer]:
+            - generic [ref=e100]: Shorts
+          - tab "Live" [ref=e101] [cursor=pointer]:
+            - generic [ref=e102]: Live
+          - tab "Courses" [ref=e103] [cursor=pointer]:
+            - generic [ref=e104]: Courses
+          - tab "Playlists" [ref=e105] [cursor=pointer]:
+            - generic [ref=e106]: Playlists
+          - tab "Posts" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: Posts
+          - button "Search" [ref=e112] [cursor=pointer]
+        - button [ref=e116] [cursor=pointer]:
+          - generic [ref=e117]:
+            - img
+    - generic [ref=e120]:
+      - tablist [ref=e123]:
+        - tab "Latest" [selected] [ref=e126] [cursor=pointer]:
+          - generic [ref=e128]: Latest
+        - tab "Popular" [ref=e134] [cursor=pointer]:
+          - generic [ref=e136]: Popular
+        - tab "Oldest" [ref=e142] [cursor=pointer]:
+          - generic [ref=e144]: Oldest
+      - generic [ref=e148]:
+        - generic [ref=e152] [cursor=pointer]:
+          - link [ref=e153]:
+            - /url: /watch?v=YrzfPc2MlFo&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e160]: 11:31
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - heading "TEXTSPLIT Changed How I Clean Data in Excel (Here's What Most Users Miss)" [level=3] [ref=e164]:
+                - link "TEXTSPLIT Changed How I Clean Data in Excel (Here's What Most Users Miss) 11 minutes, 31 seconds" [ref=e165]:
+                  - /url: /watch?v=YrzfPc2MlFo&pp=0gcJCUELAYcqIYzv
+                  - text: TEXTSPLIT Changed How I Clean Data in Excel (Here's What Most Users Miss)
+              - group [ref=e168]:
+                - generic [ref=e169]: 4.1K views
+                - generic [ref=e170]: •
+                - generic "2 weeks ago" [ref=e171]
+            - button "More actions" [ref=e174]
+        - generic [ref=e183] [cursor=pointer]:
+          - link [ref=e184]:
+            - /url: /watch?v=euzheB5BfTQ
+            - generic [ref=e191]: 10:56
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - heading "Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function" [level=3] [ref=e195]:
+                - link "Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function 10 minutes, 56 seconds" [ref=e196]:
+                  - /url: /watch?v=euzheB5BfTQ
+                  - text: Dot Operator will CHANGE how you Write Formulas in Excel | TRIMRANGE Function
+              - group [ref=e199]:
+                - generic [ref=e200]: 634K views
+                - generic [ref=e201]: •
+                - generic "1 year ago" [ref=e202]
+            - button "More actions" [ref=e205]
+        - generic [ref=e214] [cursor=pointer]:
+          - link [ref=e215]:
+            - /url: /watch?v=kd3qdL0BxSM
+            - generic [ref=e222]: 11:31
+          - generic [ref=e224]:
+            - generic [ref=e225]:
+              - heading "Excel Running Totals the RIGHT Way [Pro Tips for Better Results]" [level=3] [ref=e226]:
+                - link "Excel Running Totals the RIGHT Way [Pro Tips for Better Results] 11 minutes, 31 seconds" [ref=e227]:
+                  - /url: /watch?v=kd3qdL0BxSM
+                  - text: Excel Running Totals the RIGHT Way [Pro Tips for Better Results]
+              - group [ref=e230]:
+                - generic [ref=e231]: 8K views
+                - generic [ref=e232]: •
+                - generic "1 year ago" [ref=e233]
+            - button "More actions" [ref=e236]

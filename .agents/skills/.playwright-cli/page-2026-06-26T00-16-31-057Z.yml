@@ -1,0 +1,544 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540MrXL%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "MrExcel.com" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@MrXL"
+            - generic [ref=e91]: •
+            - tooltip "he" [ref=e92]
+          - generic [ref=e93]: •
+          - group [ref=e94]:
+            - generic "169 thousand subscribers" [ref=e95]: 169K subscribers
+            - generic [ref=e96]: •
+            - generic [ref=e97]: 2.6K videos
+        - generic [ref=e99] [cursor=pointer]:
+          - generic [ref=e100]: If you use Excel 40 hours a week (and those are the weeks you are on vacation), welcome to the MrExcel channel. Home to 2,400 free Excel tutorials. Bill "MrExcel" Jelen is the author of 67 books about Excel and host of MrExcel.com. I love hearing your Excel questions. Post a comment on any video and I can help. I love solving data problems in Excel. I am an Excel MVP since 2005. I write about Excel in Strategic Finance magazine. I've made 80 guest appearances on Leo Laporte's TechTV show. BBA '87 from Notre Dame, but I love all college football from the Big 10, Big 12, SEC, and ACC. I am a scouting member of Florida Citrus Sports. Rocket launch photographer. Subscribe and ring the bell to know the latest features in Excel.
+          - button "Description. If you use Excel 40 hours a week (and those are the weeks yo...tap for more." [ref=e101]:
+            - generic [ref=e102]: ...more
+        - generic [ref=e104]:
+          - link "mrexcel.com" [ref=e107] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqazdBaERub0k2RWk5cldLbnFWUkR2d0RRZHBMZ3xBQ3Jtc0tuWDR3RlA5dGJOZ1VWenpuUmhpeGN1OC16VmJRZUtWNHdHYk10azVTMVRjU0ZaNWFqQUU2UXhXQ1FEd0NIZ3VoZlhQNkw0VVE0UEp1ampobGUtSUYwUkxCWmkzRVpKZmlBd215OWdZaHl0dzhxNThoRQ&q=http%3A%2F%2Fwww.MrExcel.com
+            - img [ref=e109]
+            - text: mrexcel.com
+          - button "and 5 more links" [ref=e112] [cursor=pointer]
+        - generic [ref=e113]:
+          - button "Subscribe" [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]: Subscribe
+          - button "Join this channel" [ref=e123] [cursor=pointer]:
+            - generic [ref=e126]: Join
+          - link "Community" [ref=e132] [cursor=pointer]:
+            - /url: /@MrXL/community
+            - generic [ref=e135]: Community
+      - tablist [ref=e142]:
+        - button [ref=e143] [cursor=pointer]:
+          - generic [ref=e144]:
+            - img
+        - tablist [ref=e148]:
+          - tab "Home" [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: Home
+          - tab "Videos" [selected] [ref=e151] [cursor=pointer]:
+            - generic [ref=e152]: Videos
+          - tab "Shorts" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: Shorts
+          - tab "Live" [ref=e155] [cursor=pointer]:
+            - generic [ref=e156]: Live
+          - tab "Podcasts" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: Podcasts
+          - tab "Courses" [ref=e159] [cursor=pointer]:
+            - generic [ref=e160]: Courses
+          - tab "Playlists" [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]: Playlists
+          - tab "Posts" [ref=e163] [cursor=pointer]:
+            - generic [ref=e164]: Posts
+          - tab "Store" [ref=e165] [cursor=pointer]:
+            - generic [ref=e166]: Store
+          - button "Search" [ref=e170] [cursor=pointer]
+        - button [ref=e174] [cursor=pointer]:
+          - generic [ref=e175]:
+            - img
+    - generic [ref=e178]:
+      - tablist [ref=e181]:
+        - combobox [ref=e184] [cursor=pointer]:
+          - generic [ref=e186]: Latest
+        - tab "Members only" [ref=e193] [cursor=pointer]:
+          - generic [ref=e195]: Members only
+        - tab "Public" [ref=e201] [cursor=pointer]:
+          - generic [ref=e203]: Public
+      - generic [ref=e207]:
+        - generic [ref=e211] [cursor=pointer]:
+          - link [ref=e212]:
+            - /url: /watch?v=Ht2yMCLYHMI
+            - generic [ref=e219]: 1:40
+          - generic [ref=e221]:
+            - generic [ref=e222]:
+              - heading "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739" [level=3] [ref=e223]:
+                - link "Excel =COPILOT() Now Shows Web Sources or Python Code - 2739 1 minute, 40 seconds" [ref=e224]:
+                  - /url: /watch?v=Ht2yMCLYHMI
+                  - text: Excel =COPILOT() Now Shows Web Sources or Python Code - 2739
+              - group [ref=e227]:
+                - generic [ref=e228]: 725 views
+                - generic [ref=e229]: •
+                - generic "2 days ago" [ref=e230]
+            - button "More actions" [ref=e233]
+        - generic [ref=e242] [cursor=pointer]:
+          - link [ref=e243]:
+            - /url: /watch?v=UCagQRrEk2M
+            - generic [ref=e250]: 5:46
+          - generic [ref=e252]:
+            - generic [ref=e253]:
+              - 'heading "Copilot Planning Mode in Excel: Plan Before Editing - 2736a" [level=3] [ref=e254]':
+                - 'link "Copilot Planning Mode in Excel: Plan Before Editing - 2736a 5 minutes, 46 seconds" [ref=e255]':
+                  - /url: /watch?v=UCagQRrEk2M
+                  - text: "Copilot Planning Mode in Excel: Plan Before Editing - 2736a"
+              - group [ref=e258]:
+                - generic [ref=e259]: 991 views
+                - generic [ref=e260]: •
+                - generic "13 days ago" [ref=e261]
+            - button "More actions" [ref=e264]
+        - generic [ref=e273] [cursor=pointer]:
+          - link [ref=e274]:
+            - /url: /watch?v=eBKiRtBee-o
+            - generic [ref=e281]: 3:13
+          - generic [ref=e283]:
+            - generic [ref=e284]:
+              - heading "What Are We Going To Do About AI? Fair Game Explained" [level=3] [ref=e285]:
+                - link "What Are We Going To Do About AI? Fair Game Explained 3 minutes, 13 seconds" [ref=e286]:
+                  - /url: /watch?v=eBKiRtBee-o
+                  - text: What Are We Going To Do About AI? Fair Game Explained
+              - group [ref=e289]:
+                - generic [ref=e290]: 579 views
+                - generic [ref=e291]: •
+                - generic "2 weeks ago" [ref=e292]
+            - button "More actions" [ref=e295]
+        - generic [ref=e304] [cursor=pointer]:
+          - link [ref=e305]:
+            - /url: /watch?v=0lukAfwJoJM
+            - generic [ref=e312]: 1:52
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - 'heading "Excel Copilot Updates: Ribbon, Plan Mode, Personalization and Opus 4.8 - 2735" [level=3] [ref=e316]':
+                - 'link "Excel Copilot Updates: Ribbon, Plan Mode, Personalization and Opus 4.8 - 2735 1 minute, 52 seconds" [ref=e317]':
+                  - /url: /watch?v=0lukAfwJoJM
+                  - text: "Excel Copilot Updates: Ribbon, Plan Mode, Personalization and Opus 4.8 - 2735"
+              - group [ref=e320]:
+                - generic [ref=e321]: 928 views
+                - generic [ref=e322]: •
+                - generic "3 weeks ago" [ref=e323]
+            - button "More actions" [ref=e326]
+        - generic [ref=e335] [cursor=pointer]:
+          - link [ref=e336]:
+            - /url: /watch?v=cuVi1i3-xRE
+            - generic [ref=e343]: 1:26
+          - generic [ref=e345]:
+            - generic [ref=e346]:
+              - 'heading "Members Only Benefit Beta Test the MrExcel Library: Search my Excel Books" [level=3] [ref=e347]':
+                - 'link "Members Only Benefit Beta Test the MrExcel Library: Search my Excel Books 1 minute, 26 seconds" [ref=e348]':
+                  - /url: /watch?v=cuVi1i3-xRE
+                  - text: "Members Only Benefit Beta Test the MrExcel Library: Search my Excel Books"
+              - generic [ref=e350]:
+                - group [ref=e351]:
+                  - generic "1 month ago" [ref=e352]
+                - group [ref=e353]:
+                  - generic [ref=e358]: Members only
+            - button "More actions" [ref=e361]
+        - generic [ref=e370] [cursor=pointer]:
+          - link [ref=e371]:
+            - /url: /watch?v=mDOVgwXQ6iU
+            - generic [ref=e378]: 7:54
+          - generic [ref=e380]:
+            - generic [ref=e381]:
+              - heading "One Formula to Solve Sudoku… Until Excel Says No - Episode 2733" [level=3] [ref=e382]:
+                - link "One Formula to Solve Sudoku… Until Excel Says No - Episode 2733 7 minutes, 54 seconds" [ref=e383]:
+                  - /url: /watch?v=mDOVgwXQ6iU
+                  - text: One Formula to Solve Sudoku… Until Excel Says No - Episode 2733
+              - group [ref=e386]:
+                - generic [ref=e387]: 2.1K views
+                - generic [ref=e388]: •
+                - generic "1 month ago" [ref=e389]
+            - button "More actions" [ref=e392]
+        - generic [ref=e401] [cursor=pointer]:
+          - link [ref=e402]:
+            - /url: /watch?v=Ni0xoDQ0vpE
+            - generic [ref=e409]: 27:19
+          - generic [ref=e411]:
+            - generic [ref=e412]:
+              - heading "Excel - Build a Custom GPT in Excel to Automate YouTube Captions" [level=3] [ref=e413]:
+                - link "Excel - Build a Custom GPT in Excel to Automate YouTube Captions 27 minutes" [ref=e414]:
+                  - /url: /watch?v=Ni0xoDQ0vpE
+                  - text: Excel - Build a Custom GPT in Excel to Automate YouTube Captions
+              - group [ref=e417]:
+                - generic [ref=e418]: 768 views
+                - generic [ref=e419]: •
+                - generic "2 months ago" [ref=e420]
+            - button "More actions" [ref=e423]
+        - generic [ref=e432] [cursor=pointer]:
+          - link [ref=e433]:
+            - /url: /watch?v=2-L1AVu0kxY
+            - generic [ref=e440]: 1:07:47
+          - generic [ref=e442]:
+            - generic [ref=e443]:
+              - heading "Excel ASMR – Matching Data & Cleanup (Keyboard Sounds, No Talking)" [level=3] [ref=e444]:
+                - link "Excel ASMR – Matching Data & Cleanup (Keyboard Sounds, No Talking) 1 hour, 7 minutes" [ref=e445]:
+                  - /url: /watch?v=2-L1AVu0kxY
+                  - text: Excel ASMR – Matching Data & Cleanup (Keyboard Sounds, No Talking)
+              - group [ref=e448]:
+                - generic [ref=e449]: 876 views
+                - generic [ref=e450]: •
+                - generic "2 months ago" [ref=e451]
+            - button "More actions" [ref=e454]
+        - generic [ref=e463] [cursor=pointer]:
+          - link [ref=e464]:
+            - /url: /watch?v=dy3dQEaYljs
+            - generic [ref=e471]: 1:33
+          - generic [ref=e473]:
+            - generic [ref=e474]:
+              - heading "Copilot Endorses Hanks Kit-Kat Pizza - Episode 2731" [level=3] [ref=e475]:
+                - link "Copilot Endorses Hanks Kit-Kat Pizza - Episode 2731 1 minute, 33 seconds" [ref=e476]:
+                  - /url: /watch?v=dy3dQEaYljs
+                  - text: Copilot Endorses Hanks Kit-Kat Pizza - Episode 2731
+              - group [ref=e479]:
+                - generic [ref=e480]: 477 views
+                - generic [ref=e481]: •
+                - generic "2 months ago" [ref=e482]
+            - button "More actions" [ref=e485]
+        - generic [ref=e494] [cursor=pointer]:
+          - link [ref=e495]:
+            - /url: /watch?v=frvf5GSYQHA
+            - generic [ref=e502]: 1:03:21
+          - generic [ref=e504]:
+            - generic [ref=e505]:
+              - heading "Excel ASMR for Focus – Relaxing Spreadsheet Sounds (No Talking)" [level=3] [ref=e506]:
+                - link "Excel ASMR for Focus – Relaxing Spreadsheet Sounds (No Talking) 1 hour, 3 minutes" [ref=e507]:
+                  - /url: /watch?v=frvf5GSYQHA
+                  - text: Excel ASMR for Focus – Relaxing Spreadsheet Sounds (No Talking)
+              - group [ref=e510]:
+                - generic [ref=e511]: 496 views
+                - generic [ref=e512]: •
+                - generic "2 months ago" [ref=e513]
+            - button "More actions" [ref=e516]
+        - generic [ref=e525] [cursor=pointer]:
+          - link [ref=e526]:
+            - /url: /watch?v=-cjWTVHA9fc
+            - generic [ref=e533]: 1:05:01
+          - generic [ref=e535]:
+            - generic [ref=e536]:
+              - heading "Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking)" [level=3] [ref=e537]:
+                - link "Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking) 1 hour, 5 minutes" [ref=e538]:
+                  - /url: /watch?v=-cjWTVHA9fc
+                  - text: Excel ASMR for Sleep – Rhythmic Data Entry (6 Letters + Enter, No Talking)
+              - group [ref=e541]:
+                - generic [ref=e542]: 445 views
+                - generic [ref=e543]: •
+                - generic "2 months ago" [ref=e544]
+            - button "More actions" [ref=e547]
+        - generic [ref=e556] [cursor=pointer]:
+          - link [ref=e557]:
+            - /url: /watch?v=S3FOi0wgNBk
+            - generic [ref=e564]: 8:12
+          - generic [ref=e566]:
+            - generic [ref=e567]:
+              - heading "Stop Paying for Chat-GPT-Plus! Custom GPT using Excel! - Episode 2730" [level=3] [ref=e568]:
+                - link "Stop Paying for Chat-GPT-Plus! Custom GPT using Excel! - Episode 2730 8 minutes, 12 seconds" [ref=e569]:
+                  - /url: /watch?v=S3FOi0wgNBk
+                  - text: Stop Paying for Chat-GPT-Plus! Custom GPT using Excel! - Episode 2730
+              - group [ref=e572]:
+                - generic [ref=e573]: 2.4K views
+                - generic [ref=e574]: •
+                - generic "2 months ago" [ref=e575]
+            - button "More actions" [ref=e578]
+        - generic [ref=e587] [cursor=pointer]:
+          - link [ref=e588]:
+            - /url: /watch?v=Qgvgm8HtaxU
+            - generic [ref=e595]: 4:35
+          - generic [ref=e597]:
+            - generic [ref=e598]:
+              - heading "Excel Gets Claude 4.6 - Testing Hanks Pizza - Episode 2729" [level=3] [ref=e599]:
+                - link "Excel Gets Claude 4.6 - Testing Hanks Pizza - Episode 2729 4 minutes, 35 seconds" [ref=e600]:
+                  - /url: /watch?v=Qgvgm8HtaxU
+                  - text: Excel Gets Claude 4.6 - Testing Hanks Pizza - Episode 2729
+              - group [ref=e603]:
+                - generic [ref=e604]: 1.4K views
+                - generic [ref=e605]: •
+                - generic "2 months ago" [ref=e606]
+            - button "More actions" [ref=e609]
+        - generic [ref=e618] [cursor=pointer]:
+          - link [ref=e619]:
+            - /url: /watch?v=_wI19w04f1c
+            - generic [ref=e626]: 5:21
+          - generic [ref=e628]:
+            - generic [ref=e629]:
+              - heading "Excel Copilot’s Hidden Rainbow Border (And What It Means) - Episode 2728" [level=3] [ref=e630]:
+                - link "Excel Copilot’s Hidden Rainbow Border (And What It Means) - Episode 2728 5 minutes, 21 seconds" [ref=e631]:
+                  - /url: /watch?v=_wI19w04f1c
+                  - text: Excel Copilot’s Hidden Rainbow Border (And What It Means) - Episode 2728
+              - group [ref=e634]:
+                - generic [ref=e635]: 1K views
+                - generic [ref=e636]: •
+                - generic "3 months ago" [ref=e637]
+            - button "More actions" [ref=e640]
+        - generic [ref=e649] [cursor=pointer]:
+          - link [ref=e650]:
+            - /url: /watch?v=2G9UiHxMypU
+            - generic [ref=e657]: 2:01
+          - generic [ref=e659]:
+            - generic [ref=e660]:
+              - heading "Excel Power Query in Excel Online - Episode 2727" [level=3] [ref=e661]:
+                - link "Excel Power Query in Excel Online - Episode 2727 2 minutes, 1 second" [ref=e662]:
+                  - /url: /watch?v=2G9UiHxMypU
+                  - text: Excel Power Query in Excel Online - Episode 2727
+              - group [ref=e665]:
+                - generic [ref=e666]: 1.6K views
+                - generic [ref=e667]: •
+                - generic "3 months ago" [ref=e668]
+            - button "More actions" [ref=e671]
+        - generic [ref=e680] [cursor=pointer]:
+          - link [ref=e681]:
+            - /url: /watch?v=HtgXkOFto3U&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e688]: 10:44
+          - generic [ref=e690]:
+            - generic [ref=e691]:
+              - heading "Excel's new \"Edit With Copilot\" And Hanks Pizza - Episode 2726 Claude vs OpenAI" [level=3] [ref=e692]:
+                - link "Excel's new \"Edit With Copilot\" And Hanks Pizza - Episode 2726 Claude vs OpenAI 10 minutes, 44 seconds" [ref=e693]:
+                  - /url: /watch?v=HtgXkOFto3U&pp=0gcJCUELAYcqIYzv
+                  - text: Excel's new "Edit With Copilot" And Hanks Pizza - Episode 2726 Claude vs OpenAI
+              - group [ref=e696]:
+                - generic [ref=e697]: 2.3K views
+                - generic [ref=e698]: •
+                - generic "3 months ago" [ref=e699]
+            - button "More actions" [ref=e702]
+        - generic [ref=e711] [cursor=pointer]:
+          - link [ref=e712]:
+            - /url: /watch?v=zv_H4Xeg4mg
+            - generic [ref=e719]: 2:02
+          - generic [ref=e721]:
+            - generic [ref=e722]:
+              - heading "Excel Agent Mode Rebranded as \"Chat With Copilot\" - Episode 2725" [level=3] [ref=e723]:
+                - link "Excel Agent Mode Rebranded as \"Chat With Copilot\" - Episode 2725 2 minutes, 2 seconds" [ref=e724]:
+                  - /url: /watch?v=zv_H4Xeg4mg
+                  - text: Excel Agent Mode Rebranded as "Chat With Copilot" - Episode 2725
+              - group [ref=e727]:
+                - generic [ref=e728]: 1.2K views
+                - generic [ref=e729]: •
+                - generic "3 months ago" [ref=e730]
+            - button "More actions" [ref=e733]
+        - generic [ref=e742] [cursor=pointer]:
+          - link [ref=e743]:
+            - /url: /watch?v=8XIFOGc2Yug
+            - generic [ref=e750]: 3:05
+          - generic [ref=e752]:
+            - generic [ref=e753]:
+              - heading "Excel Who Knew You Could Resize This Dialog Box Episode 2723" [level=3] [ref=e754]:
+                - link "Excel Who Knew You Could Resize This Dialog Box Episode 2723 3 minutes, 5 seconds" [ref=e755]:
+                  - /url: /watch?v=8XIFOGc2Yug
+                  - text: Excel Who Knew You Could Resize This Dialog Box Episode 2723
+              - group [ref=e758]:
+                - generic [ref=e759]: 1.1K views
+                - generic [ref=e760]: •
+                - generic "3 months ago" [ref=e761]
+            - button "More actions" [ref=e764]
+        - generic [ref=e773] [cursor=pointer]:
+          - link [ref=e774]:
+            - /url: /watch?v=ZGDSC19mW-U
+            - generic [ref=e781]: 3:33
+          - generic [ref=e783]:
+            - generic [ref=e784]:
+              - heading "Excel Ctrl Shift Arrow Surprise - Episode 2722" [level=3] [ref=e785]:
+                - link "Excel Ctrl Shift Arrow Surprise - Episode 2722 3 minutes, 33 seconds" [ref=e786]:
+                  - /url: /watch?v=ZGDSC19mW-U
+                  - text: Excel Ctrl Shift Arrow Surprise - Episode 2722
+              - group [ref=e789]:
+                - generic [ref=e790]: 3.5K views
+                - generic [ref=e791]: •
+                - generic "3 months ago" [ref=e792]
+            - button "More actions" [ref=e795]
+        - generic [ref=e804] [cursor=pointer]:
+          - link [ref=e805]:
+            - /url: /watch?v=m2dPoHEC2r4
+            - generic [ref=e812]: 39:54
+          - generic [ref=e814]:
+            - generic [ref=e815]:
+              - heading "Excel - Best Weekday and Time To Send To Your List - Case Study - Episode 2721" [level=3] [ref=e816]:
+                - link "Excel - Best Weekday and Time To Send To Your List - Case Study - Episode 2721 39 minutes" [ref=e817]:
+                  - /url: /watch?v=m2dPoHEC2r4
+                  - text: Excel - Best Weekday and Time To Send To Your List - Case Study - Episode 2721
+              - group [ref=e820]:
+                - generic [ref=e821]: 755 views
+                - generic [ref=e822]: •
+                - generic "3 months ago" [ref=e823]
+            - button "More actions" [ref=e826]
+        - generic [ref=e835] [cursor=pointer]:
+          - link [ref=e836]:
+            - /url: /watch?v=AVFmp3ugarE&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e843]: 1:13
+          - generic [ref=e845]:
+            - generic [ref=e846]:
+              - heading "Excel Bulk Remove Hyperlinks But Keep The Text Episode 2720" [level=3] [ref=e847]:
+                - link "Excel Bulk Remove Hyperlinks But Keep The Text Episode 2720 1 minute, 13 seconds" [ref=e848]:
+                  - /url: /watch?v=AVFmp3ugarE&pp=0gcJCUELAYcqIYzv
+                  - text: Excel Bulk Remove Hyperlinks But Keep The Text Episode 2720
+              - group [ref=e851]:
+                - generic [ref=e852]: 1.3K views
+                - generic [ref=e853]: •
+                - generic "3 months ago" [ref=e854]
+            - button "More actions" [ref=e857]
+        - generic [ref=e866] [cursor=pointer]:
+          - link [ref=e867]:
+            - /url: /watch?v=PxTiHyhmOkg
+            - generic [ref=e874]: 5:45
+          - generic [ref=e876]:
+            - generic [ref=e877]:
+              - 'heading "Google Pomelli: Create AI Social Media Ads in Minutes (Free Beta) - Episode 2719" [level=3] [ref=e878]':
+                - 'link "Google Pomelli: Create AI Social Media Ads in Minutes (Free Beta) - Episode 2719 5 minutes, 45 seconds" [ref=e879]':
+                  - /url: /watch?v=PxTiHyhmOkg
+                  - text: "Google Pomelli: Create AI Social Media Ads in Minutes (Free Beta) - Episode 2719"
+              - group [ref=e882]:
+                - generic [ref=e883]: 2.1K views
+                - generic [ref=e884]: •
+                - generic "3 months ago" [ref=e885]
+            - button "More actions" [ref=e888]
+        - generic [ref=e897] [cursor=pointer]:
+          - link [ref=e898]:
+            - /url: /watch?v=9j564l_4kTA
+            - generic [ref=e905]: 3:41
+          - generic [ref=e907]:
+            - generic [ref=e908]:
+              - heading "Excel How to Find Copilot Agent Mode - Episode 2718" [level=3] [ref=e909]:
+                - link "Excel How to Find Copilot Agent Mode - Episode 2718 3 minutes, 41 seconds" [ref=e910]:
+                  - /url: /watch?v=9j564l_4kTA
+                  - text: Excel How to Find Copilot Agent Mode - Episode 2718
+              - group [ref=e913]:
+                - generic [ref=e914]: 2K views
+                - generic [ref=e915]: •
+                - generic "3 months ago" [ref=e916]
+            - button "More actions" [ref=e919]
+        - generic [ref=e928] [cursor=pointer]:
+          - link [ref=e929]:
+            - /url: /watch?v=9Wlzml72nfU
+            - generic [ref=e936]: 3:24
+          - generic [ref=e938]:
+            - generic [ref=e939]:
+              - heading "Excel Show Percent Sign As Superscript - 2717" [level=3] [ref=e940]:
+                - link "Excel Show Percent Sign As Superscript - 2717 3 minutes, 24 seconds" [ref=e941]:
+                  - /url: /watch?v=9Wlzml72nfU
+                  - text: Excel Show Percent Sign As Superscript - 2717
+              - group [ref=e944]:
+                - generic [ref=e945]: 2.3K views
+                - generic [ref=e946]: •
+                - generic "4 months ago" [ref=e947]
+            - button "More actions" [ref=e950]
+        - generic [ref=e959] [cursor=pointer]:
+          - link [ref=e960]:
+            - /url: /watch?v=S9FG0mLcuOQ
+            - generic [ref=e967]: 13:19
+          - generic [ref=e969]:
+            - generic [ref=e970]:
+              - heading "Excel - How to Wrap an Excel Table Into a Circle (Print Wide Data on Portrait Paper) 2716" [level=3] [ref=e971]:
+                - link "Excel - How to Wrap an Excel Table Into a Circle (Print Wide Data on Portrait Paper) 2716 13 minutes, 19 seconds" [ref=e972]:
+                  - /url: /watch?v=S9FG0mLcuOQ
+                  - text: Excel - How to Wrap an Excel Table Into a Circle (Print Wide Data on Portrait Paper) 2716
+              - group [ref=e975]:
+                - generic [ref=e976]: 2.3K views
+                - generic [ref=e977]: •
+                - generic "4 months ago" [ref=e978]
+            - button "More actions" [ref=e981]
+        - generic [ref=e990] [cursor=pointer]:
+          - link [ref=e991]:
+            - /url: /watch?v=R7VWBsvkimM
+            - generic [ref=e998]: 3:22
+          - generic [ref=e1000]:
+            - generic [ref=e1001]:
+              - heading "Excel - New IMPORTCSV and IMPORTTEXT Excel Functions" [level=3] [ref=e1002]:
+                - link "Excel - New IMPORTCSV and IMPORTTEXT Excel Functions 3 minutes, 22 seconds" [ref=e1003]:
+                  - /url: /watch?v=R7VWBsvkimM
+                  - text: Excel - New IMPORTCSV and IMPORTTEXT Excel Functions
+              - group [ref=e1006]:
+                - generic [ref=e1007]: 3.1K views
+                - generic [ref=e1008]: •
+                - generic "5 months ago" [ref=e1009]
+            - button "More actions" [ref=e1012]
+        - generic [ref=e1021] [cursor=pointer]:
+          - link [ref=e1022]:
+            - /url: /watch?v=4o4L65Z9OrM
+            - generic [ref=e1029]: 4:16
+          - generic [ref=e1031]:
+            - generic [ref=e1032]:
+              - heading "Spreadsheet Champions - The Excel Movie You Didn't See Coming" [level=3] [ref=e1033]:
+                - link "Spreadsheet Champions - The Excel Movie You Didn't See Coming 4 minutes, 16 seconds" [ref=e1034]:
+                  - /url: /watch?v=4o4L65Z9OrM
+                  - text: Spreadsheet Champions - The Excel Movie You Didn't See Coming
+              - group [ref=e1037]:
+                - generic [ref=e1038]: 4.7K views
+                - generic [ref=e1039]: •
+                - generic "7 months ago" [ref=e1040]
+            - button "More actions" [ref=e1043]
+        - generic [ref=e1052] [cursor=pointer]:
+          - link [ref=e1053]:
+            - /url: /watch?v=odGncILtQ_M
+            - generic [ref=e1060]: 2:51
+          - generic [ref=e1062]:
+            - generic [ref=e1063]:
+              - heading "Excel Running Totals Missing in Pivot Tables? Here's Where to Find It! 2714" [level=3] [ref=e1064]:
+                - link "Excel Running Totals Missing in Pivot Tables? Here's Where to Find It! 2714 2 minutes, 51 seconds" [ref=e1065]:
+                  - /url: /watch?v=odGncILtQ_M
+                  - text: Excel Running Totals Missing in Pivot Tables? Here's Where to Find It! 2714
+              - group [ref=e1068]:
+                - generic [ref=e1069]: 2.4K views
+                - generic [ref=e1070]: •
+                - generic "8 months ago" [ref=e1071]
+            - button "More actions" [ref=e1074]
+        - generic [ref=e1083] [cursor=pointer]:
+          - link [ref=e1084]:
+            - /url: /watch?v=W8A-05lyTPI
+            - generic [ref=e1091]: 2:01
+          - generic [ref=e1093]:
+            - generic [ref=e1094]:
+              - heading "Excel - Help - How To Invert A Filter In Excel - 2713" [level=3] [ref=e1095]:
+                - link "Excel - Help - How To Invert A Filter In Excel - 2713 2 minutes, 1 second" [ref=e1096]:
+                  - /url: /watch?v=W8A-05lyTPI
+                  - text: Excel - Help - How To Invert A Filter In Excel - 2713
+              - group [ref=e1099]:
+                - generic [ref=e1100]: 3.1K views
+                - generic [ref=e1101]: •
+                - generic "8 months ago" [ref=e1102]
+            - button "More actions" [ref=e1105]
+        - generic [ref=e1114] [cursor=pointer]:
+          - link [ref=e1115]:
+            - /url: /watch?v=4wKAPg1LlAw
+            - generic [ref=e1122]: 9:18
+          - generic [ref=e1124]:
+            - generic [ref=e1125]:
+              - 'heading "Excel Percentages & Funnel Chart: Human vs Agent Mode Showdown! Episode 2712" [level=3] [ref=e1126]':
+                - 'link "Excel Percentages & Funnel Chart: Human vs Agent Mode Showdown! Episode 2712 9 minutes, 18 seconds" [ref=e1127]':
+                  - /url: /watch?v=4wKAPg1LlAw
+                  - text: "Excel Percentages & Funnel Chart: Human vs Agent Mode Showdown! Episode 2712"
+              - group [ref=e1130]:
+                - generic [ref=e1131]: 1.6K views
+                - generic [ref=e1132]: •
+                - generic "8 months ago" [ref=e1133]
+            - button "More actions" [ref=e1136]

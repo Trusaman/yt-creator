@@ -1,0 +1,535 @@
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic:
+          - button [disabled]:
+            - img
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e16]:
+        - button "Log in with QR code" [ref=e19] [cursor=pointer]:
+          - img [ref=e20]
+        - generic [ref=e23]:
+          - textbox "Email or phone" [ref=e26]
+          - textbox "Password" [ref=e29]
+          - button "Log in" [ref=e32] [cursor=pointer]:
+            - generic [ref=e36]: Log in
+          - link "Forgotten account?" [ref=e39] [cursor=pointer]:
+            - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - generic [ref=e43]:
+    - generic [ref=e46]:
+      - link [ref=e47] [cursor=pointer]:
+        - /url: /watch/
+        - heading [level=1] [ref=e49]:
+          - generic [ref=e50]: Video
+      - tablist [ref=e56]:
+        - button [ref=e59] [cursor=pointer]:
+          - generic [ref=e62]: More
+        - tab [ref=e63] [cursor=pointer]:
+          - generic [ref=e65]: Home
+        - tab [ref=e66] [cursor=pointer]:
+          - generic [ref=e68]: Live
+        - tab [ref=e69] [cursor=pointer]:
+          - generic [ref=e71]: Reels
+        - tab [ref=e72] [cursor=pointer]:
+          - generic [ref=e74]: Explore
+      - generic [ref=e81]:
+        - generic:
+          - img
+        - combobox [ref=e82]
+    - generic [ref=e83]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - group [ref=e100]:
+            - button [ref=e102] [cursor=pointer]
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e110]: Excel Advanced Shortcuts🔥
+              - button [ref=e112] [cursor=pointer]
+            - generic [ref=e117]:
+              - generic [ref=e119]:
+                - button [ref=e120] [cursor=pointer]:
+                  - generic [ref=e125]: Like
+                - button [ref=e126] [cursor=pointer]:
+                  - generic [ref=e131]: Comment
+                - button [ref=e132] [cursor=pointer]:
+                  - generic [ref=e137]: Share
+              - generic [ref=e139]:
+                - generic [ref=e140]:
+                  - toolbar [ref=e141]:
+                    - button [ref=e146] [cursor=pointer]
+                  - button [ref=e147] [cursor=pointer]:
+                    - generic [ref=e149]: "13"
+                - generic [ref=e151]: ·
+                - generic [ref=e155]: 5.3K views
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - link [ref=e162] [cursor=pointer]:
+                - /url: /stories/122107373618127252/UzpfSVNDOjgzNTI5NTk4NjEyODI2OQ==/?view_single=false&__tn__=%3C%3C
+                - img [ref=e164]
+              - generic [ref=e170]:
+                - heading [level=2] [ref=e174]:
+                  - generic [ref=e175]:
+                    - link [ref=e179] [cursor=pointer]:
+                      - /url: https://www.facebook.com/people/Tech-Home/61553817584799/?__tn__=-UC
+                      - generic [ref=e180]: Tech Home
+                    - img [ref=e184]
+                - generic [ref=e188]:
+                  - link [ref=e192] [cursor=pointer]:
+                    - /url: https://www.facebook.com/reel/1021919500297502/?__tn__=%2CO
+                    - text: 17 June at 01:16
+                  - generic [ref=e194]: ·
+                  - link [ref=e196] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e197]:
+                      - text: Feelings
+                      - generic [ref=e201]: ·
+                      - text: Giulio Cercato
+                  - generic [ref=e204]: ·
+                  - img [ref=e209]
+              - generic [ref=e215]:
+                - button [ref=e219] [cursor=pointer]:
+                  - generic [ref=e223]: Follow
+                - button [ref=e224] [cursor=pointer]
+            - generic [ref=e226]:
+              - generic [ref=e230]:
+                - text: Excel Advanced Shortcuts
+                - img [ref=e232]
+                - link [ref=e234] [cursor=pointer]:
+                  - /url: /watch/hashtag/reelsfb?__eep__=6%2F&__tn__=*NK
+                  - text: "#reelsfb"
+                - text: …
+              - button [ref=e237] [cursor=pointer]: See more
+          - heading [level=2] [ref=e240]: Comments
+      - main [ref=e244]:
+        - generic [ref=e247]:
+          - generic [ref=e249]:
+            - generic [ref=e256]:
+              - heading [level=2] [ref=e263]:
+                - generic [ref=e265]: Related reels
+              - generic [ref=e267]:
+                - generic:
+                  - button [disabled]:
+                    - img
+                - region [ref=e268]:
+                  - generic [ref=e270]:
+                    - link [ref=e272] [cursor=pointer]:
+                      - /url: /reel/1377924313829440/?s=ifu
+                      - generic [ref=e280]:
+                        - generic [ref=e285]:
+                          - text: Tech Home
+                          - img [ref=e288]
+                        - generic [ref=e292]:
+                          - img [ref=e294]
+                          - generic [ref=e298]: 4.8K
+                    - link [ref=e300] [cursor=pointer]:
+                      - /url: /reel/990654373259524/?s=ifu
+                      - generic [ref=e308]:
+                        - generic [ref=e313]:
+                          - text: Tech Home
+                          - img [ref=e316]
+                        - generic [ref=e320]:
+                          - img [ref=e322]
+                          - generic [ref=e326]: 6.9K
+                    - link [ref=e328] [cursor=pointer]:
+                      - /url: /reel/845014654524037/?s=ifu
+                      - generic [ref=e336]:
+                        - generic [ref=e341]:
+                          - text: Tech Home
+                          - img [ref=e344]
+                        - generic [ref=e348]:
+                          - img [ref=e350]
+                          - generic [ref=e354]: 8.5K
+                    - link [ref=e356] [cursor=pointer]:
+                      - /url: /reel/1964962570956205/?s=ifu
+                      - generic [ref=e364]:
+                        - generic [ref=e369]:
+                          - text: Tech Home
+                          - img [ref=e372]
+                        - generic [ref=e376]:
+                          - img [ref=e378]
+                          - generic [ref=e382]: 366K
+                    - link [ref=e384] [cursor=pointer]:
+                      - /url: /reel/773828562192634/?s=ifu
+                      - generic [ref=e392]:
+                        - generic [ref=e397]:
+                          - text: Tech Home
+                          - img [ref=e400]
+                        - generic [ref=e404]:
+                          - img [ref=e406]
+                          - generic [ref=e410]: 258K
+                    - link [ref=e412] [cursor=pointer]:
+                      - /url: /reel/2171766076568328/?s=ifu
+                      - generic [ref=e420]:
+                        - generic [ref=e425]:
+                          - text: Tech Home
+                          - img [ref=e428]
+                        - generic [ref=e432]:
+                          - img [ref=e434]
+                          - generic [ref=e438]: 9.4K
+                    - link [ref=e440] [cursor=pointer]:
+                      - /url: /reel/1828239024438675/?s=ifu
+                      - generic [ref=e448]:
+                        - generic [ref=e453]:
+                          - text: Tech Home
+                          - img [ref=e456]
+                        - generic [ref=e460]:
+                          - img [ref=e462]
+                          - generic [ref=e466]: 16K
+                    - link [ref=e468] [cursor=pointer]:
+                      - /url: /reel/836260602173004/?s=ifu
+                      - generic [ref=e476]:
+                        - generic [ref=e481]:
+                          - text: Tech Home
+                          - img [ref=e484]
+                        - generic [ref=e488]:
+                          - img [ref=e490]
+                          - generic [ref=e494]: 68K
+                    - link [ref=e496] [cursor=pointer]:
+                      - /url: /reel/1325053042433095/?s=ifu
+                      - generic [ref=e504]:
+                        - generic [ref=e509]:
+                          - text: Tech Home
+                          - img [ref=e512]
+                        - generic [ref=e516]:
+                          - img [ref=e518]
+                          - generic [ref=e522]: 68K
+                    - link [ref=e524] [cursor=pointer]:
+                      - /url: /reel/728329643560590/?s=ifu
+                      - generic [ref=e532]:
+                        - generic [ref=e537]:
+                          - text: Tech Home
+                          - img [ref=e540]
+                        - generic [ref=e544]:
+                          - img [ref=e546]
+                          - generic [ref=e550]: 150K
+                    - link [ref=e552] [cursor=pointer]:
+                      - /url: /reel/24340825988923034/?s=ifu
+                      - generic [ref=e560]:
+                        - generic [ref=e565]:
+                          - text: Tech Home
+                          - img [ref=e568]
+                        - generic [ref=e572]:
+                          - img [ref=e574]
+                          - generic [ref=e578]: 14K
+                    - link [ref=e580] [cursor=pointer]:
+                      - /url: /reel/765495923140921/?s=ifu
+                      - generic [ref=e588]:
+                        - generic [ref=e593]:
+                          - text: Tech Home
+                          - img [ref=e596]
+                        - generic [ref=e600]:
+                          - img [ref=e602]
+                          - generic [ref=e606]: 3.2K
+                - button [ref=e609] [cursor=pointer]:
+                  - img [ref=e610]
+            - generic [ref=e613]:
+              - heading [level=2] [ref=e617]:
+                - generic [ref=e619]: Related videos
+              - list [ref=e622]:
+                - listitem [ref=e623]:
+                  - generic [ref=e627]:
+                    - link [ref=e628] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1125176187355967/?__so__=permalink&__cft__[0]=AZb99qc-3QHiyrLodi5oDtlaSty5tc30-7dZgDxe21BxH8Xq-BMTVsZQ7yhg1GALGZrDsxdbTv8NDZVPFe8ILx71g6UvYYEEn6_RnU9ZysHwSmZDWKsWNj9vDtKdH_hd-DQUPUX8Ru3Mq-UCV6q451UwRmXUrz0FtuK4R8yXbDD2cA
+                      - generic [ref=e629]:
+                        - img [ref=e635]
+                        - generic:
+                          - generic: 0:53
+                    - generic [ref=e638]:
+                      - link [ref=e640] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZb99qc-3QHiyrLodi5oDtlaSty5tc30-7dZgDxe21BxH8Xq-BMTVsZQ7yhg1GALGZrDsxdbTv8NDZVPFe8ILx71g6UvYYEEn6_RnU9ZysHwSmZDWKsWNj9vDtKdH_hd-DQUPUX8Ru3Mq-UCV6q451UwRmXUrz0FtuK4R8yXbDD2cA
+                        - img [ref=e642]
+                      - generic [ref=e649]:
+                        - link [ref=e653] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1125176187355967/?__so__=permalink&__cft__[0]=AZb99qc-3QHiyrLodi5oDtlaSty5tc30-7dZgDxe21BxH8Xq-BMTVsZQ7yhg1GALGZrDsxdbTv8NDZVPFe8ILx71g6UvYYEEn6_RnU9ZysHwSmZDWKsWNj9vDtKdH_hd-DQUPUX8Ru3Mq-UCV6q451UwRmXUrz0FtuK4R8yXbDD2cA
+                          - generic [ref=e656]: 💰 MS Word Currency Symbol Shortcut Tricks!
+                        - generic [ref=e659]:
+                          - link [ref=e661] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZb99qc-3QHiyrLodi5oDtlaSty5tc30-7dZgDxe21BxH8Xq-BMTVsZQ7yhg1GALGZrDsxdbTv8NDZVPFe8ILx71g6UvYYEEn6_RnU9ZysHwSmZDWKsWNj9vDtKdH_hd-DQUPUX8Ru3Mq-UCV6q451UwRmXUrz0FtuK4R8yXbDD2cA&__cft__[1]=AZb99qc-3QHiyrLodi5oDtlaSty5tc30-7dZgDxe21BxH8Xq-BMTVsZQ7yhg1GALGZrDsxdbTv8NDZVPFe8ILx71g6UvYYEEn6_RnU9ZysHwSmZDWKsWNj9vDtKdH_hd-DQUPUX8Ru3Mq-UCV6q451UwRmXUrz0FtuK4R8yXbDD2cA
+                            - text: Tech Home
+                          - generic [ref=e662]:
+                            - generic [ref=e663]: 1.3K views
+                            - generic [ref=e665]: ·
+                            - generic [ref=e667]: 1d ago
+                - listitem [ref=e668]:
+                  - generic [ref=e672]:
+                    - link [ref=e673] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1065741592778466/?__so__=permalink&__cft__[0]=AZZYTQMtkgVvjBoWBcSDPn1HmuGR2jY2Y4XBtxtKSupVD76VwPfkfP3wMGWhRoVXXkn6-HWxIW_-mCFT1zhYdOgS2Q0hyWCENW9mtL4tas6xzrIIeruM3qazyS50T6Sa2X9kL6F7T0hIp61WJ1PvUPpI6cDcZHXhS-0gbvElw7cPQQ
+                      - generic [ref=e674]:
+                        - img [ref=e680]
+                        - generic:
+                          - generic: 4:57
+                    - generic [ref=e683]:
+                      - link [ref=e685] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZZYTQMtkgVvjBoWBcSDPn1HmuGR2jY2Y4XBtxtKSupVD76VwPfkfP3wMGWhRoVXXkn6-HWxIW_-mCFT1zhYdOgS2Q0hyWCENW9mtL4tas6xzrIIeruM3qazyS50T6Sa2X9kL6F7T0hIp61WJ1PvUPpI6cDcZHXhS-0gbvElw7cPQQ
+                        - img [ref=e687]
+                      - generic [ref=e694]:
+                        - link [ref=e698] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1065741592778466/?__so__=permalink&__cft__[0]=AZZYTQMtkgVvjBoWBcSDPn1HmuGR2jY2Y4XBtxtKSupVD76VwPfkfP3wMGWhRoVXXkn6-HWxIW_-mCFT1zhYdOgS2Q0hyWCENW9mtL4tas6xzrIIeruM3qazyS50T6Sa2X9kL6F7T0hIp61WJ1PvUPpI6cDcZHXhS-0gbvElw7cPQQ
+                          - generic [ref=e701]: 🔥 MS Excel এর Quick Access Toolbar নিজের মতো সাজান | Time Saving Tricks!
+                        - generic [ref=e704]:
+                          - link [ref=e706] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZZYTQMtkgVvjBoWBcSDPn1HmuGR2jY2Y4XBtxtKSupVD76VwPfkfP3wMGWhRoVXXkn6-HWxIW_-mCFT1zhYdOgS2Q0hyWCENW9mtL4tas6xzrIIeruM3qazyS50T6Sa2X9kL6F7T0hIp61WJ1PvUPpI6cDcZHXhS-0gbvElw7cPQQ&__cft__[1]=AZZYTQMtkgVvjBoWBcSDPn1HmuGR2jY2Y4XBtxtKSupVD76VwPfkfP3wMGWhRoVXXkn6-HWxIW_-mCFT1zhYdOgS2Q0hyWCENW9mtL4tas6xzrIIeruM3qazyS50T6Sa2X9kL6F7T0hIp61WJ1PvUPpI6cDcZHXhS-0gbvElw7cPQQ
+                            - text: Tech Home
+                          - generic [ref=e707]:
+                            - generic [ref=e708]: 956 views
+                            - generic [ref=e710]: ·
+                            - generic [ref=e712]: 1d ago
+                - listitem [ref=e713]:
+                  - generic [ref=e717]:
+                    - link [ref=e718] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1317622120019919/?__so__=permalink&__cft__[0]=AZah8lxDGcOJYzk9rJA473OLbTZP79BS7Z6iLRArlrY0nR7gvSugvvTv4H7-K4grQfViAf2aqxjmMFPkraqRFg6JnM1nkaBXu-ndqJUjty2D5UuzddzEw2R7EVncgNLrfb5sv0XL00YS8QJbtalLb0uhAC_d-wf7COheRViQZOZvnw
+                      - generic [ref=e719]:
+                        - img [ref=e725]
+                        - generic:
+                          - generic: 0:44
+                    - generic [ref=e728]:
+                      - link [ref=e730] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZah8lxDGcOJYzk9rJA473OLbTZP79BS7Z6iLRArlrY0nR7gvSugvvTv4H7-K4grQfViAf2aqxjmMFPkraqRFg6JnM1nkaBXu-ndqJUjty2D5UuzddzEw2R7EVncgNLrfb5sv0XL00YS8QJbtalLb0uhAC_d-wf7COheRViQZOZvnw
+                        - img [ref=e732]
+                      - generic [ref=e739]:
+                        - link [ref=e743] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1317622120019919/?__so__=permalink&__cft__[0]=AZah8lxDGcOJYzk9rJA473OLbTZP79BS7Z6iLRArlrY0nR7gvSugvvTv4H7-K4grQfViAf2aqxjmMFPkraqRFg6JnM1nkaBXu-ndqJUjty2D5UuzddzEw2R7EVncgNLrfb5sv0XL00YS8QJbtalLb0uhAC_d-wf7COheRViQZOZvnw
+                          - generic [ref=e746]: Excel-এ ১ সেকেন্ডে 1st, 2nd, 3rd লিখুন! 😱
+                        - generic [ref=e749]:
+                          - link [ref=e751] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZah8lxDGcOJYzk9rJA473OLbTZP79BS7Z6iLRArlrY0nR7gvSugvvTv4H7-K4grQfViAf2aqxjmMFPkraqRFg6JnM1nkaBXu-ndqJUjty2D5UuzddzEw2R7EVncgNLrfb5sv0XL00YS8QJbtalLb0uhAC_d-wf7COheRViQZOZvnw&__cft__[1]=AZah8lxDGcOJYzk9rJA473OLbTZP79BS7Z6iLRArlrY0nR7gvSugvvTv4H7-K4grQfViAf2aqxjmMFPkraqRFg6JnM1nkaBXu-ndqJUjty2D5UuzddzEw2R7EVncgNLrfb5sv0XL00YS8QJbtalLb0uhAC_d-wf7COheRViQZOZvnw
+                            - text: Tech Home
+                          - generic [ref=e752]:
+                            - generic [ref=e753]: 1.1K views
+                            - generic [ref=e755]: ·
+                            - generic [ref=e757]: 1d ago
+                - listitem [ref=e758]:
+                  - generic [ref=e762]:
+                    - link [ref=e763] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1039697381964694/?__so__=permalink&__cft__[0]=AZbPybJ-FQtECk1TXcuJcoHpudhAc3ydywKbfnea7KqJ8aba1sNA4mxMAqCGlusy2lr9S8Pi2bjYq0UuU6VTchQw0CNYhL7t4keVvpRGpIeQjEIRHSEiZbVaMNXe8reg1m_jGXyDfAZB97EvzpUyUpsXzpcZHPUgJEpel4mMuBRS0g
+                      - generic [ref=e764]:
+                        - img [ref=e770]
+                        - generic:
+                          - generic: 0:19
+                    - generic [ref=e773]:
+                      - link [ref=e775] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZbPybJ-FQtECk1TXcuJcoHpudhAc3ydywKbfnea7KqJ8aba1sNA4mxMAqCGlusy2lr9S8Pi2bjYq0UuU6VTchQw0CNYhL7t4keVvpRGpIeQjEIRHSEiZbVaMNXe8reg1m_jGXyDfAZB97EvzpUyUpsXzpcZHPUgJEpel4mMuBRS0g
+                        - img [ref=e777]
+                      - generic [ref=e784]:
+                        - link [ref=e788] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1039697381964694/?__so__=permalink&__cft__[0]=AZbPybJ-FQtECk1TXcuJcoHpudhAc3ydywKbfnea7KqJ8aba1sNA4mxMAqCGlusy2lr9S8Pi2bjYq0UuU6VTchQw0CNYhL7t4keVvpRGpIeQjEIRHSEiZbVaMNXe8reg1m_jGXyDfAZB97EvzpUyUpsXzpcZHPUgJEpel4mMuBRS0g
+                          - generic [ref=e791]: 👻 Gost Symbol Shortcuts | MS Word Symbol Tricks🔥
+                        - generic [ref=e794]:
+                          - link [ref=e796] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZbPybJ-FQtECk1TXcuJcoHpudhAc3ydywKbfnea7KqJ8aba1sNA4mxMAqCGlusy2lr9S8Pi2bjYq0UuU6VTchQw0CNYhL7t4keVvpRGpIeQjEIRHSEiZbVaMNXe8reg1m_jGXyDfAZB97EvzpUyUpsXzpcZHPUgJEpel4mMuBRS0g&__cft__[1]=AZbPybJ-FQtECk1TXcuJcoHpudhAc3ydywKbfnea7KqJ8aba1sNA4mxMAqCGlusy2lr9S8Pi2bjYq0UuU6VTchQw0CNYhL7t4keVvpRGpIeQjEIRHSEiZbVaMNXe8reg1m_jGXyDfAZB97EvzpUyUpsXzpcZHPUgJEpel4mMuBRS0g
+                            - text: Tech Home
+                          - generic [ref=e797]:
+                            - generic [ref=e798]: 1K views
+                            - generic [ref=e800]: ·
+                            - generic [ref=e802]: 2d ago
+                - listitem [ref=e803]:
+                  - generic [ref=e807]:
+                    - link [ref=e808] [cursor=pointer]:
+                      - /url: /61553817584799/videos/2789586674738719/?__so__=permalink&__cft__[0]=AZbwPtdD5JYhT5rpbBMj4TO3wu6kVJI0OArPBKQaa0YCCGL06jZFp0SVnRCYUckB14AHQtFWeKKVcV0gcLq2785mq1KCg-6Yt-favbMLMGTGF2nAgI0aN8rBhRTYYoUpHwONFMadhGQXiKqDPKc83RgrW1Q6nwDP-8HLCmoywVToHQ
+                      - generic [ref=e809]:
+                        - img [ref=e815]
+                        - generic:
+                          - generic: 4:29
+                    - generic [ref=e818]:
+                      - link [ref=e820] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZbwPtdD5JYhT5rpbBMj4TO3wu6kVJI0OArPBKQaa0YCCGL06jZFp0SVnRCYUckB14AHQtFWeKKVcV0gcLq2785mq1KCg-6Yt-favbMLMGTGF2nAgI0aN8rBhRTYYoUpHwONFMadhGQXiKqDPKc83RgrW1Q6nwDP-8HLCmoywVToHQ
+                        - img [ref=e822]
+                      - generic [ref=e829]:
+                        - link [ref=e833] [cursor=pointer]:
+                          - /url: /61553817584799/videos/2789586674738719/?__so__=permalink&__cft__[0]=AZbwPtdD5JYhT5rpbBMj4TO3wu6kVJI0OArPBKQaa0YCCGL06jZFp0SVnRCYUckB14AHQtFWeKKVcV0gcLq2785mq1KCg-6Yt-favbMLMGTGF2nAgI0aN8rBhRTYYoUpHwONFMadhGQXiKqDPKc83RgrW1Q6nwDP-8HLCmoywVToHQ
+                          - generic [ref=e836]: 2 Excel Super Tricks! Transpose + Colon (:) Work Smarter!💯
+                        - generic [ref=e839]:
+                          - link [ref=e841] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZbwPtdD5JYhT5rpbBMj4TO3wu6kVJI0OArPBKQaa0YCCGL06jZFp0SVnRCYUckB14AHQtFWeKKVcV0gcLq2785mq1KCg-6Yt-favbMLMGTGF2nAgI0aN8rBhRTYYoUpHwONFMadhGQXiKqDPKc83RgrW1Q6nwDP-8HLCmoywVToHQ&__cft__[1]=AZbwPtdD5JYhT5rpbBMj4TO3wu6kVJI0OArPBKQaa0YCCGL06jZFp0SVnRCYUckB14AHQtFWeKKVcV0gcLq2785mq1KCg-6Yt-favbMLMGTGF2nAgI0aN8rBhRTYYoUpHwONFMadhGQXiKqDPKc83RgrW1Q6nwDP-8HLCmoywVToHQ
+                            - text: Tech Home
+                          - generic [ref=e842]:
+                            - generic [ref=e843]: 1.2K views
+                            - generic [ref=e845]: ·
+                            - generic [ref=e847]: 3d ago
+                - listitem [ref=e848]:
+                  - generic [ref=e852]:
+                    - link [ref=e853] [cursor=pointer]:
+                      - /url: /61553817584799/videos/2532694197176025/?__so__=permalink&__cft__[0]=AZYGpfXGUGQAKtgeRuGgvGfUX1Mu1bbIaLhsbxOTG4aIe_LqXOzl1A4eegnH3irE7-4XpbuSsL5IfDzOaMtyYQmAs5quaQVI4cc4EOfNgk00NC1OjElB7rKxKQ6CElGLDzJB2edk4G1gLqOGgAXoBTHuTCqxQ9UYJF3Zf36uic5O6Q
+                      - generic [ref=e854]:
+                        - img [ref=e860]
+                        - generic:
+                          - generic: 0:33
+                    - generic [ref=e863]:
+                      - link [ref=e865] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZYGpfXGUGQAKtgeRuGgvGfUX1Mu1bbIaLhsbxOTG4aIe_LqXOzl1A4eegnH3irE7-4XpbuSsL5IfDzOaMtyYQmAs5quaQVI4cc4EOfNgk00NC1OjElB7rKxKQ6CElGLDzJB2edk4G1gLqOGgAXoBTHuTCqxQ9UYJF3Zf36uic5O6Q
+                        - img [ref=e867]
+                      - generic [ref=e874]:
+                        - link [ref=e878] [cursor=pointer]:
+                          - /url: /61553817584799/videos/2532694197176025/?__so__=permalink&__cft__[0]=AZYGpfXGUGQAKtgeRuGgvGfUX1Mu1bbIaLhsbxOTG4aIe_LqXOzl1A4eegnH3irE7-4XpbuSsL5IfDzOaMtyYQmAs5quaQVI4cc4EOfNgk00NC1OjElB7rKxKQ6CElGLDzJB2edk4G1gLqOGgAXoBTHuTCqxQ9UYJF3Zf36uic5O6Q
+                          - generic [ref=e881]: Stop Doing This Manually! ❌ Learn How to Delete Specific Text in Excel FAST!
+                        - generic [ref=e884]:
+                          - link [ref=e886] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZYGpfXGUGQAKtgeRuGgvGfUX1Mu1bbIaLhsbxOTG4aIe_LqXOzl1A4eegnH3irE7-4XpbuSsL5IfDzOaMtyYQmAs5quaQVI4cc4EOfNgk00NC1OjElB7rKxKQ6CElGLDzJB2edk4G1gLqOGgAXoBTHuTCqxQ9UYJF3Zf36uic5O6Q&__cft__[1]=AZYGpfXGUGQAKtgeRuGgvGfUX1Mu1bbIaLhsbxOTG4aIe_LqXOzl1A4eegnH3irE7-4XpbuSsL5IfDzOaMtyYQmAs5quaQVI4cc4EOfNgk00NC1OjElB7rKxKQ6CElGLDzJB2edk4G1gLqOGgAXoBTHuTCqxQ9UYJF3Zf36uic5O6Q
+                            - text: Tech Home
+                          - generic [ref=e887]:
+                            - generic [ref=e888]: 2.7K views
+                            - generic [ref=e890]: ·
+                            - generic [ref=e892]: 4d ago
+                - listitem [ref=e893]:
+                  - generic [ref=e897]:
+                    - link [ref=e898] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1059970459714739/?__so__=permalink&__cft__[0]=AZaUArF8vfZP0ktqIkNH_LIMcfN0lY275J7sYRPLXQa7tKuLsfUjrwxlSodmquBm1AuADAmbEGm32FNLWp_XUWZt-N4vG5ADVwA53dZ1eWFWb6KKR0yA1o4QB3azKh3IoGPH6ErhJ_nsGNXPlIxy3upkVEA1OQsH2m1a6D5IASoSFA
+                      - generic [ref=e899]:
+                        - img [ref=e905]
+                        - generic:
+                          - generic: 5:59
+                    - generic [ref=e908]:
+                      - link [ref=e910] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZaUArF8vfZP0ktqIkNH_LIMcfN0lY275J7sYRPLXQa7tKuLsfUjrwxlSodmquBm1AuADAmbEGm32FNLWp_XUWZt-N4vG5ADVwA53dZ1eWFWb6KKR0yA1o4QB3azKh3IoGPH6ErhJ_nsGNXPlIxy3upkVEA1OQsH2m1a6D5IASoSFA
+                        - img [ref=e912]
+                      - generic [ref=e919]:
+                        - link [ref=e923] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1059970459714739/?__so__=permalink&__cft__[0]=AZaUArF8vfZP0ktqIkNH_LIMcfN0lY275J7sYRPLXQa7tKuLsfUjrwxlSodmquBm1AuADAmbEGm32FNLWp_XUWZt-N4vG5ADVwA53dZ1eWFWb6KKR0yA1o4QB3azKh3IoGPH6ErhJ_nsGNXPlIxy3upkVEA1OQsH2m1a6D5IASoSFA
+                          - generic [ref=e926]: 👉 How to convert MS Word/Excel File to PDF?
+                        - generic [ref=e929]:
+                          - link [ref=e931] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZaUArF8vfZP0ktqIkNH_LIMcfN0lY275J7sYRPLXQa7tKuLsfUjrwxlSodmquBm1AuADAmbEGm32FNLWp_XUWZt-N4vG5ADVwA53dZ1eWFWb6KKR0yA1o4QB3azKh3IoGPH6ErhJ_nsGNXPlIxy3upkVEA1OQsH2m1a6D5IASoSFA&__cft__[1]=AZaUArF8vfZP0ktqIkNH_LIMcfN0lY275J7sYRPLXQa7tKuLsfUjrwxlSodmquBm1AuADAmbEGm32FNLWp_XUWZt-N4vG5ADVwA53dZ1eWFWb6KKR0yA1o4QB3azKh3IoGPH6ErhJ_nsGNXPlIxy3upkVEA1OQsH2m1a6D5IASoSFA
+                            - text: Tech Home
+                          - generic [ref=e932]:
+                            - generic [ref=e933]: 886 views
+                            - generic [ref=e935]: ·
+                            - generic [ref=e937]: 4d ago
+                - listitem [ref=e938]:
+                  - generic [ref=e942]:
+                    - link [ref=e943] [cursor=pointer]:
+                      - /url: /61553817584799/videos/1032401226206525/?__so__=permalink&__cft__[0]=AZaByk7UaKm4c85y-oPR1p0HjbTBcGAQvuxmVBPkns5kGx_ppFi03P9o1kdkMEmEnh79A8lsrdV_XeQKs_kmJkAgNX_kUi5STdrWRlFVD_TPic6i8IgOzz6etQ3ph8NMUDKQQlIrzsemiYWHdO_RQUVKaveumXl_KBYKR5M04ifXpw
+                      - generic [ref=e944]:
+                        - img [ref=e950]
+                        - generic:
+                          - generic: 0:19
+                    - generic [ref=e953]:
+                      - link [ref=e955] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZaByk7UaKm4c85y-oPR1p0HjbTBcGAQvuxmVBPkns5kGx_ppFi03P9o1kdkMEmEnh79A8lsrdV_XeQKs_kmJkAgNX_kUi5STdrWRlFVD_TPic6i8IgOzz6etQ3ph8NMUDKQQlIrzsemiYWHdO_RQUVKaveumXl_KBYKR5M04ifXpw
+                        - img [ref=e957]
+                      - generic [ref=e964]:
+                        - link [ref=e968] [cursor=pointer]:
+                          - /url: /61553817584799/videos/1032401226206525/?__so__=permalink&__cft__[0]=AZaByk7UaKm4c85y-oPR1p0HjbTBcGAQvuxmVBPkns5kGx_ppFi03P9o1kdkMEmEnh79A8lsrdV_XeQKs_kmJkAgNX_kUi5STdrWRlFVD_TPic6i8IgOzz6etQ3ph8NMUDKQQlIrzsemiYWHdO_RQUVKaveumXl_KBYKR5M04ifXpw
+                          - generic [ref=e971]: 🍒MS Word Symbol Shortcut | MS Word Tricks 😍💯
+                        - generic [ref=e974]:
+                          - link [ref=e976] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZaByk7UaKm4c85y-oPR1p0HjbTBcGAQvuxmVBPkns5kGx_ppFi03P9o1kdkMEmEnh79A8lsrdV_XeQKs_kmJkAgNX_kUi5STdrWRlFVD_TPic6i8IgOzz6etQ3ph8NMUDKQQlIrzsemiYWHdO_RQUVKaveumXl_KBYKR5M04ifXpw&__cft__[1]=AZaByk7UaKm4c85y-oPR1p0HjbTBcGAQvuxmVBPkns5kGx_ppFi03P9o1kdkMEmEnh79A8lsrdV_XeQKs_kmJkAgNX_kUi5STdrWRlFVD_TPic6i8IgOzz6etQ3ph8NMUDKQQlIrzsemiYWHdO_RQUVKaveumXl_KBYKR5M04ifXpw
+                            - text: Tech Home
+                          - generic [ref=e977]:
+                            - generic [ref=e978]: 2.3K views
+                            - generic [ref=e980]: ·
+                            - generic [ref=e982]: 5d ago
+                - listitem [ref=e983]:
+                  - generic [ref=e987]:
+                    - link [ref=e988] [cursor=pointer]:
+                      - /url: /61553817584799/videos/993347646650090/?__so__=permalink&__cft__[0]=AZZ0R-oagvnxlPfFo-qEa76GM5zyVJXcvXKmEWot9XqQmuQgUfjl2NrXOeqKuZywUz49DVX3DA97AE2gt3feEm1JiFByxllRi4OltLc5xNbnwE67Ld6HOMyn8AL2mvMp_ecLjdNbg9mqUJCLpmqJ8d32MIyVfIih-QBonuPfIYnzVw
+                      - generic [ref=e989]:
+                        - img [ref=e995]
+                        - generic:
+                          - generic: 0:15
+                    - generic [ref=e998]:
+                      - link [ref=e1000] [cursor=pointer]:
+                        - /url: /watch/61553817584799/?__cft__[0]=AZZ0R-oagvnxlPfFo-qEa76GM5zyVJXcvXKmEWot9XqQmuQgUfjl2NrXOeqKuZywUz49DVX3DA97AE2gt3feEm1JiFByxllRi4OltLc5xNbnwE67Ld6HOMyn8AL2mvMp_ecLjdNbg9mqUJCLpmqJ8d32MIyVfIih-QBonuPfIYnzVw
+                        - img [ref=e1002]
+                      - generic [ref=e1009]:
+                        - link [ref=e1013] [cursor=pointer]:
+                          - /url: /61553817584799/videos/993347646650090/?__so__=permalink&__cft__[0]=AZZ0R-oagvnxlPfFo-qEa76GM5zyVJXcvXKmEWot9XqQmuQgUfjl2NrXOeqKuZywUz49DVX3DA97AE2gt3feEm1JiFByxllRi4OltLc5xNbnwE67Ld6HOMyn8AL2mvMp_ecLjdNbg9mqUJCLpmqJ8d32MIyVfIih-QBonuPfIYnzVw
+                          - generic [ref=e1016]: Excel Pro Shortcut Guide🔥
+                        - generic [ref=e1019]:
+                          - link [ref=e1021] [cursor=pointer]:
+                            - /url: /watch/61553817584799/?__cft__[0]=AZZ0R-oagvnxlPfFo-qEa76GM5zyVJXcvXKmEWot9XqQmuQgUfjl2NrXOeqKuZywUz49DVX3DA97AE2gt3feEm1JiFByxllRi4OltLc5xNbnwE67Ld6HOMyn8AL2mvMp_ecLjdNbg9mqUJCLpmqJ8d32MIyVfIih-QBonuPfIYnzVw&__cft__[1]=AZZ0R-oagvnxlPfFo-qEa76GM5zyVJXcvXKmEWot9XqQmuQgUfjl2NrXOeqKuZywUz49DVX3DA97AE2gt3feEm1JiFByxllRi4OltLc5xNbnwE67Ld6HOMyn8AL2mvMp_ecLjdNbg9mqUJCLpmqJ8d32MIyVfIih-QBonuPfIYnzVw
+                            - text: Tech Home
+                          - generic [ref=e1022]:
+                            - generic [ref=e1023]: 57.1K views
+                            - generic [ref=e1025]: ·
+                            - generic [ref=e1027]: 5d ago
+                - listitem [ref=e1028]
+                - listitem [ref=e1029]
+                - listitem [ref=e1030]
+            - generic [ref=e1033]:
+              - link [ref=e1036] [cursor=pointer]:
+                - /url: /pages/category/
+                - generic [ref=e1037]: Pages
+              - link [ref=e1042] [cursor=pointer]:
+                - /url: /pages/category/person/
+                - generic [ref=e1043]: Public figure
+              - link [ref=e1048] [cursor=pointer]:
+                - /url: /pages/category/digital-creator/
+                - generic [ref=e1049]: Digital creator
+              - link [ref=e1054] [cursor=pointer]:
+                - /url: https://www.facebook.com/61553817584799/
+                - generic [ref=e1055]: Tech Home
+              - link [ref=e1060] [cursor=pointer]:
+                - /url: /61553817584799/videos/
+                - generic [ref=e1061]: Videos
+              - button [disabled] [ref=e1066]:
+                - generic [ref=e1067]: Excel Advanced Shortcuts🔥
+          - generic [ref=e1069]:
+            - list [ref=e1072]:
+              - listitem [ref=e1073]:
+                - link [ref=e1074] [cursor=pointer]:
+                  - /url: /watch/
+                  - generic [ref=e1079]: Home
+              - listitem [ref=e1080]:
+                - link [ref=e1081] [cursor=pointer]:
+                  - /url: /watch/live/?ref=watch
+                  - generic [ref=e1086]: Live
+              - listitem [ref=e1087]:
+                - link [ref=e1088] [cursor=pointer]:
+                  - /url: /watch/topic/
+                  - generic [ref=e1093]: Explore
+              - listitem [ref=e1094]
+            - contentinfo [ref=e1096]:
+              - list [ref=e1098]:
+                - listitem [ref=e1099]:
+                  - link [ref=e1100] [cursor=pointer]:
+                    - /url: /privacy/policy/?entry_point=comet_dropdown
+                    - text: Privacy
+                  - generic [ref=e1101]: ·
+                - listitem [ref=e1103]:
+                  - link [ref=e1104] [cursor=pointer]:
+                    - /url: /policies?ref=pf
+                    - text: Terms
+                  - generic [ref=e1105]: ·
+                - listitem [ref=e1107]:
+                  - link [ref=e1108] [cursor=pointer]:
+                    - /url: /business/
+                    - text: Advertising
+                  - generic [ref=e1109]: ·
+                - listitem [ref=e1111]:
+                  - link [ref=e1112] [cursor=pointer]:
+                    - /url: /help/568137493302217
+                    - text: Ad choices
+                    - img [ref=e1114]
+                  - generic [ref=e1117]: ·
+                - listitem [ref=e1119]:
+                  - link [ref=e1120] [cursor=pointer]:
+                    - /url: /policies/cookies/
+                    - text: Cookies
+                  - generic [ref=e1121]: ·
+                - listitem [ref=e1123]:
+                  - button [ref=e1124] [cursor=pointer]: More
+  - dialog [ref=e1133]:
+    - button "Close" [ref=e1135] [cursor=pointer]
+    - generic [ref=e1141]:
+      - generic [ref=e1142]:
+        - generic [ref=e1145]: See more on Facebook
+        - generic [ref=e1150]:
+          - generic: Email address or phone number
+          - textbox "Email address or phone number" [active] [ref=e1151]
+        - generic [ref=e1156]:
+          - generic: Password
+          - textbox "Password" [ref=e1157]
+        - button "Log in to Facebook" [ref=e1159] [cursor=pointer]:
+          - generic [ref=e1162]: Log in
+        - link "Forgotten password?" [ref=e1164] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+          - generic [ref=e1165]: Forgotten password?
+        - generic [ref=e1171]: or
+        - button "Create new account" [ref=e1175] [cursor=pointer]:
+          - generic [ref=e1178]: Create new account
+      - generic [ref=e1185]:
+        - generic [ref=e1186]: Scan the QR code and confirm that the codes match to log in.
+        - generic [ref=e1188]: OJW-CZV-NTGZ

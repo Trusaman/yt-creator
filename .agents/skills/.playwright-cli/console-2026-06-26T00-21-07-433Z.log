@@ -1,0 +1,3 @@
+[     830ms] [LOG] true @ https://login.live.com/Me.htm?v=3:0
+[     831ms] [LOG] Storage access: true @ https://login.live.com/Me.htm?v=3:0
+[    1058ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://support.microsoft.com/en-us/silentsigninhandler:0

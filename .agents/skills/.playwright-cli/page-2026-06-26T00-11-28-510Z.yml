@@ -1,0 +1,240 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: Chandoo
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@chandoo_
+          - generic [ref=e150]:
+            - link "Chandoo Verified @chandoo_•865K subscribers Hello. I make you AWESOME at your work I make videos on Excel, Power BI & Data Analytics so that you can be awesome at ..." [ref=e151] [cursor=pointer]:
+              - /url: /@chandoo_
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e156]: Chandoo
+                  - img "Verified" [ref=e161]
+                - generic [ref=e163]: "@chandoo_•865K subscribers"
+                - generic [ref=e164]: Hello. I make you AWESOME at your work I make videos on Excel, Power BI & Data Analytics so that you can be awesome at ...
+            - link "Subscribe" [ref=e169] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DChandoo%26continue_action%3DQUFFLUhqa3JsSENyc1JUeDNrMHZpeWRHZXZhXzhjanJkUXxBQ3Jtc0trMnYyZHBjd1E3N2ZnSmczMjA0MmJ4ZkVsWS1YNU40Uk9NdDg3U2JFeUNCODJEYU4tT0E1c0lUUlBGSml2bUgwQ0ZzYXp0OUVyQ1BDbmxDdUhSb1MwQkY4Nzh4SmxpX3c3TDJFMnY0VTVGWmF2R2tkaFhTWjRzUUZxUjhaaXpiXzh6UUFxbnVHdXJfem1oMkZBUEFIR3dvVHVHQVhva1BzQVM2bFhCUUlVWHhPSnpBSHRMS0oxYV85cFJ6SmJjUlFkQm00a1c&hl=en
+              - generic [ref=e170]: Subscribe
+        - generic [ref=e175]:
+          - heading "Recent from Chandoo" [level=2] [ref=e178]:
+            - generic [ref=e180]: Recent from Chandoo
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - generic [ref=e185]:
+                - link [ref=e187] [cursor=pointer]:
+                  - /url: /watch?v=QePrHo92ogM&pp=ygUHQ2hhbmRvbw%3D%3D
+                - generic [ref=e189] [cursor=pointer]:
+                  - generic [ref=e190]:
+                    - heading "Advanced Excel Charts - Free Masterclass for Data Analysts (LIVE - 28 June)" [level=3] [ref=e192]:
+                      - link "Advanced Excel Charts - Free Masterclass for Data Analysts (LIVE - 28 June)" [ref=e193]:
+                        - /url: /watch?v=QePrHo92ogM&pp=ygUHQ2hhbmRvbw%3D%3D
+                    - generic [ref=e197]: Scheduled for 6/28/26, 12:00 AM
+                  - generic [ref=e198]:
+                    - link "Go to channel Chandoo" [ref=e199]:
+                      - /url: /@chandoo_
+                    - generic [ref=e200]:
+                      - link "Chandoo" [ref=e204]:
+                        - /url: /@chandoo_
+                      - img "Verified" [ref=e209]
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Learn how to create professional, advanced Excel charts in this masterclass by Chandoo. Sample file will be provided to those ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e217]:
+                    - generic [ref=e218]: New
+              - generic [ref=e220]:
+                - link [ref=e222] [cursor=pointer]:
+                  - /url: /watch?v=Oaw4gEhM8B0&pp=ygUHQ2hhbmRvbw%3D%3D
+                - generic [ref=e224] [cursor=pointer]:
+                  - generic [ref=e225]:
+                    - heading "Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅 20 minutes" [level=3] [ref=e227]:
+                      - link "Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅 20 minutes" [ref=e228]:
+                        - /url: /watch?v=Oaw4gEhM8B0&pp=ygUHQ2hhbmRvbw%3D%3D
+                        - text: Power Query vs. Python - Soccer Data Cleaning Challenge ⚽🥅
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: 5.2K views
+                      - generic [ref=e233]: •6 days ago
+                  - generic [ref=e234]:
+                    - link "Go to channel Chandoo" [ref=e235]:
+                      - /url: /@chandoo_
+                    - generic [ref=e236]:
+                      - link "Chandoo" [ref=e240]:
+                        - /url: /@chandoo_
+                      - img "Verified" [ref=e245]
+                  - generic [ref=e247]:
+                    - text: Master this data cleaning challenge using real World Cup soccer statistics. Learn how to fix messy, multi-line goal entries to a neat ...
+                    - tooltip "tooltip"
+                  - img "New" [ref=e252]:
+                    - generic [ref=e253]: New
+                  - generic [ref=e256]:
+                    - generic [ref=e257]:
+                      - generic [ref=e261]: 15 chapters
+                      - button "Introduction to the data cleaning challenge | Data Cleaning with Python (loading data to Pandas Dataframe) | Splitting and combining all data to one DF | Splitting goals by new line and exploding the Data Frame | Dealing with multiple goals by same person | Removing un-needed columns and tagging each goal by type (penalty, own goal etc.) | Possible next steps for this data... | Loading data into Power Query | Splitting and appending tables in PQ | Separating each line to new record | Separating scorer and goal time details to two columns | Splitting multiple goals by same person to different rows | Tagging goals by their type (penalty, own goal etc.) | Loading data into Excel | Closing & bloops" [ref=e262]
+                    - button "More" [ref=e267]
+            - generic "+8 more" [ref=e274] [cursor=pointer]
+        - generic [ref=e276] [cursor=pointer]:
+          - link [ref=e277]:
+            - /url: /watch?v=F7aPazuS8QY&list=PLmejDGrsgFyCZ4YC5s8mgdQztj7zt5to5
+            - generic [ref=e289]: 12 lessons
+          - generic [ref=e292]:
+            - heading "FREE Microsoft Excel Course" [level=3] [ref=e293]:
+              - link "FREE Microsoft Excel Course" [ref=e294]:
+                - /url: /watch?v=F7aPazuS8QY&list=PLmejDGrsgFyCZ4YC5s8mgdQztj7zt5to5
+            - generic [ref=e296]:
+              - group [ref=e297]:
+                - link "Chandoo" [ref=e300]:
+                  - /url: /@chandoo_
+                  - text: Chandoo
+                  - img [ref=e303]
+                - generic [ref=e304]: •
+                - link "Course" [ref=e307]:
+                  - /url: /@chandoo_
+              - group [ref=e308]
+              - group [ref=e309]:
+                - 'link "Excel Tutorial for Beginners: Learn it FAST · 31:45" [ref=e311]':
+                  - /url: /watch?v=F7aPazuS8QY&list=PLmejDGrsgFyCZ4YC5s8mgdQztj7zt5to5
+              - group [ref=e312]:
+                - link "FREE 3 Month Road Map to Learn Advanced Excel and Becoming a Data Analyst · 20:45" [ref=e314]:
+                  - /url: /watch?v=x0Cd4TTOgwI&list=PLmejDGrsgFyCZ4YC5s8mgdQztj7zt5to5
+              - group [ref=e315]
+              - group [ref=e316]:
+                - link "View full course" [ref=e319]:
+                  - /url: /playlist?list=PLmejDGrsgFyCZ4YC5s8mgdQztj7zt5to5
+        - generic [ref=e321]:
+          - link [ref=e323] [cursor=pointer]:
+            - /url: /watch?v=7QNgqq154gE&pp=ygUHQ2hhbmRvbw%3D%3D
+          - generic [ref=e325] [cursor=pointer]:
+            - generic [ref=e326]:
+              - heading "Complete Excel Tutorial for Data Analysis in 4 Hours (with FREE Files) 3 hours, 56 minutes" [level=3] [ref=e328]:
+                - link "Complete Excel Tutorial for Data Analysis in 4 Hours (with FREE Files) 3 hours, 56 minutes" [ref=e329]:
+                  - /url: /watch?v=7QNgqq154gE&pp=ygUHQ2hhbmRvbw%3D%3D
+                  - text: Complete Excel Tutorial for Data Analysis in 4 Hours (with FREE Files)
+              - generic [ref=e332]:
+                - generic [ref=e333]: 793K views
+                - generic [ref=e334]: •1 year ago
+            - generic [ref=e335]:
+              - link "Go to channel Chandoo" [ref=e336]:
+                - /url: /@chandoo_
+              - generic [ref=e337]:
+                - link "Chandoo" [ref=e341]:
+                  - /url: /@chandoo_
+                - img "Verified" [ref=e346]
+            - generic [ref=e348]:
+              - text: Power Query → Tables → Formulas → Pivots → Charts → Dashboard All in one video. Learn everything, practice the concepts ...
+              - tooltip "tooltip"
+            - generic [ref=e351]:
+              - generic [ref=e352]:
+                - generic [ref=e356]: 5 chapters
+                - button "How to use Excel | Power Query and Data Management | Excel formulas & functions | Excel Pivot Tables, Slicers & Charts | Excel portfolio project" [ref=e357]
+              - button "More" [ref=e362]
+        - generic [ref=e369]:
+          - link [ref=e371] [cursor=pointer]:
+            - /url: /@data_with_chandoo
+          - generic [ref=e374]:
+            - 'link "Chandoo - Tech in Telugu @data_with_chandoo•179K subscribers Learn about Data Analytics, SQL, Excel, Power BI, Python, Coding, technology and business in Telugu. About me: I am tech ..." [ref=e375] [cursor=pointer]':
+              - /url: /@data_with_chandoo
+              - generic [ref=e376]:
+                - generic [ref=e380]: Chandoo - Tech in Telugu
+                - generic [ref=e381]: "@data_with_chandoo•179K subscribers"
+                - generic [ref=e382]: "Learn about Data Analytics, SQL, Excel, Power BI, Python, Coding, technology and business in Telugu. About me: I am tech ..."
+            - link "Subscribe" [ref=e387] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DChandoo%26continue_action%3DQUFFLUhqbk55R2hlZm5MXzExeTRRYjlsSWItR1RPZ0l1d3xBQ3Jtc0tuUzhJcVpvdkJVRThJbVlGdGZyMXowZDdDSmtQT25rUWxWMUZNTkI0TC0tZG5XWUhob2dYLW53SmgwaWRVTHBRQkx4OFlXU1ByZjFrNDJKRUpEVVhYT0JNLTlhMEQ2VGFjdnNtMGh1LVhBQm9DQ09TcVI3djAxTkMzVGlieWk4eHZ2dmhja21zcnoyb0tGeC14YVRzZUhvVllFRkllNll1TWRieDhBZVpKR2R4YUtCak5FLTlIRWJxdEl3WkVicDlkcHJhSV8&hl=en
+              - generic [ref=e388]: Subscribe
+        - generic [ref=e393] [cursor=pointer]:
+          - link [ref=e394]:
+            - /url: /watch?v=K_1aVbAH98Y&list=PLmejDGrsgFyCD25L2XEKESQEw8smsY6WO
+            - generic [ref=e406]: 18 lessons
+          - generic [ref=e409]:
+            - heading "FREE Data Analyst Course" [level=3] [ref=e410]:
+              - link "FREE Data Analyst Course" [ref=e411]:
+                - /url: /watch?v=K_1aVbAH98Y&list=PLmejDGrsgFyCD25L2XEKESQEw8smsY6WO
+            - generic [ref=e413]:
+              - group [ref=e414]:
+                - link "Chandoo" [ref=e417]:
+                  - /url: /@chandoo_
+                  - text: Chandoo
+                  - img [ref=e420]
+                - generic [ref=e421]: •
+                - link "Course" [ref=e424]:
+                  - /url: /@chandoo_
+              - group [ref=e425]
+              - group [ref=e426]:
+                - link "Introducing Free Data Analyst Course - SQL / Excel / Power BI / Python · 2:51" [ref=e428]:
+                  - /url: /watch?v=K_1aVbAH98Y&list=PLmejDGrsgFyCD25L2XEKESQEw8smsY6WO
+              - group [ref=e429]:
+                - link "Learn SQL + Database Concepts in 20 Minutes · 24:34" [ref=e431]:
+                  - /url: /watch?v=Iceaqdy7mEs&list=PLmejDGrsgFyCD25L2XEKESQEw8smsY6WO&pp=0gcJCcsE0aJEHMZM
+              - group [ref=e432]
+              - group [ref=e433]:
+                - link "View full course" [ref=e436]:
+                  - /url: /playlist?list=PLmejDGrsgFyCD25L2XEKESQEw8smsY6WO
+        - generic [ref=e438]:
+          - link [ref=e440] [cursor=pointer]:
+            - /url: /watch?v=LcQ2hdl8nZs&pp=ygUHQ2hhbmRvbw%3D%3D
+          - generic [ref=e442] [cursor=pointer]:
+            - generic [ref=e443]:
+              - heading "FILTER Function Hacks That Save Hours of Work 11 minutes, 59 seconds" [level=3] [ref=e445]:
+                - link "FILTER Function Hacks That Save Hours of Work 11 minutes, 59 seconds" [ref=e446]:
+                  - /url: /watch?v=LcQ2hdl8nZs&pp=ygUHQ2hhbmRvbw%3D%3D
+                  - text: FILTER Function Hacks That Save Hours of Work
+              - generic [ref=e449]:
+                - generic [ref=e450]: 16K views
+                - generic [ref=e451]: •3 weeks ago
+            - generic [ref=e452]:
+              - link "Go to channel Chandoo" [ref=e453]:
+                - /url: /@chandoo_
+              - generic [ref=e454]:
+                - link "Chandoo" [ref=e458]:
+                  - /url: /@chandoo_
+                - img "Verified" [ref=e463]
+            - generic [ref=e465]:
+              - text: My boss kept breaking my spreadsheet, so I made tiny adjustments to the formulas and now they work like magic. In this video, let ...
+              - tooltip "tooltip"
+            - generic [ref=e468]:
+              - generic [ref=e469]:
+                - generic [ref=e472]: Summary
+                - button
+                - text: ·
+              - button "More" [ref=e477]

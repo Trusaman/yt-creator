@@ -1,0 +1,219 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - combobox "Search" [expanded] [ref=e31]: TeachExcel
+              - button "Clear search query" [ref=e33] [cursor=pointer]
+            - button "Search" [ref=e38] [cursor=pointer]
+        - generic [ref=e41]:
+          - button "Search with your voice" [ref=e43] [cursor=pointer]
+          - tooltip "tooltip"
+  - navigation [ref=e54]
+  - main [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - tablist [ref=e64]:
+          - tab "All" [selected] [ref=e68] [cursor=pointer]:
+            - generic [ref=e70]: All
+          - tab "Shorts" [ref=e77] [cursor=pointer]:
+            - generic [ref=e79]: Shorts
+          - tab "Unwatched" [ref=e86] [cursor=pointer]:
+            - generic [ref=e88]: Unwatched
+          - tab "Watched" [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]: Watched
+          - tab "Videos" [ref=e104] [cursor=pointer]:
+            - generic [ref=e106]: Videos
+          - tab "Recently uploaded" [ref=e113] [cursor=pointer]:
+            - generic [ref=e115]: Recently uploaded
+          - tab "Live" [ref=e122] [cursor=pointer]:
+            - generic [ref=e124]: Live
+        - generic [ref=e129]:
+          - button "Search filters" [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]: Filters
+          - tooltip "tooltip"
+      - generic [ref=e143]:
+        - generic [ref=e145]:
+          - link [ref=e147] [cursor=pointer]:
+            - /url: /@TeachExcel
+          - generic [ref=e150]:
+            - 'link "TeachExcel Verified @TeachExcel•265K subscribers Excel Automation Courses: https://courses.teachexcel.com Excel help and tutorial videos. We walk you through all of the steps ..." [ref=e151] [cursor=pointer]':
+              - /url: /@TeachExcel
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e156]: TeachExcel
+                  - img "Verified" [ref=e161]
+                - generic [ref=e163]: "@TeachExcel•265K subscribers"
+                - generic [ref=e164]: "Excel Automation Courses: https://courses.teachexcel.com Excel help and tutorial videos. We walk you through all of the steps ..."
+            - link "Subscribe" [ref=e169] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DTeachExcel%26continue_action%3DQUFFLUhqbU5idjZPcjJERlBtejR0bUlaZlJrdGowdWRxd3xBQ3Jtc0tsMjJoRlYwM2VySXBvdWItdkw1U01zcWVkdXZKTlJBdmRfU2JHc2hUZWdnaXlEd1NfMjF3cGl0YnoyNHBqZDNETXlPZTlweGtEV1dmRGU0M0MtckxiazdqSDBWOGhoS3ZVZzBhVXJPSXZyZ3pnN0NUUW5SbEFTVFlpZWhpRHpTbFB2dXRSckZmVld0SElhTk5pUzVzMFcxTHVQelljcGxGTUpwcUhOSEhsdHFDNUhZUDY4REdQeFJLN2pMZzhqWGJkeFZqLVE&hl=en
+              - generic [ref=e170]: Subscribe
+        - generic [ref=e175]:
+          - heading "Recent from TeachExcel" [level=2] [ref=e178]:
+            - generic [ref=e180]: Recent from TeachExcel
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - generic [ref=e185]:
+                - link [ref=e187] [cursor=pointer]:
+                  - /url: /watch?v=DBtMD2TfADY&pp=ygUKVGVhY2hFeGNlbA%3D%3D
+                - generic [ref=e189] [cursor=pointer]:
+                  - generic [ref=e190]:
+                    - heading "I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead 16 minutes" [level=3] [ref=e192]:
+                      - link "I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead 16 minutes" [ref=e193]:
+                        - /url: /watch?v=DBtMD2TfADY&pp=ygUKVGVhY2hFeGNlbA%3D%3D
+                        - text: I don't use VLOOKUP or XLOOKUP in Excel anymore, I do this instead
+                    - generic [ref=e196]:
+                      - generic [ref=e197]: 5.8K views
+                      - generic [ref=e198]: •2 days ago
+                  - generic [ref=e199]:
+                    - link "Collaboration channels" [ref=e201]
+                    - generic [ref=e221]:
+                      - text: TeachExcel
+                      - img [ref=e224]
+                      - text: and AI Today (by TeachExcel)
+                  - generic [ref=e225]:
+                    - generic [ref=e226]: "Project Files: https://www.teachexcel.com/excel-tutorial/2730/e?src=yt_DBtMD2TfADY Excel Tips by Email: ..."
+                    - tooltip "tooltip"
+                  - generic [ref=e228]:
+                    - img "New" [ref=e231]:
+                      - generic [ref=e232]: New
+                    - img "Beginner" [ref=e235]:
+                      - generic [ref=e236]: Beginner
+                  - generic [ref=e239]:
+                    - generic [ref=e240]:
+                      - generic [ref=e244]: 9 chapters
+                      - button "Intro | What’s Covered | Get a single record/row from a dataset | Return multiple records from a dataset | Return only specific data from the main list (CHOOSECOLS function) | Sort lookup values | Get the highest values from a list in Excel | Dynamic data search in Excel | AI Lookup in Excel" [ref=e245]
+                    - button "More" [ref=e250]
+              - generic [ref=e257]:
+                - link [ref=e259] [cursor=pointer]:
+                  - /url: /watch?v=70fHPccfXEk&pp=ygUKVGVhY2hFeGNlbA%3D%3D
+                - generic [ref=e261] [cursor=pointer]:
+                  - generic [ref=e262]:
+                    - heading "I don't use Pivot Tables in Excel anymore, I do this instead 21 minutes" [level=3] [ref=e264]:
+                      - link "I don't use Pivot Tables in Excel anymore, I do this instead 21 minutes" [ref=e265]:
+                        - /url: /watch?v=70fHPccfXEk&pp=ygUKVGVhY2hFeGNlbA%3D%3D
+                        - text: I don't use Pivot Tables in Excel anymore, I do this instead
+                    - generic [ref=e268]:
+                      - generic [ref=e269]: 13K views
+                      - generic [ref=e270]: •9 days ago
+                  - generic [ref=e271]:
+                    - link "Collaboration channels" [ref=e273]
+                    - generic [ref=e293]:
+                      - text: TeachExcel
+                      - img [ref=e296]
+                      - text: and AI Today (by TeachExcel)
+                  - generic [ref=e297]:
+                    - generic [ref=e298]: "Project Files: https://www.teachexcel.com/excel-tutorial/2729/e?src=70fHPccfXEk Excel Tips by Email: https://tips.teachexcel.com ..."
+                    - tooltip "tooltip"
+                  - img "How-to" [ref=e303]:
+                    - generic [ref=e304]: How-to
+                  - generic [ref=e307]:
+                    - generic [ref=e308]:
+                      - generic [ref=e312]: 9 chapters
+                      - button "Intro | Final Result | Data Setup | Pivot Tables the Old-Fashioned Way | Create Pivot Tables with Formulas (GROUPBY) | Create Pivot Tables with Formulas (PIVOTBY) | Benefit of Pivot Formulas over Pivot Tables | Make Pivot Tables & PDF’s without Excel (One Shot) | Make Pivot Tables & PDF’s without Excel (Multi-step)" [ref=e313]
+                    - button "More" [ref=e318]
+            - generic "+8 more" [ref=e325] [cursor=pointer]
+        - generic [ref=e327] [cursor=pointer]:
+          - link [ref=e328]:
+            - /url: /watch?v=NMzSIRQ8qMA&list=PLOD3ZpObQetS8geaBa-D1YAQFpAh0WcUT
+            - generic [ref=e340]: 33 videos
+          - generic [ref=e343]:
+            - heading "TeachExcel" [level=3] [ref=e344]:
+              - link "TeachExcel" [ref=e345]:
+                - /url: /watch?v=NMzSIRQ8qMA&list=PLOD3ZpObQetS8geaBa-D1YAQFpAh0WcUT
+            - generic [ref=e347]:
+              - group [ref=e348]:
+                - link "Bryan Yu" [ref=e351]:
+                  - /url: /@brianyu4325
+                - generic [ref=e352]: •
+                - link "Playlist" [ref=e355]:
+                  - /url: /@brianyu4325
+              - group [ref=e356]
+              - group [ref=e357]:
+                - link "Excel Macro Class 1 - Getting Started Programming Macros · 15:47" [ref=e359]:
+                  - /url: /watch?v=NMzSIRQ8qMA&list=PLOD3ZpObQetS8geaBa-D1YAQFpAh0WcUT
+              - group [ref=e360]:
+                - link "Excel Macros Class 2 - Getting and Outputting Data - Workbook Included · 17:53" [ref=e362]:
+                  - /url: /watch?v=Gyp9_mISug4&list=PLOD3ZpObQetS8geaBa-D1YAQFpAh0WcUT
+              - group [ref=e363]
+              - group [ref=e364]:
+                - link "View full playlist" [ref=e367]:
+                  - /url: /playlist?list=PLOD3ZpObQetS8geaBa-D1YAQFpAh0WcUT
+        - generic [ref=e369]:
+          - link [ref=e371] [cursor=pointer]:
+            - /url: /@teachexcel5383
+          - generic [ref=e374]:
+            - link "TeachExcel @teachexcel5383•1 subscriber" [ref=e375] [cursor=pointer]:
+              - /url: /@teachexcel5383
+              - generic [ref=e376]:
+                - generic [ref=e380]: TeachExcel
+                - generic [ref=e381]: "@teachexcel5383•1 subscriber"
+            - link "Subscribe" [ref=e386] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253DTeachExcel%26continue_action%3DQUFFLUhqbFJ3TktfeWw2anpoWEVla1BWcDVNQ3VoTlpUd3xBQ3Jtc0tsV19hTW5vOF9VVWozQ0JWTjVGNWwxQ1diMlJWUk41MEV3cHFGd2lWMnRrbzJOSW5sX1U5TDJ4RHMzVE5FaFdkU2FaVU1iSnZlUkhSeUsyVWRNYnRQRG9MZjhHUXFfRHNENTNHdm9MQTVTNUl5N0ZkTEdjcVF1QlNJQThHTEdBM3l5eUpURk8wdHQ2TjF4cldkbGZuWlk2SVlmOHhYMG5LVndMZ25KTTdPeWxFZlE0UjU3Q1JZVlltcHN5Vi1XTERtYWZPRnI&hl=en
+              - generic [ref=e387]: Subscribe
+        - generic [ref=e392] [cursor=pointer]:
+          - link [ref=e393]:
+            - /url: /watch?v=UQjpH0a8Na0&list=PLxhsXZXQXrUDd_zdCLRXXdineSs5CuK76
+            - generic [ref=e405]: 19 videos
+          - generic [ref=e408]:
+            - heading "VBA Mini-Projects (TeachExcel.com)" [level=3] [ref=e409]:
+              - link "VBA Mini-Projects (TeachExcel.com)" [ref=e410]:
+                - /url: /watch?v=UQjpH0a8Na0&list=PLxhsXZXQXrUDd_zdCLRXXdineSs5CuK76
+            - generic [ref=e412]:
+              - group [ref=e413]:
+                - link "TeachExcel" [ref=e416]:
+                  - /url: /@TeachExcel
+                  - text: TeachExcel
+                  - img [ref=e419]
+                - generic [ref=e420]: •
+                - link "Playlist" [ref=e423]:
+                  - /url: /@TeachExcel
+              - group [ref=e424]
+              - group [ref=e425]:
+                - link "8 Tips for Easier Coding in VBA · 13:31" [ref=e427]:
+                  - /url: /watch?v=UQjpH0a8Na0&list=PLxhsXZXQXrUDd_zdCLRXXdineSs5CuK76&pp=0gcJCcsE0aJEHMZM
+              - group [ref=e428]:
+                - link "Build a VBA Login System for Excel · 32:25" [ref=e430]:
+                  - /url: /watch?v=IpVHdck7IVA&list=PLxhsXZXQXrUDd_zdCLRXXdineSs5CuK76
+              - group [ref=e431]
+              - group [ref=e432]:
+                - link "View full playlist" [ref=e435]:
+                  - /url: /playlist?list=PLxhsXZXQXrUDd_zdCLRXXdineSs5CuK76
+        - generic [ref=e437] [cursor=pointer]:
+          - link [ref=e438]:
+            - /url: /watch?v=p_NvzCJ31D0&list=PLmkaw6oRnRv8lAKbKbflJRqS-9wuYNWUw&pp=0gcJCe4COCosWNin
+            - generic [ref=e450]: 45 videos
+          - generic [ref=e453]:
+            - 'heading "Excel for Beginners: Easy Steps to Get Started" [level=3] [ref=e454]':
+              - 'link "Excel for Beginners: Easy Steps to Get Started" [ref=e455]':
+                - /url: /watch?v=p_NvzCJ31D0&list=PLmkaw6oRnRv8lAKbKbflJRqS-9wuYNWUw&pp=0gcJCe4COCosWNin
+            - generic [ref=e457]:
+              - group [ref=e458]:
+                - link "Teacher's Tech" [ref=e461]:
+                  - /url: /@TeachersTech
+                  - text: Teacher's Tech
+                  - img [ref=e464]
+                - generic [ref=e465]: •
+                - link "Playlist" [ref=e468]:
+                  - /url: /@TeachersTech
+              - group [ref=e469]
+              - group [ref=e470]:
+                - 'link "Excel Tutorial for Beginners: PivotTables, Formulas & More! · 23:54" [ref=e472]':
+                  - /url: /watch?v=p_NvzCJ31D0&list=PLmkaw6oRnRv8lAKbKbflJRqS-9wuYNWUw
+              - group [ref=e473]:
+                - link "How to Use Excel - A 3-Hour Path to Confidence and Skills · 3:08:17" [ref=e475]:
+                  - /url: /watch?v=qVTlioAqUv8&list=PLmkaw6oRnRv8lAKbKbflJRqS-9wuYNWUw
+              - group [ref=e476]
+              - group [ref=e477]:
+                - link "View full playlist" [ref=e480]:
+                  - /url: /playlist?list=PLmkaw6oRnRv8lAKbKbflJRqS-9wuYNWUw

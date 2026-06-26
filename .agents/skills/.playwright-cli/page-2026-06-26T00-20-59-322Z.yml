@@ -1,0 +1,1380 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: javascript:void(0)
+    - banner [ref=e7]:
+      - generic [ref=e9]:
+        - text:  
+        - link "Microsoft" [ref=e10] [cursor=pointer]:
+          - /url: https://www.microsoft.com
+          - img [ref=e11]
+          - generic [ref=e12]: Microsoft
+        - text:  
+        - link "Support" [ref=e14] [cursor=pointer]:
+          - /url: https://support.microsoft.com/en-us
+          - generic [ref=e15]: Support
+        - navigation "Contextual menu" [ref=e16]:
+          - list [ref=e17]:
+            - listitem [ref=e18]:
+              - link "Microsoft 365" [ref=e19] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365?ocid=cmmttvzgpuy
+            - listitem [ref=e20]:
+              - link "Office" [ref=e21] [cursor=pointer]:
+                - /url: https://www.microsoft.com/microsoft-365/microsoft-office?ocid=cmml7tr0rib
+            - listitem [ref=e22]:
+              - button "Products " [ref=e24] [cursor=pointer]
+            - listitem [ref=e25]:
+              - button "Devices " [ref=e27] [cursor=pointer]
+            - listitem [ref=e28]:
+              - link "Account & billing" [ref=e29] [cursor=pointer]:
+                - /url: https://support.microsoft.com/accounts-billing/
+            - listitem [ref=e30]:
+              - button "Resources " [ref=e32] [cursor=pointer]
+            - text: 
+            - listitem [ref=e33]:
+              - link "Buy Microsoft 365" [ref=e34] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=849747
+        - generic [ref=e35]:
+          - navigation "All Microsoft menu" [ref=e37]:
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - generic [ref=e40]:
+                  - button "All Microsoft " [ref=e41] [cursor=pointer]
+                  - text: 
+          - search [ref=e42]:
+            - button "Search for help" [disabled] [ref=e43]: 
+          - link "Sign in to your account" [ref=e46] [cursor=pointer]:
+            - /url: https://support.microsoft.com/en-us/authentication/signin?ru=https%3A%2F%2Fsupport.microsoft.com%2Fen-us%2Fexcel%2Ffunctions%2Frept-function
+            - generic [ref=e47]: Sign in to your account
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - text: 
+      - complementary "Related Links" [ref=e54]:
+        - generic [ref=e55]:
+          - link "ABS" [ref=e58]:
+            - /url: abs-function
+          - link "ACCRINT" [ref=e61]:
+            - /url: accrint-function
+          - link "ACCRINTM" [ref=e64]:
+            - /url: accrintm-function
+          - link "ACOS" [ref=e67]:
+            - /url: acos-function
+          - link "ACOSH" [ref=e70]:
+            - /url: acosh-function
+          - link "ACOT" [ref=e73]:
+            - /url: acot-function
+          - link "ACOTH" [ref=e76]:
+            - /url: acoth-function
+          - link "ADDRESS" [ref=e79]:
+            - /url: address-function
+          - link "AGGREGATE" [ref=e82]:
+            - /url: aggregate-function
+          - link "AMORDEGRC" [ref=e85]:
+            - /url: amordegrc-function
+          - link "AMORLINC" [ref=e88]:
+            - /url: amorlinc-function
+          - link "AND" [ref=e91]:
+            - /url: and-function
+          - link "ARABIC" [ref=e94]:
+            - /url: arabic-function
+          - link "AREAS" [ref=e97]:
+            - /url: areas-function
+          - link "ARRAYTOTEXT" [ref=e100]:
+            - /url: arraytotext-function
+          - link "ASC" [ref=e103]:
+            - /url: asc-function
+          - link "ASIN" [ref=e106]:
+            - /url: asin-function
+          - link "ASINH" [ref=e109]:
+            - /url: asinh-function
+          - link "ATAN" [ref=e112]:
+            - /url: atan-function
+          - link "ATAN2" [ref=e115]:
+            - /url: atan2-function
+          - link "ATANH" [ref=e118]:
+            - /url: atanh-function
+          - link "AVEDEV" [ref=e121]:
+            - /url: avedev-function
+          - link "AVERAGE" [ref=e124]:
+            - /url: average-function
+          - link "AVERAGEA" [ref=e127]:
+            - /url: averagea-function
+          - link "AVERAGEIF" [ref=e130]:
+            - /url: averageif-function
+          - link "AVERAGEIFS" [ref=e133]:
+            - /url: averageifs-function
+          - link "BAHTTEXT" [ref=e136]:
+            - /url: bahttext-function
+          - link "BASE" [ref=e139]:
+            - /url: base-function
+          - link "BESSELI" [ref=e142]:
+            - /url: besseli-function
+          - link "BESSELJ" [ref=e145]:
+            - /url: besselj-function
+          - link "BESSELK" [ref=e148]:
+            - /url: besselk-function
+          - link "BESSELY" [ref=e151]:
+            - /url: bessely-function
+          - link "BETA.DIST" [ref=e154]:
+            - /url: beta-dist-function
+          - link "BETA.INV" [ref=e157]:
+            - /url: beta-inv-function
+          - link "BETADIST" [ref=e160]:
+            - /url: betadist-function
+          - link "BETAINV" [ref=e163]:
+            - /url: betainv-function
+          - link "BIN2DEC" [ref=e166]:
+            - /url: bin2dec-function
+          - link "BIN2HEX" [ref=e169]:
+            - /url: bin2hex-function
+          - link "BIN2OCT" [ref=e172]:
+            - /url: bin2oct-function
+          - link "BINOM.DIST" [ref=e175]:
+            - /url: binom-dist-function
+          - link "BINOM.DIST.RANGE" [ref=e178]:
+            - /url: binom-dist-range-function
+          - link "BINOM.INV" [ref=e181]:
+            - /url: binom-inv-function
+          - link "BINOMDIST" [ref=e184]:
+            - /url: binomdist-function
+          - link "BITAND" [ref=e187]:
+            - /url: bitand-function
+          - link "BITLSHIFT" [ref=e190]:
+            - /url: bitlshift-function
+          - link "BITOR" [ref=e193]:
+            - /url: bitor-function
+          - link "BITRSHIFT" [ref=e196]:
+            - /url: bitrshift-function
+          - link "BITXOR" [ref=e199]:
+            - /url: bitxor-function
+          - link "BYCOL" [ref=e202]:
+            - /url: bycol-function
+          - link "BYROW" [ref=e205]:
+            - /url: byrow-function
+          - link "CALL" [ref=e208]:
+            - /url: call-function
+          - link "CEILING" [ref=e211]:
+            - /url: ceiling-function
+          - link "CEILING.MATH" [ref=e214]:
+            - /url: ceiling-math-function
+          - link "CEILING.PRECISE" [ref=e217]:
+            - /url: ceiling-precise-function
+          - link "CELL" [ref=e220]:
+            - /url: cell-function
+          - link "CHAR" [ref=e223]:
+            - /url: char-function
+          - link "CHIDIST" [ref=e226]:
+            - /url: chidist-function
+          - link "CHIINV" [ref=e229]:
+            - /url: chiinv-function
+          - link "CHISQ.DIST" [ref=e232]:
+            - /url: chisq-dist-function
+          - link "CHISQ.DIST.RT" [ref=e235]:
+            - /url: chisq-dist-rt-function
+          - link "CHISQ.INV" [ref=e238]:
+            - /url: chisq-inv-function
+          - link "CHISQ.INV.RT" [ref=e241]:
+            - /url: chisq-inv-rt-function
+          - link "CHISQ.TEST" [ref=e244]:
+            - /url: chisq-test-function
+          - link "CHITEST" [ref=e247]:
+            - /url: chitest-function
+          - link "CHOOSE" [ref=e250]:
+            - /url: choose-function
+          - link "CHOOSECOLS" [ref=e253]:
+            - /url: choosecols-function
+          - link "CHOOSEROWS" [ref=e256]:
+            - /url: chooserows-function
+          - link "CLEAN" [ref=e259]:
+            - /url: clean-function
+          - link "CODE" [ref=e262]:
+            - /url: code-function
+          - link "COLUMN" [ref=e265]:
+            - /url: column-function
+          - link "COLUMNS" [ref=e268]:
+            - /url: columns-function
+          - link "COMBIN" [ref=e271]:
+            - /url: combin-function
+          - link "COMBINA" [ref=e274]:
+            - /url: combina-function
+          - link "COMPLEX" [ref=e277]:
+            - /url: complex-function
+          - link "CONCAT" [ref=e280]:
+            - /url: concat-function
+          - link "CONCATENATE" [ref=e283]:
+            - /url: concatenate-function
+          - link "CONFIDENCE" [ref=e286]:
+            - /url: confidence-function
+          - link "CONFIDENCE.NORM" [ref=e289]:
+            - /url: confidence-norm-function
+          - link "CONFIDENCE.T" [ref=e292]:
+            - /url: confidence-t-function
+          - link "CONVERT" [ref=e295]:
+            - /url: convert-function
+          - link "COPILOT" [ref=e298]:
+            - /url: copilot-function
+          - link "CORREL" [ref=e301]:
+            - /url: correl-function
+          - link "COS" [ref=e304]:
+            - /url: cos-function
+          - link "COSH" [ref=e307]:
+            - /url: cosh-function
+          - link "COT" [ref=e310]:
+            - /url: cot-function
+          - link "COTH" [ref=e313]:
+            - /url: coth-function
+          - link "COUNT" [ref=e316]:
+            - /url: count-function
+          - link "COUNTA" [ref=e319]:
+            - /url: counta-function
+          - link "COUNTBLANK" [ref=e322]:
+            - /url: countblank-function
+          - link "COUNTIFS" [ref=e325]:
+            - /url: countifs-function
+          - link "COUPDAYBS" [ref=e328]:
+            - /url: coupdaybs-function
+          - link "COUPDAYS" [ref=e331]:
+            - /url: coupdays-function
+          - link "COUPDAYSNC" [ref=e334]:
+            - /url: coupdaysnc-function
+          - link "COUPNCD" [ref=e337]:
+            - /url: coupncd-function
+          - link "COUPNUM" [ref=e340]:
+            - /url: coupnum-function
+          - link "COUPPCD" [ref=e343]:
+            - /url: couppcd-function
+          - link "COVAR" [ref=e346]:
+            - /url: covar-function
+          - link "COVARIANCE.P" [ref=e349]:
+            - /url: covariance-p-function
+          - link "COVARIANCE.S" [ref=e352]:
+            - /url: covariance-s-function
+          - link "CRITBINOM" [ref=e355]:
+            - /url: critbinom-function
+          - link "CSC" [ref=e358]:
+            - /url: csc-function
+          - link "CSCH" [ref=e361]:
+            - /url: csch-function
+          - link "CUBEKPIMEMBER" [ref=e364]:
+            - /url: cubekpimember-function
+          - link "CUBEMEMBER" [ref=e367]:
+            - /url: cubemember-function
+          - link "CUBEMEMBERPROPERTY" [ref=e370]:
+            - /url: cubememberproperty-function
+          - link "CUBERANKEDMEMBER" [ref=e373]:
+            - /url: cuberankedmember-function
+          - link "CUBESET" [ref=e376]:
+            - /url: cubeset-function
+          - link "CUBESETCOUNT" [ref=e379]:
+            - /url: cubesetcount-function
+          - link "CUBEVALUE" [ref=e382]:
+            - /url: cubevalue-function
+          - link "CUMIPMT" [ref=e385]:
+            - /url: cumipmt-function
+          - link "CUMPRINC" [ref=e388]:
+            - /url: cumprinc-function
+          - link "DATE" [ref=e391]:
+            - /url: date-function
+          - link "DATEDIF" [ref=e394]:
+            - /url: datedif-function
+          - link "DATEVALUE" [ref=e397]:
+            - /url: datevalue-function
+          - link "DAVERAGE" [ref=e400]:
+            - /url: daverage-function
+          - link "DAY" [ref=e403]:
+            - /url: day-function
+          - link "DAYS" [ref=e406]:
+            - /url: days-function
+          - link "DAYS360" [ref=e409]:
+            - /url: days360-function
+          - link "DB" [ref=e412]:
+            - /url: db-function
+          - link "DBCS" [ref=e415]:
+            - /url: dbcs-function
+          - link "DCOUNT" [ref=e418]:
+            - /url: dcount-function
+          - link "DCOUNTA" [ref=e421]:
+            - /url: dcounta-function
+          - link "DDB" [ref=e424]:
+            - /url: ddb-function
+          - link "DEC2BIN" [ref=e427]:
+            - /url: dec2bin-function
+          - link "DEC2HEX" [ref=e430]:
+            - /url: dec2hex-function
+          - link "DEC2OCT" [ref=e433]:
+            - /url: dec2oct-function
+          - link "DECIMAL" [ref=e436]:
+            - /url: decimal-function
+          - link "DEGREES" [ref=e439]:
+            - /url: degrees-function
+          - link "DELTA" [ref=e442]:
+            - /url: delta-function
+          - link "DETECTLANGUAGE" [ref=e445]:
+            - /url: detectlanguage-function
+          - link "DEVSQ" [ref=e448]:
+            - /url: devsq-function
+          - link "DGET" [ref=e451]:
+            - /url: dget-function
+          - link "DISC" [ref=e454]:
+            - /url: disc-function
+          - link "DMAX" [ref=e457]:
+            - /url: dmax-function
+          - link "DMIN" [ref=e460]:
+            - /url: dmin-function
+          - link "DOLLAR" [ref=e463]:
+            - /url: dollar-function
+          - link "DOLLARDE" [ref=e466]:
+            - /url: dollarde-function
+          - link "DOLLARFR" [ref=e469]:
+            - /url: dollarfr-function
+          - link "DPRODUCT" [ref=e472]:
+            - /url: dproduct-function
+          - link "DROP" [ref=e475]:
+            - /url: drop-function
+          - link "DSTDEV" [ref=e478]:
+            - /url: dstdev-function
+          - link "DSTDEVP" [ref=e481]:
+            - /url: dstdevp-function
+          - link "DSUM" [ref=e484]:
+            - /url: dsum-function
+          - link "DURATION" [ref=e487]:
+            - /url: duration-function
+          - link "DVAR" [ref=e490]:
+            - /url: dvar-function
+          - link "DVARP" [ref=e493]:
+            - /url: dvarp-function
+          - link "EDATE" [ref=e496]:
+            - /url: edate-function
+          - link "EFFECT" [ref=e499]:
+            - /url: effect-function
+          - link "ENCODEURL" [ref=e502]:
+            - /url: encodeurl-function
+          - link "EOMONTH" [ref=e505]:
+            - /url: eomonth-function
+          - link "ERF" [ref=e508]:
+            - /url: erf-function
+          - link "ERF.PRECISE" [ref=e511]:
+            - /url: erf-precise-function
+          - link "ERFC" [ref=e514]:
+            - /url: erfc-function
+          - link "ERFC.PRECISE" [ref=e517]:
+            - /url: erfc-precise-function
+          - link "ERROR.TYPE" [ref=e520]:
+            - /url: error-type-function
+          - link "EUROCONVERT" [ref=e523]:
+            - /url: euroconvert-function
+          - link "EVEN" [ref=e526]:
+            - /url: even-function
+          - link "EXACT" [ref=e529]:
+            - /url: exact-function
+          - link "EXP" [ref=e532]:
+            - /url: exp-function
+          - link "EXPAND" [ref=e535]:
+            - /url: expand-function
+          - link "EXPON.DIST" [ref=e538]:
+            - /url: expon-dist-function
+          - link "EXPONDIST" [ref=e541]:
+            - /url: expondist-function
+          - link "F.DIST" [ref=e544]:
+            - /url: f-dist-function
+          - link "F.DIST.RT" [ref=e547]:
+            - /url: f-dist-rt-function
+          - link "F.INV" [ref=e550]:
+            - /url: f-inv-function
+          - link "F.INV.RT" [ref=e553]:
+            - /url: f-inv-rt-function
+          - link "F.TEST" [ref=e556]:
+            - /url: f-test-function
+          - link "FACT" [ref=e559]:
+            - /url: fact-function
+          - link "FACTDOUBLE" [ref=e562]:
+            - /url: factdouble-function
+          - link "False" [ref=e565]:
+            - /url: false-function
+          - link "FDIST" [ref=e568]:
+            - /url: fdist-function
+          - link "FIELDVALUE" [ref=e571]:
+            - /url: fieldvalue-function
+          - link "FILTER" [ref=e574]:
+            - /url: filter-function
+          - link "FILTERXML" [ref=e577]:
+            - /url: filterxml-function
+          - link "FINV" [ref=e580]:
+            - /url: finv-function
+          - link "FISHER" [ref=e583]:
+            - /url: fisher-function
+          - link "FISHERINV" [ref=e586]:
+            - /url: fisherinv-function
+          - link "FIXED" [ref=e589]:
+            - /url: fixed-function
+          - link "FLOOR" [ref=e592]:
+            - /url: floor-function
+          - link "FLOOR.MATH" [ref=e595]:
+            - /url: floor-math-function
+          - link "FLOOR.PRECISE" [ref=e598]:
+            - /url: floor-precise-function
+          - link "FORECAST.AND.FORECAST.LINEAR.FUNCTIONS.MD" [ref=e601]:
+            - /url: forecast-and-forecast-linear-functions
+          - link "FORECAST.ETS" [ref=e604]:
+            - /url: forecast-ets-function
+          - link "FORECAST.ETS.CONFINT" [ref=e607]:
+            - /url: forecast-ets-confint-function
+          - link "FORECAST.ETS.SEASONALITY" [ref=e610]:
+            - /url: forecast-ets-seasonality-function
+          - link "FORECAST.ETS.STAT" [ref=e613]:
+            - /url: forecast-ets-stat-function
+          - link "FORECASTING.FUNCTIONS.REFERENCE.MD" [ref=e616]:
+            - /url: forecasting-functions-reference
+          - link "FORMULATEXT" [ref=e619]:
+            - /url: formulatext-function
+          - link "FREQUENCY" [ref=e622]:
+            - /url: frequency-function
+          - link "FTEST" [ref=e625]:
+            - /url: ftest-function
+          - link "FV" [ref=e628]:
+            - /url: fv-function
+          - link "FVSCHEDULE" [ref=e631]:
+            - /url: fvschedule-function
+          - link "GAMMA" [ref=e634]:
+            - /url: gamma-function
+          - link "GAMMA.DIST" [ref=e637]:
+            - /url: gamma-dist-function
+          - link "GAMMA.INV" [ref=e640]:
+            - /url: gamma-inv-function
+          - link "GAMMADIST" [ref=e643]:
+            - /url: gammadist-function
+          - link "GAMMAINV" [ref=e646]:
+            - /url: gammainv-function
+          - link "GAMMALN" [ref=e649]:
+            - /url: gammaln-function
+          - link "GAMMALN.PRECISE" [ref=e652]:
+            - /url: gammaln-precise-function
+          - link "GAUSS" [ref=e655]:
+            - /url: gauss-function
+          - link "GCD" [ref=e658]:
+            - /url: gcd-function
+          - link "GEOMEAN" [ref=e661]:
+            - /url: geomean-function
+          - link "GESTEP" [ref=e664]:
+            - /url: gestep-function
+          - link "GETPIVOTDATA" [ref=e667]:
+            - /url: getpivotdata-function
+          - link "GROUPBY" [ref=e670]:
+            - /url: groupby-function
+          - link "GROWTH" [ref=e673]:
+            - /url: growth-function
+          - link "HARMEAN" [ref=e676]:
+            - /url: harmean-function
+          - link "HEX2BIN" [ref=e679]:
+            - /url: hex2bin-function
+          - link "HEX2DEC" [ref=e682]:
+            - /url: hex2dec-function
+          - link "HEX2OCT" [ref=e685]:
+            - /url: hex2oct-function
+          - link "HIDDEN" [ref=e688]:
+            - /url: hidden-function
+          - link "HLOOKUP" [ref=e691]:
+            - /url: hlookup-function
+          - link "HOUR" [ref=e694]:
+            - /url: hour-function
+          - link "HSTACK" [ref=e697]:
+            - /url: hstack-function
+          - link "HYPERLINK" [ref=e700]:
+            - /url: hyperlink-function
+          - link "HYPGEOM.DIST" [ref=e703]:
+            - /url: hypgeom-dist-function
+          - link "HYPGEOMDIST" [ref=e706]:
+            - /url: hypgeomdist-function
+          - link "IF" [ref=e709]:
+            - /url: if-function
+          - link "IFERROR" [ref=e712]:
+            - /url: iferror-function
+          - link "IFNA" [ref=e715]:
+            - /url: ifna-function
+          - link "IFS" [ref=e718]:
+            - /url: ifs-function
+          - link "IMABS" [ref=e721]:
+            - /url: imabs-function
+          - link "IMAGE" [ref=e724]:
+            - /url: image-function
+          - link "IMAGINARY" [ref=e727]:
+            - /url: imaginary-function
+          - link "IMARGUMENT" [ref=e730]:
+            - /url: imargument-function
+          - link "IMCONJUGATE" [ref=e733]:
+            - /url: imconjugate-function
+          - link "IMCOS" [ref=e736]:
+            - /url: imcos-function
+          - link "IMCOSH" [ref=e739]:
+            - /url: imcosh-function
+          - link "IMCOT" [ref=e742]:
+            - /url: imcot-function
+          - link "IMCSC" [ref=e745]:
+            - /url: imcsc-function
+          - link "IMCSCH" [ref=e748]:
+            - /url: imcsch-function
+          - link "IMDIV" [ref=e751]:
+            - /url: imdiv-function
+          - link "IMEXP" [ref=e754]:
+            - /url: imexp-function
+          - link "IMLN" [ref=e757]:
+            - /url: imln-function
+          - link "IMLOG10" [ref=e760]:
+            - /url: imlog10-function
+          - link "IMLOG2" [ref=e763]:
+            - /url: imlog2-function
+          - link "IMPORTCSV" [ref=e766]:
+            - /url: importcsv-function
+          - link "IMPORTTEXT" [ref=e769]:
+            - /url: importtext-function
+          - link "IMPOWER" [ref=e772]:
+            - /url: impower-function
+          - link "IMPRODUCT" [ref=e775]:
+            - /url: improduct-function
+          - link "IMREAL" [ref=e778]:
+            - /url: imreal-function
+          - link "IMSEC" [ref=e781]:
+            - /url: imsec-function
+          - link "IMSECH" [ref=e784]:
+            - /url: imsech-function
+          - link "IMSIN" [ref=e787]:
+            - /url: imsin-function
+          - link "IMSINH" [ref=e790]:
+            - /url: imsinh-function
+          - link "IMSQRT" [ref=e793]:
+            - /url: imsqrt-function
+          - link "IMSUB" [ref=e796]:
+            - /url: imsub-function
+          - link "IMSUM" [ref=e799]:
+            - /url: imsum-function
+          - link "IMTAN" [ref=e802]:
+            - /url: imtan-function
+          - link "INDEX" [ref=e805]:
+            - /url: index-function
+          - link "INDIRECT" [ref=e808]:
+            - /url: indirect-function
+          - link "INFO" [ref=e811]:
+            - /url: info-function
+          - link "INT" [ref=e814]:
+            - /url: int-function
+          - link "INTERCEPT" [ref=e817]:
+            - /url: intercept-function
+          - link "INTRATE" [ref=e820]:
+            - /url: intrate-function
+          - link "IPMT" [ref=e823]:
+            - /url: ipmt-function
+          - link "IRR" [ref=e826]:
+            - /url: irr-function
+          - link "IS.FUNCTIONS.MD" [ref=e829]:
+            - /url: is-functions
+          - link "ISEVEN" [ref=e832]:
+            - /url: iseven-function
+          - link "ISFORMULA" [ref=e835]:
+            - /url: isformula-function
+          - link "ISO.CEILING" [ref=e838]:
+            - /url: iso-ceiling-function
+          - link "ISODD" [ref=e841]:
+            - /url: isodd-function
+          - link "ISOMITTED" [ref=e844]:
+            - /url: isomitted-function
+          - link "ISOWEEKNUM" [ref=e847]:
+            - /url: isoweeknum-function
+          - link "ISPMT" [ref=e850]:
+            - /url: ispmt-function
+          - link "JIS" [ref=e853]:
+            - /url: jis-function
+          - link "KURT" [ref=e856]:
+            - /url: kurt-function
+          - link "LAMBDA" [ref=e859]:
+            - /url: lambda-function
+          - link "LARGE" [ref=e862]:
+            - /url: large-function
+          - link "LCM" [ref=e865]:
+            - /url: lcm-function
+          - link "LEFT" [ref=e868]:
+            - /url: left-function
+          - link "LEN" [ref=e871]:
+            - /url: len-function
+          - link "LET" [ref=e874]:
+            - /url: let-function
+          - link "LINEST" [ref=e877]:
+            - /url: linest-function
+          - link "LN" [ref=e880]:
+            - /url: ln-function
+          - link "LOG" [ref=e883]:
+            - /url: log-function
+          - link "LOG10" [ref=e886]:
+            - /url: log10-function
+          - link "LOGEST" [ref=e889]:
+            - /url: logest-function
+          - link "LOGINV" [ref=e892]:
+            - /url: loginv-function
+          - link "LOGNORM.DIST" [ref=e895]:
+            - /url: lognorm-dist-function
+          - link "LOGNORM.INV" [ref=e898]:
+            - /url: lognorm-inv-function
+          - link "LOGNORMDIST" [ref=e901]:
+            - /url: lognormdist-function
+          - link "LOOKUP" [ref=e904]:
+            - /url: lookup-function
+          - link "LOWER" [ref=e907]:
+            - /url: lower-function
+          - link "MAKEARRAY" [ref=e910]:
+            - /url: makearray-function
+          - link "MAP" [ref=e913]:
+            - /url: map-function
+          - link "MATCH" [ref=e916]:
+            - /url: match-function
+          - link "MAX" [ref=e919]:
+            - /url: max-function
+          - link "MAXA" [ref=e922]:
+            - /url: maxa-function
+          - link "MAXIFS" [ref=e925]:
+            - /url: maxifs-function
+          - link "MDETERM" [ref=e928]:
+            - /url: mdeterm-function
+          - link "MDURATION" [ref=e931]:
+            - /url: mduration-function
+          - link "MEDIAN" [ref=e934]:
+            - /url: median-function
+          - link "MID" [ref=e937]:
+            - /url: mid-function
+          - link "MIN" [ref=e940]:
+            - /url: min-function
+          - link "MINA" [ref=e943]:
+            - /url: mina-function
+          - link "MINIFS" [ref=e946]:
+            - /url: minifs-function
+          - link "MINUTE" [ref=e949]:
+            - /url: minute-function
+          - link "MINVERSE" [ref=e952]:
+            - /url: minverse-function
+          - link "MIRR" [ref=e955]:
+            - /url: mirr-function
+          - link "MMULT" [ref=e958]:
+            - /url: mmult-function
+          - link "MOD" [ref=e961]:
+            - /url: mod-function
+          - link "MODE" [ref=e964]:
+            - /url: mode-function
+          - link "MODE.MULT" [ref=e967]:
+            - /url: mode-mult-function
+          - link "MODE.SNGL" [ref=e970]:
+            - /url: mode-sngl-function
+          - link "MONTH" [ref=e973]:
+            - /url: month-function
+          - link "MROUND" [ref=e976]:
+            - /url: mround-function
+          - link "MULTINOMIAL" [ref=e979]:
+            - /url: multinomial-function
+          - link "MUNIT" [ref=e982]:
+            - /url: munit-function
+          - link "N" [ref=e985]:
+            - /url: n-function
+          - link "NA" [ref=e988]:
+            - /url: na-function
+          - link "NEGBINOM.DIST" [ref=e991]:
+            - /url: negbinom-dist-function
+          - link "NEGBINOMDIST" [ref=e994]:
+            - /url: negbinomdist-function
+          - link "NETWORKDAYS" [ref=e997]:
+            - /url: networkdays-function
+          - link "NETWORKDAYS.INTL" [ref=e1000]:
+            - /url: networkdays-intl-function
+          - link "NOMINAL" [ref=e1003]:
+            - /url: nominal-function
+          - link "NORM.DIST" [ref=e1006]:
+            - /url: norm-dist-function
+          - link "NORM.INV" [ref=e1009]:
+            - /url: norm-inv-function
+          - link "NORM.S.DIST" [ref=e1012]:
+            - /url: norm-s-dist-function
+          - link "NORM.S.INV" [ref=e1015]:
+            - /url: norm-s-inv-function
+          - link "NORMDIST" [ref=e1018]:
+            - /url: normdist-function
+          - link "NORMINV" [ref=e1021]:
+            - /url: norminv-function
+          - link "NORMSDIST" [ref=e1024]:
+            - /url: normsdist-function
+          - link "NORMSINV" [ref=e1027]:
+            - /url: normsinv-function
+          - link "NOT" [ref=e1030]:
+            - /url: not-function
+          - link "NOW" [ref=e1033]:
+            - /url: now-function
+          - link "NPER" [ref=e1036]:
+            - /url: nper-function
+          - link "NPV" [ref=e1039]:
+            - /url: npv-function
+          - link "NUMBERVALUE" [ref=e1042]:
+            - /url: numbervalue-function
+          - link "OCT2BIN" [ref=e1045]:
+            - /url: oct2bin-function
+          - link "OCT2DEC" [ref=e1048]:
+            - /url: oct2dec-function
+          - link "OCT2HEX" [ref=e1051]:
+            - /url: oct2hex-function
+          - link "ODD" [ref=e1054]:
+            - /url: odd-function
+          - link "ODDFPRICE" [ref=e1057]:
+            - /url: oddfprice-function
+          - link "ODDFYIELD" [ref=e1060]:
+            - /url: oddfyield-function
+          - link "ODDLPRICE" [ref=e1063]:
+            - /url: oddlprice-function
+          - link "ODDLYIELD" [ref=e1066]:
+            - /url: oddlyield-function
+          - link "OFFSET" [ref=e1069]:
+            - /url: offset-function
+          - link "OR" [ref=e1072]:
+            - /url: or-function
+          - link "PDURATION" [ref=e1075]:
+            - /url: pduration-function
+          - link "PEARSON" [ref=e1078]:
+            - /url: pearson-function
+          - link "PERCENTILE" [ref=e1081]:
+            - /url: percentile-function
+          - link "PERCENTILE.EXC" [ref=e1084]:
+            - /url: percentile-exc-function
+          - link "PERCENTILE.INC" [ref=e1087]:
+            - /url: percentile-inc-function
+          - link "PERCENTOF" [ref=e1090]:
+            - /url: percentof-function
+          - link "PERCENTRANK" [ref=e1093]:
+            - /url: percentrank-function
+          - link "PERCENTRANK.EXC" [ref=e1096]:
+            - /url: percentrank-exc-function
+          - link "PERCENTRANK.INC" [ref=e1099]:
+            - /url: percentrank-inc-function
+          - link "PERMUT" [ref=e1102]:
+            - /url: permut-function
+          - link "PERMUTATIONA" [ref=e1105]:
+            - /url: permutationa-function
+          - link "PHI" [ref=e1108]:
+            - /url: phi-function
+          - link "PHONETIC" [ref=e1111]:
+            - /url: phonetic-function
+          - link "PI" [ref=e1114]:
+            - /url: pi-function
+          - link "PIVOTBY" [ref=e1117]:
+            - /url: pivotby-function
+          - link "PMT" [ref=e1120]:
+            - /url: pmt-function
+          - link "POISSON" [ref=e1123]:
+            - /url: poisson-function
+          - link "POISSON.DIST" [ref=e1126]:
+            - /url: poisson-dist-function
+          - link "POWER" [ref=e1129]:
+            - /url: power-function
+          - link "PPMT" [ref=e1132]:
+            - /url: ppmt-function
+          - link "PRICE" [ref=e1135]:
+            - /url: price-function
+          - link "PRICEDISC" [ref=e1138]:
+            - /url: pricedisc-function
+          - link "PRICEMAT" [ref=e1141]:
+            - /url: pricemat-function
+          - link "PROB" [ref=e1144]:
+            - /url: prob-function
+          - link "PRODUCT" [ref=e1147]:
+            - /url: product-function
+          - link "PROPER" [ref=e1150]:
+            - /url: proper-function
+          - link "PV" [ref=e1153]:
+            - /url: pv-function
+          - link "PY" [ref=e1156]:
+            - /url: py-function
+          - link "QUARTILE" [ref=e1159]:
+            - /url: quartile-function
+          - link "QUARTILE.EXC" [ref=e1162]:
+            - /url: quartile-exc-function
+          - link "QUARTILE.INC" [ref=e1165]:
+            - /url: quartile-inc-function
+          - link "QUOTIENT" [ref=e1168]:
+            - /url: quotient-function
+          - link "RADIANS" [ref=e1171]:
+            - /url: radians-function
+          - link "RAND" [ref=e1174]:
+            - /url: rand-function
+          - link "RANDARRAY" [ref=e1177]:
+            - /url: randarray-function
+          - link "RANDBETWEEN" [ref=e1180]:
+            - /url: randbetween-function
+          - link "RANK" [ref=e1183]:
+            - /url: rank-function
+          - link "RANK.AVG" [ref=e1186]:
+            - /url: rank-avg-function
+          - link "RANK.EQ" [ref=e1189]:
+            - /url: rank-eq-function
+          - link "RATE" [ref=e1192]:
+            - /url: rate-function
+          - link "RECEIVED" [ref=e1195]:
+            - /url: received-function
+          - link "REDUCE" [ref=e1198]:
+            - /url: reduce-function
+          - link "REGEXEXTRACT" [ref=e1201]:
+            - /url: regexextract-function
+          - link "REGEXREPLACE" [ref=e1204]:
+            - /url: regexreplace-function
+          - link "REGEXTEST" [ref=e1207]:
+            - /url: regextest-function
+          - link "REGISTER.ID" [ref=e1210]:
+            - /url: register-id-function
+          - link "REPLACE" [ref=e1213]:
+            - /url: replace-function
+          - link "REPT" [ref=e1216]:
+            - /url: rept-function
+          - link "RIGHT" [ref=e1219]:
+            - /url: right-function
+          - link "ROMAN" [ref=e1222]:
+            - /url: roman-function
+          - link "ROUND" [ref=e1225]:
+            - /url: round-function
+          - link "ROUNDDOWN" [ref=e1228]:
+            - /url: rounddown-function
+          - link "ROUNDUP" [ref=e1231]:
+            - /url: roundup-function
+          - link "ROW" [ref=e1234]:
+            - /url: row-function
+          - link "ROWS" [ref=e1237]:
+            - /url: rows-function
+          - link "RRI" [ref=e1240]:
+            - /url: rri-function
+          - link "RSQ" [ref=e1243]:
+            - /url: rsq-function
+          - link "RTD" [ref=e1246]:
+            - /url: rtd-function
+          - link "SCAN" [ref=e1249]:
+            - /url: scan-function
+          - link "SEARCH" [ref=e1252]:
+            - /url: search-function
+          - link "SEC" [ref=e1255]:
+            - /url: sec-function
+          - link "SECH" [ref=e1258]:
+            - /url: sech-function
+          - link "SECOND" [ref=e1261]:
+            - /url: second-function
+          - link "SEQUENCE" [ref=e1264]:
+            - /url: sequence-function
+          - link "SERIESSUM" [ref=e1267]:
+            - /url: seriessum-function
+          - link "SHEET" [ref=e1270]:
+            - /url: sheet-function
+          - link "SHEETS" [ref=e1273]:
+            - /url: sheets-function
+          - link "SIGN" [ref=e1276]:
+            - /url: sign-function
+          - link "SIN" [ref=e1279]:
+            - /url: sin-function
+          - link "SINH" [ref=e1282]:
+            - /url: sinh-function
+          - link "SKEW" [ref=e1285]:
+            - /url: skew-function
+          - link "SKEW.P" [ref=e1288]:
+            - /url: skew-p-function
+          - link "SLN" [ref=e1291]:
+            - /url: sln-function
+          - link "SLOPE" [ref=e1294]:
+            - /url: slope-function
+          - link "SMALL" [ref=e1297]:
+            - /url: small-function
+          - link "SORT" [ref=e1300]:
+            - /url: sort-function
+          - link "SORTBY" [ref=e1303]:
+            - /url: sortby-function
+          - link "SQRT" [ref=e1306]:
+            - /url: sqrt-function
+          - link "SQRTPI" [ref=e1309]:
+            - /url: sqrtpi-function
+          - link "STANDARDIZE" [ref=e1312]:
+            - /url: standardize-function
+          - link "STDEV" [ref=e1315]:
+            - /url: stdev-function
+          - link "STDEV.P" [ref=e1318]:
+            - /url: stdev-p-function
+          - link "STDEV.S" [ref=e1321]:
+            - /url: stdev-s-function
+          - link "STDEVA" [ref=e1324]:
+            - /url: stdeva-function
+          - link "STDEVP" [ref=e1327]:
+            - /url: stdevp-function
+          - link "STDEVPA" [ref=e1330]:
+            - /url: stdevpa-function
+          - link "STEYX" [ref=e1333]:
+            - /url: steyx-function
+          - link "STOCKHISTORY" [ref=e1336]:
+            - /url: stockhistory-function
+          - link "SUBSTITUTE" [ref=e1339]:
+            - /url: substitute-function
+          - link "SUBTOTAL" [ref=e1342]:
+            - /url: subtotal-function
+          - link "SUM" [ref=e1345]:
+            - /url: sum-function
+          - link "SUMIF" [ref=e1348]:
+            - /url: sumif-function
+          - link "SUMIFS" [ref=e1351]:
+            - /url: sumifs-function
+          - link "SUMPRODUCT" [ref=e1354]:
+            - /url: sumproduct-function
+          - link "SUMSQ" [ref=e1357]:
+            - /url: sumsq-function
+          - link "SUMX2MY2" [ref=e1360]:
+            - /url: sumx2my2-function
+          - link "SUMX2PY2" [ref=e1363]:
+            - /url: sumx2py2-function
+          - link "SUMXMY2" [ref=e1366]:
+            - /url: sumxmy2-function
+          - link "SWITCH" [ref=e1369]:
+            - /url: switch-function
+          - link "SYD" [ref=e1372]:
+            - /url: syd-function
+          - link "T" [ref=e1375]:
+            - /url: t-function
+          - link "T.DIST" [ref=e1378]:
+            - /url: t-dist-function
+          - link "T.DIST.2T" [ref=e1381]:
+            - /url: t-dist-2t-function
+          - link "T.DIST.RT" [ref=e1384]:
+            - /url: t-dist-rt-function
+          - link "T.INV" [ref=e1387]:
+            - /url: t-inv-function
+          - link "T.INV.2T" [ref=e1390]:
+            - /url: t-inv-2t-function
+          - link "T.TEST" [ref=e1393]:
+            - /url: t-test-function
+          - link "TAKE" [ref=e1396]:
+            - /url: take-function
+          - link "TAN" [ref=e1399]:
+            - /url: tan-function
+          - link "TANH" [ref=e1402]:
+            - /url: tanh-function
+          - link "TBILLEQ" [ref=e1405]:
+            - /url: tbilleq-function
+          - link "TBILLPRICE" [ref=e1408]:
+            - /url: tbillprice-function
+          - link "TBILLYIELD" [ref=e1411]:
+            - /url: tbillyield-function
+          - link "TDIST" [ref=e1414]:
+            - /url: tdist-function
+          - link "TEXT" [ref=e1417]:
+            - /url: text-function
+          - link "TEXTAFTER" [ref=e1420]:
+            - /url: textafter-function
+          - link "TEXTBEFORE" [ref=e1423]:
+            - /url: textbefore-function
+          - link "TEXTJOIN" [ref=e1426]:
+            - /url: textjoin-function
+          - link "TEXTSPLIT" [ref=e1429]:
+            - /url: textsplit-function
+          - link "TIME" [ref=e1432]:
+            - /url: time-function
+          - link "TIMEVALUE" [ref=e1435]:
+            - /url: timevalue-function
+          - link "TINV" [ref=e1438]:
+            - /url: tinv-function
+          - link "TOCOL" [ref=e1441]:
+            - /url: tocol-function
+          - link "TODAY" [ref=e1444]:
+            - /url: today-function
+          - link "TOROW" [ref=e1447]:
+            - /url: torow-function
+          - link "TRANSLATE" [ref=e1450]:
+            - /url: translate-function
+          - link "TRANSPOSE" [ref=e1453]:
+            - /url: transpose-function
+          - link "TREND" [ref=e1456]:
+            - /url: trend-function
+          - link "TRIM" [ref=e1459]:
+            - /url: trim-function
+          - link "TRIMMEAN" [ref=e1462]:
+            - /url: trimmean-function
+          - link "TRIMRANGE" [ref=e1465]:
+            - /url: trimrange-function
+          - link "True" [ref=e1468]:
+            - /url: true-function
+          - link "TRUNC" [ref=e1471]:
+            - /url: trunc-function
+          - link "TTEST" [ref=e1474]:
+            - /url: ttest-function
+          - link "TYPE" [ref=e1477]:
+            - /url: type-function
+          - link "UNICHAR" [ref=e1480]:
+            - /url: unichar-function
+          - link "UNICODE" [ref=e1483]:
+            - /url: unicode-function
+          - link "UNIQUE" [ref=e1486]:
+            - /url: unique-function
+          - link "UPPER" [ref=e1489]:
+            - /url: upper-function
+          - link "VALUE" [ref=e1492]:
+            - /url: value-function
+          - link "VALUETOTEXT" [ref=e1495]:
+            - /url: valuetotext-function
+          - link "VAR" [ref=e1498]:
+            - /url: var-function
+          - link "VAR.P" [ref=e1501]:
+            - /url: var-p-function
+          - link "VAR.S" [ref=e1504]:
+            - /url: var-s-function
+          - link "VARA" [ref=e1507]:
+            - /url: vara-function
+          - link "VARP" [ref=e1510]:
+            - /url: varp-function
+          - link "VARPA" [ref=e1513]:
+            - /url: varpa-function
+          - link "VDB" [ref=e1516]:
+            - /url: vdb-function
+          - link "VLOOKUP" [ref=e1519]:
+            - /url: vlookup-function
+          - link "VSTACK" [ref=e1522]:
+            - /url: vstack-function
+          - link "WEBSERVICE" [ref=e1525]:
+            - /url: webservice-function
+          - link "WEEKDAY" [ref=e1528]:
+            - /url: weekday-function
+          - link "WEEKNUM" [ref=e1531]:
+            - /url: weeknum-function
+          - link "WEIBULL" [ref=e1534]:
+            - /url: weibull-function
+          - link "WEIBULL.DIST" [ref=e1537]:
+            - /url: weibull-dist-function
+          - link "WORKDAY" [ref=e1540]:
+            - /url: workday-function
+          - link "WORKDAY.INTL" [ref=e1543]:
+            - /url: workday-intl-function
+          - link "WRAPCOLS" [ref=e1546]:
+            - /url: wrapcols-function
+          - link "WRAPROWS" [ref=e1549]:
+            - /url: wraprows-function
+          - link "XIRR" [ref=e1552]:
+            - /url: xirr-function
+          - link "XLOOKUP" [ref=e1555]:
+            - /url: xlookup-function
+          - link "XMATCH" [ref=e1558]:
+            - /url: xmatch-function
+          - link "XNPV" [ref=e1561]:
+            - /url: xnpv-function
+          - link "XOR" [ref=e1564]:
+            - /url: xor-function
+          - link "YEAR" [ref=e1567]:
+            - /url: year-function
+          - link "YEARFRAC" [ref=e1570]:
+            - /url: yearfrac-function
+          - link "YIELD" [ref=e1573]:
+            - /url: yield-function
+          - link "YIELDDISC" [ref=e1576]:
+            - /url: yielddisc-function
+          - link "YIELDMAT" [ref=e1579]:
+            - /url: yieldmat-function
+          - link "Z.TEST" [ref=e1582]:
+            - /url: z-test-function
+          - link "ZTEST" [ref=e1585]:
+            - /url: ztest-function
+    - main [ref=e1586]:
+      - heading "REPT function" [level=1] [ref=e1587]
+      - region "L_AppliesTo_RoleDescription" [ref=e1588]:
+        - group [ref=e1590]:
+          - generic "Applies To" [ref=e1591] [cursor=pointer]
+          - text: ", , , , , , ,"
+      - generic [ref=e1592]:
+        - paragraph [ref=e1593]:
+          - text: This article describes the formula syntax and usage of the
+          - strong [ref=e1594]: REPT
+          - text: function in Microsoft Excel.
+        - heading "Description" [level=2] [ref=e1595]
+        - paragraph [ref=e1596]: Repeats text a given number of times. Use REPT to fill a cell with a number of instances of a text string.
+        - heading "Syntax" [level=2] [ref=e1597]
+        - paragraph [ref=e1598]: REPT(text, number_times)
+        - paragraph [ref=e1599]: "The REPT function syntax has the following arguments:"
+        - list [ref=e1600]:
+          - listitem [ref=e1601]:
+            - strong [ref=e1602]: Text
+            - text: Required. The text you want to repeat.
+          - listitem [ref=e1603]:
+            - strong [ref=e1604]: Number_times
+            - text: Required. A positive number specifying the number of times to repeat text.
+        - heading "Remarks" [level=2] [ref=e1605]
+        - list [ref=e1606]:
+          - listitem [ref=e1607]: If number_times is 0 (zero), REPT returns "" (empty text).
+          - listitem [ref=e1608]: If number_times is not an integer, it is truncated.
+          - listitem [ref=e1609]: "The result of the REPT function cannot be longer than 32,767 characters, or REPT returns #VALUE!."
+        - heading "Example" [level=2] [ref=e1610]
+        - paragraph [ref=e1611]: Copy the example data in the following table, and paste it in cell A1 of a new Excel worksheet. For formulas to show results, select them, press F2, and then press Enter. If you need to, you can adjust the column widths to see all the data.
+        - table [ref=e1612]:
+          - rowgroup [ref=e1613]:
+            - row "Formula Description Result" [ref=e1614]:
+              - columnheader "Formula" [ref=e1615]:
+                - strong [ref=e1616]: Formula
+              - columnheader "Description" [ref=e1617]:
+                - strong [ref=e1618]: Description
+              - columnheader "Result" [ref=e1619]:
+                - strong [ref=e1620]: Result
+          - rowgroup [ref=e1621]:
+            - row "=REPT(\"*-\", 3) Displays an asterisk and a dash (*-) 3 times. *-*-*-" [ref=e1622]:
+              - cell "=REPT(\"*-\", 3)" [ref=e1623]
+              - cell "Displays an asterisk and a dash (*-) 3 times." [ref=e1624]
+              - cell "*-*-*-" [ref=e1625]
+            - row "=REPT(\"-\",10) Displays a dash (-) 10 times. ----------" [ref=e1626]:
+              - cell "=REPT(\"-\",10)" [ref=e1627]
+              - cell "Displays a dash (-) 10 times." [ref=e1628]
+              - cell "----------" [ref=e1629]
+  - generic [ref=e1636]:
+    - region "L_Feedback_RoleDescription" [ref=e1638]:
+      - heading "Was this information helpful?" [level=2] [ref=e1639]
+      - group "Was this information helpful?" [ref=e1640]:
+        - button "Yes" [ref=e1641] [cursor=pointer]
+        - button "No" [ref=e1642] [cursor=pointer]
+    - text: 
+  - contentinfo [ref=e1646]:
+    - navigation "Footer Resource links" [ref=e1647]:
+      - generic:
+        - generic [ref=e1648]:
+          - heading "What's new" [level=2] [ref=e1649]
+          - list [ref=e1650]:
+            - listitem [ref=e1651]:
+              - link "Surface Pro What's new" [ref=e1652] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-pro
+                - text: Surface Pro
+            - listitem [ref=e1653]:
+              - link "Surface Laptop What's new" [ref=e1654] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-laptop
+                - text: Surface Laptop
+            - listitem [ref=e1655]:
+              - link "Surface Laptop Ultra What's new" [ref=e1656] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra
+                - text: Surface Laptop Ultra
+            - listitem [ref=e1657]:
+              - link "Surface RTX Spark Dev Box What's new" [ref=e1658] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox
+                - text: Surface RTX Spark Dev Box
+            - listitem [ref=e1659]:
+              - link "Copilot for organizations What's new" [ref=e1660] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations
+                - text: Copilot for organizations
+            - listitem [ref=e1661]:
+              - link "Copilot for personal use What's new" [ref=e1662] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj
+                - text: Copilot for personal use
+            - listitem [ref=e1663]:
+              - link "Explore Microsoft products What's new" [ref=e1664] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-products-and-apps
+                - text: Explore Microsoft products
+            - listitem [ref=e1665]:
+              - link "Windows 11 apps What's new" [ref=e1666] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps
+                - text: Windows 11 apps
+        - generic [ref=e1667]:
+          - heading "Microsoft Store" [level=2] [ref=e1668]
+          - list [ref=e1669]:
+            - listitem [ref=e1670]:
+              - link "Account profile Microsoft Store" [ref=e1671] [cursor=pointer]:
+                - /url: https://account.microsoft.com/
+                - text: Account profile
+            - listitem [ref=e1672]:
+              - link "Download Center Microsoft Store" [ref=e1673] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/download
+                - text: Download Center
+            - listitem [ref=e1674]:
+              - link "Microsoft Store support Microsoft Store" [ref=e1675] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2139749
+                - text: Microsoft Store support
+            - listitem [ref=e1676]:
+              - link "Returns Microsoft Store" [ref=e1677] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/returns
+                - text: Returns
+            - listitem [ref=e1678]:
+              - link "Order tracking Microsoft Store" [ref=e1679] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/order-tracking
+                - text: Order tracking
+            - listitem [ref=e1680]:
+              - link "Certified Refurbished Microsoft Store" [ref=e1681] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/certified-refurbished-products
+                - text: Certified Refurbished
+            - listitem [ref=e1682]:
+              - link "Microsoft Store Promise Microsoft Store" [ref=e1683] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store_7102020
+                - text: Microsoft Store Promise
+            - listitem [ref=e1684]:
+              - link "Flexible Payments Microsoft Store" [ref=e1685] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc
+                - text: Flexible Payments
+        - generic [ref=e1686]:
+          - heading "Education" [level=2] [ref=e1687]
+          - list [ref=e1688]:
+            - listitem [ref=e1689]:
+              - link "Microsoft in education Education" [ref=e1690] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education
+                - text: Microsoft in education
+            - listitem [ref=e1691]:
+              - link "Devices for education Education" [ref=e1692] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/devices/overview
+                - text: Devices for education
+            - listitem [ref=e1693]:
+              - link "Microsoft Teams for Education Education" [ref=e1694] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/teams
+                - text: Microsoft Teams for Education
+            - listitem [ref=e1695]:
+              - link "Microsoft 365 Education Education" [ref=e1696] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/microsoft-365
+                - text: Microsoft 365 Education
+            - listitem [ref=e1697]:
+              - link "How to buy for your school Education" [ref=e1698] [cursor=pointer]:
+                - /url: https://www.microsoft.com/education/how-to-buy
+                - text: How to buy for your school
+            - listitem [ref=e1699]:
+              - link "Educator training and development Education" [ref=e1700] [cursor=pointer]:
+                - /url: https://education.microsoft.com/
+                - text: Educator training and development
+            - listitem [ref=e1701]:
+              - link "Deals for students and parents Education" [ref=e1702] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/education
+                - text: Deals for students and parents
+            - listitem [ref=e1703]:
+              - link "AI for education Education" [ref=e1704] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/ai-in-education
+                - text: AI for education
+      - generic:
+        - generic [ref=e1705]:
+          - heading "Business" [level=2] [ref=e1706]
+          - list [ref=e1707]:
+            - listitem [ref=e1708]:
+              - link "Microsoft AI Business" [ref=e1709] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI
+                - text: Microsoft AI
+            - listitem [ref=e1710]:
+              - link "Microsoft Security Business" [ref=e1711] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/security
+                - text: Microsoft Security
+            - listitem [ref=e1712]:
+              - link "Dynamics 365 Business" [ref=e1713] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/dynamics-365
+                - text: Dynamics 365
+            - listitem [ref=e1714]:
+              - link "Microsoft 365 Business" [ref=e1715] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365/business
+                - text: Microsoft 365
+            - listitem [ref=e1716]:
+              - link "Microsoft Power Platform Business" [ref=e1717] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/power-platform
+                - text: Microsoft Power Platform
+            - listitem [ref=e1718]:
+              - link "Microsoft Teams Business" [ref=e1719] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
+                - text: Microsoft Teams
+            - listitem [ref=e1720]:
+              - link "Microsoft 365 Copilot Business" [ref=e1721] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot
+                - text: Microsoft 365 Copilot
+            - listitem [ref=e1722]:
+              - link "Small Business Business" [ref=e1723] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore
+                - text: Small Business
+        - generic [ref=e1724]:
+          - heading "Developer & IT" [level=2] [ref=e1725]
+          - list [ref=e1726]:
+            - listitem [ref=e1727]:
+              - link "Azure Developer & IT" [ref=e1728] [cursor=pointer]:
+                - /url: https://azure.microsoft.com/en-us/
+                - text: Azure
+            - listitem [ref=e1729]:
+              - link "Microsoft Developer Developer & IT" [ref=e1730] [cursor=pointer]:
+                - /url: https://developer.microsoft.com/en-us/
+                - text: Microsoft Developer
+            - listitem [ref=e1731]:
+              - link "Microsoft Learn Developer & IT" [ref=e1732] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/
+                - text: Microsoft Learn
+            - listitem [ref=e1733]:
+              - link "Support for AI marketplace apps Developer & IT" [ref=e1734] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98
+                - text: Support for AI marketplace apps
+            - listitem [ref=e1735]:
+              - link "Microsoft Tech Community Developer & IT" [ref=e1736] [cursor=pointer]:
+                - /url: https://techcommunity.microsoft.com/
+                - text: Microsoft Tech Community
+            - listitem [ref=e1737]:
+              - link "Microsoft Marketplace Developer & IT" [ref=e1738] [cursor=pointer]:
+                - /url: https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98
+                - text: Microsoft Marketplace
+            - listitem [ref=e1739]:
+              - link "Software companies Developer & IT" [ref=e1740] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98
+                - text: Software companies
+            - listitem [ref=e1741]:
+              - link "Visual Studio Developer & IT" [ref=e1742] [cursor=pointer]:
+                - /url: https://visualstudio.microsoft.com/
+                - text: Visual Studio
+        - generic [ref=e1743]:
+          - heading "Company" [level=2] [ref=e1744]
+          - list [ref=e1745]:
+            - listitem [ref=e1746]:
+              - link "Careers Company" [ref=e1747] [cursor=pointer]:
+                - /url: https://careers.microsoft.com/
+                - text: Careers
+            - listitem [ref=e1748]:
+              - link "About Microsoft Company" [ref=e1749] [cursor=pointer]:
+                - /url: https://www.microsoft.com/about
+                - text: About Microsoft
+            - listitem [ref=e1750]:
+              - link "Company news Company" [ref=e1751] [cursor=pointer]:
+                - /url: https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews
+                - text: Company news
+            - listitem [ref=e1752]:
+              - link "Privacy at Microsoft Company" [ref=e1753] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy
+                - text: Privacy at Microsoft
+            - listitem [ref=e1754]:
+              - link "Investors Company" [ref=e1755] [cursor=pointer]:
+                - /url: https://www.microsoft.com/investor/default.aspx
+                - text: Investors
+            - listitem [ref=e1756]:
+              - link "Diversity and inclusion Company" [ref=e1757] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity
+                - text: Diversity and inclusion
+            - listitem [ref=e1758]:
+              - link "Accessibility Company" [ref=e1759] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/accessibility
+                - text: Accessibility
+            - listitem [ref=e1760]:
+              - link "Sustainability Company" [ref=e1761] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability
+                - text: Sustainability
+    - generic [ref=e1762]:
+      - link "Content Language Selector. Currently set to English (United States)" [ref=e1763] [cursor=pointer]:
+        - /url: https://support.microsoft.com/en-us/worldwide
+        - text:  English (United States)
+      - link "Your Privacy Choices Opt-Out Icon Your Privacy Choices" [ref=e1764] [cursor=pointer]:
+        - /url: https://aka.ms/yourcaliforniaprivacychoices
+        - img "Your Privacy Choices Opt-Out Icon" [ref=e1765]
+        - generic [ref=e1770]: Your Privacy Choices
+      - link "Consumer Health Privacy" [ref=e1771] [cursor=pointer]:
+        - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+        - generic [ref=e1772]: Consumer Health Privacy
+      - navigation "Microsoft corporate links":
+        - list [ref=e1773]:
+          - listitem [ref=e1774]:
+            - link "Sitemap" [ref=e1775] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/sitemap1.aspx
+          - listitem [ref=e1776]:
+            - link "Contact Microsoft" [ref=e1777] [cursor=pointer]:
+              - /url: https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=undefined
+          - listitem [ref=e1778]:
+            - link "Privacy" [ref=e1779] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+          - listitem [ref=e1780]:
+            - link "Terms of use" [ref=e1781] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkID=206977
+          - listitem [ref=e1782]:
+            - link "Trademarks" [ref=e1783] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196228
+          - listitem [ref=e1784]:
+            - link "Safety & eco" [ref=e1785] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196227
+          - listitem [ref=e1786]:
+            - link "Recycling" [ref=e1787] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/legal/compliance/recycling
+          - listitem [ref=e1788]:
+            - link "About our ads" [ref=e1789] [cursor=pointer]:
+              - /url: https://choice.microsoft.com
+          - listitem [ref=e1790]: © Microsoft 2026

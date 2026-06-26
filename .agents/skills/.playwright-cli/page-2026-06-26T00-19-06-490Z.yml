@@ -1,0 +1,534 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link "YouTube Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e16]: VN
+        - button "Skip navigation" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: Skip navigation
+      - generic [ref=e25]:
+        - search [ref=e26]:
+          - generic [ref=e28]:
+            - combobox "Search" [expanded] [ref=e31]
+            - button "Search" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - button "Search with your voice" [ref=e37] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e44]:
+        - button "Settings" [ref=e49] [cursor=pointer]
+        - link "Sign in" [ref=e53] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fmichelfabiano%252Fvideos&hl=en&ec=65620
+          - generic [ref=e56]: Sign in
+  - navigation [ref=e60]
+  - main [ref=e62]:
+    - generic [ref=e69]:
+      - generic [ref=e85]:
+        - heading "Curso de Excel Online" [level=1] [ref=e87]
+        - generic [ref=e88]:
+          - group [ref=e89]:
+            - generic [ref=e90]: "@cursodeexcelonline"
+          - generic [ref=e91]: •
+          - group [ref=e92]:
+            - generic "861 thousand subscribers" [ref=e93]: 861K subscribers
+            - generic [ref=e94]: •
+            - generic [ref=e95]: 3.6K videos
+        - generic [ref=e97] [cursor=pointer]:
+          - generic [ref=e99]: More about this channel
+          - button "Description. More about this channel...tap for more." [ref=e100]:
+            - generic [ref=e101]: ...more
+        - generic [ref=e103]:
+          - link "cursodeexcelonline.com" [ref=e106] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbVRxNmZnLUctQUhLN0pHWXh1cGtGSjdOQjgwQXxBQ3Jtc0trSTQ4NnRvSnlBUGtmdDFVQjE1R2VOS1J3cHpLNGdiazY1clF5bUR5RW51a21GVjhFRktJcWIwOEUxOEZyOVlORkxBM0NRNjBWSjE3QUw4RW51dVFyS3Jwem9Oa3ltUTFZandOUzdTMm9ubUJ4eF9ITQ&q=http%3A%2F%2Fwww.cursodeexcelonline.com%2F
+            - img [ref=e108]
+            - text: cursodeexcelonline.com
+          - button "and 5 more links" [ref=e111] [cursor=pointer]
+        - generic [ref=e112]:
+          - button "Subscribe" [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]: Subscribe
+          - button "Join this channel" [ref=e122] [cursor=pointer]:
+            - generic [ref=e125]: Join
+          - link "Community" [ref=e131] [cursor=pointer]:
+            - /url: /@cursodeexcelonline/community
+            - generic [ref=e134]: Community
+      - tablist [ref=e141]:
+        - tablist [ref=e145]:
+          - tab "Home" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: Home
+          - tab "Videos" [selected] [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: Videos
+          - tab "Shorts" [ref=e150] [cursor=pointer]:
+            - generic [ref=e151]: Shorts
+          - tab "Live" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: Live
+          - tab "Courses" [ref=e154] [cursor=pointer]:
+            - generic [ref=e155]: Courses
+          - tab "Playlists" [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: Playlists
+          - tab "Posts" [ref=e158] [cursor=pointer]:
+            - generic [ref=e159]: Posts
+          - button "Search" [ref=e163] [cursor=pointer]
+    - generic [ref=e170]:
+      - tablist [ref=e173]:
+        - combobox [ref=e176] [cursor=pointer]:
+          - generic [ref=e178]: Latest
+        - tab "Members only" [ref=e185] [cursor=pointer]:
+          - generic [ref=e187]: Members only
+        - tab "Public" [ref=e193] [cursor=pointer]:
+          - generic [ref=e195]: Public
+      - generic [ref=e199]:
+        - generic [ref=e203] [cursor=pointer]:
+          - link [ref=e204]:
+            - /url: /watch?v=Eo-7RYKEspY
+            - generic [ref=e211]: 9:58
+          - generic [ref=e213]:
+            - generic [ref=e214]:
+              - heading "Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past" [level=3] [ref=e215]:
+                - link "Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past 9 minutes, 58 seconds" [ref=e216]:
+                  - /url: /watch?v=Eo-7RYKEspY
+                  - text: Dynamic Moving Indicator in Excel | Static Formulas Are a Thing of the Past
+              - group [ref=e219]:
+                - generic [ref=e220]: 1.7K views
+                - generic [ref=e221]: •
+                - generic "1 day ago" [ref=e222]
+            - button "More actions" [ref=e225]
+        - generic [ref=e234] [cursor=pointer]:
+          - link [ref=e235]:
+            - /url: /watch?v=bYPONJ5OTKM
+            - generic [ref=e242]: 11:38
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - 'heading "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado)" [level=3] [ref=e246]':
+                - 'link "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado) 11 minutes, 38 seconds" [ref=e247]':
+                  - /url: /watch?v=bYPONJ5OTKM
+                  - text: "Dashboard Automático: Crie em 10 minutos (Fórmulas do Passado)"
+              - group [ref=e250]:
+                - generic [ref=e251]: 1.5K views
+                - generic [ref=e252]: •
+                - generic "3 days ago" [ref=e253]
+            - button "More actions" [ref=e256]
+        - generic [ref=e265] [cursor=pointer]:
+          - link [ref=e266]:
+            - /url: /watch?v=d21FbiorqTk
+            - generic [ref=e273]: 8:53
+          - generic [ref=e275]:
+            - generic [ref=e276]:
+              - heading "🛑 Pare de usar o básico! 5 Funções DO EXCEL que mudam o seu jogo" [level=3] [ref=e277]:
+                - link "🛑 Pare de usar o básico! 5 Funções DO EXCEL que mudam o seu jogo 8 minutes, 53 seconds" [ref=e278]:
+                  - /url: /watch?v=d21FbiorqTk
+                  - text: 🛑 Pare de usar o básico! 5 Funções DO EXCEL que mudam o seu jogo
+              - group [ref=e281]:
+                - generic [ref=e282]: 2.3K views
+                - generic [ref=e283]: •
+                - generic "5 days ago" [ref=e284]
+            - button "More actions" [ref=e287]
+        - generic [ref=e296] [cursor=pointer]:
+          - link [ref=e297]:
+            - /url: /watch?v=VuG2PSjiPl8
+            - generic [ref=e304]: 10:10
+          - generic [ref=e306]:
+            - generic [ref=e307]:
+              - 'heading "⚠️THE END of Static Spreadsheets: How to Create an Interactive Report in Excel" [level=3] [ref=e308]':
+                - 'link "⚠️THE END of Static Spreadsheets: How to Create an Interactive Report in Excel 10 minutes, 10 seconds" [ref=e309]':
+                  - /url: /watch?v=VuG2PSjiPl8
+                  - text: "⚠️THE END of Static Spreadsheets: How to Create an Interactive Report in Excel"
+              - group [ref=e312]:
+                - generic [ref=e313]: 6.8K views
+                - generic [ref=e314]: •
+                - generic "7 days ago" [ref=e315]
+            - button "More actions" [ref=e318]
+        - generic [ref=e327] [cursor=pointer]:
+          - link [ref=e328]:
+            - /url: /watch?v=04des6HWoLw
+            - generic [ref=e335]: 11:56
+          - generic [ref=e337]:
+            - generic [ref=e338]:
+              - heading "The 5 Excel Formulas That Appear Most in Job Tests (+ how not to fail)" [level=3] [ref=e339]:
+                - link "The 5 Excel Formulas That Appear Most in Job Tests (+ how not to fail) 11 minutes, 56 seconds" [ref=e340]:
+                  - /url: /watch?v=04des6HWoLw
+                  - text: The 5 Excel Formulas That Appear Most in Job Tests (+ how not to fail)
+              - group [ref=e343]:
+                - generic [ref=e344]: 1K views
+                - generic [ref=e345]: •
+                - generic "8 days ago" [ref=e346]
+            - button "More actions" [ref=e349]
+        - generic [ref=e358] [cursor=pointer]:
+          - link [ref=e359]:
+            - /url: /watch?v=w0Y6fBX5TSI
+            - generic [ref=e366]: 12:04
+          - generic [ref=e368]:
+            - generic [ref=e369]:
+              - 'heading "🛑 Stop using the IF function: 5 secrets that Excel professionals use" [level=3] [ref=e370]':
+                - 'link "🛑 Stop using the IF function: 5 secrets that Excel professionals use 12 minutes, 4 seconds" [ref=e371]':
+                  - /url: /watch?v=w0Y6fBX5TSI
+                  - text: "🛑 Stop using the IF function: 5 secrets that Excel professionals use"
+              - group [ref=e374]:
+                - generic [ref=e375]: 2.8K views
+                - generic [ref=e376]: •
+                - generic "10 days ago" [ref=e377]
+            - button "More actions" [ref=e380]
+        - generic [ref=e389] [cursor=pointer]:
+          - link [ref=e390]:
+            - /url: /watch?v=2J_RKOv4SD0
+            - generic [ref=e397]: 15:21
+          - generic [ref=e399]:
+            - generic [ref=e400]:
+              - heading "Do Your Tables Look AMATEUR? 3 Simple Adjustments to Make Them PROFESSIONAL" [level=3] [ref=e401]:
+                - link "Do Your Tables Look AMATEUR? 3 Simple Adjustments to Make Them PROFESSIONAL 15 minutes" [ref=e402]:
+                  - /url: /watch?v=2J_RKOv4SD0
+                  - text: Do Your Tables Look AMATEUR? 3 Simple Adjustments to Make Them PROFESSIONAL
+              - group [ref=e405]:
+                - generic [ref=e406]: 5.5K views
+                - generic [ref=e407]: •
+                - generic "12 days ago" [ref=e408]
+            - button "More actions" [ref=e411]
+        - generic [ref=e420] [cursor=pointer]:
+          - link [ref=e421]:
+            - /url: /watch?v=D3lgtXdK_QI
+            - generic [ref=e428]: 11:24
+          - generic [ref=e430]:
+            - generic [ref=e431]:
+              - heading "🛑 Create your own search dashboard in Excel (no formulas)" [level=3] [ref=e432]:
+                - link "🛑 Create your own search dashboard in Excel (no formulas) 11 minutes, 24 seconds" [ref=e433]:
+                  - /url: /watch?v=D3lgtXdK_QI
+                  - text: 🛑 Create your own search dashboard in Excel (no formulas)
+              - group [ref=e436]:
+                - generic [ref=e437]: 2.6K views
+                - generic [ref=e438]: •
+                - generic "2 weeks ago" [ref=e439]
+            - button "More actions" [ref=e442]
+        - generic [ref=e451] [cursor=pointer]:
+          - link [ref=e452]:
+            - /url: /watch?v=qTnsb1Qae5w
+            - generic [ref=e459]: 15:46
+          - generic [ref=e461]:
+            - generic [ref=e462]:
+              - 'heading "STOP Using VLOOKUP: The Secret Method to Automate Your Spreadsheets" [level=3] [ref=e463]':
+                - 'link "STOP Using VLOOKUP: The Secret Method to Automate Your Spreadsheets 15 minutes" [ref=e464]':
+                  - /url: /watch?v=qTnsb1Qae5w
+                  - text: "STOP Using VLOOKUP: The Secret Method to Automate Your Spreadsheets"
+              - group [ref=e467]:
+                - generic [ref=e468]: 10K views
+                - generic [ref=e469]: •
+                - generic "2 weeks ago" [ref=e470]
+            - button "More actions" [ref=e473]
+        - generic [ref=e482] [cursor=pointer]:
+          - link [ref=e483]:
+            - /url: /watch?v=ljzVGZYLc3k
+            - generic [ref=e490]: 9:22
+          - generic [ref=e492]:
+            - generic [ref=e493]:
+              - heading "3 Essential Functions Every BEGINNER Must Master in Excel" [level=3] [ref=e494]:
+                - link "3 Essential Functions Every BEGINNER Must Master in Excel 9 minutes, 22 seconds" [ref=e495]:
+                  - /url: /watch?v=ljzVGZYLc3k
+                  - text: 3 Essential Functions Every BEGINNER Must Master in Excel
+              - group [ref=e498]:
+                - generic [ref=e499]: 1.5K views
+                - generic [ref=e500]: •
+                - generic "2 weeks ago" [ref=e501]
+            - button "More actions" [ref=e504]
+        - generic [ref=e513] [cursor=pointer]:
+          - link [ref=e514]:
+            - /url: /watch?v=Ui3pFqEsWzY
+            - generic [ref=e521]: 9:42
+          - generic [ref=e523]:
+            - generic [ref=e524]:
+              - heading "How to Create a Marketing Campaign Performance Report in Excel" [level=3] [ref=e525]:
+                - link "How to Create a Marketing Campaign Performance Report in Excel 9 minutes, 42 seconds" [ref=e526]:
+                  - /url: /watch?v=Ui3pFqEsWzY
+                  - text: How to Create a Marketing Campaign Performance Report in Excel
+              - group [ref=e529]:
+                - generic [ref=e530]: 935 views
+                - generic [ref=e531]: •
+                - generic "2 weeks ago" [ref=e532]
+            - button "More actions" [ref=e535]
+        - generic [ref=e544] [cursor=pointer]:
+          - link [ref=e545]:
+            - /url: /watch?v=WxtIp8hU0O8
+            - generic [ref=e552]: 14:21
+          - generic [ref=e554]:
+            - generic [ref=e555]:
+              - 'heading "🛑 STOP Filtering Like an Amateur: Learn the Secret to Excel Filters" [level=3] [ref=e556]':
+                - 'link "🛑 STOP Filtering Like an Amateur: Learn the Secret to Excel Filters 14 minutes, 21 seconds" [ref=e557]':
+                  - /url: /watch?v=WxtIp8hU0O8
+                  - text: "🛑 STOP Filtering Like an Amateur: Learn the Secret to Excel Filters"
+              - group [ref=e560]:
+                - generic [ref=e561]: 6.6K views
+                - generic [ref=e562]: •
+                - generic "3 weeks ago" [ref=e563]
+            - button "More actions" [ref=e566]
+        - generic [ref=e575] [cursor=pointer]:
+          - link [ref=e576]:
+            - /url: /watch?v=oTylZ5Xk0FA
+            - generic [ref=e583]: 11:19
+          - generic [ref=e585]:
+            - generic [ref=e586]:
+              - 'heading "🛑 STOP Copying and Pasting: Automatically Extract Data from PDFs and Images to Excel" [level=3] [ref=e587]':
+                - 'link "🛑 STOP Copying and Pasting: Automatically Extract Data from PDFs and Images to Excel 11 minutes, 19 seconds" [ref=e588]':
+                  - /url: /watch?v=oTylZ5Xk0FA
+                  - text: "🛑 STOP Copying and Pasting: Automatically Extract Data from PDFs and Images to Excel"
+              - group [ref=e591]:
+                - generic [ref=e592]: 5K views
+                - generic [ref=e593]: •
+                - generic "3 weeks ago" [ref=e594]
+            - button "More actions" [ref=e597]
+        - generic [ref=e606] [cursor=pointer]:
+          - link [ref=e607]:
+            - /url: /watch?v=UTNzl44YlbA
+            - generic [ref=e614]: 9:41
+          - generic [ref=e616]:
+            - generic [ref=e617]:
+              - heading "How to Lock Your Formulas in Excel Spreadsheets" [level=3] [ref=e618]:
+                - link "How to Lock Your Formulas in Excel Spreadsheets 9 minutes, 41 seconds" [ref=e619]:
+                  - /url: /watch?v=UTNzl44YlbA
+                  - text: How to Lock Your Formulas in Excel Spreadsheets
+              - group [ref=e622]:
+                - generic [ref=e623]: 1.8K views
+                - generic [ref=e624]: •
+                - generic "3 weeks ago" [ref=e625]
+            - button "More actions" [ref=e628]
+        - generic [ref=e637] [cursor=pointer]:
+          - link [ref=e638]:
+            - /url: /watch?v=ppCSrl8THSw
+            - generic [ref=e645]: 9:58
+          - generic [ref=e647]:
+            - generic [ref=e648]:
+              - heading "This AI Does Your Dirty Work in EXCEL (GENSPARK)" [level=3] [ref=e649]:
+                - link "This AI Does Your Dirty Work in EXCEL (GENSPARK) 9 minutes, 58 seconds" [ref=e650]:
+                  - /url: /watch?v=ppCSrl8THSw
+                  - text: This AI Does Your Dirty Work in EXCEL (GENSPARK)
+              - group [ref=e653]:
+                - generic [ref=e654]: 57K views
+                - generic [ref=e655]: •
+                - generic "4 weeks ago" [ref=e656]
+            - button "More actions" [ref=e659]
+        - generic [ref=e668] [cursor=pointer]:
+          - link [ref=e669]:
+            - /url: /watch?v=xOOeRvoPsBA
+            - generic [ref=e676]: 8:07
+          - generic [ref=e678]:
+            - generic [ref=e679]:
+              - 'heading "Real-Time Dollar in Excel: An Easy and Practical Method" [level=3] [ref=e680]':
+                - 'link "Real-Time Dollar in Excel: An Easy and Practical Method 8 minutes, 7 seconds" [ref=e681]':
+                  - /url: /watch?v=xOOeRvoPsBA
+                  - text: "Real-Time Dollar in Excel: An Easy and Practical Method"
+              - group [ref=e684]:
+                - generic [ref=e685]: 1.6K views
+                - generic [ref=e686]: •
+                - generic "4 weeks ago" [ref=e687]
+            - button "More actions" [ref=e690]
+        - generic [ref=e699] [cursor=pointer]:
+          - link [ref=e700]:
+            - /url: /watch?v=-N6oBa0zxEc
+            - generic [ref=e707]: 13:28
+          - generic [ref=e709]:
+            - generic [ref=e710]:
+              - 'heading "🛑 No more VLOOKUP: The function that changed the spreadsheet game in 2026" [level=3] [ref=e711]':
+                - 'link "🛑 No more VLOOKUP: The function that changed the spreadsheet game in 2026 13 minutes, 28 seconds" [ref=e712]':
+                  - /url: /watch?v=-N6oBa0zxEc
+                  - text: "🛑 No more VLOOKUP: The function that changed the spreadsheet game in 2026"
+              - group [ref=e715]:
+                - generic [ref=e716]: 2K views
+                - generic [ref=e717]: •
+                - generic "1 month ago" [ref=e718]
+            - button "More actions" [ref=e721]
+        - generic [ref=e730] [cursor=pointer]:
+          - link [ref=e731]:
+            - /url: /watch?v=f7EIvq2wTEQ
+            - generic [ref=e738]: 10:01
+          - generic [ref=e740]:
+            - generic [ref=e741]:
+              - heading "How to Replace the IF Function (Without making your formulas messy)" [level=3] [ref=e742]:
+                - link "How to Replace the IF Function (Without making your formulas messy) 10 minutes, 1 second" [ref=e743]:
+                  - /url: /watch?v=f7EIvq2wTEQ
+                  - text: How to Replace the IF Function (Without making your formulas messy)
+              - group [ref=e746]:
+                - generic [ref=e747]: 4.4K views
+                - generic [ref=e748]: •
+                - generic "1 month ago" [ref=e749]
+            - button "More actions" [ref=e752]
+        - generic [ref=e761] [cursor=pointer]:
+          - link [ref=e762]:
+            - /url: /watch?v=BmMy14N-nIU
+            - generic [ref=e769]: 9:51
+          - generic [ref=e771]:
+            - generic [ref=e772]:
+              - heading "🛑 Goodbye SUMIF! The New Method with the FILTER Function…" [level=3] [ref=e773]:
+                - link "🛑 Goodbye SUMIF! The New Method with the FILTER Function… 9 minutes, 51 seconds" [ref=e774]:
+                  - /url: /watch?v=BmMy14N-nIU
+                  - text: 🛑 Goodbye SUMIF! The New Method with the FILTER Function…
+              - group [ref=e777]:
+                - generic [ref=e778]: 2.4K views
+                - generic [ref=e779]: •
+                - generic "1 month ago" [ref=e780]
+            - button "More actions" [ref=e783]
+        - generic [ref=e792] [cursor=pointer]:
+          - link [ref=e793]:
+            - /url: /watch?v=BaddCLFlLoA
+            - generic [ref=e800]: 17:40
+          - generic [ref=e802]:
+            - generic [ref=e803]:
+              - heading "🛑 Excel Report That Updates Automatically (Step-by-Step from Scratch)" [level=3] [ref=e804]:
+                - link "🛑 Excel Report That Updates Automatically (Step-by-Step from Scratch) 17 minutes" [ref=e805]:
+                  - /url: /watch?v=BaddCLFlLoA
+                  - text: 🛑 Excel Report That Updates Automatically (Step-by-Step from Scratch)
+              - group [ref=e808]:
+                - generic [ref=e809]: 4.5K views
+                - generic [ref=e810]: •
+                - generic "1 month ago" [ref=e811]
+            - button "More actions" [ref=e814]
+        - generic [ref=e823] [cursor=pointer]:
+          - link [ref=e824]:
+            - /url: /watch?v=60FrQVccp7s
+            - generic [ref=e831]: 8:21
+          - generic [ref=e833]:
+            - generic [ref=e834]:
+              - heading "3 HIDDEN Excel Formulas Used by Top Spreadsheet Users" [level=3] [ref=e835]:
+                - link "3 HIDDEN Excel Formulas Used by Top Spreadsheet Users 8 minutes, 21 seconds" [ref=e836]:
+                  - /url: /watch?v=60FrQVccp7s
+                  - text: 3 HIDDEN Excel Formulas Used by Top Spreadsheet Users
+              - group [ref=e839]:
+                - generic [ref=e840]: 2.4K views
+                - generic [ref=e841]: •
+                - generic "1 month ago" [ref=e842]
+            - button "More actions" [ref=e845]
+        - generic [ref=e854] [cursor=pointer]:
+          - link [ref=e855]:
+            - /url: /watch?v=lvEm8LTrwg4
+            - generic [ref=e862]: 15:08
+          - generic [ref=e864]:
+            - generic [ref=e865]:
+              - heading "🛑 Stop using confusing formulas in Excel! Use these 7 symbols." [level=3] [ref=e866]:
+                - link "🛑 Stop using confusing formulas in Excel! Use these 7 symbols. 15 minutes" [ref=e867]:
+                  - /url: /watch?v=lvEm8LTrwg4
+                  - text: 🛑 Stop using confusing formulas in Excel! Use these 7 symbols.
+              - group [ref=e870]:
+                - generic [ref=e871]: 6.3K views
+                - generic [ref=e872]: •
+                - generic "1 month ago" [ref=e873]
+            - button "More actions" [ref=e876]
+        - generic [ref=e885] [cursor=pointer]:
+          - link [ref=e886]:
+            - /url: /watch?v=zE-Eh0jTyoM&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e893]: 11:10
+          - generic [ref=e895]:
+            - generic [ref=e896]:
+              - heading "👋 Goodbye Manual Reports! Meet the AI that does everything on its own (Genspark)" [level=3] [ref=e897]:
+                - link "👋 Goodbye Manual Reports! Meet the AI that does everything on its own (Genspark) 11 minutes, 10 seconds" [ref=e898]:
+                  - /url: /watch?v=zE-Eh0jTyoM&pp=0gcJCUELAYcqIYzv
+                  - text: 👋 Goodbye Manual Reports! Meet the AI that does everything on its own (Genspark)
+              - generic [ref=e900]:
+                - group [ref=e901]:
+                  - generic [ref=e902]: Curso de Excel Online and Genspark Products & Guides
+                - group [ref=e903]:
+                  - generic [ref=e904]: 1.4K views
+                  - generic [ref=e905]: •
+                  - generic "1 month ago" [ref=e906]
+            - button "More actions" [ref=e909]
+        - generic [ref=e918] [cursor=pointer]:
+          - link [ref=e919]:
+            - /url: /watch?v=9CCS7GraRi8
+            - generic [ref=e926]: 11:23
+          - generic [ref=e928]:
+            - generic [ref=e929]:
+              - heading "The Secret of the IF Function in Pivot Tables (Few people know this trick!)" [level=3] [ref=e930]:
+                - link "The Secret of the IF Function in Pivot Tables (Few people know this trick!) 11 minutes, 23 seconds" [ref=e931]:
+                  - /url: /watch?v=9CCS7GraRi8
+                  - text: The Secret of the IF Function in Pivot Tables (Few people know this trick!)
+              - group [ref=e934]:
+                - generic [ref=e935]: 3.6K views
+                - generic [ref=e936]: •
+                - generic "1 month ago" [ref=e937]
+            - button "More actions" [ref=e940]
+        - generic [ref=e949] [cursor=pointer]:
+          - link [ref=e950]:
+            - /url: /watch?v=3S6IPi9fj2w
+            - generic [ref=e957]: 8:24
+          - generic [ref=e959]:
+            - generic [ref=e960]:
+              - heading "👋Goodbye Pivot Tables? Learn the GROUPBY function with Advanced Tricks" [level=3] [ref=e961]:
+                - link "👋Goodbye Pivot Tables? Learn the GROUPBY function with Advanced Tricks 8 minutes, 24 seconds" [ref=e962]:
+                  - /url: /watch?v=3S6IPi9fj2w
+                  - text: 👋Goodbye Pivot Tables? Learn the GROUPBY function with Advanced Tricks
+              - group [ref=e965]:
+                - generic [ref=e966]: 4.6K views
+                - generic [ref=e967]: •
+                - generic "1 month ago" [ref=e968]
+            - button "More actions" [ref=e971]
+        - generic [ref=e980] [cursor=pointer]:
+          - link [ref=e981]:
+            - /url: /watch?v=8Mc1l5zK368
+            - generic [ref=e988]: 8:55
+          - generic [ref=e990]:
+            - generic [ref=e991]:
+              - heading "Stop RE-DOING EVERYTHING | Drop-Down List That Updates Automatically in Excel" [level=3] [ref=e992]:
+                - link "Stop RE-DOING EVERYTHING | Drop-Down List That Updates Automatically in Excel 8 minutes, 55 seconds" [ref=e993]:
+                  - /url: /watch?v=8Mc1l5zK368
+                  - text: Stop RE-DOING EVERYTHING | Drop-Down List That Updates Automatically in Excel
+              - group [ref=e996]:
+                - generic [ref=e997]: 4.5K views
+                - generic [ref=e998]: •
+                - generic "1 month ago" [ref=e999]
+            - button "More actions" [ref=e1002]
+        - generic [ref=e1011] [cursor=pointer]:
+          - link [ref=e1012]:
+            - /url: /watch?v=7DGqtv0QzE4
+            - generic [ref=e1019]: 10:41
+          - generic [ref=e1021]:
+            - generic [ref=e1022]:
+              - heading "The fastest search in Excel! (You don't know this formula!)" [level=3] [ref=e1023]:
+                - link "The fastest search in Excel! (You don't know this formula!) 10 minutes, 41 seconds" [ref=e1024]:
+                  - /url: /watch?v=7DGqtv0QzE4
+                  - text: The fastest search in Excel! (You don't know this formula!)
+              - group [ref=e1027]:
+                - generic [ref=e1028]: 11K views
+                - generic [ref=e1029]: •
+                - generic "1 month ago" [ref=e1030]
+            - button "More actions" [ref=e1033]
+        - generic [ref=e1042] [cursor=pointer]:
+          - link [ref=e1043]:
+            - /url: /watch?v=lEcFOnz5yrI&pp=0gcJCUELAYcqIYzv
+            - generic [ref=e1050]: 8:52
+          - generic [ref=e1052]:
+            - generic [ref=e1053]:
+              - heading "The Excel Shortcuts That Pros Keep Hidden" [level=3] [ref=e1054]:
+                - link "The Excel Shortcuts That Pros Keep Hidden 8 minutes, 52 seconds" [ref=e1055]:
+                  - /url: /watch?v=lEcFOnz5yrI&pp=0gcJCUELAYcqIYzv
+                  - text: The Excel Shortcuts That Pros Keep Hidden
+              - group [ref=e1058]:
+                - generic [ref=e1059]: 10K views
+                - generic [ref=e1060]: •
+                - generic "1 month ago" [ref=e1061]
+            - button "More actions" [ref=e1064]
+        - generic [ref=e1073] [cursor=pointer]:
+          - link [ref=e1074]:
+            - /url: /watch?v=glON_l5Y6Is
+            - generic [ref=e1081]: 9:21
+          - generic [ref=e1083]:
+            - generic [ref=e1084]:
+              - heading "Stop wasting time! How Copilot does all the work in Excel." [level=3] [ref=e1085]:
+                - link "Stop wasting time! How Copilot does all the work in Excel. 9 minutes, 21 seconds" [ref=e1086]:
+                  - /url: /watch?v=glON_l5Y6Is
+                  - text: Stop wasting time! How Copilot does all the work in Excel.
+              - group [ref=e1089]:
+                - generic [ref=e1090]: 4K views
+                - generic [ref=e1091]: •
+                - generic "1 month ago" [ref=e1092]
+            - button "More actions" [ref=e1095]
+        - generic [ref=e1104] [cursor=pointer]:
+          - link [ref=e1105]:
+            - /url: /watch?v=7baLKP8QmZ8
+            - generic [ref=e1112]: 10:02
+          - generic [ref=e1114]:
+            - generic [ref=e1115]:
+              - heading "Excel WITHOUT formulas? You don't need to memorize anything to get started!" [level=3] [ref=e1116]:
+                - link "Excel WITHOUT formulas? You don't need to memorize anything to get started! 10 minutes, 2 seconds" [ref=e1117]:
+                  - /url: /watch?v=7baLKP8QmZ8
+                  - text: Excel WITHOUT formulas? You don't need to memorize anything to get started!
+              - group [ref=e1120]:
+                - generic [ref=e1121]: 4.3K views
+                - generic [ref=e1122]: •
+                - generic "2 months ago" [ref=e1123]
+            - button "More actions" [ref=e1126]
