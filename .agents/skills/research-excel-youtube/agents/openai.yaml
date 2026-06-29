@@ -1,4 +1,4 @@
 interface:
   display_name: "Excel YouTube Research"
-  short_description: "Research top Excel channels and videos"
-  default_prompt: "Use $research-excel-youtube to find top Excel YouTube channels, rank the best videos, scan TikTok/Facebook/Threads trend patterns, save the full report as markdown, and draft fact-checked short-form scripts."
+  short_description: "Research Excel trends, scripts, and videos"
+  default_prompt: "Use $research-excel-youtube to find top Excel YouTube channels, rank the best videos, scan TikTok/Facebook/Threads trend patterns, save the full report as markdown, draft fact-checked short-form scripts, and render a Remotion video for each final script into a dated output folder."

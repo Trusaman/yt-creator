@@ -84,6 +84,7 @@ Drop the URL from the final answer when any of these happen:
 - Use Playwright for the final URL gate, not only for difficult cases.
 - Capture the final resolved URL and the visible page identity while validating.
 - Re-open the page once if the first load looks transiently broken.
+- Track every Chrome tab or browser page opened by Playwright during validation and close those tabs before ending the task.
 - If Playwright is unavailable, blocked, or the platform cannot be verified in browser automation, say so and omit the URL from the final deliverable.
 
 ## Output Rule

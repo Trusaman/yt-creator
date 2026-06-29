@@ -1,6 +1,6 @@
 ---
 name: research-excel-youtube
-description: Research and rank popular YouTube channels and the top 10 most popular Excel-related videos published within the last 7 days. Use when Codex needs to find the top Excel-related YouTube channels, find the most popular new Excel videos from the past week for current trends, scan TikTok, Facebook, and Threads for current short-form trend patterns, verify that source links are real and live, save the full report as a markdown file, fact-check feature availability, or draft detailed short-form video scripts.
+description: Research and rank popular YouTube channels and the top 10 most popular Excel-related videos published within the last 7 days. Use when Codex needs to find the top Excel-related YouTube channels, find the most popular new Excel videos from the past week for current trends, scan TikTok, Facebook, and Threads for current short-form trend patterns, verify that source links are real and live, save the full report as a markdown file, fact-check feature availability, draft detailed short-form video scripts, or render those scripts into short videos with Remotion.
 ---
 
 # Research Excel YouTube
@@ -21,6 +21,8 @@ Use this skill to turn the broad prompt "find the best Excel channels and videos
      - ranked recommendation table
      - 10 short-form scripts adapted for YouTube Shorts, Facebook Reels, and TikTok based on these weekly videos
      - saved markdown report file
+     - one rendered short video per final script
+     - a dated output folder containing the full artifact set
 
 2. Browse first, then rank:
    - Always browse the web for channel, video, and social media post discovery. Do not answer from memory.
@@ -57,6 +59,7 @@ Use this skill to turn the broad prompt "find the best Excel channels and videos
      - use Playwright or equivalent browser automation to open the exact URL and confirm it resolves to the intended live page rather than a 404, login wall, placeholder, generic homepage, removed post, or broken redirect
    - Prefer the `playwright` skill when it is available, because this validation depends on a real browser rather than a lightweight fetch.
    - Treat browser automation as the final gate for URLs that will appear in the answer. If Playwright is unavailable or blocked, say so explicitly and exclude any URL you could not verify end-to-end.
+   - Close every Chrome tab or browser page opened by Playwright for this task after validation is complete. Do not leave Playwright-opened tabs behind when the task ends.
    - Drop or replace any URL that fails browser validation. Do not include "likely correct" links.
    - Verify exact product scope when a feature claim appears:
      - Excel for Microsoft 365
@@ -85,6 +88,17 @@ Use this skill to turn the broad prompt "find the best Excel channels and videos
    - Include a fact-check note for each script when a formula, feature, or version caveat matters.
    - Include a short note describing the link-validation method and any URLs that were excluded because they failed validation.
 
+9. After the scripts are finalized, use the `remotion` skill to render one short video per selected script:
+   - Treat video rendering as required output, not an optional extra.
+   - Prefer a parameterized Remotion composition so one template can render multiple scripts safely and consistently.
+   - Render vertical short-form video by default unless the user asked for another format.
+   - Use concise, filmable beats from the script as the scene plan. Keep text readable and timing tight.
+   - Save each rendered video into the same dated output folder as the markdown report.
+   - Use stable filenames that sort cleanly, for example:
+     - `01-xlookup-short.mp4`
+     - `02-power-query-cleanup.mp4`
+   - If a script cannot be rendered because required assets, voiceover, or project setup are missing, say so explicitly and still save the rest of the artifact set.
+
 ## Research Standards
 
 - Prefer current channel pages, video pages, social media profiles (LinkedIn, Facebook), and official Excel documentation over summaries from aggregator sites.
@@ -100,6 +114,8 @@ Use this skill to turn the broad prompt "find the best Excel channels and videos
 
 ## Output Rules
 
+- When rendering with Remotion, keep the visual system reusable across the whole batch instead of designing a completely different video treatment for each script.
+
 - Write all detailed scripts (including Hook, Narration, On-screen text, Caption, CTA) in Vietnamese (Tiếng Việt) to suit a Vietnamese-speaking audience, while keeping technical Excel function names in English (e.g., XLOOKUP, VSTACK).
 - Produce original scripts. Do not mimic or paraphrase the creator's wording too closely.
 - Adapt trend patterns, not exact phrasing. Borrow the structure of a hook or format only when the resulting Excel video still feels native and factual.
@@ -114,7 +130,7 @@ Use this skill to turn the broad prompt "find the best Excel channels and videos
   - TikTok
 - If uncertainty remains about a feature or version, say so directly and narrow the claim instead of guessing.
 - If a source page exists only behind a login wall or geo wall, say so and use a different verifiable source for the final linked citation.
-- Save the completed report as a markdown file before ending the task, then mention the saved file path in the final response.
+- Save the completed report and rendered videos into the dated output folder before ending the task, then mention those saved paths in the final response.
 
 ## Deliverable Shape
 
@@ -127,7 +143,7 @@ Unless the user requests a different format, return these sections in order:
 5. "Best 10 Short-Form Opportunities" table
 6. "Detailed Scripts" with one subsection per short video
 7. "Fact-Check Notes" with version/platform caveats and source links
-8. "Report File" with the saved markdown path
+8. "Artifact Files" with the saved markdown path and rendered video paths
 
 ## References
 

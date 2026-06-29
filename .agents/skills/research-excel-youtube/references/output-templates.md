@@ -44,17 +44,25 @@ For each recommended short video, provide:
 - Link check: validated in browser automation or excluded
 - Sources: links for the original video and any Excel version verification
 
-## Report File Section
+## Rendered Video Table
+
+| Script rank | Video file | Format | Status | Notes |
+|---:|---|---|---|---|
+
+## Artifact Files Section
 
 At the end, include:
 
 - Saved markdown file path
-- Short note confirming the file was written and checked
+- Saved artifact folder path
+- Rendered video file paths
+- Short note confirming the report was written, the videos were rendered or marked blocked, and the artifacts were checked
 
 ## Response Style
 
 - Keep tables compact and comparable.
 - Keep scripts practical and filmable.
+- Keep the rendered video batch visually consistent enough that all scripts feel like one channel package.
 - Prefer original structure and wording over imitation.
 - If a source video is good but too long or too broad, extract only one tight angle for the short.
 - Never leave link cells blank for included sources; either provide a browser-validated URL or exclude the item.
